@@ -1,0 +1,172 @@
+\documentclass[12pt,a4paper,titlepage]{article}
+
+% --- BASIC ENCODING & LANGUAGE ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+
+% --- FONT SELECTION (Times New Roman) --- 
+\usepackage{mathptmx} 
+%\usepackage{lmodern}
+%\usepackage[onehalfspacing]{setspace} 
+\usepackage{setspace}
+\setstretch{1.1}
+%\usepackage[onehalfspacing]{setspace} 
+\usepackage{footmisc} 
+\renewcommand{\footnotelayout}{\fontsize{10}{12}\selectfont}
+
+
+% --- PAGE MARGINS (Uni Bonn Guideline) ---
+\usepackage[a4paper,left=2cm,right=2cm,top=2cm,bottom=2cm,bindingoffset=5mm]{geometry}
+
+\usepackage{amsmath, amssymb}
+\usepackage{physics}
+\usepackage{bm}       % Bold math
+\usepackage{dsfont}   % Double stroke fonts
+\usepackage{amsthm}
+
+% --- IMAGES & TABLES ---
+\usepackage{graphicx}
+\graphicspath{ {./images/} }
+\usepackage{booktabs} % For nicer tables
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+
+% --- UTILITIES ---
+\usepackage{xcolor}
+\usepackage[plainpages=false, hidelinks]{hyperref} % Clickable links, no colored boxes
+\usepackage{cleveref} % Better referencing (must be loaded after hyperref)
+\usepackage[verbose]{placeins} % Keeps floats in their sections
+\usepackage{appendix}
+\usepackage{lipsum} % Just for dummy text in this template (can be removed)
+
+
+
+\makeatletter
+\def\tagform@#1{\maketag@@@{\ignorespaces#1\unskip\@@italiccorr}}
+\let\orgtheequation\theequation
+\def\theequation{(\orgtheequation)}
+\makeatother
+\let\orgautoref\autoref
+\providecommand{\Autoref}[1]{\def\equationautorefname{Equation}\orgautoref{#1}}
+\renewcommand{\autoref}[1]{\def\equationautorefname{Eq.}\orgautoref{#1}}
+
+
+% --- BIBLIOGRAPHY ---
+\usepackage{csquotes}
+\usepackage[backend=biber,style=numeric,sorting=none]{biblatex} 
+\addbibresource{references.bib} % ton fichier .bib
+
+\setcounter{tocdepth}{2}
+
+
+
+
+% --- Indentation --- 
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+
+
+
+% =========================================
+% BEGIN DOCUMENT
+% =========================================
+\begin{document}
+
+% --- Title Page ---
+
+\begin{titlepage}
+    \begin{center}
+        \begin{minipage}{0.45\textwidth}
+            \raggedright
+            \includegraphics[width=4cm]{HEIG-VD_b_logo.png} % image gauche
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.45\textwidth}
+            \raggedleft
+            \includegraphics[width=2.5cm]{HES_SO_Logo.png} % image droite
+        \end{minipage}
+    \end{center}
+    
+	\begin{center}
+		  \par
+		\vspace*{2cm}
+		{\Huge \textsc{Moteur brushless avec aimants sans terres rares}}
+		\par
+		\vspace{3.5cm}
+		\par
+        {\textsc{Filière génie électrique}}\\
+        {\textsc{Orientation systèmes énergétiques}}\\
+        \vspace{1cm}
+        
+		{\textsc{Mémoire de Bachelor présenté à la}}\\
+		{\textsc{Haute École d'Ingénierie et de Gestion du canton de Vaud (HEIG-VD)}}\\
+		{\textsc{Département des Technologies Industrielles (TIN)}}\\
+            \vspace*{1cm}
+		{\textsc{En vue de l'obtention du diplôme de}}\\
+            {\textsc{Bachelor of Science HES-SO}}
+		\par
+		\vspace{5.25cm}
+		{\textsc{Superviseur: Christophe Besson}}\\
+		\par
+		%\vfill
+		{\textsc{Auteur: Ricchieri Meven}}\\
+		\vspace{2cm}
+        {\textsc{Date: 24 juillet 2026}}
+		\end{center}
+\end{titlepage}
+
+\thispagestyle{empty}
+
+% -------------------
+% Numérotation romaine
+% -------------------
+\pagenumbering{roman}
+
+\input{contenu/preambule}
+\clearpage
+\input{contenu/authentification}
+\clearpage
+\input{contenu/remerciements}
+\clearpage
+\tableofcontents
+\clearpage
+
+% -------------------
+% Numérotation arabe
+% -------------------
+\pagenumbering{arabic}
+\setcounter{page}{1}   % Force start at 1
+
+%\input{contenu/resume}
+%\clearpage
+\input{contenu/introduction}
+\clearpage
+\input{contenu/etat_art}
+\clearpage
+
+
+    
+
+
+
+% -------------------
+% Bibliographie
+% -------------------
+\printbibliography[heading=bibintoc]
+\newpage
+\pagenumbering{Roman}
+
+\clearpage
+
+\end{document}
+
+
+
+%\subsection{Citations}
+%This is how you cite references \parencite{10.1093/restud/rdac033}. 
+% Note: \parencite is usually better for (Author 2020) style. \cite usually gives Author (2020).

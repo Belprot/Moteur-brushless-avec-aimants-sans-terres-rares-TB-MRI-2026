@@ -1,0 +1,17 @@
+\babel@toc {french}{}\relax 
+\contentsline {section}{\numberline {1}Introduction}{1}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Bases théoriques des aimants}{1}{subsection.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.1}Matériaux ferromagnétiques}{1}{subsubsection.1.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.2}Matériaux magnétiques doux}{2}{subsubsection.1.1.2}%
+\contentsline {subsubsection}{\numberline {1.1.3}Matériaux magnétiques durs}{2}{subsubsection.1.1.3}%
+\contentsline {subsubsection}{\numberline {1.1.4}Point de fonctionnement d'un aimant permanent}{3}{subsubsection.1.1.4}%
+\contentsline {subsubsection}{\numberline {1.1.5}Influence de la température sur les aimants permanents}{4}{subsubsection.1.1.5}%
+\contentsline {subsubsection}{\numberline {1.1.6}Principaux types d'aimants permanents utilisés}{4}{subsubsection.1.1.6}%
+\contentsline {section}{\numberline {2}État de l'art}{6}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Problématique actuelle}{6}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Rôles des terres rares dans les aimants permanents}{7}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Enjeux géopolitiques liés aux terres rares}{7}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Impacts environnementaux et éthiques de l'exploitation des terres rares}{7}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Rôle et intérêt du dysprosium dans les aimants NdFeB}{7}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Développement des aimants manganèse-bismuth (MnBi)}{7}{subsection.2.6}%
+\contentsline {section}{R\'ef\'erences}{8}{section*.11}%
