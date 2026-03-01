@@ -8,10 +8,14 @@
 \contentsline {subsubsection}{\numberline {1.1.5}Influence de la température sur les aimants permanents}{4}{subsubsection.1.1.5}%
 \contentsline {subsubsection}{\numberline {1.1.6}Principaux types d'aimants permanents utilisés}{4}{subsubsection.1.1.6}%
 \contentsline {section}{\numberline {2}État de l'art}{6}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Problématique actuelle}{6}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Rôles des terres rares dans les aimants permanents}{7}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Enjeux géopolitiques liés aux terres rares}{7}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Impacts environnementaux et éthiques de l'exploitation des terres rares}{7}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Rôle et intérêt du dysprosium dans les aimants NdFeB}{7}{subsection.2.5}%
-\contentsline {subsection}{\numberline {2.6}Développement des aimants manganèse-bismuth (MnBi)}{7}{subsection.2.6}%
-\contentsline {section}{R\'ef\'erences}{8}{section*.11}%
+\contentsline {subsection}{\numberline {2.1}Contexte énergétique et transition bas carbone}{6}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Technologies de moteurs à aimants permanents}{7}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Rôle des terres rares dans les aimants permanents haute performance}{8}{subsection.2.3}%
+\contentsline {subsubsection}{\numberline {2.3.1}Aimants permanents à terres rares}{8}{subsubsection.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.3.2}Propriétés des terres rares}{8}{subsubsection.2.3.2}%
+\contentsline {subsubsection}{\numberline {2.3.3}Contribution aux performances moteur}{9}{subsubsection.2.3.3}%
+\contentsline {subsubsection}{\numberline {2.3.4}Limites}{9}{subsubsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.4}Enjeux géopolitiques liés aux terres rares}{10}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Impacts environnementaux et sociétaux de l’exploitation des terres rares}{10}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Alternatives aux aimants à terres rares}{10}{subsection.2.6}%
+\contentsline {section}{R\'ef\'erences}{11}{section*.12}%

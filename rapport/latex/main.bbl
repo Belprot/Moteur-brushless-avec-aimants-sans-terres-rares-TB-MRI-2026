@@ -89,6 +89,76 @@
       \endverb
       \keyw{Energy Transition,Geopolitical risk,Rare earth permanent magnet,Supply risk,Wind turbine}
     \endentry
+    \entry{Skomski2009}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=6c61fbd0008c3f72b16a1dc57837280f}{%
+           family={Skomski},
+           familyi={S\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=a38943f3590ce91ae6a847461474c7cd}{%
+           family={Sellmyer},
+           familyi={S\bibinitperiod},
+           given={D.\bibnamedelimi J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Chinese Society of Rare Earths}%
+      }
+      \strng{namehash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{fullhash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{fullhashraw}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{bibnamehash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{authorbibnamehash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{authornamehash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{authorfullhash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{authorfullhashraw}{89f20fe79cd22224b2f698bab6b2e544}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Rare-earth intermetallics such as Nd2Fe14B and Sm-Co are widely used as high-performance permanent magnets, because they combine high magnetocrystalline anisotropy with reasonable magnetization and Curie temperature. The anisotropy is a combined effect of spin-orbit coupling and electrostatic crystal-field interactions. The main contribution comes from the rare-earth 4f electrons, which are well-screened from the crystalline environment but exhibit a strong spin-orbit coupling. In this limit, the magnetocrystalline anisotropy has a very transparent physical interpretation, the anisotropy energy essentially being equal to the energy of Hund's-rules 4f ion in the crystal field. The corresponding expression for the lowest-order uniaxial anisotropy constant K1 is used to discuss rare-earth substitutions, which have recently attracted renewed interest due to shifts in the rare-earth production and demand. Specific phenomena reviewed in this article are the enhancement of the anisotropy of Sm2Fe17 due to interstitial nitrogen, the use of Sm-Co magnets for high-temperature applications, and the comparison of rare-earth single-ion anisotropy with other single-ion and two-ion mechanisms. © 2009 The Chinese Society of Rare Earths.}
+      \field{issn}{10020721}
+      \field{issue}{4}
+      \field{journaltitle}{Journal of Rare Earths}
+      \field{title}{Anisotropy of rare-earth magnets}
+      \field{volume}{27}
+      \field{year}{2009}
+      \field{pages}{675\bibrangedash 679}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1016/S1002-0721(08)60314-2
+      \endverb
+      \keyw{crystal-field interaction,interstitial modification,magnetic anisotropy,permanent magnets,rare earths,spin-orbit coupling}
+    \endentry
+    \entry{SteveConstantinides2012}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=1b6a76b9795b1893bbf41bb0d6d941f8}{%
+           family={Constantinides},
+           familyi={C\bibinitperiod},
+           given={Steve},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Arnold Magnetic Technologies Corp.}%
+      }
+      \strng{namehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{fullhash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{fullhashraw}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{bibnamehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{authorbibnamehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{authornamehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{authorfullhash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{authorfullhashraw}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Dysprosium is one of a group of elements called the Rare Earths. Rare earth elements consist of the Lanthanide series of 15 elements plus yttrium and scandium. Yttrium and scandium are included because of similar chemical behavior. The rare earths are divided into light and heavy based on atomic weight and the unique chemical and magnetic properties of each of these categories. Dysprosium (Figure 1) is considered a heavy rare earth element (HREE). One of the more important uses for dysprosium is in neodymium-iron-boron (Neo) permanent magnets to improve the magnets' resistance to demagnetization, and by extension, its high temperature performance. Neo magnets have become essential for a wide range of consumer, transportation, power generation, defense, aerospace, medical, industrial and other products. Along with terbium (Tb), Dysprosium (Dy) is also used in magnetostrictive devices, but by far the greater usage is in permanent magnets. The demand for Dy has been outstripping its supply. An effect of this continuing shortage is likely to be a slowing of the commercial rollout or a redesigning of a number of Clean Energy applications, including electric traction drives for vehicles and permanent magnet generators for wind turbines. The shortage and associated high prices are also upsetting the market for commercial and industrial motors and products made using them.}
+      \field{title}{The Important Role of Dysprosium in Modern Permanent Magnets Introduction}
+      \field{type}{techreport}
+      \field{year}{2012}
+    \endentry
   \enddatalist
 \endrefsection
 \endinput
