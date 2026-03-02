@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.2.25)  1 MAR 2026 23:59
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.2.25)  2 MAR 2026 22:42
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1077,21 +1077,30 @@ File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 ) [6
 
 ] [7]
-<contenu/figures/etat_de_l_art/dysprosium_percent.png, id=177, 396.2805pt x 452
-.892pt>
-File: contenu/figures/etat_de_l_art/dysprosium_percent.png Graphic file (type p
-ng)
-<use contenu/figures/etat_de_l_art/dysprosium_percent.png>
-Package pdftex.def Info: contenu/figures/etat_de_l_art/dysprosium_percent.png  
-used on input line 67.
-(pdftex.def)             Requested size: 234.73524pt x 268.2751pt.
- [8] [9 <./contenu/figures/etat_de_l_art/dysprosium_percent.png>]
-Overfull \hbox (0.1953pt too wide) in paragraph at lines 116--116
+<contenu/figures/etat_de_l_art/dysprosium_percent_graph.png, id=178, 644.4075pt
+ x 398.08725pt>
+File: contenu/figures/etat_de_l_art/dysprosium_percent_graph.png Graphic file (
+type png)
+<use contenu/figures/etat_de_l_art/dysprosium_percent_graph.png>
+Package pdftex.def Info: contenu/figures/etat_de_l_art/dysprosium_percent_graph
+.png  used on input line 62.
+(pdftex.def)             Requested size: 328.62791pt x 203.0218pt.
+ [8 <./contenu/figures/etat_de_l_art/dysprosium_percent_graph.png>]
+[9]
+<contenu/figures/etat_de_l_art/NdFeB_chine.png, id=196, 620.91975pt x 442.65375
+pt>
+File: contenu/figures/etat_de_l_art/NdFeB_chine.png Graphic file (type png)
+<use contenu/figures/etat_de_l_art/NdFeB_chine.png>
+Package pdftex.def Info: contenu/figures/etat_de_l_art/NdFeB_chine.png  used on
+ input line 84.
+(pdftex.def)             Requested size: 281.68517pt x 200.81337pt.
+ [10 <./contenu/figures/etat_de_l_art/NdFeB_chine.png>]
+Overfull \hbox (0.1953pt too wide) in paragraph at lines 118--118
 []\T1/ptm/b/n/14.4 Impacts en-vi-ron-ne-men-taux et so-cié-taux de l'ex-ploi-ta
 -tion des terres rares 
  []
 
-[10]) [11
+[11]) [12
 
 {c:/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}] (./main.
 aux)
@@ -1100,16 +1109,16 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: F0E7EA97CD30E19A57107EE2F1A4EC22;2561.
+(rerunfilecheck)             Checksum: 29392CBFA082D82B15EC9B11ACD0DC58;2561.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 25671 strings out of 467533
- 455921 string characters out of 5423668
- 1388525 words of memory out of 5000000
- 54187 multiletter control sequences out of 15000+600000
+ 25687 strings out of 467533
+ 456636 string characters out of 5423668
+ 1388724 words of memory out of 5000000
+ 54200 multiletter control sequences out of 15000+600000
  682458 words of font info for 106 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,13n,79p,1508b,1823s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1121,10 +1130,10 @@ pe1/urw/symbol/usyr.pfb><c:/texlive/2025/texmf-dist/fonts/type1/urw/symbol/usyr
 .pfb><c:/texlive/2025/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><c:/texlive/2
 025/texmf-dist/fonts/type1/urw/times/utmr8a.pfb><c:/texlive/2025/texmf-dist/fon
 ts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (16 pages, 751622 bytes).
+Output written on main.pdf (17 pages, 1166509 bytes).
 PDF statistics:
- 266 PDF objects out of 1000 (max. 8388607)
- 204 compressed objects within 3 object streams
- 54 named destinations out of 1000 (max. 500000)
- 121 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 280 PDF objects out of 1000 (max. 8388607)
+ 214 compressed objects within 3 object streams
+ 57 named destinations out of 1000 (max. 500000)
+ 126 words of extra memory for PDF output out of 10000 (max. 10000000)
 
