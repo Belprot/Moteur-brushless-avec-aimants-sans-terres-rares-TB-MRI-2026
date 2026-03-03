@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.2.25)  2 MAR 2026 22:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.2.25)  3 MAR 2026 21:37
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -822,7 +822,7 @@ Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'french'.
-LaTeX Font Info:    Trying to load font information for T1+ptm on input line 78
+LaTeX Font Info:    Trying to load font information for T1+ptm on input line 81
 .
 
 (c:/texlive/2025/texmf-dist/tex/latex/psnfss/t1ptm.fd
@@ -833,25 +833,25 @@ Package babel Info: 'french' activates 'french' shorthands.
 )
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 78.
-LaTeX Font Info:    ... okay on input line 78.
-LaTeX Info: Redefining \degres on input line 78.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 81.
+LaTeX Font Info:    ... okay on input line 81.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 81.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 81.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 81.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 81.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 81.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 81.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 81.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 81.
+LaTeX Font Info:    ... okay on input line 81.
+LaTeX Info: Redefining \degres on input line 81.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -913,7 +913,7 @@ e
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 78.
+Package hyperref Info: Link coloring OFF on input line 81.
 
 (./main.out) (./main.out)
 \@outlinefile=\write4
@@ -933,53 +933,53 @@ Package biblatex Info: Automatic encoding selection.
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'main.bbl' found.
  (./main.bbl)
-Package biblatex Info: Reference section=0 on input line 78.
-Package biblatex Info: Reference segment=0 on input line 78.
+Package biblatex Info: Reference section=0 on input line 81.
+Package biblatex Info: Reference segment=0 on input line 81.
 <HEIG-VD_b_logo.png, id=44, 1186.9143pt x 418.2024pt>
 File: HEIG-VD_b_logo.png Graphic file (type png)
 <use HEIG-VD_b_logo.png>
-Package pdftex.def Info: HEIG-VD_b_logo.png  used on input line 86.
+Package pdftex.def Info: HEIG-VD_b_logo.png  used on input line 89.
 (pdftex.def)             Requested size: 113.81102pt x 40.09975pt.
 LaTeX Font Info:    Trying to load font information for OT1+ztmcm on input line
- 87.
+ 90.
 
 (c:/texlive/2025/texmf-dist/tex/latex/psnfss/ot1ztmcm.fd
 File: ot1ztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OT1/ztmcm.
 )
 LaTeX Font Info:    Trying to load font information for OML+ztmcm on input line
- 87.
+ 90.
 
 (c:/texlive/2025/texmf-dist/tex/latex/psnfss/omlztmcm.fd
 File: omlztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OML/ztmcm.
 )
 LaTeX Font Info:    Trying to load font information for OMS+ztmcm on input line
- 87.
+ 90.
 
 (c:/texlive/2025/texmf-dist/tex/latex/psnfss/omsztmcm.fd
 File: omsztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OMS/ztmcm.
 )
 LaTeX Font Info:    Trying to load font information for OMX+ztmcm on input line
- 87.
+ 90.
 
 (c:/texlive/2025/texmf-dist/tex/latex/psnfss/omxztmcm.fd
 File: omxztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OMX/ztmcm.
 )
-LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 8
-7.
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 9
+0.
 
 (c:/texlive/2025/texmf-dist/tex/latex/psnfss/ot1ptm.fd
 File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
 )
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <12> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 87.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 90.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <9> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 87.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 90.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 87.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 90.
 <HES_SO_Logo.png, id=46, 161.8848pt x 36.6168pt>
 File: HES_SO_Logo.png Graphic file (type png)
 <use HES_SO_Logo.png>
-Package pdftex.def Info: HES_SO_Logo.png  used on input line 91.
+Package pdftex.def Info: HES_SO_Logo.png  used on input line 94.
 (pdftex.def)             Requested size: 71.13188pt x 16.08908pt.
  [1
 
@@ -1002,105 +1002,147 @@ Underfull \hbox (badness 10000) in paragraph at lines 2--3
 
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 17--25
-
- []
-
-
+)
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.27 \newpage
-              [1
+l.151 \clearpage
+                 [1
 
-]
-<contenu/figures/theorie_aimants/mat_magnetique_dur_doux.png, id=99, 699.21225p
+] (./contenu/etat_art.tex
+<contenu/figures/theorie_aimants/mat_magnetique_dur_doux.png, id=91, 699.21225p
 t x 277.63725pt>
 File: contenu/figures/theorie_aimants/mat_magnetique_dur_doux.png Graphic file 
 (type png)
 <use contenu/figures/theorie_aimants/mat_magnetique_dur_doux.png>
 Package pdftex.def Info: contenu/figures/theorie_aimants/mat_magnetique_dur_dou
-x.png  used on input line 33.
+x.png  used on input line 25.
 (pdftex.def)             Requested size: 328.62791pt x 130.48952pt.
-<contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png, id=103, 261.97
+ [2
+
+ <./contenu/figures/theorie_aimants/mat_magnetique_dur_doux.png>]
+<contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png, id=109, 261.97
 874pt x 257.16075pt>
 File: contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png Graphic fi
 le (type png)
 <use contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png>
 Package pdftex.def Info: contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_
-perm.png  used on input line 48.
+perm.png  used on input line 46.
 (pdftex.def)             Requested size: 140.84258pt x 138.25652pt.
- [2 <./contenu/figures/theorie_aimants/mat_magnetique_dur_doux.png> <./contenu/
-figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 57--66
-
- []
-
-<contenu/figures/theorie_aimants/B-H_2eme_quadr_point_fonct.png, id=118, 320.99
+<contenu/figures/theorie_aimants/B-H_2eme_quadr_point_fonct.png, id=113, 320.99
 925pt x 337.86224pt>
 File: contenu/figures/theorie_aimants/B-H_2eme_quadr_point_fonct.png Graphic fi
 le (type png)
 <use contenu/figures/theorie_aimants/B-H_2eme_quadr_point_fonct.png>
 Package pdftex.def Info: contenu/figures/theorie_aimants/B-H_2eme_quadr_point_f
-onct.png  used on input line 73.
-(pdftex.def)             Requested size: 164.31754pt x 172.95703pt.
-[3 <./contenu/figures/theorie_aimants/B-H_2eme_quadr_point_fonct.png>]
-<contenu/figures/theorie_aimants/B-H_2eme_quadr_temp_demag.png, id=130, 256.558
+onct.png  used on input line 67.
+(pdftex.def)             Requested size: 187.78532pt x 197.65634pt.
+ [3 <./contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png>]
+<contenu/figures/theorie_aimants/point_fonctionnement_en_fonction_bobine.png, i
+d=129, 284.262pt x 268.6035pt>
+File: contenu/figures/theorie_aimants/point_fonctionnement_en_fonction_bobine.p
+ng Graphic file (type png)
+<use contenu/figures/theorie_aimants/point_fonctionnement_en_fonction_bobine.pn
+g>
+Package pdftex.def Info: contenu/figures/theorie_aimants/point_fonctionnement_e
+n_fonction_bobine.png  used on input line 78.
+(pdftex.def)             Requested size: 211.26028pt x 199.62827pt.
+ [4 <./contenu/figures/theorie_aimants/B-H_2eme_quadr_point_fonct.png> <./conte
+nu/figures/theorie_aimants/point_fonctionnement_en_fonction_bobine.png>]
+<contenu/figures/theorie_aimants/B-H_2eme_quadr_temp.png, id=142, 413.1435pt x 
+230.0595pt>
+File: contenu/figures/theorie_aimants/B-H_2eme_quadr_temp.png Graphic file (typ
+e png)
+<use contenu/figures/theorie_aimants/B-H_2eme_quadr_temp.png>
+Package pdftex.def Info: contenu/figures/theorie_aimants/B-H_2eme_quadr_temp.pn
+g  used on input line 99.
+(pdftex.def)             Requested size: 234.73524pt x 130.71051pt.
+<contenu/figures/theorie_aimants/B-H_2eme_quadr_temp_demag.png, id=145, 256.558
 5pt x 304.13625pt>
 File: contenu/figures/theorie_aimants/B-H_2eme_quadr_temp_demag.png Graphic fil
 e (type png)
 <use contenu/figures/theorie_aimants/B-H_2eme_quadr_temp_demag.png>
 Package pdftex.def Info: contenu/figures/theorie_aimants/B-H_2eme_quadr_temp_de
-mag.png  used on input line 94.
+mag.png  used on input line 107.
 (pdftex.def)             Requested size: 140.84258pt x 166.96451pt.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-[4 <./contenu/figures/theorie_aimants/B-H_2eme_quadr_temp_demag.png>]
-<contenu/figures/theorie_aimants/CourbesDesaimantation.png, id=149, 373.395pt x
+ [5 <./contenu/figures/theorie_aimants/B-H_2eme_quadr_temp.png> <./contenu/figu
+res/theorie_aimants/B-H_2eme_quadr_temp_demag.png>]
+<contenu/figures/theorie_aimants/CourbesDesaimantation.png, id=164, 373.395pt x
  341.47575pt>
 File: contenu/figures/theorie_aimants/CourbesDesaimantation.png Graphic file (t
 ype png)
 <use contenu/figures/theorie_aimants/CourbesDesaimantation.png>
 Package pdftex.def Info: contenu/figures/theorie_aimants/CourbesDesaimantation.
-png  used on input line 136.
-(pdftex.def)             Requested size: 234.73524pt x 214.66713pt.
-) [5 <./contenu/figures/theorie_aimants/CourbesDesaimantation.png>]
-(./contenu/etat_art.tex
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 6
-.
- (c:/texlive/2025/texmf-dist/tex/latex/psnfss/ts1ptm.fd
-File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
-) [6
+png  used on input line 152.
+(pdftex.def)             Requested size: 187.78532pt x 171.73265pt.
+ [6]
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 1
+63.
 
-] [7]
-<contenu/figures/etat_de_l_art/dysprosium_percent_graph.png, id=178, 644.4075pt
+(c:/texlive/2025/texmf-dist/tex/latex/psnfss/ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
+) [7 <./contenu/figures/theorie_aimants/CourbesDesaimantation.png>] [8]
+<contenu/figures/etat_de_l_art/NdFeB_chine.png, id=195, 620.91975pt x 442.65375
+pt>
+File: contenu/figures/etat_de_l_art/NdFeB_chine.png Graphic file (type png)
+<use contenu/figures/etat_de_l_art/NdFeB_chine.png>
+Package pdftex.def Info: contenu/figures/etat_de_l_art/NdFeB_chine.png  used on
+ input line 191.
+(pdftex.def)             Requested size: 328.62791pt x 234.28114pt.
+ [9 <./contenu/figures/etat_de_l_art/NdFeB_chine.png>] [10] [11]
+<contenu/figures/etat_de_l_art/dysprosium_percent_graph.png, id=220, 644.4075pt
  x 398.08725pt>
 File: contenu/figures/etat_de_l_art/dysprosium_percent_graph.png Graphic file (
 type png)
 <use contenu/figures/etat_de_l_art/dysprosium_percent_graph.png>
 Package pdftex.def Info: contenu/figures/etat_de_l_art/dysprosium_percent_graph
-.png  used on input line 62.
-(pdftex.def)             Requested size: 328.62791pt x 203.0218pt.
- [8 <./contenu/figures/etat_de_l_art/dysprosium_percent_graph.png>]
-[9]
-<contenu/figures/etat_de_l_art/NdFeB_chine.png, id=196, 620.91975pt x 442.65375
-pt>
-File: contenu/figures/etat_de_l_art/NdFeB_chine.png Graphic file (type png)
-<use contenu/figures/etat_de_l_art/NdFeB_chine.png>
-Package pdftex.def Info: contenu/figures/etat_de_l_art/NdFeB_chine.png  used on
- input line 84.
-(pdftex.def)             Requested size: 281.68517pt x 200.81337pt.
- [10 <./contenu/figures/etat_de_l_art/NdFeB_chine.png>]
-Overfull \hbox (0.1953pt too wide) in paragraph at lines 118--118
+.png  used on input line 257.
+(pdftex.def)             Requested size: 469.4705pt x 290.03029pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+Package placeins Info: Must dump some floats on input line 261.
+[12
+Package placeins Info: Float barrier, from input line 261, processed on page 12
+, lands on page 12. 
+]
+Package placeins Info: Check again: on input line 261.
+Package placeins Info: No floats held, on input line 261.
+<contenu/figures/etat_de_l_art/N35.png, id=233, 895.54575pt x 540.8205pt>
+File: contenu/figures/etat_de_l_art/N35.png Graphic file (type png)
+<use contenu/figures/etat_de_l_art/N35.png>
+Package pdftex.def Info: contenu/figures/etat_de_l_art/N35.png  used on input l
+ine 277.
+(pdftex.def)             Requested size: 469.4705pt x 283.51414pt.
+<contenu/figures/etat_de_l_art/N35SH.png, id=234, 890.1255pt x 542.025pt>
+File: contenu/figures/etat_de_l_art/N35SH.png Graphic file (type png)
+<use contenu/figures/etat_de_l_art/N35SH.png>
+Package pdftex.def Info: contenu/figures/etat_de_l_art/N35SH.png  used on input
+ line 284.
+(pdftex.def)             Requested size: 469.4705pt x 285.88242pt.
+Package placeins Info: Must dump some floats on input line 289.
+ [13
+Package placeins Info: Float barrier, from input line 261, processed on page 13
+, lands on page 13. 
+Package placeins Info: Float barrier, from input line 289, processed on page 13
+, lands on page 13. 
+ <./contenu/figures/etat_de_l_art/dysprosium_percent_graph.png>]
+[14 <./contenu/figures/etat_de_l_art/N35.png> <./contenu/figures/etat_de_l_art/
+N35SH.png>]
+Package placeins Info: Check again: on input line 289.
+Package placeins Info: No floats held, on input line 289.
+
+Overfull \hbox (0.1953pt too wide) in paragraph at lines 301--301
 []\T1/ptm/b/n/14.4 Impacts en-vi-ron-ne-men-taux et so-cié-taux de l'ex-ploi-ta
 -tion des terres rares 
  []
 
-[11]) [12
+[15
+Package placeins Info: Float barrier, from input line 289, processed on page 15
+, lands on page 15. 
+]) [16
 
 {c:/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}] (./main.
 aux)
@@ -1109,17 +1151,17 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 29392CBFA082D82B15EC9B11ACD0DC58;2561.
+(rerunfilecheck)             Checksum: AD5FBEF9483D14FEEE5A1DA995441CFE;2558.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 25687 strings out of 467533
- 456636 string characters out of 5423668
- 1388724 words of memory out of 5000000
- 54200 multiletter control sequences out of 15000+600000
- 682458 words of font info for 106 fonts, out of 8000000 for 9000
+ 25746 strings out of 467533
+ 459404 string characters out of 5423668
+ 1389229 words of memory out of 5000000
+ 54251 multiletter control sequences out of 15000+600000
+ 682880 words of font info for 108 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,13n,79p,1508b,1823s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/tex
@@ -1130,10 +1172,10 @@ pe1/urw/symbol/usyr.pfb><c:/texlive/2025/texmf-dist/fonts/type1/urw/symbol/usyr
 .pfb><c:/texlive/2025/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><c:/texlive/2
 025/texmf-dist/fonts/type1/urw/times/utmr8a.pfb><c:/texlive/2025/texmf-dist/fon
 ts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (17 pages, 1166509 bytes).
+Output written on main.pdf (21 pages, 1607769 bytes).
 PDF statistics:
- 280 PDF objects out of 1000 (max. 8388607)
- 214 compressed objects within 3 object streams
- 57 named destinations out of 1000 (max. 500000)
- 126 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 320 PDF objects out of 1000 (max. 8388607)
+ 241 compressed objects within 3 object streams
+ 63 named destinations out of 1000 (max. 500000)
+ 146 words of extra memory for PDF output out of 10000 (max. 10000000)
 
