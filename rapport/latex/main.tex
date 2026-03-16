@@ -5,6 +5,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
 
+
 % --- FONT SELECTION (Times New Roman) --- 
 \usepackage{mathptmx} 
 %\usepackage{lmodern}
@@ -44,7 +45,6 @@
 \usepackage{lipsum} % Just for dummy text in this template (can be removed)
 
 
-
 \makeatletter
 \def\tagform@#1{\maketag@@@{\ignorespaces#1\unskip\@@italiccorr}}
 \let\orgtheequation\theequation
@@ -64,15 +64,23 @@
 
 
 
-
 % --- Indentation --- 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
 
 
-% --- Espace entre fig
+% --- Espace entre fig ---
 \setlength{\intextsep}{8pt}
 \setlength{\belowcaptionskip}{0pt}
+
+
+% --- Glossaire ---
+\usepackage{glossaries}
+\makeglossaries
+
+\newacronym{ree}{REE}{éléments de terre rare}
+\newacronym{repm}{REPM}{aimant permanant à terres rares}
+\newacronym{ev}{EV}{véhicules électriques}
 
 
 % =========================================
@@ -82,6 +90,7 @@
 
 % --- Title Page ---
 
+\hypersetup{pageanchor=false}
 \begin{titlepage}
     \begin{center}
         \begin{minipage}{0.45\textwidth}
@@ -96,7 +105,7 @@
     \end{center}
     
 	\begin{center}
-		  \par
+		\par
 		\vspace*{2cm}
 		{\Huge \textsc{Moteur brushless avec aimants sans terres rares}}
 		\par
@@ -121,9 +130,9 @@
 		\vspace{2cm}
         {\textsc{Date: 24 juillet 2026}}
 		\end{center}
+		\thispagestyle{empty}
 \end{titlepage}
-
-\thispagestyle{empty}
+\hypersetup{pageanchor=true}
 
 % -------------------
 % Numérotation romaine
@@ -138,6 +147,8 @@
 \clearpage
 \tableofcontents
 \clearpage
+\printglossary
+\clearpage
 
 % -------------------
 % Numérotation arabe
@@ -147,11 +158,11 @@
 
 %\input{contenu/resume}
 %\clearpage
+
 \input{contenu/introduction}
 \clearpage
 \input{contenu/etat_art}
 \clearpage
-
 
     
 

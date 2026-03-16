@@ -1,0 +1,28 @@
+\glsdefs@newdocentry{opf}%
+{%
+name={\acronymfont {\glsentryshort {opf}}},%
+sort={OPF},%
+type={main},%
+first={OPF},%
+firstplural={OPFs},%
+text={OPF},%
+plural={OPFs},%
+description={Optimal Power Flow},%
+descriptionplural={Optimal Power Flow},%
+symbol={\relax },%
+symbolplural={\relax },%
+user1={},%
+user2={},%
+user3={},%
+user4={},%
+user5={},%
+user6={},%
+long={Optimal Power Flow},%
+longplural={Optimal Power Flows},%
+short={OPF},%
+shortplural={OPFs},%
+counter={page},%
+parent={},%
+%
+}%
+
