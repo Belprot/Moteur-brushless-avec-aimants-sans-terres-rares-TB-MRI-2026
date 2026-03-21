@@ -1,6 +1,7 @@
 \section{État de l'art}
 \subsection{Caractéristiques des aimants}
-EXLIQUER POURQUOI CE PARAGRAPHE : L'idée de cette partie de chapitre réside dans la future comparaison des différentes nouvelles technologies d'aimants. Le but étant de connaitre les points clé à analyser. Les performances tel que l'énergie volumique BHmax, le champ coercitif, l'induction rémanente.
+%EXLIQUER POURQUOI CE PARAGRAPHE : 
+Cette première partie de l’état de l’art présente les principes fondamentaux des aimants permanents, afin de comprendre les mécanismes physiques qui régissent leurs performances. Cette compréhension est essentielle pour analyser et comparer les technologies d’aimants sans terres rares par la suite.
 
 Les performances des machines électriques à aimants permanents reposent directement sur les propriétés magnétiques des matériaux utilisés. Une bonne compréhension du comportement des matériaux ferromagnétiques, ainsi que des paramètres caractérisant les aimants permanents, est donc essentielle pour analyser et dimensionner ces systèmes. Cette section présente les notions fondamentales nécessaires, notamment les propriétés des matériaux magnétiques, le cycle d’hystérésis, le point de fonctionnement ainsi que l’influence de la température sur les performances des aimants.
 
@@ -41,49 +42,48 @@ Les matériaux magnétiques doux se caractérisent par une perméabilité élev�
 
 % ------------------------------------------------------------------
 \subsubsection{Matériaux magnétiques durs}
-Les matériaux magnétiques durs se caractérisent par un champ coercitif élevé et une forte induction rémanente, ce qui leur permet de conserver une aimantation significative en l’absence de champ externe. Leurs propriétés sont définies à partir de la courbe de désaimantation (deuxième quadrant du cycle $B-H$), notamment par le champ coercitif $H_c$, l’induction rémanente $B_r$ et le produit d’énergie maximal $(BH)_{max}$, représentant l’énergie magnétique volumique disponible (illustration sur la Figure \ref{fig:B-H_1er_quadr_aimant_perm}). Leur perméabilité relative est proche de celle du vide, typiquement comprise entre 1,04 et 1,4, ce qui indique qu’ils ne concentrent pas le flux mais constituent principalement une source d’excitation magnétique.
+Les matériaux magnétiques durs se caractérisent par un champ coercitif élevé et une forte induction rémanente, ce qui leur permet de conserver une aimantation significative en l’absence de champ externe. Leurs propriétés sont définies à partir de la courbe de désaimantation (deuxième quadrant du cycle $B-H$), notamment par le champ coercitif $H_c$, l’induction rémanente $B_r$ et le produit d’énergie maximal $(BH)_{max}$, représentant l’énergie magnétique volumique disponible (illustration sur la Figure \ref{fig:B-H_1er_quadr_aimant_perm}).
 
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.3\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png}
+\begin{wrapfigure}{r}{0.3\textwidth}
+	\includegraphics[width=1\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png}
 	\caption{Deuxième quadrant du cycle B-H pour un aimant permanent \cite{ChristopheBesson_materiaux}}
 	\label{fig:B-H_1er_quadr_aimant_perm}
-\end{figure}
-
-
+\end{wrapfigure}
+Leur perméabilité relative est proche de celle du vide, typiquement comprise entre 1,04 et 1,4, ce qui indique qu’ils ne concentrent pas le flux mais constituent principalement une source d’excitation magnétique.
 Les aimants de bonne qualité présentent une courbe de désaimantation proche d’une droite, pouvant s’écrire :
 \begin{equation}
 	B = \mu_0 \cdot \mu_{ra} \cdot H + B_r
 \end{equation}
 où $B$ est l’induction magnétique (en T), $H$ le champ magnétique appliqué (en A/m), $\mu_0$ la perméabilité magnétique du vide, $\mu_{ra}$ la perméabilité relative apparente (ou différentielle) de l’aimant dans la zone linéaire de la courbe de désaimantation, et $B_r$ l’induction rémanente, correspondant à la valeur de $B$ lorsque $H = 0$.
+%\begin{figure}[!htbp]
+%	\centering
+%	\includegraphics[width=0.3\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png}
+%	\caption{Deuxième quadrant du cycle B-H pour un aimant permanent \cite{ChristopheBesson_materiaux}}
+%	\label{fig:B-H_1er_quadr_aimant_perm}
+%\end{figure}
 
 
-
+\newpage
 
 % ------------------------------------------------------------------------------- 
 \subsubsection{Point de fonctionnement d'un aimant permanent}
-Le point de fonctionnement d’un aimant dépend du circuit magnétique dans lequel il est intégré. Ainsi, si le circuit est très perméable, typiquement constitué de matériaux ferromagnétiques, le point se déplace vers le haut sur la courbe du cycle $B-H$, en s’approchant de l’induction rémanente $B_r$. À l’inverse, si le circuit présente une perméabilité plus faible, le point se déplace vers le bas, en s’approchant du champ coercitif négatif $-H_c$. Ce principe est illustré sur la Figure \ref{fig:B-H_2eme_quadr_point_fonct}.
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.4\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_point_fonct.png}
+\begin{wrapfigure}[16]{r}{0.35\textwidth}
+	\includegraphics[width=1\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_point_fonct.png}
 	\caption{Point de fonctionnement de l'aimant à l'intersection de la droite de charge et la caractéristique $B(H)$ \cite{ChristopheBesson_materiaux}}
 	\label{fig:B-H_2eme_quadr_point_fonct}
-\end{figure}
+\end{wrapfigure}
+
+Le point de fonctionnement d’un aimant dépend du circuit magnétique dans lequel il est intégré. Ainsi, si le circuit est très perméable, typiquement constitué de matériaux ferromagnétiques, le point se déplace vers le haut sur la courbe du cycle $B-H$, en s’approchant de l’induction rémanente $B_r$. À l’inverse, si le circuit présente une perméabilité plus faible, le point se déplace vers le bas, en s’approchant du champ coercitif négatif $-H_c$. Ce principe est illustré sur la Figure \ref{fig:B-H_2eme_quadr_point_fonct}.
 
 Le point de fonctionnement dépend donc des caractéristiques du circuit magnétique dans lequel l’aimant est intégré, mais il peut également être influencé par un champ magnétique externe. Dans le cas d’un moteur électrique, les bobines parcourues par un courant génèrent un champ d’excitation qui se superpose au champ interne de l’aimant. Cette interaction modifie la position du point de fonctionnement sur la courbe $B-H$. 
 
 La figure \ref{fig:pointfonctionnementenfonctionbobine} illustre le phénomène avec un aimant placé dans un circuit magnétique composé d'un élément ferromagnétique, d'une bobine et d'un entrefer. Selon l'intensité du courant, la droite de charge se déplace, influençant ainsi le point de fonctionnement.
-
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=0.45\linewidth]{contenu/figures/theorie_aimants/point_fonctionnement_en_fonction_bobine}
+	\includegraphics[width=0.4\linewidth]{contenu/figures/theorie_aimants/point_fonctionnement_en_fonction_bobine}
 	\caption{Point de fonctionnement en fonction du courant dans la bobine $B(H)$ \cite{ChristopheBesson_materiaux}}
 	\label{fig:pointfonctionnementenfonctionbobine}
 \end{figure}
-
-
-
 
 
 % ------------------------------------------------------------------------------- 
@@ -172,7 +172,7 @@ Ci-dessous sont présentés différents moteurs, la plupart d'entreprises suisse
 
 
 \begin{minipage}{0.48\textwidth}
-	Le moteur à courant continu illustré à la figure \ref{fig:moteurdcmaxon} est fabriqué par la société Maxon. La partie verdâtre correspond à l’aimant permanent. Il apparaît que cette composante présente un volume non négligeable. Ces moteurs sont largement utilisés dans de nombreuses applications industrielles et embarquées.La taille de ces moteurs peut varier entre 4 mm et 90 mm.
+	Le moteur à courant continu illustré à la figure \ref{fig:moteurdcmaxon} est fabriqué par la société Maxon. La partie verdâtre correspond à l’aimant permanent. Il apparaît que cette composante présente un volume non négligeable. Ces moteurs sont largement utilisés dans de nombreuses applications industrielles et embarquées. La taille de ces moteurs peut varier entre 4 mm et 90 mm de diamètre.
 \end{minipage}
 \hfill
 \begin{minipage}{0.48\textwidth}
@@ -191,7 +191,7 @@ Ci-dessous sont présentés différents moteurs, la plupart d'entreprises suisse
 \end{minipage}
 \hfill
 \begin{minipage}{0.48\textwidth}
-	Le moteur illustré à la figure \ref{fig:cpm90}  est fabriqué par la société Sonceboz. Il s’agit d’un moteur à courant continu sans balais, équipé d’aimants, représentés en rouge et en bleu sur l’image. Ce type de moteur est principalement utilisé dans des applications mobiles et des systèmes nécessitant une bonne fiabilité, notamment en robotique et dans les dispositifs embarqués.
+	Le moteur illustré à la figure \ref{fig:cpm90} fait paritie de la famille CPM90 et est fabriqué par la société Sonceboz. Il s’agit d’un moteur à courant continu sans balais, équipé d’aimants, représentés en rouge et en bleu sur l’image. Ce type de moteur est principalement utilisé dans des applications mobiles et des systèmes nécessitant une bonne fiabilité, notamment en robotique et dans les dispositifs embarqués.
 \end{minipage}
 
 
@@ -275,14 +275,14 @@ Sur la caractéristique du N35, le déplacement du coude de la courbe de désaim
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=\linewidth]{contenu/figures/etat_de_l_art/N35}
-	\caption{https://www.arnoldmagnetics.com}
+	\caption{Aimant permanent NdFeB N35 (source: \href{https://www.arnoldmagnetics.com}{https://www.arnoldmagnetics.com})}
 	\label{fig:n35}
 \end{figure}
 
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=\linewidth]{contenu/figures/etat_de_l_art/N35SH}
-	\caption{https://www.arnoldmagnetics.com}
+	\caption{Aimant permanent NdFeB N35SH (source: \href{https://www.arnoldmagnetics.com}{https://www.arnoldmagnetics.com})}
 	\label{fig:n35sh}
 \end{figure}
 
@@ -296,14 +296,21 @@ Sur la caractéristique du N35, le déplacement du coude de la courbe de désaim
 
 
 
-
-
-
-
 % ----------------------------------------------------------
-\subsection{Alternatives aux aimants à terres rares}
-DEVELOPPEMENT DES AIMANTS MANGANESE-BISMUTH (MnBi)
-MN... AUTRES TYPES?
+\subsection{Alternatives aux aimants à base de terres rares}
+Parmi les alternatives aux aimants permanents à \gls{re}, les technologies les plus matures à ce jour sont les ferrites optimisées, les alliages AlNiCo modernes ainsi que les systèmes MnAlC et MnBi. À plus long terme, des matériaux riches en fer et de nouveaux composés, identifiés par des approches computationnelles, pourraient offrir des performances supérieures. Parmi ces derniers, des candidats tels que TaZnFe, AlFe, CoNi et FeGe ont été mis en évidence grâce à des méthodes de criblage haut débit appliquées à de larges bases de données de matériaux prédits. Ces composés, encore au stade de la recherche, présentent des propriétés prometteuses, notamment une forte aimantation, une anisotropie magnétocristalline uniaxiale élevée ainsi qu’une température de Curie importante, tout en étant dynamiquement stables \cite{Vishina2023}. Leur étude ouvre ainsi des perspectives intéressantes pour le développement d’aimants permanents sans terres rares. Néanmoins, dans le cadre de ce travail, seules les solutions reposant sur des matériaux déjà existants sont analysées.
+
+Les aimants MnBi
+
+
+
+Les aimants permanents sans terres rares se limitaient par le passé aux ferrites. Ces dernières années, le manganèse-bismuth (MnBi) est apparu dans le domaine de la recherche. Ce matériaux présente des performances supérieures aux ferrites mais reste inférieur aux aimants à base de NdFeB.
+
+Ces aimants à base de MnBi présentes des avantages au niveau du champ coercitif ($H_c$) et de l'induction rémante.
+
+Pas encore commercialisé mais approximativemen 11\$/kg du meme ordre de grandeur que les ferrites qui sont à 10\$/kg. En comparaison aux NdFeB qui est de 70\$/kg avec les désavantages précédemment cité des tensions géopolitques (fluctuation des prix, pas de réglementation), des problèmes sociétaux et environnementaux.
+
+\cite{Brody2022}
 
 
 

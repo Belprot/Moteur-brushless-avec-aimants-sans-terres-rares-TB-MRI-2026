@@ -85,8 +85,8 @@
       \strng{authornamehash}{f6dbb90c88094017deccdd246b27ee0b}
       \strng{authorfullhash}{f6dbb90c88094017deccdd246b27ee0b}
       \strng{authorfullhashraw}{f6dbb90c88094017deccdd246b27ee0b}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Rare earth elements: {Mendeleev}'s bane, modern marvels}
@@ -124,8 +124,8 @@
       \strng{authornamehash}{47330aa4bac22a42532bc7eac86bde70}
       \strng{authorfullhash}{47330aa4bac22a42532bc7eac86bde70}
       \strng{authorfullhashraw}{47330aa4bac22a42532bc7eac86bde70}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{Rare earth elements (REE) include the lanthanide series elements (La, Ce, Pr, Nd, Pm, Sm, Eu, Gd, Tb, Dy, Ho, Er, Tm, Yb, and Lu) plus Sc and Y.}
@@ -268,6 +268,75 @@
       \endverb
       \keyw{Environmental concerns,Rare earth applications,Rare earth demand,Rare earth deposits and genesis,Rare earth elements (REEs)}
     \endentry
+    \entry{Brody2022}{inproceedings}{}{}
+      \name{author}{8}{}{%
+        {{hash=f1ff042c10fbc0840b0c0319447c50f2}{%
+           family={Brody},
+           familyi={B\bibinitperiod},
+           given={Ryan},
+           giveni={R\bibinitperiod}}}%
+        {{hash=30b76dffb63c2e41b07fb2d3e7c40873}{%
+           family={Ghosh},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi K.},
+           giveni={M\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=09cd242477ed76ab2b1640b4fc3a5162}{%
+           family={Macias},
+           familyi={M\bibinitperiod},
+           given={Cuauhtemoc},
+           giveni={C\bibinitperiod}}}%
+        {{hash=6dd90942524995d3417c7ee17e924c93}{%
+           family={Sherman},
+           familyi={S\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod}}}%
+        {{hash=52349e6200b4eb39176e428f33c27b9c}{%
+           family={Ohodnicki},
+           familyi={O\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+        {{hash=68e875608a8e507cc63d778cca400dee}{%
+           family={Talaat},
+           familyi={T\bibinitperiod},
+           given={Ahmed},
+           giveni={A\bibinitperiod}}}%
+        {{hash=3c06f1f9be4e665613ddbd01f926e89e}{%
+           family={Cui},
+           familyi={C\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod}}}%
+        {{hash=40ea2aece951ad041c4262a2fae7b122}{%
+           family={Grainger},
+           familyi={G\bibinitperiod},
+           given={Brandon},
+           giveni={B\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Institute of Electrical}%
+        {Electronics Engineers Inc.}%
+      }
+      \strng{namehash}{d55365a2a8910a659b9c65d126a32043}
+      \strng{fullhash}{f35e4e149df8f736dc57f8042761d074}
+      \strng{fullhashraw}{f35e4e149df8f736dc57f8042761d074}
+      \strng{bibnamehash}{d55365a2a8910a659b9c65d126a32043}
+      \strng{authorbibnamehash}{d55365a2a8910a659b9c65d126a32043}
+      \strng{authornamehash}{d55365a2a8910a659b9c65d126a32043}
+      \strng{authorfullhash}{f35e4e149df8f736dc57f8042761d074}
+      \strng{authorfullhashraw}{f35e4e149df8f736dc57f8042761d074}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Permanent magnet synchronous machines (PMSM) with neodymium iron boron (NdFeB) permanent magnets (PM) are typically used in applications that require high power/torque density and efficiency, such as electric transportation. NdFeB is popular because of its exceptionally high remanant flux density (Br) and large maximum energy product (BHmax), but supply chain limitations of rare-earth elements (REE), such as neodymium (Nd) and dysprosium (Dy), have recently caused significant price fluctuations for this material. As a result, researchers are searching for ways to reduce or eliminate the use of NdFeB in PMSM designs. In the past, ferrite PMs were the next best option, but recently, manganese bismuth (MnBi) has emerged as one promising alternative to ferrites, with magnetic properties superior to ferrites but inferior to NdFeB at ambient temperatures. MnBi is relatively new compared to commercial PMs and shows a unique trend of increasing coercivity with increasing temperature, so an opportunity remains for further optimization of MnBi-based PMSMs with particular emphasis on realistic operational conditions. This paper presents design tradeoffs of using MnBi in PMSMs relative to commercial PMs and presents exemplary designs for IPMSMs using MnBi.}
+      \field{booktitle}{2022 IEEE Energy Conversion Congress and Exposition, ECCE 2022}
+      \field{isbn}{9781728193878}
+      \field{title}{Trade Study for Rare-Earth-Free Interior Permanent Magnet Synchronous Machine Using MnBi Permanent Magnets}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.1109/ECCE50734.2022.9948166
+      \endverb
+      \keyw{Electric Transportation,Interior Permanent Magnet Synchronous Motor,Manganese Bismuth,Motor Design,Multi-Objective Optimization,Trade Study}
+    \endentry
     \entry{ChristopheBesson_materiaux}{misc}{}{}
       \name{author}{1}{}{%
         {{hash=3d5e0445ff498a59d88c1f3b7e84b4f6}{%
@@ -362,6 +431,51 @@
       \field{title}{The Important Role of Dysprosium in Modern Permanent Magnets Introduction}
       \field{type}{techreport}
       \field{year}{2012}
+    \endentry
+    \entry{Vishina2023}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=9f126131ee352daca006221c6e67d308}{%
+           family={Vishina},
+           familyi={V\bibinitperiod},
+           given={Alena},
+           giveni={A\bibinitperiod}}}%
+        {{hash=8cea82ed1c138ad73b712ee36aa8a641}{%
+           family={Eriksson},
+           familyi={E\bibinitperiod},
+           given={Olle},
+           giveni={O\bibinitperiod}}}%
+        {{hash=8f00ee44a060b6b098ca13ca8b690c54}{%
+           family={Herper},
+           familyi={H\bibinitperiod},
+           given={Heike\bibnamedelima C.},
+           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Acta Materialia Inc}%
+      }
+      \strng{namehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{fullhash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{fullhashraw}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{bibnamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{authorbibnamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{authornamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{authorfullhash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{authorfullhashraw}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{With the recent developments in crystal structure prediction, databases of new (not previously synthesized) materials are being created. One of these databases contains more than a million entries with the distance to the Convex Hull predicted by crystal-graph attention networks. Hence, stable and metastable materials can be extracted and then investigated for any desired properties. A high-throughput and data-mining approach we previously developed to search for rare-earth-free permanent magnets was applied to these compounds. As a result, four promising candidates for novel rare-earth-free permanent magnets were discovered with high magnetization, high uniaxial magnetocrystalline anisotropy, and high Curie temperature - Ta3ZnFe8, AlFe2, Co3Ni2, and Fe3Ge. The materials were investigated in more detail and all were verified to be dynamically stable.}
+      \field{issn}{13596454}
+      \field{journaltitle}{Acta Materialia}
+      \field{month}{12}
+      \field{title}{Stable and metastable rare-earth-free permanent magnets from a database of predicted crystal structures}
+      \field{volume}{261}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.1016/j.actamat.2023.119348
+      \endverb
+      \keyw{DFT,High-throughput,Neural networks,Permanent magnets,Rare-earth-free,Structure prediction}
     \endentry
   \enddatalist
 \endrefsection
