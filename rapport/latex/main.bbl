@@ -64,6 +64,47 @@
       \endverb
       \keyw{Energy Transition,Geopolitical risk,Rare earth permanent magnet,Supply risk,Wind turbine}
     \endentry
+    \entry{Barthelmie2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=6de75a1849a87665aebc0859f1b1b945}{%
+           family={Barthelmie},
+           familyi={B\bibinitperiod},
+           given={Rebecca\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=3663e5856e1e86eb97b630b6e5177e85}{%
+           family={Pryor},
+           familyi={P\bibinitperiod},
+           given={Sara\bibnamedelima C.},
+           giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {MDPI}%
+      }
+      \strng{namehash}{d1497697a406a1d80e7b8ed473397d2b}
+      \strng{fullhash}{d1497697a406a1d80e7b8ed473397d2b}
+      \strng{fullhashraw}{d1497697a406a1d80e7b8ed473397d2b}
+      \strng{bibnamehash}{d1497697a406a1d80e7b8ed473397d2b}
+      \strng{authorbibnamehash}{d1497697a406a1d80e7b8ed473397d2b}
+      \strng{authornamehash}{d1497697a406a1d80e7b8ed473397d2b}
+      \strng{authorfullhash}{d1497697a406a1d80e7b8ed473397d2b}
+      \strng{authorfullhashraw}{d1497697a406a1d80e7b8ed473397d2b}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Global wind resources greatly exceed current electricity demand and the levelized cost of energy from wind turbines has shown precipitous declines.}
+      \field{issn}{22251154}
+      \field{issue}{9}
+      \field{journaltitle}{Climate}
+      \field{month}{9}
+      \field{title}{Climate change mitigation potential of wind energy}
+      \field{volume}{9}
+      \field{year}{2021}
+      \verb{doi}
+      \verb 10.3390/cli9090136
+      \endverb
+      \keyw{Avoided emissions,Greenhouse gas emissions,Renewable energy,Temperature change,Wind turbines}
+    \endentry
     \entry{Cheisson2019}{article}{}{}
       \name{author}{2}{}{%
         {{hash=0127c0ead899897b6b0ab463bf8b660a}{%
@@ -85,8 +126,8 @@
       \strng{authornamehash}{f6dbb90c88094017deccdd246b27ee0b}
       \strng{authorfullhash}{f6dbb90c88094017deccdd246b27ee0b}
       \strng{authorfullhashraw}{f6dbb90c88094017deccdd246b27ee0b}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Rare earth elements: {Mendeleev}'s bane, modern marvels}
@@ -174,29 +215,42 @@
       \verb 10.3917/re1.099.0074
       \endverb
     \endentry
-    \entry{GeologicalSurvey2026}{report}{}{}
+    \entry{Martins2024}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=70059cebf3a2d539e15a2aa53ea762b7}{%
-           family={Survey},
-           familyi={S\bibinitperiod},
-           given={Us\bibnamedelima Geological},
-           giveni={U\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=0aa9dfa19a0f52d9646e84c986228dcc}{%
+           family={Martins},
+           familyi={M\bibinitperiod},
+           given={Tiago\bibnamedelima Tecelao},
+           giveni={T\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
       }
-      \strng{namehash}{70059cebf3a2d539e15a2aa53ea762b7}
-      \strng{fullhash}{70059cebf3a2d539e15a2aa53ea762b7}
-      \strng{fullhashraw}{70059cebf3a2d539e15a2aa53ea762b7}
-      \strng{bibnamehash}{70059cebf3a2d539e15a2aa53ea762b7}
-      \strng{authorbibnamehash}{70059cebf3a2d539e15a2aa53ea762b7}
-      \strng{authornamehash}{70059cebf3a2d539e15a2aa53ea762b7}
-      \strng{authorfullhash}{70059cebf3a2d539e15a2aa53ea762b7}
-      \strng{authorfullhashraw}{70059cebf3a2d539e15a2aa53ea762b7}
+      \list{publisher}{1}{%
+        {Observare}%
+      }
+      \strng{namehash}{0aa9dfa19a0f52d9646e84c986228dcc}
+      \strng{fullhash}{0aa9dfa19a0f52d9646e84c986228dcc}
+      \strng{fullhashraw}{0aa9dfa19a0f52d9646e84c986228dcc}
+      \strng{bibnamehash}{0aa9dfa19a0f52d9646e84c986228dcc}
+      \strng{authorbibnamehash}{0aa9dfa19a0f52d9646e84c986228dcc}
+      \strng{authornamehash}{0aa9dfa19a0f52d9646e84c986228dcc}
+      \strng{authorfullhash}{0aa9dfa19a0f52d9646e84c986228dcc}
+      \strng{authorfullhashraw}{0aa9dfa19a0f52d9646e84c986228dcc}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{SUMMARIES 2026 MINERAL COMMODITY}
-      \field{type}{techreport}
-      \field{year}{2026}
+      \field{abstract}{This article examines the multifaceted landscape of Rare Earth Elements (REEs), crucial components in traditional industries like glass and metallurgy, as well as pivotal in the growing green and digital economies. The transition toward a greener economy heavily relies on REEs for batteries, wind turbines, and solar panels.}
+      \field{issn}{16477251}
+      \field{issue}{1}
+      \field{journaltitle}{Janus.net}
+      \field{title}{RARE EARTH GEOPOLITICS: GLOBAL DYNAMICS AND STRATEGIC BALANCE OF POWER}
+      \field{volume}{15}
+      \field{year}{2024}
+      \field{pages}{249\bibrangedash 265}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.26619/1647-7251.15.1.14
+      \endverb
+      \keyw{Environmental Sustainability,Geopolitics,Global Supply Chain,Rare Earth Elements (REEs),US-China Trade War}
     \endentry
     \entry{Dushyantha2020}{misc}{}{}
       \name{author}{8}{}{%
@@ -267,6 +321,30 @@
       \verb 10.1016/j.oregeorev.2020.103521
       \endverb
       \keyw{Environmental concerns,Rare earth applications,Rare earth demand,Rare earth deposits and genesis,Rare earth elements (REEs)}
+    \endentry
+    \entry{GeologicalSurvey2026}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=70059cebf3a2d539e15a2aa53ea762b7}{%
+           family={Survey},
+           familyi={S\bibinitperiod},
+           given={Us\bibnamedelima Geological},
+           giveni={U\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{70059cebf3a2d539e15a2aa53ea762b7}
+      \strng{fullhash}{70059cebf3a2d539e15a2aa53ea762b7}
+      \strng{fullhashraw}{70059cebf3a2d539e15a2aa53ea762b7}
+      \strng{bibnamehash}{70059cebf3a2d539e15a2aa53ea762b7}
+      \strng{authorbibnamehash}{70059cebf3a2d539e15a2aa53ea762b7}
+      \strng{authornamehash}{70059cebf3a2d539e15a2aa53ea762b7}
+      \strng{authorfullhash}{70059cebf3a2d539e15a2aa53ea762b7}
+      \strng{authorfullhashraw}{70059cebf3a2d539e15a2aa53ea762b7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{SUMMARIES 2026 MINERAL COMMODITY}
+      \field{type}{techreport}
+      \field{year}{2026}
     \endentry
     \entry{Brody2022}{inproceedings}{}{}
       \name{author}{8}{}{%
