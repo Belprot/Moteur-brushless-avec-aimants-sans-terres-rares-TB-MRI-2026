@@ -165,8 +165,8 @@
       \strng{authornamehash}{47330aa4bac22a42532bc7eac86bde70}
       \strng{authorfullhash}{47330aa4bac22a42532bc7eac86bde70}
       \strng{authorfullhashraw}{47330aa4bac22a42532bc7eac86bde70}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{Rare earth elements (REE) include the lanthanide series elements (La, Ce, Pr, Nd, Pm, Sm, Eu, Gd, Tb, Dy, Ho, Er, Tm, Yb, and Lu) plus Sc and Y.}
@@ -346,6 +346,261 @@
       \field{type}{techreport}
       \field{year}{2026}
     \endentry
+    \entry{MPMaterials2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e2f084d8a29b13fe994b506288e70f8b}{%
+           family={{MP Materials}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{e2f084d8a29b13fe994b506288e70f8b}
+      \strng{fullhash}{e2f084d8a29b13fe994b506288e70f8b}
+      \strng{fullhashraw}{e2f084d8a29b13fe994b506288e70f8b}
+      \strng{bibnamehash}{e2f084d8a29b13fe994b506288e70f8b}
+      \strng{authorbibnamehash}{e2f084d8a29b13fe994b506288e70f8b}
+      \strng{authornamehash}{e2f084d8a29b13fe994b506288e70f8b}
+      \strng{authorfullhash}{e2f084d8a29b13fe994b506288e70f8b}
+      \strng{authorfullhashraw}{e2f084d8a29b13fe994b506288e70f8b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 2026}
+      \field{title}{Magnetics and Supply Chain Integration}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://mpmaterials.com/product/seg/
+      \endverb
+      \verb{url}
+      \verb https://mpmaterials.com/product/seg/
+      \endverb
+    \endentry
+    \entry{MountainPassMine}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 2026-03-25}
+      \field{title}{Mountain Pass Rare Earth Mine}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Mountain_Pass_Rare_Earth_Mine
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Mountain_Pass_Rare_Earth_Mine
+      \endverb
+    \endentry
+    \entry{Huang2016}{misc}{}{}
+      \name{author}{5}{}{%
+        {{hash=9682df30de1cf281f064a7d1690b0f96}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Xiang},
+           giveni={X\bibinitperiod}}}%
+        {{hash=5ebb7fbecf4fa04caec8f1c68751db73}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Guochun},
+           giveni={G\bibinitperiod}}}%
+        {{hash=4190d9e46c365f49d518b0d0f61448fd}{%
+           family={Pan},
+           familyi={P\bibinitperiod},
+           given={An},
+           giveni={A\bibinitperiod}}}%
+        {{hash=bdf7d0644fdf5018347e3b4fb1515b38}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Fengying},
+           giveni={F\bibinitperiod}}}%
+        {{hash=11f04d5bb3d82bf742180f65d7f0f1e6}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Chunli},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {John Wiley}%
+        {Sons Inc}%
+      }
+      \strng{namehash}{a58e2617fcf229560fd01fb0b1774101}
+      \strng{fullhash}{18cf112f09373e0daeacf9fab0f532f7}
+      \strng{fullhashraw}{18cf112f09373e0daeacf9fab0f532f7}
+      \strng{bibnamehash}{a58e2617fcf229560fd01fb0b1774101}
+      \strng{authorbibnamehash}{a58e2617fcf229560fd01fb0b1774101}
+      \strng{authornamehash}{a58e2617fcf229560fd01fb0b1774101}
+      \strng{authorfullhash}{18cf112f09373e0daeacf9fab0f532f7}
+      \strng{authorfullhashraw}{18cf112f09373e0daeacf9fab0f532f7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{As increasing demand for green energy and high-tech devices grows, so does the rising prospecting of rare earth metals required for their production. Protecting the environment and public health from rare earth element (REE) mining as well as emerging pollutants is urgently required to achieve sustainable development. This study mapped Earth's hidden REE deposits to identify potential contamination hotspots with the aim of preventing its deleterious effects on the environment. We worry that there would be widespread tailing facilities concomitant with serious pollutions, such as the Bayan Obo tailings site, and argue that a tradeoff between the underground REE exploration and environment conservation should be reached as soon as possible.}
+      \field{issn}{23284277}
+      \field{issue}{11}
+      \field{journaltitle}{Earth's Future}
+      \field{month}{11}
+      \field{title}{Protecting the environment and public health from rare earth mining}
+      \field{volume}{4}
+      \field{year}{2016}
+      \field{pages}{532\bibrangedash 535}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1002/2016EF000424
+      \endverb
+      \keyw{Bayan Obo,Green high-tech,Mine tailing,Rare earth elements,pollution}
+    \endentry
+    \entry{ChristopheBesson_materiaux}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=3d5e0445ff498a59d88c1f3b7e84b4f6}{%
+           family={Besson},
+           familyi={B\bibinitperiod},
+           given={Christophe},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
+      \strng{fullhash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
+      \strng{fullhashraw}{3d5e0445ff498a59d88c1f3b7e84b4f6}
+      \strng{bibnamehash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
+      \strng{authorbibnamehash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
+      \strng{authornamehash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
+      \strng{authorfullhash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
+      \strng{authorfullhashraw}{3d5e0445ff498a59d88c1f3b7e84b4f6}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Support de cours, HEIG-VD}
+      \field{note}{Document non publié}
+      \field{title}{Matériaux utilisés dans les machines électriques}
+      \field{year}{2014}
+    \endentry
+    \entry{Skomski2009}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=6c61fbd0008c3f72b16a1dc57837280f}{%
+           family={Skomski},
+           familyi={S\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=a38943f3590ce91ae6a847461474c7cd}{%
+           family={Sellmyer},
+           familyi={S\bibinitperiod},
+           given={D.\bibnamedelimi J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Chinese Society of Rare Earths}%
+      }
+      \strng{namehash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{fullhash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{fullhashraw}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{bibnamehash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{authorbibnamehash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{authornamehash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{authorfullhash}{89f20fe79cd22224b2f698bab6b2e544}
+      \strng{authorfullhashraw}{89f20fe79cd22224b2f698bab6b2e544}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Rare-earth intermetallics such as Nd2Fe14B and Sm-Co are widely used as high-performance permanent magnets, because they combine high magnetocrystalline anisotropy with reasonable magnetization and Curie temperature. The anisotropy is a combined effect of spin-orbit coupling and electrostatic crystal-field interactions. The main contribution comes from the rare-earth 4f electrons, which are well-screened from the crystalline environment but exhibit a strong spin-orbit coupling. In this limit, the magnetocrystalline anisotropy has a very transparent physical interpretation, the anisotropy energy essentially being equal to the energy of Hund's-rules 4f ion in the crystal field. The corresponding expression for the lowest-order uniaxial anisotropy constant K1 is used to discuss rare-earth substitutions, which have recently attracted renewed interest due to shifts in the rare-earth production and demand. Specific phenomena reviewed in this article are the enhancement of the anisotropy of Sm2Fe17 due to interstitial nitrogen, the use of Sm-Co magnets for high-temperature applications, and the comparison of rare-earth single-ion anisotropy with other single-ion and two-ion mechanisms. © 2009 The Chinese Society of Rare Earths.}
+      \field{issn}{10020721}
+      \field{issue}{4}
+      \field{journaltitle}{Journal of Rare Earths}
+      \field{title}{Anisotropy of rare-earth magnets}
+      \field{volume}{27}
+      \field{year}{2009}
+      \field{pages}{675\bibrangedash 679}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1016/S1002-0721(08)60314-2
+      \endverb
+      \keyw{crystal-field interaction,interstitial modification,magnetic anisotropy,permanent magnets,rare earths,spin-orbit coupling}
+    \endentry
+    \entry{SteveConstantinides2012}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=1b6a76b9795b1893bbf41bb0d6d941f8}{%
+           family={Constantinides},
+           familyi={C\bibinitperiod},
+           given={Steve},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Arnold Magnetic Technologies Corp.}%
+      }
+      \strng{namehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{fullhash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{fullhashraw}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{bibnamehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{authorbibnamehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{authornamehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{authorfullhash}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \strng{authorfullhashraw}{1b6a76b9795b1893bbf41bb0d6d941f8}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Dysprosium is one of a group of elements called the Rare Earths. Rare earth elements consist of the Lanthanide series of 15 elements plus yttrium and scandium. Yttrium and scandium are included because of similar chemical behavior. The rare earths are divided into light and heavy based on atomic weight and the unique chemical and magnetic properties of each of these categories. Dysprosium (Figure 1) is considered a heavy rare earth element (HREE). One of the more important uses for dysprosium is in neodymium-iron-boron (Neo) permanent magnets to improve the magnets' resistance to demagnetization, and by extension, its high temperature performance. Neo magnets have become essential for a wide range of consumer, transportation, power generation, defense, aerospace, medical, industrial and other products. Along with terbium (Tb), Dysprosium (Dy) is also used in magnetostrictive devices, but by far the greater usage is in permanent magnets. The demand for Dy has been outstripping its supply. An effect of this continuing shortage is likely to be a slowing of the commercial rollout or a redesigning of a number of Clean Energy applications, including electric traction drives for vehicles and permanent magnet generators for wind turbines. The shortage and associated high prices are also upsetting the market for commercial and industrial motors and products made using them.}
+      \field{title}{The Important Role of Dysprosium in Modern Permanent Magnets Introduction}
+      \field{type}{techreport}
+      \field{year}{2012}
+    \endentry
+    \entry{Vishina2023}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=9f126131ee352daca006221c6e67d308}{%
+           family={Vishina},
+           familyi={V\bibinitperiod},
+           given={Alena},
+           giveni={A\bibinitperiod}}}%
+        {{hash=8cea82ed1c138ad73b712ee36aa8a641}{%
+           family={Eriksson},
+           familyi={E\bibinitperiod},
+           given={Olle},
+           giveni={O\bibinitperiod}}}%
+        {{hash=8f00ee44a060b6b098ca13ca8b690c54}{%
+           family={Herper},
+           familyi={H\bibinitperiod},
+           given={Heike\bibnamedelima C.},
+           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Acta Materialia Inc}%
+      }
+      \strng{namehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{fullhash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{fullhashraw}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{bibnamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{authorbibnamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{authornamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{authorfullhash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \strng{authorfullhashraw}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{With the recent developments in crystal structure prediction, databases of new (not previously synthesized) materials are being created. One of these databases contains more than a million entries with the distance to the Convex Hull predicted by crystal-graph attention networks. Hence, stable and metastable materials can be extracted and then investigated for any desired properties. A high-throughput and data-mining approach we previously developed to search for rare-earth-free permanent magnets was applied to these compounds. As a result, four promising candidates for novel rare-earth-free permanent magnets were discovered with high magnetization, high uniaxial magnetocrystalline anisotropy, and high Curie temperature - Ta3ZnFe8, AlFe2, Co3Ni2, and Fe3Ge. The materials were investigated in more detail and all were verified to be dynamically stable.}
+      \field{issn}{13596454}
+      \field{journaltitle}{Acta Materialia}
+      \field{month}{12}
+      \field{title}{Stable and metastable rare-earth-free permanent magnets from a database of predicted crystal structures}
+      \field{volume}{261}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.1016/j.actamat.2023.119348
+      \endverb
+      \keyw{DFT,High-throughput,Neural networks,Permanent magnets,Rare-earth-free,Structure prediction}
+    \endentry
     \entry{Brody2022}{inproceedings}{}{}
       \name{author}{8}{}{%
         {{hash=f1ff042c10fbc0840b0c0319447c50f2}{%
@@ -401,8 +656,8 @@
       \strng{authornamehash}{d55365a2a8910a659b9c65d126a32043}
       \strng{authorfullhash}{f35e4e149df8f736dc57f8042761d074}
       \strng{authorfullhashraw}{f35e4e149df8f736dc57f8042761d074}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{Permanent magnet synchronous machines (PMSM) with neodymium iron boron (NdFeB) permanent magnets (PM) are typically used in applications that require high power/torque density and efficiency, such as electric transportation. NdFeB is popular because of its exceptionally high remanant flux density (Br) and large maximum energy product (BHmax), but supply chain limitations of rare-earth elements (REE), such as neodymium (Nd) and dysprosium (Dy), have recently caused significant price fluctuations for this material. As a result, researchers are searching for ways to reduce or eliminate the use of NdFeB in PMSM designs. In the past, ferrite PMs were the next best option, but recently, manganese bismuth (MnBi) has emerged as one promising alternative to ferrites, with magnetic properties superior to ferrites but inferior to NdFeB at ambient temperatures. MnBi is relatively new compared to commercial PMs and shows a unique trend of increasing coercivity with increasing temperature, so an opportunity remains for further optimization of MnBi-based PMSMs with particular emphasis on realistic operational conditions. This paper presents design tradeoffs of using MnBi in PMSMs relative to commercial PMs and presents exemplary designs for IPMSMs using MnBi.}
@@ -414,146 +669,6 @@
       \verb 10.1109/ECCE50734.2022.9948166
       \endverb
       \keyw{Electric Transportation,Interior Permanent Magnet Synchronous Motor,Manganese Bismuth,Motor Design,Multi-Objective Optimization,Trade Study}
-    \endentry
-    \entry{ChristopheBesson_materiaux}{misc}{}{}
-      \name{author}{1}{}{%
-        {{hash=3d5e0445ff498a59d88c1f3b7e84b4f6}{%
-           family={Besson},
-           familyi={B\bibinitperiod},
-           given={Christophe},
-           giveni={C\bibinitperiod}}}%
-      }
-      \strng{namehash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
-      \strng{fullhash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
-      \strng{fullhashraw}{3d5e0445ff498a59d88c1f3b7e84b4f6}
-      \strng{bibnamehash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
-      \strng{authorbibnamehash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
-      \strng{authornamehash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
-      \strng{authorfullhash}{3d5e0445ff498a59d88c1f3b7e84b4f6}
-      \strng{authorfullhashraw}{3d5e0445ff498a59d88c1f3b7e84b4f6}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{Support de cours, HEIG-VD}
-      \field{note}{Document non publié}
-      \field{title}{Matériaux utilisés dans les machines électriques}
-      \field{year}{2014}
-    \endentry
-    \entry{Skomski2009}{article}{}{}
-      \name{author}{2}{}{%
-        {{hash=6c61fbd0008c3f72b16a1dc57837280f}{%
-           family={Skomski},
-           familyi={S\bibinitperiod},
-           given={R.},
-           giveni={R\bibinitperiod}}}%
-        {{hash=a38943f3590ce91ae6a847461474c7cd}{%
-           family={Sellmyer},
-           familyi={S\bibinitperiod},
-           given={D.\bibnamedelimi J.},
-           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Chinese Society of Rare Earths}%
-      }
-      \strng{namehash}{89f20fe79cd22224b2f698bab6b2e544}
-      \strng{fullhash}{89f20fe79cd22224b2f698bab6b2e544}
-      \strng{fullhashraw}{89f20fe79cd22224b2f698bab6b2e544}
-      \strng{bibnamehash}{89f20fe79cd22224b2f698bab6b2e544}
-      \strng{authorbibnamehash}{89f20fe79cd22224b2f698bab6b2e544}
-      \strng{authornamehash}{89f20fe79cd22224b2f698bab6b2e544}
-      \strng{authorfullhash}{89f20fe79cd22224b2f698bab6b2e544}
-      \strng{authorfullhashraw}{89f20fe79cd22224b2f698bab6b2e544}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{Rare-earth intermetallics such as Nd2Fe14B and Sm-Co are widely used as high-performance permanent magnets, because they combine high magnetocrystalline anisotropy with reasonable magnetization and Curie temperature. The anisotropy is a combined effect of spin-orbit coupling and electrostatic crystal-field interactions. The main contribution comes from the rare-earth 4f electrons, which are well-screened from the crystalline environment but exhibit a strong spin-orbit coupling. In this limit, the magnetocrystalline anisotropy has a very transparent physical interpretation, the anisotropy energy essentially being equal to the energy of Hund's-rules 4f ion in the crystal field. The corresponding expression for the lowest-order uniaxial anisotropy constant K1 is used to discuss rare-earth substitutions, which have recently attracted renewed interest due to shifts in the rare-earth production and demand. Specific phenomena reviewed in this article are the enhancement of the anisotropy of Sm2Fe17 due to interstitial nitrogen, the use of Sm-Co magnets for high-temperature applications, and the comparison of rare-earth single-ion anisotropy with other single-ion and two-ion mechanisms. © 2009 The Chinese Society of Rare Earths.}
-      \field{issn}{10020721}
-      \field{issue}{4}
-      \field{journaltitle}{Journal of Rare Earths}
-      \field{title}{Anisotropy of rare-earth magnets}
-      \field{volume}{27}
-      \field{year}{2009}
-      \field{pages}{675\bibrangedash 679}
-      \range{pages}{5}
-      \verb{doi}
-      \verb 10.1016/S1002-0721(08)60314-2
-      \endverb
-      \keyw{crystal-field interaction,interstitial modification,magnetic anisotropy,permanent magnets,rare earths,spin-orbit coupling}
-    \endentry
-    \entry{SteveConstantinides2012}{report}{}{}
-      \name{author}{1}{}{%
-        {{hash=1b6a76b9795b1893bbf41bb0d6d941f8}{%
-           family={Constantinides},
-           familyi={C\bibinitperiod},
-           given={Steve},
-           giveni={S\bibinitperiod}}}%
-      }
-      \list{institution}{1}{%
-        {Arnold Magnetic Technologies Corp.}%
-      }
-      \strng{namehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
-      \strng{fullhash}{1b6a76b9795b1893bbf41bb0d6d941f8}
-      \strng{fullhashraw}{1b6a76b9795b1893bbf41bb0d6d941f8}
-      \strng{bibnamehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
-      \strng{authorbibnamehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
-      \strng{authornamehash}{1b6a76b9795b1893bbf41bb0d6d941f8}
-      \strng{authorfullhash}{1b6a76b9795b1893bbf41bb0d6d941f8}
-      \strng{authorfullhashraw}{1b6a76b9795b1893bbf41bb0d6d941f8}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{Dysprosium is one of a group of elements called the Rare Earths. Rare earth elements consist of the Lanthanide series of 15 elements plus yttrium and scandium. Yttrium and scandium are included because of similar chemical behavior. The rare earths are divided into light and heavy based on atomic weight and the unique chemical and magnetic properties of each of these categories. Dysprosium (Figure 1) is considered a heavy rare earth element (HREE). One of the more important uses for dysprosium is in neodymium-iron-boron (Neo) permanent magnets to improve the magnets' resistance to demagnetization, and by extension, its high temperature performance. Neo magnets have become essential for a wide range of consumer, transportation, power generation, defense, aerospace, medical, industrial and other products. Along with terbium (Tb), Dysprosium (Dy) is also used in magnetostrictive devices, but by far the greater usage is in permanent magnets. The demand for Dy has been outstripping its supply. An effect of this continuing shortage is likely to be a slowing of the commercial rollout or a redesigning of a number of Clean Energy applications, including electric traction drives for vehicles and permanent magnet generators for wind turbines. The shortage and associated high prices are also upsetting the market for commercial and industrial motors and products made using them.}
-      \field{title}{The Important Role of Dysprosium in Modern Permanent Magnets Introduction}
-      \field{type}{techreport}
-      \field{year}{2012}
-    \endentry
-    \entry{Vishina2023}{article}{}{}
-      \name{author}{3}{}{%
-        {{hash=9f126131ee352daca006221c6e67d308}{%
-           family={Vishina},
-           familyi={V\bibinitperiod},
-           given={Alena},
-           giveni={A\bibinitperiod}}}%
-        {{hash=8cea82ed1c138ad73b712ee36aa8a641}{%
-           family={Eriksson},
-           familyi={E\bibinitperiod},
-           given={Olle},
-           giveni={O\bibinitperiod}}}%
-        {{hash=8f00ee44a060b6b098ca13ca8b690c54}{%
-           family={Herper},
-           familyi={H\bibinitperiod},
-           given={Heike\bibnamedelima C.},
-           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Acta Materialia Inc}%
-      }
-      \strng{namehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{fullhash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{fullhashraw}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{bibnamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{authorbibnamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{authornamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{authorfullhash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{authorfullhashraw}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{With the recent developments in crystal structure prediction, databases of new (not previously synthesized) materials are being created. One of these databases contains more than a million entries with the distance to the Convex Hull predicted by crystal-graph attention networks. Hence, stable and metastable materials can be extracted and then investigated for any desired properties. A high-throughput and data-mining approach we previously developed to search for rare-earth-free permanent magnets was applied to these compounds. As a result, four promising candidates for novel rare-earth-free permanent magnets were discovered with high magnetization, high uniaxial magnetocrystalline anisotropy, and high Curie temperature - Ta3ZnFe8, AlFe2, Co3Ni2, and Fe3Ge. The materials were investigated in more detail and all were verified to be dynamically stable.}
-      \field{issn}{13596454}
-      \field{journaltitle}{Acta Materialia}
-      \field{month}{12}
-      \field{title}{Stable and metastable rare-earth-free permanent magnets from a database of predicted crystal structures}
-      \field{volume}{261}
-      \field{year}{2023}
-      \verb{doi}
-      \verb 10.1016/j.actamat.2023.119348
-      \endverb
-      \keyw{DFT,High-throughput,Neural networks,Permanent magnets,Rare-earth-free,Structure prediction}
     \endentry
   \enddatalist
 \endrefsection
