@@ -486,6 +486,34 @@
       \field{title}{Matériaux utilisés dans les machines électriques}
       \field{year}{2014}
     \endentry
+    \entry{MagnetForever2021}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b0f835bff5fc9e07bf3794f226c91675}{%
+           family={{Xiamen Magnet Forever Electronic Co., Ltd.}},
+           familyi={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{b0f835bff5fc9e07bf3794f226c91675}
+      \strng{fullhash}{b0f835bff5fc9e07bf3794f226c91675}
+      \strng{fullhashraw}{b0f835bff5fc9e07bf3794f226c91675}
+      \strng{bibnamehash}{b0f835bff5fc9e07bf3794f226c91675}
+      \strng{authorbibnamehash}{b0f835bff5fc9e07bf3794f226c91675}
+      \strng{authornamehash}{b0f835bff5fc9e07bf3794f226c91675}
+      \strng{authorfullhash}{b0f835bff5fc9e07bf3794f226c91675}
+      \strng{authorfullhashraw}{b0f835bff5fc9e07bf3794f226c91675}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Consulté le 10 avril 2026}
+      \field{title}{Courbe de démagnétisation quadrangle Q et coude Hk}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://fr.magnet-forever.com/news/demagnetization-curve-quadrangle-q-and-knee-point-hk
+      \endverb
+      \verb{url}
+      \verb https://fr.magnet-forever.com/news/demagnetization-curve-quadrangle-q-and-knee-point-hk
+      \endverb
+    \endentry
     \entry{Skomski2009}{article}{}{}
       \name{author}{2}{}{%
         {{hash=6c61fbd0008c3f72b16a1dc57837280f}{%
@@ -622,50 +650,66 @@
       \endverb
       \keyw{additive manufacturing,critical raw materials,electric motor,permanent magnets,rare-earth elements,recycling}
     \endentry
-    \entry{Vishina2023}{article}{}{}
-      \name{author}{3}{}{%
-        {{hash=9f126131ee352daca006221c6e67d308}{%
-           family={Vishina},
-           familyi={V\bibinitperiod},
-           given={Alena},
-           giveni={A\bibinitperiod}}}%
-        {{hash=8cea82ed1c138ad73b712ee36aa8a641}{%
-           family={Eriksson},
-           familyi={E\bibinitperiod},
-           given={Olle},
-           giveni={O\bibinitperiod}}}%
-        {{hash=8f00ee44a060b6b098ca13ca8b690c54}{%
-           family={Herper},
+    \entry{Park2014}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=9ec85c0f19c57f829b2604a830cf1cd5}{%
+           family={Park},
+           familyi={P\bibinitperiod},
+           given={Jihoon},
+           giveni={J\bibinitperiod}}}%
+        {{hash=e60dcfb7dd56c74274fa99764f00624c}{%
+           family={Hong},
            familyi={H\bibinitperiod},
-           given={Heike\bibnamedelima C.},
-           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+           given={Yang-Ki},
+           giveni={Y\bibinithyphendelim K\bibinitperiod}}}%
+        {{hash=adb32e833bd4215f9d28779664f80e14}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Jaejin},
+           giveni={J\bibinitperiod}}}%
+        {{hash=e2a8fd0c3441397d57e2b36d76cbb7e2}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Woncheol},
+           giveni={W\bibinitperiod}}}%
+        {{hash=8822dee25db9d55e087f2ca3b656060d}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Seong-Gon},
+           giveni={S\bibinithyphendelim G\bibinitperiod}}}%
+        {{hash=c1747b5b5f43fff1ffa988025f2c4c1a}{%
+           family={Choi},
+           familyi={C\bibinitperiod},
+           given={Chul-Jin},
+           giveni={C\bibinithyphendelim J\bibinitperiod}}}%
       }
       \list{publisher}{1}{%
-        {Acta Materialia Inc}%
+        {MDPI AG}%
       }
-      \strng{namehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{fullhash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{fullhashraw}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{bibnamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{authorbibnamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{authornamehash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{authorfullhash}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \strng{authorfullhashraw}{aafe68ac7bf9f9ee8a0b51acb92c4c9d}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \strng{namehash}{b8a79ae748288cc2e72332677c2f0992}
+      \strng{fullhash}{ecf1cbf3a7b74cf528191a3a5217d8f6}
+      \strng{fullhashraw}{ecf1cbf3a7b74cf528191a3a5217d8f6}
+      \strng{bibnamehash}{b8a79ae748288cc2e72332677c2f0992}
+      \strng{authorbibnamehash}{b8a79ae748288cc2e72332677c2f0992}
+      \strng{authornamehash}{b8a79ae748288cc2e72332677c2f0992}
+      \strng{authorfullhash}{ecf1cbf3a7b74cf528191a3a5217d8f6}
+      \strng{authorfullhashraw}{ecf1cbf3a7b74cf528191a3a5217d8f6}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{With the recent developments in crystal structure prediction, databases of new (not previously synthesized) materials are being created. One of these databases contains more than a million entries with the distance to the Convex Hull predicted by crystal-graph attention networks. Hence, stable and metastable materials can be extracted and then investigated for any desired properties. A high-throughput and data-mining approach we previously developed to search for rare-earth-free permanent magnets was applied to these compounds. As a result, four promising candidates for novel rare-earth-free permanent magnets were discovered with high magnetization, high uniaxial magnetocrystalline anisotropy, and high Curie temperature - Ta3ZnFe8, AlFe2, Co3Ni2, and Fe3Ge. The materials were investigated in more detail and all were verified to be dynamically stable.}
-      \field{issn}{13596454}
-      \field{journaltitle}{Acta Materialia}
-      \field{month}{12}
-      \field{title}{Stable and metastable rare-earth-free permanent magnets from a database of predicted crystal structures}
-      \field{volume}{261}
-      \field{year}{2023}
+      \field{abstract}{We have performed first-principles calculations to obtain magnetic moment, magnetocrystalline anisotropy energy (MAE), i.e., the magnetic crystalline anisotropy constant (K), and the Curie temperature (Tc) of low temperature phase (LTP) MnBi and also estimated the maximum energy product (BH)max at elevated temperatures. The full-potential linearized augmented plane wave (FPLAPW) method, based on density functional theory (DFT) within the local spin density approximation (LSDA), was used to calculate the electronic structure of LPM MnBi. The Tc was calculated by the mean field theory. The calculated magnetic moment, MAE, and Tc are 3.63 μB/f.u. (formula unit) (79 emu/g or 714 emu/cm3), −0.163 meV/u.c. (or K = −0.275 × 106 J/m3) and 711 K, respectively. The (BH)max at the elevated temperatures was estimated by combining experimental coercivity (Hci) and the temperature dependence of magnetization (Ms(T)). The (BH)max is 17.7 MGOe at 300 K, which is in good agreement with the experimental result for directionally-solidified LTP MnBi (17 MGOe). In addition, a study of electron density maps and the lattice constant c/a ratio dependence of the magnetic moment suggested that doping of a third element into interstitial sites of LTP MnBi can increase the Ms.}
+      \field{issue}{3}
+      \field{journaltitle}{Metals}
+      \field{month}{8}
+      \field{title}{Electronic Structure and Maximum Energy Product of MnBi}
+      \field{volume}{4}
+      \field{year}{2014}
+      \field{pages}{455\bibrangedash 464}
+      \range{pages}{10}
       \verb{doi}
-      \verb 10.1016/j.actamat.2023.119348
+      \verb 10.3390/met4030455
       \endverb
-      \keyw{DFT,High-throughput,Neural networks,Permanent magnets,Rare-earth-free,Structure prediction}
     \endentry
     \entry{Brody2022}{inproceedings}{}{}
       \name{author}{8}{}{%
@@ -735,6 +779,224 @@
       \verb 10.1109/ECCE50734.2022.9948166
       \endverb
       \keyw{Electric Transportation,Interior Permanent Magnet Synchronous Motor,Manganese Bismuth,Motor Design,Multi-Objective Optimization,Trade Study}
+    \endentry
+    \entry{Kontos2020}{misc}{}{}
+      \name{author}{10}{}{%
+        {{hash=66686e5b2677bb8a2c6a2c7d577507cb}{%
+           family={Kontos},
+           familyi={K\bibinitperiod},
+           given={Sofia},
+           giveni={S\bibinitperiod}}}%
+        {{hash=d1d4c349f2ab8c5aba8111e0dafe46be}{%
+           family={Ibrayeva},
+           familyi={I\bibinitperiod},
+           given={Anar},
+           giveni={A\bibinitperiod}}}%
+        {{hash=6dabcb05a5ce98fb0113b3c6d84260f7}{%
+           family={Leijon},
+           familyi={L\bibinitperiod},
+           given={Jennifer},
+           giveni={J\bibinitperiod}}}%
+        {{hash=d08fe9ea498634557102141ec09ca061}{%
+           family={Mörée},
+           familyi={M\bibinitperiod},
+           given={Gustav},
+           giveni={G\bibinitperiod}}}%
+        {{hash=82374242c7fb3e9989da67209c8d9655}{%
+           family={Frost},
+           familyi={F\bibinitperiod},
+           given={Anna\bibnamedelima E.},
+           giveni={A\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=687dd9d3fe765644a83b15e1e1abba69}{%
+           family={Schönström},
+           familyi={S\bibinitperiod},
+           given={Linus},
+           giveni={L\bibinitperiod}}}%
+        {{hash=4d9b310c8618dd0c0eb97049b5026295}{%
+           family={Gunnarsson},
+           familyi={G\bibinitperiod},
+           given={Klas},
+           giveni={K\bibinitperiod}}}%
+        {{hash=25b7976214c14c4d6d114214bae3f5ff}{%
+           family={Svedlindh},
+           familyi={S\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod}}}%
+        {{hash=8bb533ddf9d7f7957922515b032d1f11}{%
+           family={Leijon},
+           familyi={L\bibinitperiod},
+           given={Mats},
+           giveni={M\bibinitperiod}}}%
+        {{hash=ed65d8b1ecf9ab82aa53c74773c09856}{%
+           family={Eriksson},
+           familyi={E\bibinitperiod},
+           given={Sandra},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {MDPI AG}%
+      }
+      \strng{namehash}{2e0040198b8acc246e9b42f18926a6f5}
+      \strng{fullhash}{19ad23628fa3be78bfc7a6d0ce7ba315}
+      \strng{fullhashraw}{19ad23628fa3be78bfc7a6d0ce7ba315}
+      \strng{bibnamehash}{2e0040198b8acc246e9b42f18926a6f5}
+      \strng{authorbibnamehash}{2e0040198b8acc246e9b42f18926a6f5}
+      \strng{authornamehash}{2e0040198b8acc246e9b42f18926a6f5}
+      \strng{authorfullhash}{19ad23628fa3be78bfc7a6d0ce7ba315}
+      \strng{authorfullhashraw}{19ad23628fa3be78bfc7a6d0ce7ba315}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{In this paper, hard magnetic materials for future use in electrical machines are discussed. Commercialized permanent magnets used today are presented and new magnets are reviewed shortly. Specifically, the magnetic MnAl compound is investigated as a potential material for future generator designs. Experimental results of synthesized MnAl, carbon-doped MnAl and calculated values for MnAl are compared regarding their energy products. The results show that the experimental energy products are far from the theoretically calculated values with ideal conditions due to microstructure-related reasons. The performance of MnAl in a future permanent magnet (PM) generator is investigated with COMSOL, assuming ideal conditions. Simplifications, such as using an ideal hysteresis loop based on measured and calculated saturation magnetization values were done for the COMSOL simulation. The results are compared to those for a ferrite magnet and an NdFeB magnet. For an ideal MnAl hysteresis loop, it would be possible to replace ferrite with MnAl, with a reduced weight compared to ferrite. In conclusion, future work for simulations with assumptions and results closer to reality is suggested.}
+      \field{issn}{19961073}
+      \field{issue}{21}
+      \field{journaltitle}{Energies}
+      \field{month}{10}
+      \field{title}{An overview of mnal permanent magnets with a study on their potential in electrical machines}
+      \field{volume}{13}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.3390/en13215549
+      \endverb
+      \keyw{COMSOL,Electrical machines,Permanent magnets,Rare earth-free,Renewable energy}
+    \endentry
+    \entry{Cui2018}{misc}{}{}
+      \name{author}{8}{}{%
+        {{hash=3c06f1f9be4e665613ddbd01f926e89e}{%
+           family={Cui},
+           familyi={C\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod}}}%
+        {{hash=24380486c90dc37fcc90ce5ad7d35e36}{%
+           family={Kramer},
+           familyi={K\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod}}}%
+        {{hash=356addf20e42aa3dfa704b2b41831fe0}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Lin},
+           giveni={L\bibinitperiod}}}%
+        {{hash=0138deaf332692ced30d823b9cebc488}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Fei},
+           giveni={F\bibinitperiod}}}%
+        {{hash=ed93d5aba723daca2b1e9701a42a374e}{%
+           family={Gabay},
+           familyi={G\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e553a9c1de3b38041503ee88510323ad}{%
+           family={Hadjipanayis},
+           familyi={H\bibinitperiod},
+           given={George},
+           giveni={G\bibinitperiod}}}%
+        {{hash=724ab650f46bab1969c509dc159b7c9e}{%
+           family={Balasubramanian},
+           familyi={B\bibinitperiod},
+           given={Balamurugan},
+           giveni={B\bibinitperiod}}}%
+        {{hash=d6292ae785aba58e72b19c2c64301f5d}{%
+           family={Sellmyer},
+           familyi={S\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Acta Materialia Inc}%
+      }
+      \strng{namehash}{3215fcbaa9afad2628ed98764a2bd6b1}
+      \strng{fullhash}{6d2eab6c1a91d4e398b170d0866cce07}
+      \strng{fullhashraw}{6d2eab6c1a91d4e398b170d0866cce07}
+      \strng{bibnamehash}{3215fcbaa9afad2628ed98764a2bd6b1}
+      \strng{authorbibnamehash}{3215fcbaa9afad2628ed98764a2bd6b1}
+      \strng{authornamehash}{3215fcbaa9afad2628ed98764a2bd6b1}
+      \strng{authorfullhash}{6d2eab6c1a91d4e398b170d0866cce07}
+      \strng{authorfullhashraw}{6d2eab6c1a91d4e398b170d0866cce07}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Permanent magnets (PM) are critical components for electric motors and power generators. Key properties of permanent magnets, especially coercivity and remanent magnetization, are strongly dependent on microstructure. Understanding metallurgical processing, phase stability and microstructural changes are essential for designing and improving permanent magnets. The widely used PM for the traction motor in electric vehicles and for the power generator in wind turbines contain rare earth elements Nd and Dy due to their high maximum energy product. Dy is used to sustain NdFeB's coercivity at higher temperature. Due to the high supply risk of rare earth elements (REE) such as Dy and Nd, these elements are listed as critical materials by the U.S. Department of Energy and other international institutes. Other than Dy, finer grain size is also found to have effect on sustaining coercivity at higher temperature. A proper control of phase stability and microstructures has direct impact on mitigating REE supply risk. Compared to rare earth PMs, non-rare earth (non-RE) PMs typically have lower maximum energy products, however, given their small supply risks and low cost, they are being intensively investigated for less-demanding applications. The general goal for the development of non-RE PMs is to fill in the gap between the most cost-effective but low performing hard ferrite magnet and the most expensive but high performing RE PMs. In the past five years great progress has been made toward improving the microstructure and physical properties of non-RE PMs. Several new candidate materials systems were investigated, and some have showed realistic potential for replacing RE PMs for some applications. In this article, we review the science and technology of various types of non-RE materials for PM applications. These materials systems include Mn based, high magnetocrystalline anisotropy alloys (MnBi and MnAl compounds), spinodally decomposing alloys (Alnico), high-coercivity tetrataenite L10 phase (FeNi and FeCo), and nitride/carbide systems (such as α” based, high saturation magnetization Fe16N2 type phase and Co2C/Co3C acicular particle phase). The current status, challenges, potentials as well as the future directions for these candidates non-RE magnet materials are discussed.}
+      \field{issn}{13596454}
+      \field{journaltitle}{Acta Materialia}
+      \field{month}{10}
+      \field{title}{Current progress and future challenges in rare-earth-free permanent magnets}
+      \field{volume}{158}
+      \field{year}{2018}
+      \field{pages}{118\bibrangedash 137}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1016/j.actamat.2018.07.049
+      \endverb
+      \keyw{Alnico,Co2C,Co3C,Fe16N2,HfCo7 and Zr2Co11,L10 FeCo,L10 FeNi,MnAl,MnBi,Permanent magnet,Rare-earth-free}
+    \endentry
+    \entry{deJulinFernndez2021}{misc}{}{}
+      \name{author}{6}{}{%
+        {{hash=bf7306e3c161958f245a10e1800e61bb}{%
+           family={Julián\bibnamedelima Fernández},
+           familyi={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{hash=04bffcc2b418308c44889ffbea868667}{%
+           family={Sangregorio},
+           familyi={S\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=87719bcadeec3f938c939dff79f46e44}{%
+           family={Figuera},
+           familyi={F\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           prefix={de\bibnamedelima la},
+           prefixi={d\bibinitperiod\bibinitdelim l\bibinitperiod}}}%
+        {{hash=99d571c4d5969f0c62ef654bc68ce78e}{%
+           family={Belec},
+           familyi={B\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=ba5bf3e01c22d16deab529ac749c9ed0}{%
+           family={Makovec},
+           familyi={M\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=ac69dae836f9184c1a3a982283850976}{%
+           family={Quesada},
+           familyi={Q\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IOP Publishing Ltd}%
+      }
+      \strng{namehash}{a8bd1797ace8b9a77381961ab2d87715}
+      \strng{fullhash}{943033d9dd2a034d8b0a1a34d45549e4}
+      \strng{fullhashraw}{943033d9dd2a034d8b0a1a34d45549e4}
+      \strng{bibnamehash}{a8bd1797ace8b9a77381961ab2d87715}
+      \strng{authorbibnamehash}{a8bd1797ace8b9a77381961ab2d87715}
+      \strng{authornamehash}{a8bd1797ace8b9a77381961ab2d87715}
+      \strng{authorfullhash}{943033d9dd2a034d8b0a1a34d45549e4}
+      \strng{authorfullhashraw}{943033d9dd2a034d8b0a1a34d45549e4}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Permanent magnets based on hard hexaferrite represent the largest family of magnets being used today by volume. They generate moderate remanence induction, but present crucial advantages in terms of availability, cost, resistance to demagnetization and corrosion and absence of eddy current losses. As a consequence, ferrites are the most logical candidate for substitution of rare-earths in selected applications that do not demand the best performing magnets. If the remanence of ferrite-based magnets was to be improved, even mildly, the door to a larger scale substitution could be opened. In this framework, we review here current strategies to improve the properties of hexaferrites for permanent magnet applications. We first discuss the potential of exploring the nanoscale. Second, progress related to controllably doping hexaferrites is revised. Third, results achieved by fabricating hard-soft magnetic composites using ferrites as the hard phase are presented. Finally, future prospects and new potential end applications for ferrite magnets are discussed.}
+      \field{issn}{13616463}
+      \field{issue}{15}
+      \field{journaltitle}{Journal of Physics D: Applied Physics}
+      \field{month}{4}
+      \field{title}{Progress and prospects of hard hexaferrites for permanent magnet applications}
+      \field{volume}{54}
+      \field{year}{2021}
+      \verb{doi}
+      \verb 10.1088/1361-6463/abd272
+      \endverb
+      \keyw{Doping,Exchange-coupling,Hexaferrites,Permanent magnets,Rare-earth substitution,Review}
     \endentry
   \enddatalist
 \endrefsection

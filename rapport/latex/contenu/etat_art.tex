@@ -110,6 +110,17 @@ Si, sous l'effet des contraintes magnétiques ou thermiques, le point de fonctio
 
 À une température encore plus élevée, appelée température de Curie, le matériau perd totalement ses propriétés ferromagnétiques et devient paramagnétique, ce qui entraîne une disparition complète de son aimantation.
 
+Les courbes de désaimantation des aimants permanents sont généralement décrites à l’aide de deux représentations complémentaires : la courbe \( B(H) \) et la courbe intrinsèque \( J(H) \), noté $B-H_i$ sur la figure \ref{fig:courbesdesaimantationavecintrinseque}. La première, notée \( B(H) \), correspond à l’induction magnétique totale et est la plus utilisée en ingénierie, car elle décrit le comportement réel de l’aimant dans un circuit magnétique. La seconde, notée \( J(H) \), représente la polarisation magnétique intrinsèque du matériau, indépendante du champ appliqué.
+
+Les performances des aimants permanents sont généralement évaluées à l’aide de plusieurs paramètres clés, parmi lesquels la rémanence \( B_r \), la coercivité \( H_c \), la coercivité intrinsèque \( H_{cj} \) et le produit énergétique maximal \( (BH)_{max} \). En complément de ces grandeurs, la forme de la courbe de désaimantation, et en particulier la présence d’un point de coude (noté \( H_k \)), constitue un indicateur essentiel pour évaluer la stabilité magnétique et le risque de désaimantation irréversible.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.7\linewidth]{contenu/figures/theorie_aimants/CourbesDesaimantationAvecIntrinseque}
+	\caption{Courbe de désaimantation complète \cite{MagnetForever2021}}
+	\label{fig:courbesdesaimantationavecintrinseque}
+\end{figure}
+
 
 
 % ------------------------------------------------------------------------------- 
@@ -211,7 +222,7 @@ Ci-dessous sont présentés différents moteurs, la plupart d'entreprises suisse
 \end{minipage}
 
 \vspace{0.5cm}
-D’autres entreprises suisses fabriquent également des moteurs utilisant des aimants permanents. Toutefois, les images disponibles n’étant pas suffisamment explicites pour identifier clairement ces aimants, elles ne sont pas présentées ici. Parmi ces entreprises figurent notamment Electromag et Johnson Electric.
+D’autres entreprises suisses fabriquent également des moteurs utilisant des aimants permanents. Toutefois, les images disponibles n’étant pas suffisamment explicites pour identifier clairement ces aimants, elles ne sont pas présentées ici. Parmi ces entreprises figurent notamment Electromag, Faulhaber, Portescap et Johnson Electric.
 
 \newpage
 
@@ -229,15 +240,6 @@ Les aimants permanents haute performance sont généralement constitués d’all
 Les aimants NdFeB sont très performants à température ambiante, mais leur stabilité thermique demeure limitée en raison d’une diminution rapide du champ coercitif lorsque la température augmente. Afin d’améliorer leur résistance à la démagnétisation dans ces conditions, une fraction du néodyme est généralement substituée par du dysprosium \cite{SteveConstantinides2012}. 
 
 La quantité de dysprosium incorporée dépend principalement des conditions de fonctionnement et des exigences thermiques de l’application. La figure \ref{fig:dysprosiumpercentgraph} illustre la coercivité et l'induction résiduelle en fonction du taux de dysprosium.
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.6\linewidth]{contenu/figures/etat_de_l_art/materiaux_aimant_fct_epoque}
-	\caption{... \cite{Podmiljak2024}}
-	\label{fig:materiauxaimantfctepoque}
-\end{figure}
-
-
 
 % - Fe et Co assurent magnétisation et température de Curie
 % - Nd assurent anisotropie
@@ -281,17 +283,81 @@ Sur la caractéristique du N35, le déplacement du coude de la courbe de désaim
 
 
 % ----------------------------------------------------------
-\subsection{Alternatives aux aimants à base de terres rares}
-Compte tenu des enjeux précédemment exposés, les constructeurs de \gls{pmsm} s’orientent vers une réduction, voire une élimination, de l’utilisation d’aimants permanents à base de \gls{re} dans leurs machines. Toutefois, une telle transition ne peut être envisagée sans le développement de solutions de substitution adaptées. Ce chapitre est donc consacré à la présentation et à l’analyse de ces alternatives.
+\subsection{Alternatives aux aimants à base de terres rares classiques}
+Compte tenu des enjeux précédemment exposés, les constructeurs de \gls{pmsm} s’orientent vers une réduction, voire une élimination, de l’utilisation d’aimants permanents à base de \gls{re}. Une telle transition repose toutefois sur l’identification de matériaux alternatifs capables d’offrir des performances magnétiques compatibles avec les exigences des différentes applications.
 
-Parmi les alternatives aux aimants permanents à \gls{re}, les technologies les plus matures à ce jour sont les ferrites optimisées, les alliages AlNiCo modernes ainsi que les systèmes MnAlC et MnBi. À plus long terme, des matériaux riches en fer et de nouveaux composés, identifiés par des approches computationnelles, pourraient offrir des performances supérieures. Parmi ces derniers, des candidats tels que TaZnFe, AlFe, CoNi et FeGe ont été mis en évidence grâce à des méthodes de criblage haut débit appliquées à de larges bases de données de matériaux prédits. Ces composés, encore au stade de la recherche, présentent des propriétés prometteuses, notamment une forte aimantation, une anisotropie magnétocristalline uniaxiale élevée ainsi qu’une température de Curie importante, tout en étant dynamiquement stables \cite{Vishina2023}. Leur étude ouvre ainsi des perspectives intéressantes pour le développement d’aimants permanents sans terres rares. Néanmoins, dans le cadre de ce travail, seules les solutions reposant sur des matériaux déjà existants sont analysées.
+Les différentes solutions envisagées peuvent être classées en plusieurs familles. D’une part, des technologies déjà matures, telles que les ferrites ou les alliages AlNiCo, offrent des alternatives économiquement viables mais limitées en termes de performances. D’autre part, des matériaux intermédiaires, tels que les systèmes à base de manganèse (MnBi, MnAlC), présentent un compromis intéressant entre performances, coût et disponibilité. Enfin, des alliages plus spécifiques comme FeCrCo, ainsi que des matériaux émergents identifiés par des approches computationnelles, font l’objet de recherches actives en vue de remplacer totalement les terres rares.
+
+Dans le cadre de ce travail, l’analyse se concentre sur des matériaux existants et potentiellement industrialisables à moyen terme. Les principales familles étudiées sont donc les systèmes MnBi, MnAlC et FeCrCo, qui constituent aujourd’hui les alternatives les plus prometteuses aux aimants NdFeB pour certaines applications.
+
+Les physiciens expriment généralement le produit énergétique maximal $BH_{max}$ en MegaGauss-Oersted (MGOe), tandis qu’en ingénierie, il est plus couramment exprimé en kJ/m$^3$. Ici, l’unité MGOe est retenue pour l’analyse des différents aimants, afin de faciliter la comparaison avec les données issues de la littérature scientifique, majoritairement présentées dans cette unité. 
+\[
+	BH_{(max)} (\text{MGOe}) = \frac{100}{4\cdot \pi} \approx 7.958 \text{kJ/m$^3$}
+\]
+
+La figure \ref{fig:materiauxaimantfctepoque} illustre l’évolution du produit énergétique maximal des aimants permanents au cours du temps. La découverte des aimants NdFeB par les laboratoires de l’US Naval dans les années 1980 marque une rupture majeure, avec des valeurs dépassant 400~kJ/m$^3$ \cite{Podmiljak2024}. Depuis, aucune technologie n’a permis d’atteindre des performances significativement supérieures.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.7\linewidth]{contenu/figures/etat_de_l_art/materiaux_aimant_fct_epoque}
+	\caption{Produit énergétique maximal pour les différents matériaux au fil du temps \cite{Podmiljak2024}}
+	\label{fig:materiauxaimantfctepoque}
+\end{figure}
 
 
-\subsubsection{MnBi}
-Les aimants ferrites sont historiquement utilisés comme alternative économique aux aimants NdFeB. Cependant, leurs performances magnétiques limitées, notamment en termes de rémanence $B_r$ et de produit énergétique maximal $BH_{max}$, restreignent leur utilisation dans les applications de traction. Dans ce contexte, le MnBi apparaît comme une solution intermédiaire intéressante, combinant des performances améliorées sans recours aux terres rares.
+%Pour bien comprendre l'ordre de grandeur des différents autres matériaux, ici sont présentés quelques valeurs des \gls{pm} à base de NdFeB. En effet, ce matériaux est à ce jour le plus intéressant aux niveau des performances.\\
 
-La figure \ref{fig:bfhmnbi} compare les courbes de démagnétisation à 300~K pour différents matériaux. Elle met en évidence le positionnement du MnBi entre les ferrites et les aimants NdFeB : ses performances sont nettement supérieures à celles des ferrites, avec une augmentation significative de la rémanence et de la coercivité, tout en restant inférieures à celles du NdFeB \cite{Brody2022}.
- 
+%A température ambiante:
+
+%\begin{tabular}{llll}
+%	 & & NdFeB & MnBi \\
+%	Produit de densité énergétique & $(BH)_{max}$ [KJ/m$^3$] & 516 &  \\
+%	Anisotropie magnétocristalline uniaxiale & $K_u$ [MJ/m$^3$] & 4,3 & 1.1-1.6 \\
+%	Aimantation à saturation & $\mu_r M_s$ [T] & 1.6 & 0.91 \\
+%	Température de Curie & $T_c$ [K] & 588 & 628 
+%\end{tabular}
+ % cite https://www.nature.com/articles/s41598-025-20764-6
+
+
+
+%Parmi les alternatives aux aimants permanents à \gls{re}, les technologies les plus matures à ce jour sont les ferrites optimisées, les alliages AlNiCo modernes ainsi que les systèmes MnAlC et MnBi. À plus long terme, des matériaux riches en fer et de nouveaux composés, identifiés par des approches computationnelles, pourraient offrir des performances supérieures. Parmi ces derniers, des candidats tels que TaZnFe, AlFe, CoNi et FeGe ont été mis en évidence grâce à des méthodes de criblage haut débit appliquées à de larges bases de données de matériaux prédits. Ces composés, encore au stade de la recherche, présentent des propriétés prometteuses, notamment une forte aimantation, une anisotropie magnétocristalline uniaxiale élevée ainsi qu’une température de Curie importante, tout en étant dynamiquement stables \cite{Vishina2023}. Leur étude ouvre ainsi des perspectives intéressantes pour le développement d’aimants permanents sans terres rares. Néanmoins, dans le cadre de ce travail, seules les solutions reposant sur des matériaux déjà existants sont analysées.
+
+\newpage
+
+
+
+% ----------------------------------------------------------
+\subsubsection{Aimant à base de manganèse-bismuth MnBi}
+Les \gls{pm} à base de manganèse-bismuth sont des aimants sans \gls{re}, étudiés comme alternative aux NdFeB pour des applications à haute vitesse et à température élevée. Cette technologie apparaît particulièrement adaptée aux moteurs de traction pour \gls{ev}, dont les conditions de fonctionnement impliquent des températures pouvant atteindre plusieurs centaines de kelvins.
+
+\begin{wrapfigure}[15]{r}{0.65\textwidth}
+	\centering
+	\includegraphics[width=\linewidth]{contenu/figures/etat_de_l_art/Coercivité_intrinsèque_MnBi}
+	\caption{Coercivité intrinsèque du MnBi en fonction de la température \cite{Park2014}}
+	\label{fig:coerciviteintrinsequemnbi}
+\end{wrapfigure}
+
+L’intérêt principal du MnBi réside dans son comportement en température. Contrairement aux aimants NdFeB, dont les performances se dégradent avec l’élévation de la température, le MnBi conserve une coercivité intrinsèque élevée, qui augmente même avec la température, comme illustré à la figure \ref{fig:coerciviteintrinsequemnbi} \cite{Park2014}. À 450~K (176{,}85~°C), sa coercivité devient largement supérieure à celle du NdFeB et reste proche de celle mesurée pour ce dernier à température ambiante. Cette stabilité thermique rapproche le MnBi du comportement des aimants SmCo \cite{Brody2022}.
+
+Selon le procédé de fabrication, l’induction rémanente varie, ce qui influence directement le produit énergétique maximal $(BH)_{\max}$. À température ambiante, $(BH)_{\max}$ du MnBi se situe généralement dans une plage comprise entre environ 11 et 18~MGOe. Les valeurs les plus élevées, proches de 17--18~MGOe, sont obtenues pour des matériaux à microstructure optimisée, par exemple issus de procédés de solidification dirigée. À l’inverse, les aimants élaborés à partir de poudres ou sous forme liée présentent des performances plus faibles, typiquement comprises entre 7 et 12~MGOe \cite{Park2014}.
+
+\begin{wrapfigure}[15]{r}{0.65\textwidth}
+	\centering
+	\includegraphics[width=\linewidth]{contenu/figures/etat_de_l_art/MnBi_BHmax}
+	\caption{Produit énergétique maximal $(BH)_{\max}$ en fonction de la température \cite{Park2014}}
+	\label{fig:mnbibhmax}
+\end{wrapfigure}
+
+La figure \ref{fig:mnbibhmax} montre que le $(BH)_{\max}$ présente une dépendance notable à la température. Il augmente dans un premier temps avec la température, atteint un maximum aux alentours de 250~K, puis décroît progressivement lorsque la température continue d’augmenter. Néanmoins, il conserve des valeurs significatives à haute température (de l’ordre de 6~MGOe à 600~K), ce qui souligne l’intérêt du MnBi pour des applications en environnement sévère.
+
+
+
+%Le produit énergétique maximal dépend directement de l’induction rémanente $B_r$ et de la coercivité intrinsèque $H_{ci}$, et correspond à l’énergie magnétique maximale stockée dans le matériau. Il est défini comme l’aire maximale du rectangle inscrit dans la courbe d’hystérésis $B(H)$.
+
+Ainsi, bien que le MnBi présente un produit énergétique maximal inférieur à celui des aimants NdFeB à température ambiante, sa meilleure stabilité thermique en fait un candidat pertinent pour des applications nécessitant un fonctionnement fiable à haute température.
+
+La figure \ref{fig:bfhmnbi} présente les courbes de désaimantation des aimants NdFeB, SmCo, MnBi et des ferrites à une température de 300~K (26,85°C). Elle met en évidence le positionnement intermédiaire du MnBi : ses propriétés magnétiques, notamment la rémanence et la coercivité, sont significativement supérieures à celles des ferrites, tout en restant inférieures à celles du NdFeB \cite{Brody2022}.
+
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.8\linewidth]{contenu/figures/etat_de_l_art/B_f(H)_MnBi}
@@ -299,19 +365,122 @@ La figure \ref{fig:bfhmnbi} compare les courbes de démagnétisation à 300~K po
 	\label{fig:bfhmnbi}
 \end{figure}
 
-Du point de vue économique, le MnBi présente également un intérêt notable. Son coût estimé est comparable à celui des ferrites, tout en évitant l’utilisation de terres rares. À l’inverse, les aimants NdFeB, bien que plus performants, sont associés à des coûts nettement plus élevés et à une forte volatilité liée aux contraintes d’approvisionnement.
-
-L’intérêt principal du MnBi réside toutefois dans son comportement en température. Contrairement au NdFeB, dont les performances se dégradent avec l’élévation de la température, le MnBi conserve une coercivité élevée, comme illustré à la figure \ref{fig:tableaundfebmnbiferrite}. À 450~K, sa coercivité devient largement supérieure à celle du NdFeB, et reste proche de celle mesurée pour ce dernier à température ambiante. Cette stabilité thermique rapproche le MnBi du comportement des aimants SmCo \cite{Brody2022}.
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.7\linewidth]{contenu/figures/etat_de_l_art/tableau_NdFeB_MnBi_Ferrite}
-	\caption{Coercivité et densité de flux rémanent pour les aimants NdFeB, MnBi et des ferrites à différentes températures \cite{Brody2022}}
-	\label{fig:tableaundfebmnbiferrite}
-\end{figure}
+Du point de vue économique, le MnBi présente également un intérêt notable. Son coût estimé est comparable à celui des ferrites, tout en évitant l’utilisation de terres rares. Le prix des ferrites est à environ REVOIR PRIX POUR CORRESPONDRE A LA SUITE 10 \$/kg. À l’inverse, les aimants NdFeB, bien que plus performants, sont associés à des coûts nettement plus élevés et à une forte volatilité liée aux contraintes d’approvisionnement. De manière generale, le prix se situe vers les 70 \$/kg \cite{Brody2022}.
 
 Ainsi, malgré des performances inférieures à basse température, le MnBi se distingue par un compromis intéressant entre coût, disponibilité et stabilité thermique. Il constitue donc un candidat pertinent pour des applications spécifiques, notamment lorsque les contraintes en température et en vitesse deviennent prépondérantes.
 
+%\begin{figure}[!htbp]
+%	\centering
+%	\includegraphics[width=0.7\linewidth]{contenu/figures/etat_de_l_art/tableau_NdFeB_MnBi_Ferrite}
+%	\caption{Coercivité et densité de flux rémanent pour les aimants NdFeB, MnBi et des ferrites à différentes températures \cite{Brody2022}}
+%	\label{fig:tableaundfebmnbiferrite}
+%\end{figure}
+
+Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-dessous.
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| ccccccc |}
+		\hline
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		\hline
+		0. -- 0. & 0 	        & 0 						     & 0. & 0 -- 0      & 0 -- 0   &  0 \\
+		\hline
+	\end{tabular}
+	\caption{Caractéristiques des aimants MnBi ... cite}
+	\label{tab:mnbicaract}
+\end{table}
+
+\newpage
+
+
+
+% ----------------------------------------------------------
+\subsubsection{Aimant à base de manganèse-aluminium MnAl}
+Les aimants à base de manganèse-aluminium (MnAl) constituent une alternative sans terres rares étudiée pour remplacer les aimants permanents conventionnels dans certaines applications. Ce matériau repose sur la phase ferromagnétique $\tau$-MnAl, correspondant à une organisation spécifique des atomes de manganèse et d’aluminium au sein du cristal. En effet, un même matériau peut exister sous différentes structures cristallines, appelées phases, mais seule la phase $\tau$ présente les propriétés magnétiques nécessaires à la réalisation d’un aimant permanent \cite{Kontos2020}. Ces différentes phases sont illustrées sur la figure \ref{fig:mnphases}.
+
+\begin{wrapfigure}[25]{r}{0.65\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{contenu/figures/etat_de_l_art/MnPhases}
+	\caption{Diagramme de phase MnAl \cite{Cui2018}}
+	\label{fig:mnphases}
+\end{wrapfigure}
+
+Cette phase se caractérise par une anisotropie magnétocristalline uniaxiale, impliquant que l’aimantation s’établit préférentiellement selon une direction privilégiée. Cette propriété joue un rôle clé dans la résistance à la désaimantation et permet de conférer au matériau un comportement d’aimant permanent. Toutefois, la phase $\tau$ est métastable. Bien qu’elle puisse être obtenue et conservée à température ambiante, elle ne correspond pas à l’état d’équilibre thermodynamique du système. Sa formation requiert des traitements thermiques spécifiques et un contrôle précis des conditions de fabrication. En outre, elle peut évoluer vers des phases non magnétiques sous certaines conditions, ce qui constitue un défi pour la stabilité des performances à long terme \cite{Kontos2020}.
+
+Dans les alliages Mn–Al, les compositions comprises entre 51 et 58\% Mn ne conduisent pas naturellement à une phase ferromagnétique. À l’équilibre thermodynamique, le matériau se présente sous la forme d’un mélange de phases stables, telles que $\gamma_2$-Mn$_5$Al$_8$ et une solution solide d’aluminium dans $\beta$-Mn, qui ne possèdent pas de propriétés magnétiques exploitables. Le comportement d’aimant permanent est associé à la phase $\tau$-MnAl, de structure tétragonale ordonnée de type L1$_0$. Toutefois, cette phase n’est pas une phase d’équilibre et doit être obtenue par transformation à partir de la phase $\varepsilon$. Cette transformation implique une réorganisation progressive des atomes et un ordre cristallin spécifique. En pratique, il est difficile d’obtenir une fraction élevée de phase $\tau$ et une microstructure optimale. La présence de défauts cristallins et d’un ordre chimique imparfait limite ainsi les performances magnétiques du matériau \cite{Cui2018}.
+%Dans les alliages Mn–Al à l’équilibre thermodynamique, les compositions comprises entre 51 et 58\% Mn correspondent à un mélange de phases stables, telles que $\gamma_2$-Mn$_5$Al$_8$ et une solution solide d’aluminium dans $\beta$-Mn, qui ne présentent pas de propriétés ferromagnétiques exploitables. La phase $\tau$-MnAl, responsable du comportement d’aimant permanent, possède une structure tétragonale ordonnée de type L1$_0$. Elle est généralement obtenue par transformation à partir de la phase $\varepsilon$, via des mécanismes impliquant une réorganisation structurale et un ordre chimique progressif. En pratique, la difficulté à obtenir une fraction élevée de phase $\tau$ et à maîtriser la microstructure, notamment en raison de défauts cristallins et d’un ordre imparfait, limite fortement les performances magnétiques atteignables \cite{Cui2018}.
+
+L’intérêt du MnAl réside notamment dans l’abondance et le faible coût de ses éléments constitutifs, ainsi que dans sa densité relativement faible, comprise entre $5000$ et $5100$~kg/m$^3$, comparable à celle des ferrites. Ces caractéristiques en font un candidat attractif pour des applications où la masse et le coût sont des critères déterminants \cite{Kontos2020}.
+
+Au niveau des performances magnétiques, le MnAl présente un produit énergétique maximal théorique pouvant atteindre environ $153$~kJ/m$^3$, en lien avec son aimantation de saturation et son anisotropie magnétocristalline élevée. Toutefois, les performances expérimentales restent nettement inférieures, généralement comprises entre $10$ et $20$~kJ/m$^3$, avec des valeurs proches de $11$~kJ/m$^3$ rapportées pour des MnAlC optimisés sous forme de poudre. Des résultats plus élevés, de l’ordre de $30$ à $60$~kJ/m$^3$, ont été obtenus dans des conditions spécifiques sur des aimants denses, mais ces performances restes difficiles à reproduire de manière fiable \cite{Kontos2020}.
+
+Du point de vue thermique, le MnAl présente une température de Curie comprise entre $285$ et $380$~°C. L’ajout de carbone permet de stabiliser la phase $\tau$, conduisant au MnAlC, pour lequel une bonne stabilité des propriétés magnétiques a été observée, notamment après des expositions prolongées à $200$~°C ou des cycles thermiques jusqu’à environ $500$~°C. Cette bonne tenue en température constitue un avantage notable pour certaines applications \cite{Kontos2020}.
+
+Ainsi, le MnAl apparaît comme une alternative pertinente aux ferrites, offrant un compromis intéressant entre performances magnétiques, coût et disponibilité des ressources. Néanmoins, même à son potentiel théorique, le MnAl se positionne entre les ferrites ($\approx 40$~kJ/m$^3$) et les aimants NdFeB ($\approx 400$~kJ/m$^3$). En pratique, les limitations liées à la stabilisation de la phase $\tau$ et à la maîtrise des procédés de fabrication ne permettent pas encore d’atteindre des performances suffisantes pour remplacer les aimants NdFeB dans les applications nécessitant une forte densité de puissance \cite{Kontos2020}.
+
+Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-dessous.
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| ccccccc |}
+		\hline
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		\hline
+		0.71 -- 0.88 & 380 	        & 11 						     & 0.62 & 558 -- 653      & 5000 -- 5100   &  \\
+		\hline
+	\end{tabular}
+	\caption{Caractéristiques des aimants MnAl \cite{Kontos2020}}
+	\label{tab:mnalcaract}
+\end{table}
+
+\newpage
+
+
+% ----------------------------------------------------------
+\subsubsection{Aimant à base d'hexaferrite dure}
+Les hexaferrites dures de type BaFe$_{12}$O$_{19}$ et SrFe$_{12}$O$_{19}$ constituent la famille d’aimants permanents la plus utilisée en volume. Ils présentent une rémanence modérée de l’ordre de 0,4 à 0,48~T, une coercivité pouvant atteindre 380~kA/m et un produit énergétique maximal d’environ 40~kJ/m$^3$. Bien que leurs performances restent nettement inférieures à celles des aimants à base de terres rares, ces matériaux offrent des avantages majeurs en termes de coût, de disponibilité, de stabilité chimique et de tenue en température, ce qui en fait des candidats pertinents pour des applications ne nécessitant pas de fortes densités de puissance \cite{deJulinFernndez2021}.
+
+Les paramètres clés sont disponibles dans le tableau \ref{tab:hexaferritesdurescaract} ci-dessous.
+%Anisotropie magnétocristalline: 1.7 - 1.8 T
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| ccccccc |}
+		\hline
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		\hline
+		0.4 -- 0.48 & 380 	      & 40 -- 44 						& 1.7 -- 1.8 & 720 (450°C) & 4800 -- 5100		& 1.5 \\
+		\hline
+	\end{tabular}
+	\caption{Caractéristiques des hexaferrites dures \cite{deJulinFernndez2021}}
+	\label{tab:hexaferritesdurescaract}
+\end{table}
+
+\newpage
+
+
+
+
+% ----------------------------------------------------------
+\subsubsection{Aimant à base de fer-chrome-cobalt FeCrCo}
+
+
+\newpage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%REVOIR !!!! REVOIR
+% ----------------------------------------------------------
 \subsubsection{Comparaison des performances}
 D’après les relations de dimensionnement des machines électriques, le couple électromagnétique peut être exprimé comme proportionnel au produit de la charge magnétique, de la charge électrique et du volume actif du rotor, soit :
 
@@ -323,7 +492,8 @@ où $B_{g1}$ représente la densité de flux dans l’entrefer, $K_s$ la charge 
 
 Ainsi, l’utilisation de matériaux tels que les ferrites ou le MnBi, caractérisés par une rémanence plus faible que celle des aimants NdFeB, entraîne une diminution de $B_{g1}$ et donc du couple pour une géométrie donnée. À titre d’exemple, pour un moteur de référence initialement conçu avec des aimants NdFeB, le remplacement par des aimants MnBi ou ferrites conduit à une réduction du couple d’environ 280~Nm à respectivement 200~Nm et 165~Nm.
 
-Afin de compenser cette diminution et de maintenir un niveau de couple équivalent, une augmentation du volume actif $V_r$ est nécessaire. Cela se traduit par un facteur d’échelle d’environ 1.4 dans le cas du MnBi et 1.7 pour les ferrites. Ce résultat met en évidence le compromis fondamental entre performances magnétiques et compacité : une réduction de la rémanence impose une augmentation du volume pour conserver la densité de couple.
+Afin de compenser cette diminution et de maintenir un niveau de couple équivalent, une augmentation du volume actif $V_r$ est nécessaire. Cela se traduit par un facteur d’échelle d’environ 1.4 dans le cas du MnBi et 1.7 pour les ferrites. Cependant, une optimisation de la géométrie du rotor ainsi que de l'architecture mangétique permet de compenser partiellement diminuer le volume nécessaire.
+ %Ce résultat met en évidence le compromis fondamental entre performances magnétiques et compacité : une réduction de la rémanence impose une augmentation du volume pour conserver la densité de couple.
 
 Il convient toutefois de noter que ces facteurs ne sont pas strictement fixes et peuvent être partiellement compensés par une optimisation de la géométrie du rotor et de l’architecture magnétique, permettant d’augmenter localement la densité de flux dans l’entrefer sans dégrader les contraintes thermiques ou matériaux.
 
