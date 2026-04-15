@@ -8,14 +8,29 @@ Les performances des \gls{pmsm} reposent directement sur les propriétés magné
 \subsubsection{Matériaux ferromagnétiques}
 %Les performances d’une machine électrique à aimants permanents dépendent directement des propriétés magnétiques des matériaux utilisés. Parmi ceux-ci, le fer, le cobalt et le nickel, ainsi que leurs alliages ($\mu$-métal par exemple), appartiennent à la famille des matériaux ferromagnétiques, caractérisés par leur forte capacité d’aimantation.
 
-Lorsqu'un matériau ferromagnétique est soumis à un champ d’excitation magnétique $H$, il se magnétise et développe une aimantation $M$, contribuant ainsi à l’induction magnétique $B$ dans le matériau et dans son environnement \cite{ChristopheBesson_materiaux}. L’induction résultante est alors significativement plus élevée que celle produite par le champ d’excitation seul.
+Lorsqu’un matériau ferromagnétique est soumis à un champ magnétique d’excitation $H$, il réagit en s’aimantant. Cette aimantation, notée $M$, correspond à l’alignement des moments magnétiques internes du matériau. Elle vient s’ajouter au champ appliqué et contribue ainsi à renforcer l’induction magnétique $B$ dans le matériau et dans son environnement \cite{ChristopheBesson_materiaux}. L’induction obtenue est donc généralement beaucoup plus élevée que celle produite par le champ d’excitation seul.
 
-
-D’un point de vue macroscopique, la relation entre l’induction magnétique $B$, le champ d’excitation $H$ et l’aimantation $M$ s’écrit :
+D’un point de vue macroscopique, cette interaction est décrite par la relation :
 \begin{equation}
-	B = \mu_0 \cdot (H + M)
+	\vec{B} = \mu_0 \cdot (\vec{H} + \vec{M})
 \end{equation}
-où $B$ représente l’induction magnétique (en T), $H$ le champ magnétique appliqué ou champ d’excitation (en A/m), $M$ l’aimantation du matériau correspondant au moment magnétique volumique (en A/m), et $\mu_0$ la perméabilité magnétique du vide, égale à $4\pi \times 10^{-7}$ H/m.
+où $B$ représente l’induction magnétique en teslas (T), $H$ le champ magnétique appliqué en A/m, $M$ l’aimantation du matériau (moment magnétique volumique) en A/m, et $\mu_0$ la perméabilité du vide ($4\pi \times 10^{-7}$ H/m). Cette relation montre que le champ total $B$ résulte à la fois du champ appliqué et de la réponse du matériau.
+
+Il est également courant d’introduire le vecteur de polarisation magnétique :
+\begin{equation}
+	\vec{J} = \mu_0 \cdot \vec{M}
+\end{equation}
+Le vecteur $\vec{J}$, exprimé en teslas, représente uniquement la contribution du matériau à l’induction magnétique. Il permet de distinguer clairement l’effet du champ externe de celui du matériau. La relation précédente peut ainsi se réécrire :
+\begin{equation}
+	\vec{B} = \mu_0 \cdot \vec{H} + \vec{J}
+\end{equation}
+
+La susceptibilité magnétique $\chi$, sans dimension, caractérise la capacité d’un matériau à s’aimanter sous l’effet d’un champ magnétique. Elle est définie par :
+\begin{equation}
+	\vec{M} = \chi \cdot \vec{H}
+\end{equation}
+
+Dans les matériaux diamagnétiques ($-10^{-7} < \chi < -10^{-4}$) et paramagnétiques ($10^{-7} < \chi < 10^{-3}$), la susceptibilité est très faible : l’aimantation induite reste donc négligeable devant le champ appliqué. En revanche, les matériaux ferromagnétiques ($\chi \gg 1$, typiquement de l’ordre de $10^2$ à $10^5$) présentent une aimantation importante. Dans ce cas, la relation entre $M$ et $H$ devient non linéaire, notamment en raison des phénomènes de saturation et d’hystérésis, ce qui distingue fortement ces matériaux des comportements linéaires précédents.
 
 Les matériaux ferromagnétiques utilisés dans les machines électriques se répartissent en deux grandes catégories : les matériaux ferromagnétique doux et les matériaux ferromagnétique durs. Cette distinction repose sur l’induction rémanente $B_r$ et le champ coercitif $H_c$. L’induction rémanente correspond à l’aimantation résiduelle lorsque le champ $H$ est ramené à zéro après saturation, tandis que le champ coercitif représente l’intensité du champ magnétique nécessaire pour annuler cette aimantation. Les matériaux durs, à forte coercivité, sont utilisés pour fabriquer les aimants permanents, tandis que les matériaux doux, à faible coercivité, servent à canaliser le flux magnétique dans le circuit.
 
@@ -28,7 +43,7 @@ La Figure \ref{fig:mat_magnetique_dur_doux} illustre la différence de forme du 
 	\label{fig:mat_magnetique_dur_doux}
 \end{figure}
 
-
+\newpage
 
 % ------------------------------------------------------------------
 \subsubsection{Matériaux magnétiques doux}
@@ -365,16 +380,16 @@ La figure \ref{fig:bfhmnbi} présente les courbes de désaimantation des aimants
 	\label{fig:bfhmnbi}
 \end{figure}
 
-Du point de vue économique, le MnBi présente également un intérêt notable. Son coût estimé est comparable à celui des ferrites, tout en évitant l’utilisation de terres rares. Le prix des ferrites est à environ REVOIR PRIX POUR CORRESPONDRE A LA SUITE 10 \$/kg. À l’inverse, les aimants NdFeB, bien que plus performants, sont associés à des coûts nettement plus élevés et à une forte volatilité liée aux contraintes d’approvisionnement. De manière generale, le prix se situe vers les 70 \$/kg \cite{Brody2022}.
+Du point de vue économique, le MnBi présente également un intérêt notable. Son coût estimé est comparable à celui des ferrites, tout en évitant l’utilisation de terres rares. À l’inverse, les aimants NdFeB, bien que plus performants, sont associés à des coûts nettement plus élevés et à une forte volatilité liée aux contraintes d’approvisionnement. De manière generale, le prix se situe vers les 70 \$/kg \cite{Brody2022}.
 
 Ainsi, malgré des performances inférieures à basse température, le MnBi se distingue par un compromis intéressant entre coût, disponibilité et stabilité thermique. Il constitue donc un candidat pertinent pour des applications spécifiques, notamment lorsque les contraintes en température et en vitesse deviennent prépondérantes.
 
-%\begin{figure}[!htbp]
-%	\centering
-%	\includegraphics[width=0.7\linewidth]{contenu/figures/etat_de_l_art/tableau_NdFeB_MnBi_Ferrite}
-%	\caption{Coercivité et densité de flux rémanent pour les aimants NdFeB, MnBi et des ferrites à différentes températures \cite{Brody2022}}
-%	\label{fig:tableaundfebmnbiferrite}
-%\end{figure}
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.7\linewidth]{contenu/figures/etat_de_l_art/tableau_NdFeB_MnBi_Ferrite}
+	\caption{Coercivité et densité de flux rémanent pour les aimants NdFeB, MnBi et des ferrites à différentes températures \cite{Brody2022}}
+	\label{fig:tableaundfebmnbiferrite}
+\end{figure}
 
 Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-dessous.
 \begin{table}[!htbp]
@@ -383,7 +398,7 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-d
 		\hline
 		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
 		\hline
-		0. -- 0. & 0 	        & 0 						     & 0. & 0 -- 0      & 0 -- 0   &  0 \\
+		0. -- 0. & 0 	        & 0 						     & 0. & 0 -- 0      & 0 -- 0   &  1.5 -- 10 \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques des aimants MnBi ... cite}
@@ -416,7 +431,7 @@ Au niveau des performances magnétiques, le MnAl présente un produit énergéti
 
 Du point de vue thermique, le MnAl présente une température de Curie comprise entre $285$ et $380$~°C. L’ajout de carbone permet de stabiliser la phase $\tau$, conduisant au MnAlC, pour lequel une bonne stabilité des propriétés magnétiques a été observée, notamment après des expositions prolongées à $200$~°C ou des cycles thermiques jusqu’à environ $500$~°C. Cette bonne tenue en température constitue un avantage notable pour certaines applications \cite{Kontos2020}.
 
-Ainsi, le MnAl apparaît comme une alternative pertinente aux ferrites, offrant un compromis intéressant entre performances magnétiques, coût et disponibilité des ressources. Néanmoins, même à son potentiel théorique, le MnAl se positionne entre les ferrites ($\approx 40$~kJ/m$^3$) et les aimants NdFeB ($\approx 400$~kJ/m$^3$). En pratique, les limitations liées à la stabilisation de la phase $\tau$ et à la maîtrise des procédés de fabrication ne permettent pas encore d’atteindre des performances suffisantes pour remplacer les aimants NdFeB dans les applications nécessitant une forte densité de puissance \cite{Kontos2020}.
+Ainsi, le MnAl apparaît comme une alternative pertinente aux ferrites, offrant un compromis intéressant entre performances magnétiques, coût et disponibilité des ressources. Néanmoins, même à son potentiel théorique, le MnAl se positionne entre les ferrites ($\approx 40$~kJ/m$^3$) et les aimants NdFeB ($\approx 400$~kJ/m$^3$). En pratique, les limitations liées à la stabilisation de la phase $\tau$ et à la maîtrise des procédés de fabrication ne permettent pas encore d’atteindre des performances suffisantes pour remplacer les aimants NdFeB dans les applications nécessitant une forte densité de puissance \cite{Kontos2020}. Les valeurs obtenues expérimentalement actuelles et celles des années 1970 ne diffère que peu, de ce fait, la technologie de fabrication n'est pas encore prête. 
 
 Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-dessous.
 \begin{table}[!htbp]
@@ -425,7 +440,7 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-d
 		\hline
 		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
 		\hline
-		0.71 -- 0.88 & 380 	        & 11 						     & 0.62 & 558 -- 653      & 5000 -- 5100   &  \\
+		0.71 -- 0.88 & 380 	        & 10 -- 20 						     & 0.62 & 558 -- 653      & 5000 -- 5100   &  \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques des aimants MnAl \cite{Kontos2020}}
@@ -436,8 +451,12 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-d
 
 
 % ----------------------------------------------------------
-\subsubsection{Aimant à base d'hexaferrite dure}
-Les hexaferrites dures de type BaFe$_{12}$O$_{19}$ et SrFe$_{12}$O$_{19}$ constituent la famille d’aimants permanents la plus utilisée en volume. Ils présentent une rémanence modérée de l’ordre de 0,4 à 0,48~T, une coercivité pouvant atteindre 380~kA/m et un produit énergétique maximal d’environ 40~kJ/m$^3$. Bien que leurs performances restent nettement inférieures à celles des aimants à base de terres rares, ces matériaux offrent des avantages majeurs en termes de coût, de disponibilité, de stabilité chimique et de tenue en température, ce qui en fait des candidats pertinents pour des applications ne nécessitant pas de fortes densités de puissance \cite{deJulinFernndez2021}.
+\subsubsection{Aimant à base d'oxyde de baryum BaFe$_{12}$O$_{19}$ et de fer ou d'oxyde de strontium et de fer SrFe$_{12}$O$_{19}$}
+Les hexaferrites dures de type BaFe$_{12}$O$_{19}$ et SrFe$_{12}$O$_{19}$ constituent aujourd’hui la famille d’aimants permanents la plus utilisée en termes de volume à l’échelle industrielle. Ces matériaux céramiques présentent des propriétés magnétiques intermédiaires, caractérisées par une rémanence modérée, généralement comprise entre 0,4 et 0,48~T, une coercivité élevée pouvant atteindre environ 380~kA/m, ainsi qu’un produit énergétique maximal de l’ordre de 44~kJ/m$^3$ \cite{deJulinFernndez2021}.
+
+Ces performances, bien que significativement inférieures à celles des aimants à base de terres rares tels que les NdFeB, s’accompagnent d’un ensemble d’avantages déterminants. En particulier, les hexaferrites reposent sur des éléments abondants et peu coûteux, ce qui garantit une excellente disponibilité et une forte compétitivité économique. De plus, leur nature oxydique leur confère une grande stabilité chimique, ainsi qu’une résistance élevée à la corrosion. Leur forte résistivité électrique permet également de limiter les pertes par courants de Foucault, ce qui est particulièrement avantageux dans certaines applications électrotechniques. Enfin, ces matériaux présentent une bonne tenue en température, avec des propriétés magnétiques relativement stables dans une large gamme de conditions de fonctionnement \cite{deJulinFernndez2021}.
+
+En raison de cet équilibre entre performances magnétiques, coût et robustesse, les hexaferrites apparaissent comme des candidats particulièrement pertinents pour des applications de grande diffusion ne nécessitant pas de fortes densités de puissance, telles que les moteurs électriques de faible à moyenne puissance \cite{deJulinFernndez2021}.
 
 Les paramètres clés sont disponibles dans le tableau \ref{tab:hexaferritesdurescaract} ci-dessous.
 %Anisotropie magnétocristalline: 1.7 - 1.8 T
@@ -447,12 +466,21 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:hexaferritesdure
 		\hline
 		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
 		\hline
-		0.4 -- 0.48 & 380 	      & 40 -- 44 						& 1.7 -- 1.8 & 720 (450°C) & 4800 -- 5100		& 1.5 \\
+		0.4 -- 0.48 & 200 -- 380 	      & 30 -- 44 						& 1.7 -- 1.8 & 720 (450°C) & 4800 -- 5100		& 1.5 -- 10 \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques des hexaferrites dures \cite{deJulinFernndez2021}}
 	\label{tab:hexaferritesdurescaract}
 \end{table}
+
+Le tableau présenté à la figure \ref{fig:ferritestdk} regroupe plusieurs caractéristiques d’aimants ferrites commercialisés par TDK. Parmi ces matériaux, seules les trois dernières références sont exemptes de terres rares (\gls{re}). En effet, les premières correspondent à des ferrites dopées au lanthane et au cobalt (La–Co), utilisées afin d’améliorer légèrement certaines propriétés magnétiques telles que la coercivité et le produit énergétique.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=1\linewidth]{contenu/figures/etat_de_l_art/ferrites_TDK}
+	\caption{Aperçu de valeurs d'aimant à base d'hexaferrites dures disponibles chez TDK (source: \href{https://product.tdk.com}{https://product.tdk.com})}
+	\label{fig:ferritestdk}
+\end{figure}
 
 \newpage
 
@@ -462,6 +490,49 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:hexaferritesdure
 % ----------------------------------------------------------
 \subsubsection{Aimant à base de fer-chrome-cobalt FeCrCo}
 
+\newpage
+
+
+% ----------------------------------------------------------
+%\subsubsection{Aimant à base de nitrure de fer $\alpha ''$Fe$_{16}$N$_2$}
+\subsubsection{Aimants à base de nitrure de fer Fe$_{16}$N$_2$}
+Les aimants à base de nitrure de fer, et en particulier la phase Fe$_{16}$N$_2$, constituent une alternative prometteuse aux aimants permanents à base de terres rares. Ce matériau suscite un intérêt important en raison de sa magnétisation de saturation exceptionnellement élevée, ce qui en fait un candidat potentiel pour des applications nécessitant une forte densité de flux magnétique. De plus, il est composé d’éléments abondants et non critiques.
+
+Du point de vue des propriétés intrinsèques, ce matériau peut atteindre une magnétisation de saturation de l’ordre de $2{,}9$~T, supérieure à celle des aimants NdFeB. Toutefois, les performances magnétiques globales restent limitées par une coercivité modérée, fortement dépendante du procédé de fabrication. Les valeurs expérimentales de coercivité $H_c$ se situent généralement entre $850$ et $2200$~Oe (soit environ $68$ à $175$~kA/m), atteignant typiquement $1$ à $2$~kOe pour des matériaux optimisés \cite{Wang2020}.
+
+Le produit énergétique maximal $(BH)_{max}$ varie également selon la forme du matériau et le procédé utilisé. Les valeurs expérimentales rapportées restent modestes, avec environ $5$~MGOe pour des poudres compactées, $9$~MGOe pour des structures anisotropes (fils contraints) et jusqu’à $20$~MGOe pour des films ou des feuilles optimisés \cite{Wang2020}. Ces performances demeurent inférieures à celles des aimants NdFeB commerciaux, mais comparables à celles des ferrites.
+
+D’un point de vue thermique, Fe$_{16}$N$_2$ présente une température de Curie d’environ $653$~K (soit $\sim 380^\circ$C), ainsi qu’un faible coefficient de température de la coercivité, indiquant une certaine stabilité thermique. Néanmoins, la phase Fe$_{16}$N$_2$ est métastable et peut se décomposer à des températures relativement modérées (de l’ordre de $150^\circ$C), ce qui limite son utilisation à des applications à température modérée \cite{Wang2020}.
+
+Les données précises concernant la masse volumique et le coût ne sont pas explicitement disponibles. Toutefois, l’utilisation d’éléments abondants comme le fer et l’azote laisse entrevoir un potentiel de réduction des coûts et de l’impact environnemental par rapport aux aimants à base de terres rares.
+
+\begin{wrapfigure}[16]{r}{0.65\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{contenu/figures/etat_de_l_art/predictionBHmaxFeN}
+	\caption{Prédiction théorique du produit énergétique maximal \cite{Wang2020}}
+	\label{fig:predictionbhmaxfen}
+\end{wrapfigure}
+
+Ainsi, Fe$_{16}$N$_2$ se distingue par une magnétisation intrinsèque très élevée et un potentiel magnétique remarquable. Cependant, les performances actuellement obtenues en laboratoire restent limitées par une coercivité insuffisante, la métastabilité de la phase et des difficultés de mise en forme à grande échelle.
+
+Malgré ces limitations, ce matériau demeure un candidat prometteur pour des aimants sans terres rares. En effet, des estimations théoriques suggèrent que son produit énergétique maximal pourrait atteindre des valeurs jusqu’à deux fois supérieures à celles des meilleurs aimants à terres rares actuels. Néanmoins, cet écart important entre performances théoriques et expérimentales souligne que d’importants verrous scientifiques et technologiques restent à lever avant toute application industrielle.
+
+L'entreprise Niron Magnetics .. 
+
+
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| ccccccc |}
+		\hline
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		\hline
+		0.9 -- 1.5 & 67 -- 175 	      & 40 -- 159 						& 2.4 -- 2.9 & 810* (537°C) & 5940 -- 6120		&  \\
+		\hline
+	\end{tabular}
+	\caption{Caractéristiques des hexaferrites dures \cite{deJulinFernndez2021, Saito2024}}
+	\label{tab:fencaract}
+\end{table}
+* \emph{La phase se dégrade bien avant, au alentour de 539~K (266°C).}
 
 \newpage
 

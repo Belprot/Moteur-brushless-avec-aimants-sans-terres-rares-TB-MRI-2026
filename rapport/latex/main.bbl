@@ -919,7 +919,7 @@
       \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{abstract}{Permanent magnets (PM) are critical components for electric motors and power generators. Key properties of permanent magnets, especially coercivity and remanent magnetization, are strongly dependent on microstructure. Understanding metallurgical processing, phase stability and microstructural changes are essential for designing and improving permanent magnets. The widely used PM for the traction motor in electric vehicles and for the power generator in wind turbines contain rare earth elements Nd and Dy due to their high maximum energy product. Dy is used to sustain NdFeB's coercivity at higher temperature. Due to the high supply risk of rare earth elements (REE) such as Dy and Nd, these elements are listed as critical materials by the U.S. Department of Energy and other international institutes. Other than Dy, finer grain size is also found to have effect on sustaining coercivity at higher temperature. A proper control of phase stability and microstructures has direct impact on mitigating REE supply risk. Compared to rare earth PMs, non-rare earth (non-RE) PMs typically have lower maximum energy products, however, given their small supply risks and low cost, they are being intensively investigated for less-demanding applications. The general goal for the development of non-RE PMs is to fill in the gap between the most cost-effective but low performing hard ferrite magnet and the most expensive but high performing RE PMs. In the past five years great progress has been made toward improving the microstructure and physical properties of non-RE PMs. Several new candidate materials systems were investigated, and some have showed realistic potential for replacing RE PMs for some applications. In this article, we review the science and technology of various types of non-RE materials for PM applications. These materials systems include Mn based, high magnetocrystalline anisotropy alloys (MnBi and MnAl compounds), spinodally decomposing alloys (Alnico), high-coercivity tetrataenite L10 phase (FeNi and FeCo), and nitride/carbide systems (such as α” based, high saturation magnetization Fe16N2 type phase and Co2C/Co3C acicular particle phase). The current status, challenges, potentials as well as the future directions for these candidates non-RE magnet materials are discussed.}
+      \field{abstract}{Permanent magnets (PM) are critical components for electric motors and power generators. Key properties of permanent magnets, especially coercivity and remanent magnetization, are strongly dependent on microstructure. Understanding metallurgical processing, phase stability and microstructural changes are essential for designing and improving permanent magnets. The widely used PM for the traction motor in electric vehicles and for the power generator in wind turbines contain rare earth elements Nd and Dy due to their high maximum energy product. Dy is used to sustain NdFeB's coercivity at higher temperature. Due to the high supply risk of rare earth elements (REE) such as Dy and Nd, these elements are listed as critical materials by the U.S. Department of Energy and other international institutes. Other than Dy, finer grain size is also found to have effect on sustaining coercivity at higher temperature. A proper control of phase stability and microstructures has direct impact on mitigating REE supply risk. Compared to rare earth PMs, non-rare earth (non-RE) PMs typically have lower maximum energy products, however, given their small supply risks and low cost, they are being intensively investigated for less-demanding applications. The general goal for the development of non-RE PMs is to fill in the gap between the most cost-effective but low performing hard ferrite magnet and the most expensive but high performing RE PMs. In the past five years great progress has been made toward improving the microstructure and physical properties of non-RE PMs. Several new candidate materials systems were investigated, and some have showed realistic potential for replacing RE PMs for some applications. In this article, we review the science and technology of various types of non-RE materials for PM applications. These materials systems include Mn based, high magnetocrystalline anisotropy alloys (MnBi and MnAl compounds), spinodally decomposing alloys (Alnico), high-coercivity tetrataenite L10 phase (FeNi and FeCo), and nitride/carbide systems (such as alpha” based, high saturation magnetization Fe16N2 type phase and Co2C/Co3C acicular particle phase). The current status, challenges, potentials as well as the future directions for these candidates non-RE magnet materials are discussed.}
       \field{issn}{13596454}
       \field{journaltitle}{Acta Materialia}
       \field{month}{10}
@@ -997,6 +997,87 @@
       \verb 10.1088/1361-6463/abd272
       \endverb
       \keyw{Doping,Exchange-coupling,Hexaferrites,Permanent magnets,Rare-earth substitution,Review}
+    \endentry
+    \entry{Wang2020}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=6828b8d9f742632937a80eb2c3aedc59}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Jian\bibnamedelima Ping},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier B.V.}%
+      }
+      \strng{namehash}{6828b8d9f742632937a80eb2c3aedc59}
+      \strng{fullhash}{6828b8d9f742632937a80eb2c3aedc59}
+      \strng{fullhashraw}{6828b8d9f742632937a80eb2c3aedc59}
+      \strng{bibnamehash}{6828b8d9f742632937a80eb2c3aedc59}
+      \strng{authorbibnamehash}{6828b8d9f742632937a80eb2c3aedc59}
+      \strng{authornamehash}{6828b8d9f742632937a80eb2c3aedc59}
+      \strng{authorfullhash}{6828b8d9f742632937a80eb2c3aedc59}
+      \strng{authorfullhashraw}{6828b8d9f742632937a80eb2c3aedc59}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{alpha"-Fe16N2 had been viewed as a mystery material because of inconclusive arguments in the 1990s, including many controversial reports at two MMM conference symposia, and the topic was then largely dropped by the magnetic research community. The key controversies around this material have now been successfully addressed through our long and persistent efforts from 2002 to 2012, first reported in APS 2010 and then at INTERMAG 2012. Since then, alpha"-Fe16N2 has been picked up as one of the most promising rare-earth-free magnet candidates because of its use of environment-friendly raw materials, confirmed giant saturation magnetic flux density (2.9 T), and reasonably high magnetic anisotropy constant (1.8 MJ/m3). Its coercivity temperature coefficient (~0.4 Oe/°C) in the range of 27–152 °C is two orders of magnitude lower than that of commercial NdFeB magnets (e.g. N40 ~ −81.9 Oe/K). The iron nitride magnet is of great interest as a magnetic material for applications working at relatively low temperature (<150 °C) and not requesting high coercivity. These applications range from speaker magnets to magnets in hard disk drives, electrical motors, wind turbines, smart phones, audio devices, and other power generation machines. A perspective review on the synthesis of the bulk alpha"-Fe16N2 compound permanent magnet is presented here on the aspects of material processing and magnetic characterizations. Specifically, we introduce and discuss our efforts to prepare the bulk Fe16N2 compound permanent magnet by using four different approaches, including an ion implantation method, a nanoparticle based approach, a high-temperature nitridation method based on foils, wires, and melt-spun ribbons, and a low-temperature nitridation method based on foils and ribbons. With our recent progress and many on-going activities by researchers worldwide, we believe that the alpha"-Fe16N2 compound permanent magnet is in an accelerating stage to be an alternative environment-friendly magnet candidate.}
+      \field{issn}{03048853}
+      \field{journaltitle}{Journal of Magnetism and Magnetic Materials}
+      \field{month}{3}
+      \field{title}{Environment-friendly bulk Fe16N2 permanent magnet: Review and prospective}
+      \field{volume}{497}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.1016/j.jmmm.2019.165962
+      \endverb
+      \keyw{Bulk iron nitride magnet,Iron nitride,Magnetic energy product,Permanent magnet,Rare-earth-free magnet,alpha"-Fe16N2}
+    \endentry
+    \entry{Saito2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=d9e85fb00deae5999b1705945b3fce57}{%
+           family={Saito},
+           familyi={S\bibinitperiod},
+           given={Tetsuji},
+           giveni={T\bibinitperiod}}}%
+        {{hash=28e0aa84cdba6d8372fe1e179378dd2f}{%
+           family={Yamamoto},
+           familyi={Y\bibinitperiod},
+           given={Hitoshi},
+           giveni={H\bibinitperiod}}}%
+        {{hash=df42fe0a30532fde1100f735e76c87e0}{%
+           family={Nishio-Hamane},
+           familyi={N\bibinithyphendelim H\bibinitperiod},
+           given={Daisuke},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Multidisciplinary Digital Publishing Institute (MDPI)}%
+      }
+      \strng{namehash}{e773477a9b1f66f60d9e7dd95e9fe2f3}
+      \strng{fullhash}{e773477a9b1f66f60d9e7dd95e9fe2f3}
+      \strng{fullhashraw}{e773477a9b1f66f60d9e7dd95e9fe2f3}
+      \strng{bibnamehash}{e773477a9b1f66f60d9e7dd95e9fe2f3}
+      \strng{authorbibnamehash}{e773477a9b1f66f60d9e7dd95e9fe2f3}
+      \strng{authornamehash}{e773477a9b1f66f60d9e7dd95e9fe2f3}
+      \strng{authorfullhash}{e773477a9b1f66f60d9e7dd95e9fe2f3}
+      \strng{authorfullhashraw}{e773477a9b1f66f60d9e7dd95e9fe2f3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{To realize rare-earth-free magnets, we studied iron nitride (alpha"-Fe16N2) magnets, which contain no rare-earth elements. Fe-N powder with the alpha"-Fe16N2 phase has a high saturation magnetization comparable to high-performance rare-earth magnets but is not stable at temperatures over 539 K. We consolidated Fe-N powder into bulk material at low temperatures by spark plasma sintering (SPS) and spark plasma sintering with dynamic compression (SPS-DC). Fe-N magnets were successfully obtained at low temperatures of 373–573 K. The magnets produced by the SPS-DC method had a higher density than those produced by the SPS method. The density of the magnets produced by the SPS-DC method increased as the consolidation temperature increased. That produced at 373 K had a saturation magnetization of 1.07 T with a coercivity of 0.20 MA/m.}
+      \field{issn}{20754701}
+      \field{issue}{6}
+      \field{journaltitle}{Metals}
+      \field{month}{6}
+      \field{title}{Production of Rare-Earth-Free Iron Nitride Magnets (alpha"-Fe16N2)}
+      \field{volume}{14}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.3390/met14060734
+      \endverb
+      \keyw{coercivity,iron nitride,spark plasma sintering}
     \endentry
   \enddatalist
 \endrefsection
