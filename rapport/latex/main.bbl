@@ -1079,6 +1079,46 @@
       \endverb
       \keyw{coercivity,iron nitride,spark plasma sintering}
     \endentry
+    \entry{Saito2024_2}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=d9e85fb00deae5999b1705945b3fce57}{%
+           family={Saito},
+           familyi={S\bibinitperiod},
+           given={Tetsuji},
+           giveni={T\bibinitperiod}}}%
+        {{hash=28e0aa84cdba6d8372fe1e179378dd2f}{%
+           family={Yamamoto},
+           familyi={Y\bibinitperiod},
+           given={Hitoshi},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {American Institute of Physics Inc.}%
+      }
+      \strng{namehash}{5735fed62b644f3529494ca012e11dba}
+      \strng{fullhash}{5735fed62b644f3529494ca012e11dba}
+      \strng{fullhashraw}{5735fed62b644f3529494ca012e11dba}
+      \strng{bibnamehash}{5735fed62b644f3529494ca012e11dba}
+      \strng{authorbibnamehash}{5735fed62b644f3529494ca012e11dba}
+      \strng{authornamehash}{5735fed62b644f3529494ca012e11dba}
+      \strng{authorfullhash}{5735fed62b644f3529494ca012e11dba}
+      \strng{authorfullhashraw}{5735fed62b644f3529494ca012e11dba}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Fe16N2 nanopowder composed of the α″-Fe16N2 phase exhibited a high saturation magnetization of 168 emu/g and a relatively high coercivity of 2.65 kOe under magnetic measurements with a DC magnetic field of 25 kOe at room temperature. A thermal study revealed that the α″-Fe16N2 phase in the Fe16N2 nanopowder was thermally stable up to 539 K. Fe16N2 nanopowder is, therefore, a prospective candidate for rare-earth-free magnets.}
+      \field{issn}{21583226}
+      \field{issue}{1}
+      \field{journaltitle}{AIP Advances}
+      \field{month}{1}
+      \field{title}{Hard magnetic properties of Fe16N2 magnets}
+      \field{volume}{14}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1063/9.0000628
+      \endverb
+    \endentry
   \enddatalist
 \endrefsection
 \endinput
