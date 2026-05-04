@@ -16,66 +16,126 @@
 
 # =========================
 
-# Altair Flux - .gitignore
+# Altair Flux - COMPLETE .gitignore
 
 # =========================
 
-# --- Résultats de simulation ---
+# ========= CORE PROJECT FILES =========
+
+# (à garder explicitement)
+
+!*.F2D
+!*.F3D
+!*.FLU
+!*.FLUproj
+!*.py
+!*.txt
+!*.md
+
+# ========= RESULTS & SOLVERS =========
 
 *.res
+*.RES
 *.results
 *.out
+*.OUT
 *.log
+*.LOG
 *.err
+*.ERR
 
-# --- Fichiers de calcul ---
+# ========= COMPUTATION / SOLVER FILES =========
 
-*.FLU
 *.flu~
-*.tmp
 *.bak
+*.tmp
+*.TMP
+*.sav
+*.SAVE
+*.state
+*.states
+*.sol
+*.solution
 
-# --- Maillage ---
+# ========= MESH =========
 
 *.msh
 *.mesh
+*.MSH
 *.mshdata
+*.meshdata
 
-# --- Données temporaires ---
-
-*.temp
-*.cache
-*.autosave
-
-# --- Post-processing ---
+# ========= POST PROCESSING =========
 
 *.plt
+*.PLT
 *.dat
+*.DAT
 *.csv
+*.CSV
+*.vtk
+*.VTK
 
-# --- Export images / graphes ---
+# ========= TRANSIENT / FIELD EXPORT =========
+
+*.fld
+*.FLD
+*.field
+*.FIELD
+
+# ========= PARAMETRIC / OPTIMIZATION =========
+
+*.opt
+*.OPT
+*.param
+*.PARAM
+
+# ========= GENERATED DIRECTORIES =========
+
+/results/
+/Results/
+/RESU/
+/resu/
+/output/
+/Output/
+/post/
+/postpro/
+/mesh/
+/Mesh/
+/solver/
+/Solvers/
+/computation/
+/Computation/
+
+# ========= TEMP / CACHE =========
+
+*.cache
+*.autosave
+*.temp
+*.TMP
+*.lock
+
+# ========= PYTHON CACHE =========
+
+**pycache**/
+*.pyc
+*.pyo
+
+# ========= EXPORTS =========
 
 *.png
 *.jpg
 *.jpeg
 *.bmp
-*.vtk
+*.gif
+*.tiff
 
-# --- Dossiers générés ---
-
-/results/
-/Results/
-/RESU/
-/output/
-/postpro/
-/mesh/
-
-# --- Fichiers système ---
+# ========= SYSTEM =========
 
 .DS_Store
 Thumbs.db
 
-# --- IDE / éditeurs ---
+# ========= IDE =========
 
 .vscode/
 .idea/
@@ -84,14 +144,25 @@ Thumbs.db
 
 # =========================
 
-# A GARDER (IMPORTANT)
+# OPTIONAL (décommenter si besoin)
 
 # =========================
 
-# Les fichiers de projet Flux
+# gros exports
 
-!*.F2D
-!*.F3D
-!*.FLUproj
-!*.py
-!*.txt
+# *.h5
+
+# *.hdf5
+
+# *.mat
+
+# =========================
+
+# SECURITY
+
+# =========================
+
+# licence / config locale
+
+license.dat
+*.lic
