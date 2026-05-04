@@ -10,3 +10,88 @@
 # bibliography
 *.bbl
 *.blg
+
+
+
+
+# =========================
+
+# Altair Flux - .gitignore
+
+# =========================
+
+# --- Résultats de simulation ---
+
+*.res
+*.results
+*.out
+*.log
+*.err
+
+# --- Fichiers de calcul ---
+
+*.FLU
+*.flu~
+*.tmp
+*.bak
+
+# --- Maillage ---
+
+*.msh
+*.mesh
+*.mshdata
+
+# --- Données temporaires ---
+
+*.temp
+*.cache
+*.autosave
+
+# --- Post-processing ---
+
+*.plt
+*.dat
+*.csv
+
+# --- Export images / graphes ---
+
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.vtk
+
+# --- Dossiers générés ---
+
+/results/
+/Results/
+/RESU/
+/output/
+/postpro/
+/mesh/
+
+# --- Fichiers système ---
+
+.DS_Store
+Thumbs.db
+
+# --- IDE / éditeurs ---
+
+.vscode/
+.idea/
+*.swp
+*~
+
+# =========================
+
+# A GARDER (IMPORTANT)
+
+# =========================
+
+# Les fichiers de projet Flux
+
+!*.F2D
+!*.F3D
+!*.FLUproj
+!*.py
+!*.txt

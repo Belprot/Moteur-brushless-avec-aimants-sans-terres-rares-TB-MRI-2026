@@ -1,0 +1,493 @@
+[12|1777928933636|28|CONFIG     ][ApplicationConfiguration|LookandFeelEnum.setCurrentLookAndFeel] : Applying look&feel: (PLASTIC_3D, com.jgoodies.plaf.plastic.Plastic3DLookAndFeel)
+[13|1777928933684|1|CONFIG     ][Application|CoreApplication.internalLaunchApplication] : Application modes:   Debug: false   Advanced: false   Beta: false   Server: false   Batch: false   New project: false Dynamic Memory: false
+[14|1777928933684|1|CONFIG     ][Application|MainFlux.initEnvironment] : User name: ricch
+[15|1777928933684|1|CONFIG     ][Application|CoreApplication.validateDirectory] : Install directory: C:\Program Files\Altair\2025\flux\Flux\Resources
+[16|1777928933700|1|CONFIG     ][Application|CoreApplication.validateDirectory] : User home: C:\Users\ricch
+[17|1777928933700|1|CONFIG     ][Application|CoreApplication.validateDirectory] : Running directory: C:\Users\ricch\Desktop\TB\simus\MSAP_v1
+[18|1777928933700|1|CONFIG     ][Application|CoreApplication.validateDirectory] : Temporary directory: C:\Users\ricch\AppData\Local\Temp
+[19|1777928933700|1|CONFIG     ][Application|MainFlux.initEnvironment] : Environment variable CAO_DEFLAN: 2
+[20|1777928933700|1|CONFIG     ][Application|MainFlux.initEnvironment] : Extension directory:   Defined: C:\Program Files\Altair\2025\flux\Flux\extensions   Final: C:\Users\ricch
+[21|1777928933700|1|CONFIG     ][Application|MainFlux.initEnvironment] : Certified overlay directory:   Defined: C:\Program Files\Altair\2025\flux\Flux\Overlays   Final: C:\Program Files\Altair\2025\flux\Flux\Overlays
+[22|1777928933700|1|CONFIG     ][Application|MainFlux.initEnvironment] : User overlay directory:   Defined: C:\Program Files\Altair\2025\flux\Extensions\Overlays   Final: C:\Program Files\Altair\2025\flux\Extensions\Overlays
+[23|1777928933700|1|CONFIG     ][Application|MainFlux.initEnvironment] : Macro directory:   Defined: C:\Program Files\Altair\2025\flux\Extensions\Macros   Final: C:\Program Files\Altair\2025\flux\Extensions\Macros
+[24|1777928933779|1|WARNING    ][Selection|DocumentSelectionManager.attachSelectionClient] : Already attached, client: cad.core.frontal.graphic.view.GraphicViewsManager$EventHandler@5852c06f
+Loading data model 'Flux_model.stp'
+Recording commands in 'C:/Users/ricch/Desktop/TB/simus/MSAP_v1/Flux2D_log.py'
+ 
+/-------------------------------------------------------------------------------------------------------------------------\
+| FLUX2D_25.0.0 : 2D Finite Element Electromagnetism                                                                      |
+| 2048 MiB N. + 127 MiB C. + 1024 MiB J.                                                                                  |
+| Build 2411291110 Release/2025.0  Change 247 (e1261698a) Setup Change 253 (5544832a1) Win64 4/16 cores OSIRIS:4768 ricch |
+\-------------------------------------------------------------------------------------------------------------------------/
+ 
+23:08:59       0 sec. FLUX2D_25.0.0 kernel initialized
+[67018|1777928939798|1|INFO       ][ApplicationConfiguration|ApplicationConfiguration.getApplicationConfiguration] : Application: (Flux2D, 2025.0)
+[67019|1777928939814|1|CONFIG     ][ApplicationConfiguration|ApplicationConfiguration.updateGroupPreferences] : Application configuration updated:   Application: (Flux2D, 2025.0)   Groups: 7
+[67021|1777928939862|28|WARNING    ][IconLoader|DefaultFrontalIconLoader.loadImage] : Icon file does not exist: C:\Program Files\Altair\2025\flux\Flux\Resources/Images/FluxSupervisor/Background_Flux2D_2025_en.png
+[67022|1777928940100|28|WARNING    ][IconLoader|DefaultFrontalIconLoader.loadImage] : Icon file does not exist: C:\Program Files\Altair\2025\flux\Flux\Resources/Images/FluxSupervisor/Background_Flux2D_2025_en.png
+[67023|1777928940126|28|WARNING    ][Selection|DocumentSelectionManager.attachSelectionClient] : Already attached, client: cad.core.frontal.components.box.frontaldialog.FrontalDialogBoxManager$EventHandler@3053fea5
+
+Flux2D (application 2025.0) running
+
+[67032|1777928940202|28|WARNING    ][Selection|DocumentSelectionManager.attachSelectionClient] : Already attached, client: cad.core.frontal.components.tree.TreeManager$EventHandler@1d5d064d
+[67052|1777928940730|1|WARNING    ][Document|Document.updateInstances] : No project loaded
+[67058|1777928940762|1|WARNING    ][Document|Document.updateInstances] : No project loaded
+[67061|1777928940793|32|WARNING    ][UseCase|UseCaseManager.changeUseCase] : No use case transaction found
+Loading project 'C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.1.FLU'
+23:09:01       1 sec. Start reading ...
+23:09:01       1 sec. ... end reading
+Updating the data structure: merge standard database
+[67069|1777928942106|32|WARNING    ][UseCase|UseCaseManager.changeUseCase] : No use case transaction found
+... end loading project
+   Line[15] deleted
+   Line[14] deleted
+   Line[14] created
+Saving project 'C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.1.FLU'
+23:09:48      48 sec. Start save ...
+23:09:48      49 sec. ... end save
+... end saving project
+Saving project as 'MSAP_v1.2.FLU'
+23:09:56      57 sec. Start save ...
+23:09:57      57 sec. ... end save
+... end saving project
+[68198|1777929014071|28|WARNING    ][Tree|TreeViewControl.treeWillCollapse] : Expand veto: Path: [MultiTreeRoot{activeGroup=General data}, Mesh]
+[68199|1777929015307|28|WARNING    ][Tree|TreeViewControl.treeWillCollapse] : Expand veto: Path: [MultiTreeRoot{activeGroup=General data}, Geometry, Geometric entities]
+Creation of 143 line(s) done :
+15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37  38  39  40  41  42  43  44  45  46  47  48  49  50  51  52  53  54  55  56  57  58  59  60  61  62  63  64  65  66  67  68  69  70  71  72  73
+74  75  76  77  78  79  80  81  82  83  84  85  86  87  88  89  90  91  92  93  94  95  96  97  98  99  100  101  102  103  104  105  106  107  108  109  110  111  112  113  114  115  116  117  118  119  120  121  122  123  124  125  126
+127  128  129  130  131  132  133  134  135  136  137  138  139  140  141  142  143  144  145  146  147  148  149  150  151  152  153  154  155  156  157
+   propagate executed
+executed Undo(propagate executed)
+Creation of 65 line(s) done :
+15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37  38  39  40  41  42  43  44  45  46  47  48  49  50  51  52  53  54  55  56  57  58  59  60  61  62  63  64  65  66  67  68  69  70  71  72  73
+74  75  76  77  78  79
+   propagate executed
+   ParameterGeom[ALPHA_DEG] modified
+executed Undo(ParameterGeom[ALPHA_DEG] modified)
+executed Undo(propagate executed)
+   ParameterGeom[ALPHA_DEG] modified
+Saving project 'MSAP_v1.2.FLU'
+23:11:41     162 sec. Start save ...
+Unable to move and rename file from : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py to :C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\persistent\Jython_log\Project_PyFlux_Log.py
+[69946|1777929101935|32|SEVERE     ][FileUtils|FileUtils.renameFileTo] : Unable to move and rename file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+Unable to move and rename artefact from : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py to :C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\persistent\Jython_log\Project_PyFlux_Log.py
+[69948|1777929101935|32|SEVERE     ][FileUtils|FileUtils.renameTo] : Unable to move and rename artefact C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+Unable to delete file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+[69950|1777929101935|32|SEVERE     ][FileUtils|FileUtils.delete] : Unable to delete file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+Unable to delete directory : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log
+[69952|1777929101935|32|SEVERE     ][FileUtils|FileUtils.deleteDirectory] : Unable to delete directory C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log
+Unable to delete file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+[69954|1777929101935|32|SEVERE     ][FileUtils|FileUtils.delete] : Unable to delete file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+Unable to delete directory : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log
+[69956|1777929101935|32|SEVERE     ][FileUtils|FileUtils.deleteDirectory] : Unable to delete directory C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log
+Unable to delete directory : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile
+[69958|1777929101935|32|SEVERE     ][FileUtils|FileUtils.deleteDirectory] : Unable to delete directory C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile
+23:11:41     162 sec. ... end save
+... end saving project
+Creation of 143 line(s) done :
+15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37  38  39  40  41  42  43  44  45  46  47  48  49  50  51  52  53  54  55  56  57  58  59  60  61  62  63  64  65  66  67  68  69  70  71  72  73
+74  75  76  77  78  79  80  81  82  83  84  85  86  87  88  89  90  91  92  93  94  95  96  97  98  99  100  101  102  103  104  105  106  107  108  109  110  111  112  113  114  115  116  117  118  119  120  121  122  123  124  125  126
+127  128  129  130  131  132  133  134  135  136  137  138  139  140  141  142  143  144  145  146  147  148  149  150  151  152  153  154  155  156  157
+   propagate executed
+   ParameterGeom[ALPHA_DEG] modified
+Saving project 'MSAP_v1.2.FLU'
+23:12:25     206 sec. Start save ...
+Unable to move and rename file from : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py to :C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\persistent\Jython_log\Project_PyFlux_Log.py
+[70600|1777929145822|32|SEVERE     ][FileUtils|FileUtils.renameFileTo] : Unable to move and rename file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+Unable to move and rename artefact from : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py to :C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\persistent\Jython_log\Project_PyFlux_Log.py
+[70602|1777929145822|32|SEVERE     ][FileUtils|FileUtils.renameTo] : Unable to move and rename artefact C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+Unable to delete file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+[70604|1777929145822|32|SEVERE     ][FileUtils|FileUtils.delete] : Unable to delete file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+Unable to delete directory : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log
+[70606|1777929145822|32|SEVERE     ][FileUtils|FileUtils.deleteDirectory] : Unable to delete directory C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log
+Unable to delete file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+[70608|1777929145822|32|SEVERE     ][FileUtils|FileUtils.delete] : Unable to delete file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+Unable to delete directory : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log
+[70610|1777929145822|32|SEVERE     ][FileUtils|FileUtils.deleteDirectory] : Unable to delete directory C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log
+Unable to delete directory : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile
+[70612|1777929145822|32|SEVERE     ][FileUtils|FileUtils.deleteDirectory] : Unable to delete directory C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile
+23:12:25     206 sec. ... end save
+... end saving project
+Saving project as 'MSAP_v1.3.FLU'
+23:12:34     214 sec. Start save ...
+Unable to delete file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+[70633|1777929154492|32|SEVERE     ][FileUtils|FileUtils.delete] : Unable to delete file C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log\Project_PyFlux_Log.py
+Unable to delete directory : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log
+[70635|1777929154492|32|SEVERE     ][FileUtils|FileUtils.deleteDirectory] : Unable to delete directory C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile\Jython_log
+Unable to delete directory : C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile
+[70637|1777929154492|32|SEVERE     ][FileUtils|FileUtils.deleteDirectory] : Unable to delete directory C:\Users\ricch\Desktop\TB\simus\MSAP_v1\MSAP_v1.2.FLU\volatile
+23:12:34     215 sec. ... end save
+... end saving project
+   InfiniteBox[InfiniteBoxDisc] created
+   Symmetry[SymmetryYaxis_1] deleted
+Saving project 'MSAP_v1.3.FLU'
+23:13:19     259 sec. Start save ...
+23:13:19     259 sec. ... end save
+... end saving project
+[71149|1777929204167|32|INFO       ][ErrorManager|ErrorManager.createFortranException] : Type: -1   Message: Meshing by inserting nodes has aborted
+[71150|1777929204167|32|INFO       ][Fortran.Error|ErrorManager.createFortranException] : Type: -1   Message: Meshing by inserting nodes has aborted
+Unable to calculate visualization on face 14
+Creation of 15 FACES :
+1  2  3  4  5  6  7  8  9  10  11  12  13  14  15
+[71154|1777929204167|32|INFO       ][ErrorManager|ErrorManager.setPriorityLevel] : Exception: stdcom.error.UserFortranException: Meshing by inserting nodes has aborted   Priority: 1
+   buildFaces executed
+--------------------------------------------------------------------------------
+Anomaly (1) - Warning:
+Meshing by inserting nodes has aborted
+
+------------------------------ Advanced Text -----------------------------------
+
+--------------------------------------------------------------------------------
+executed Undo(buildFaces executed)
+[71919|1777929220992|28|WARNING    ][Tree|TreeViewControl.treeWillCollapse] : Expand veto: Path: [MultiTreeRoot{activeGroup=General data}, Geometry, Domain, Domain options]
+[71928|1777929240596|32|INFO       ][ErrorManager|ErrorManager.createFortranException] : Type: -1   Message: Meshing by inserting nodes has aborted
+[71929|1777929240596|32|INFO       ][Fortran.Error|ErrorManager.createFortranException] : Type: -1   Message: Meshing by inserting nodes has aborted
+Unable to calculate visualization on face 14
+Creation of 15 FACES :
+1  2  3  4  5  6  7  8  9  10  11  12  13  14  15
+[71933|1777929240596|32|INFO       ][ErrorManager|ErrorManager.setPriorityLevel] : Exception: stdcom.error.UserFortranException: Meshing by inserting nodes has aborted   Priority: 1
+   buildFaces executed
+--------------------------------------------------------------------------------
+Anomaly (2) - Warning:
+Meshing by inserting nodes has aborted
+
+------------------------------ Advanced Text -----------------------------------
+
+--------------------------------------------------------------------------------
+executed Undo(buildFaces executed)
+healingCADGeometryContext()
+[72981|1777929345719|32|INFO       ][ErrorManager|ErrorManager.createFortranException] : Type: 0   Message: line 36 line 4 line line intersection :( 0.005 , 0.00866 , 0 )
+[72982|1777929345719|32|INFO       ][Fortran.Error|ErrorManager.createFortranException] : Type: 0   Message: line 36 line 4 line line intersection :( 0.005 , 0.00866 , 0 )
+[72983|1777929345719|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: line 36 line 8 line line intersection :( 0.0075 , 0.01299 , 0 )
+[72984|1777929345719|32|INFO       ][ErrorManager|ErrorManager.setPriorityLevel] : Exception: stdcom.error.WarningFortranException: line 36 line 4 line line intersection :( 0.005 , 0.00866 , 0 )
+line 36 line 8 line line intersection :( 0.0075 , 0.01299 , 0 )   Priority: 1
+   searchLineLineIntersection executed
+--------------------------------------------------------------------------------
+Anomaly (3) - Warning:
+line 36 line 4 line line intersection :( 0.005 , 0.00866 , 0 )
+line 36 line 8 line line intersection :( 0.0075 , 0.01299 , 0 )
+
+------------------------------ Advanced Text -----------------------------------
+
+--------------------------------------------------------------------------------
+[73232|1777929347261|32|INFO       ][ErrorManager|ErrorManager.createFortranException] : Type: 0   Message: line 36 line 4 line line intersection :( 0.005 , 0.00866 , 0 )
+[73233|1777929347261|32|INFO       ][Fortran.Error|ErrorManager.createFortranException] : Type: 0   Message: line 36 line 4 line line intersection :( 0.005 , 0.00866 , 0 )
+[73234|1777929347261|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: line 36 line 8 line line intersection :( 0.0075 , 0.01299 , 0 )
+[73235|1777929347261|32|INFO       ][ErrorManager|ErrorManager.setPriorityLevel] : Exception: stdcom.error.WarningFortranException: line 36 line 4 line line intersection :( 0.005 , 0.00866 , 0 )
+line 36 line 8 line line intersection :( 0.0075 , 0.01299 , 0 )   Priority: 1
+   searchLineLineIntersection executed
+--------------------------------------------------------------------------------
+Anomaly (4) - Warning:
+line 36 line 4 line line intersection :( 0.005 , 0.00866 , 0 )
+line 36 line 8 line line intersection :( 0.0075 , 0.01299 , 0 )
+
+------------------------------ Advanced Text -----------------------------------
+
+--------------------------------------------------------------------------------
+No line-face intersections
+   searchLineFaceIntersection executed
+[73731|1777929349573|32|INFO       ][ErrorManager|ErrorManager.createFortranException] : Type: 0   Message: point 1 point 137 point point superimposed :( 0 , 0.01 , 0 )
+[73732|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.createFortranException] : Type: 0   Message: point 1 point 137 point point superimposed :( 0 , 0.01 , 0 )
+[73733|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 2 point 104 point point superimposed :( 0 , 0.015 , 0 )
+[73734|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 3 point 48 point point superimposed :( 0.0075 , 0.01299 , 0 )
+[73735|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 4 point 37 point point superimposed :( 0.005 , 0.00866 , 0 )
+[73736|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 6 point 169 point point superimposed :( 0.008 , 0.013856 , 0 )
+[73738|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 7 point 148 point point superimposed :( 0 , 0.016 , 0 )
+[73739|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 17 point 138 point point superimposed :( -0.005 , 0.00866 , 0 )
+[73740|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 19 point 139 point point superimposed :( -0.00866 , 0.005 , 0 )
+[73741|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 21 point 140 point point superimposed :( -0.01 , -0.867E-18 , 0 )
+[73742|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 23 point 141 point point superimposed :( -0.00866 , -0.005 , 0 )
+[73743|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 25 point 142 point point superimposed :( -0.005 , -0.00866 , 0 )
+[73744|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 27 point 143 point point superimposed :( 0.260E-17 , -0.01 , 0 )
+[73745|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 29 point 144 point point superimposed :( 0.005 , -0.00866 , 0 )
+[73746|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 31 point 145 point point superimposed :( 0.00866 , -0.005 , 0 )
+[73747|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 33 point 146 point point superimposed :( 0.01 , 0.434E-17 , 0 )
+[73748|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 35 point 147 point point superimposed :( 0.00866 , 0.005 , 0 )
+[73749|1777929349573|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 38 point 105 point point superimposed :( -0.0075 , 0.01299 , 0 )
+[73750|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 39 point 106 point point superimposed :( -0.01299 , 0.0075 , 0 )
+[73751|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 40 point 107 point point superimposed :( -0.015 , -0.867E-18 , 0 )
+[73752|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 41 point 108 point point superimposed :( -0.01299 , -0.0075 , 0 )
+[73753|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 42 point 109 point point superimposed :( -0.0075 , -0.01299 , 0 )
+[73754|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 43 point 110 point point superimposed :( 0.173E-17 , -0.015 , 0 )
+[73755|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 44 point 111 point point superimposed :( 0.0075 , -0.01299 , 0 )
+[73756|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 45 point 112 point point superimposed :( 0.01299 , -0.0075 , 0 )
+[73757|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 46 point 113 point point superimposed :( 0.015 , 0.434E-17 , 0 )
+[73758|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 47 point 114 point point superimposed :( 0.01299 , 0.0075 , 0 )
+[73759|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 149 point 150 point point superimposed :( -0.008 , 0.013856 , 0 )
+[73760|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 151 point 152 point point superimposed :( -0.013856 , 0.008 , 0 )
+[73761|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 153 point 154 point point superimposed :( -0.016 , -0.867E-18 , 0 )
+[73762|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 155 point 156 point point superimposed :( -0.013856 , -0.008 , 0 )
+[73763|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 157 point 158 point point superimposed :( -0.008 , -0.013856 , 0 )
+[73764|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 159 point 160 point point superimposed :( 0.173E-17 , -0.016 , 0 )
+[73765|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 161 point 162 point point superimposed :( 0.008 , -0.013856 , 0 )
+[73766|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 163 point 164 point point superimposed :( 0.013856 , -0.008 , 0 )
+[73767|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 165 point 166 point point superimposed :( 0.016 , 0.434E-17 , 0 )
+[73768|1777929349589|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: point 167 point 168 point point superimposed :( 0.013856 , 0.008 , 0 )
+[73769|1777929349589|32|INFO       ][ErrorManager|ErrorManager.setPriorityLevel] : Exception: stdcom.error.WarningFortranException: point 1 point 137 point point superimposed :( 0 , 0.01 , 0 )
+point 2 point 104 point point superimposed :( 0 , 0.015 , 0 )
+point 3 point 48 point point superimposed :( 0.0075 , 0.01299 , 0 )
+point 4 point 37 point point superimposed :( 0.005 , 0.00866 , 0 )
+point 6 point 169 point point superimposed :( 0.008 , 0.013856 , 0 )
+point 7 point 148 point point superimposed :( 0 , 0.016 , 0 )
+point 17 point 138 point point superimposed :( -0.005 , 0.00866 , 0 )
+point 19 point 139 point point superimposed :( -0.00866 , 0.005 , 0 )
+point 21 point 140 point point superimposed :( -0.01 , -0.867E-18 , 0 )
+point 23 point 141 point point superimposed :( -0.00866 , -0.005 , 0 )
+point 25 point 142 point point superimposed :( -0.005 , -0.00866 , 0 )
+point 27 point 143 point point superimposed :( 0.260E-17 , -0.01 , 0 )
+point 29 point 144 point point superimposed :( 0.005 , -0.00866 , 0 )
+point 31 point 145 point point superimposed :( 0.00866 , -0.005 , 0 )
+point 33 point 146 point point superimposed :( 0.01 , 0.434E-17 , 0 )
+point 35 point 147 point point superimposed :( 0.00866 , 0.005 , 0 )
+point 38 point 105 point point superimposed :( -0.0075 , 0.01299 , 0 )
+point 39 point 106 point point superimposed :( -0.01299 , 0.0075 , 0 )
+point 40 point 107 point point superimposed :( -0.015 , -0.867E-18 , 0 )
+point 41 point 108 point point superimposed :( -0.01299 , -0.0075 , 0 )
+point 42 point 109 point point superimposed :( -0.0075 , -0.01299 , 0 )
+point 43 point 110 point point superimposed :( 0.173E-17 , -0.015 , 0 )
+point 44 point 111 point point superimposed :( 0.0075 , -0.01299 , 0 )
+point 45 point 112 point point superimposed :( 0.01299 , -0.0075 , 0 )
+point 46 point 113 point point superimposed :( 0.015 , 0.434E-17 , 0 )
+point 47 point 114 point point superimposed :( 0.01299 , 0.0075 , 0 )
+point 149 point 150 point point superimposed :( -0.008 , 0.013856 , 0 )
+point 151 point 152 point point superimposed :( -0.013856 , 0.008 , 0 )
+point 153 point 154 point point superimposed :( -0.016 , -0.867E-18 , 0 )
+point 155 point 156 point point superimposed :( -0.013856 , -0.008 , 0 )
+point 157 point 158 point point superimposed :( -0.008 , -0.013856 , 0 )
+point 159 point 160 point point superimposed :( 0.173E-17 , -0.016 , 0 )
+point 161 point 162 point point superimposed :( 0.008 , -0.013856 , 0 )
+point 163 point 164 point point superimposed :( 0.013856 , -0.008 , 0 )
+point 165 point 166 point point superimposed :( 0.016 , 0.434E-17 , 0 )
+point 167 point 168 point point superimposed :( 0.013856 , 0.008 , 0 )   Priority: 1
+   searchPointsSuperimposed executed
+--------------------------------------------------------------------------------
+Anomaly (5) - Warning:
+point 1 point 137 point point superimposed :( 0 , 0.01 , 0 )
+point 2 point 104 point point superimposed :( 0 , 0.015 , 0 )
+point 3 point 48 point point superimposed :( 0.0075 , 0.01299 , 0 )
+point 4 point 37 point point superimposed :( 0.005 , 0.00866 , 0 )
+point 6 point 169 point point superimposed :( 0.008 , 0.013856 , 0 )
+point 7 point 148 point point superimposed :( 0 , 0.016 , 0 )
+point 17 point 138 point point superimposed :( -0.005 , 0.00866 , 0 )
+point 19 point 139 point point superimposed :( -0.00866 , 0.005 , 0 )
+point 21 point 140 point point superimposed :( -0.01 , -0.867E-18 , 0 )
+point 23 point 141 point point superimposed :( -0.00866 , -0.005 , 0 )
+point 25 point 142 point point superimposed :( -0.005 , -0.00866 , 0 )
+point 27 point 143 point point superimposed :( 0.260E-17 , -0.01 , 0 )
+point 29 point 144 point point superimposed :( 0.005 , -0.00866 , 0 )
+point 31 point 145 point point superimposed :( 0.00866 , -0.005 , 0 )
+point 33 point 146 point point superimposed :( 0.01 , 0.434E-17 , 0 )
+point 35 point 147 point point superimposed :( 0.00866 , 0.005 , 0 )
+point 38 point 105 point point superimposed :( -0.0075 , 0.01299 , 0 )
+point 39 point 106 point point superimposed :( -0.01299 , 0.0075 , 0 )
+point 40 point 107 point point superimposed :( -0.015 , -0.867E-18 , 0 )
+point 41 point 108 point point superimposed :( -0.01299 , -0.0075 , 0 )
+point 42 point 109 point point superimposed :( -0.0075 , -0.01299 , 0 )
+point 43 point 110 point point superimposed :( 0.173E-17 , -0.015 , 0 )
+point 44 point 111 point point superimposed :( 0.0075 , -0.01299 , 0 )
+point 45 point 112 point point superimposed :( 0.01299 , -0.0075 , 0 )
+point 46 point 113 point point superimposed :( 0.015 , 0.434E-17 , 0 )
+point 47 point 114 point point superimposed :( 0.01299 , 0.0075 , 0 )
+point 149 point 150 point point superimposed :( -0.008 , 0.013856 , 0 )
+point 151 point 152 point point superimposed :( -0.013856 , 0.008 , 0 )
+point 153 point 154 point point superimposed :( -0.016 , -0.867E-18 , 0 )
+point 155 point 156 point point superimposed :( -0.013856 , -0.008 , 0 )
+point 157 point 158 point point superimposed :( -0.008 , -0.013856 , 0 )
+point 159 point 160 point point superimposed :( 0.173E-17 , -0.016 , 0 )
+point 161 point 162 point point superimposed :( 0.008 , -0.013856 , 0 )
+point 163 point 164 point point superimposed :( 0.013856 , -0.008 , 0 )
+point 165 point 166 point point superimposed :( 0.016 , 0.434E-17 , 0 )
+point 167 point 168 point point superimposed :( 0.013856 , 0.008 , 0 )
+
+------------------------------ Advanced Text -----------------------------------
+
+--------------------------------------------------------------------------------
+[74027|1777929351494|32|INFO       ][ErrorManager|ErrorManager.createFortranException] : Type: 0   Message: line 36 line 2 line line overlay :[( 0.005 , 0.00866 , 0 )( 0.0075 , 0.01299 , 0 )]
+[74028|1777929351494|32|INFO       ][Fortran.Error|ErrorManager.createFortranException] : Type: 0   Message: line 36 line 2 line line overlay :[( 0.005 , 0.00866 , 0 )( 0.0075 , 0.01299 , 0 )]
+[74030|1777929351510|32|INFO       ][ErrorManager|ErrorManager.setPriorityLevel] : Exception: stdcom.error.WarningFortranException: line 36 line 2 line line overlay :[( 0.005 , 0.00866 , 0 )( 0.0075 , 0.01299 , 0 )]   Priority: 1
+   SearchLineSuperimposed executed
+--------------------------------------------------------------------------------
+Anomaly (6) - Warning:
+line 36 line 2 line line overlay :[( 0.005 , 0.00866 , 0 )( 0.0075 , 0.01299 , 0 )]
+
+------------------------------ Advanced Text -----------------------------------
+
+--------------------------------------------------------------------------------
+No abnormal lines
+   searchLinesAbnormal executed
+No abnormal faces
+   searchFacesAbnormal executed
+[74835|1777929355641|32|INFO       ][ErrorManager|ErrorManager.createFortranException] : Type: 0   Message: wire 3 wire open
+[74837|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.createFortranException] : Type: 0   Message: wire 3 wire open
+[74838|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 4 wire open
+[74839|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 16 wire open
+[74840|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 17 wire open
+[74841|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 18 wire open
+[74842|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 19 wire open
+[74843|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 20 wire open
+[74844|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 21 wire open
+[74845|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 22 wire open
+[74846|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 23 wire open
+[74847|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 24 wire open
+[74848|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 25 wire open
+[74849|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 26 wire open
+[74850|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 27 wire open
+[74851|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 28 wire open
+[74852|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 29 wire open
+[74853|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 30 wire open
+[74854|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 31 wire open
+[74855|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 32 wire open
+[74856|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 33 wire open
+[74857|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 34 wire open
+[74858|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 35 wire open
+[74859|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 36 wire open
+[74860|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 37 wire open
+[74861|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 38 wire open
+[74862|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 39 wire open
+[74863|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 40 wire open
+[74864|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 41 wire open
+[74865|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 42 wire open
+[74866|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 43 wire open
+[74867|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 44 wire open
+[74868|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 45 wire open
+[74869|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 46 wire open
+[74870|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 47 wire open
+[74871|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 48 wire open
+[74872|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 49 wire open
+[74873|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 50 wire open
+[74874|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 51 wire open
+[74875|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 52 wire open
+[74876|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 53 wire open
+[74877|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 54 wire open
+[74878|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 55 wire open
+[74879|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 56 wire open
+[74880|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 57 wire open
+[74881|1777929355641|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 58 wire open
+[74882|1777929355650|32|INFO       ][Fortran.Error|ErrorManager.addMessageToException] : Type: 1   Message: wire 59 wire open
+[74884|1777929355652|32|INFO       ][ErrorManager|ErrorManager.setPriorityLevel] : Exception: stdcom.error.WarningFortranException: wire 3 wire open
+wire 4 wire open
+wire 16 wire open
+wire 17 wire open
+wire 18 wire open
+wire 19 wire open
+wire 20 wire open
+wire 21 wire open
+wire 22 wire open
+wire 23 wire open
+wire 24 wire open
+wire 25 wire open
+wire 26 wire open
+wire 27 wire open
+wire 28 wire open
+wire 29 wire open
+wire 30 wire open
+wire 31 wire open
+wire 32 wire open
+wire 33 wire open
+wire 34 wire open
+wire 35 wire open
+wire 36 wire open
+wire 37 wire open
+wire 38 wire open
+wire 39 wire open
+wire 40 wire open
+wire 41 wire open
+wire 42 wire open
+wire 43 wire open
+wire 44 wire open
+wire 45 wire open
+wire 46 wire open
+wire 47 wire open
+wire 48 wire open
+wire 49 wire open
+wire 50 wire open
+wire 51 wire open
+wire 52 wire open
+wire 53 wire open
+wire 54 wire open
+wire 55 wire open
+wire 56 wire open
+wire 57 wire open
+wire 58 wire open
+wire 59 wire open   Priority: 1
+   searchOpenWires executed
+--------------------------------------------------------------------------------
+Anomaly (7) - Warning:
+wire 3 wire open
+wire 4 wire open
+wire 16 wire open
+wire 17 wire open
+wire 18 wire open
+wire 19 wire open
+wire 20 wire open
+wire 21 wire open
+wire 22 wire open
+wire 23 wire open
+wire 24 wire open
+wire 25 wire open
+wire 26 wire open
+wire 27 wire open
+wire 28 wire open
+wire 29 wire open
+wire 30 wire open
+wire 31 wire open
+wire 32 wire open
+wire 33 wire open
+wire 34 wire open
+wire 35 wire open
+wire 36 wire open
+wire 37 wire open
+wire 38 wire open
+wire 39 wire open
+wire 40 wire open
+wire 41 wire open
+wire 42 wire open
+wire 43 wire open
+wire 44 wire open
+wire 45 wire open
+wire 46 wire open
+wire 47 wire open
+wire 48 wire open
+wire 49 wire open
+wire 50 wire open
+wire 51 wire open
+wire 52 wire open
+wire 53 wire open
+wire 54 wire open
+wire 55 wire open
+wire 56 wire open
+wire 57 wire open
+wire 58 wire open
+wire 59 wire open
+
+------------------------------ Advanced Text -----------------------------------
+
+--------------------------------------------------------------------------------
+Closing project
+Close of MSAP_v1.3
+[75165|1777929372526|32|WARNING    ][Document|Document.updateInstances] : No project loaded
+[75190|1777929372536|32|WARNING    ][Document|Document.updateInstances] : No project loaded
+... end closing project
+Maximum use of 301 MiB. in numerical memory
+For the dynamic table ID 518490
+Maximum use of 7 MiB. in character memory
+For the dynamic table ID 417024
+ 
+   NUMZM         ADRES    SUIV    PREC    CODE          LONG           UID     PROP4   ...
+ 
+       1             5       6       4   R08 5             0             0
+       2             1       5       5   C80 8             0             0
+       4     268435457       1       6   R08 5             0             0
+       5       1677722       2       2   C80 8             0             0
+       6             5       4       1   I04 2        600037             0
+Numerical memory: Total length                   = 268435456
+(8 byte words)    Present length                 =    600041
+                  Useful length                  =    600041
+                  Number of numerical arrays     =         3
+Character memory: Total length                   =   1677721
+(80 byte words)   Present length                 =         0
+                  Useful length                  =         0
+                  Number of character arrays     =         2
+Maximum number of arrays (num+char)              =    100006
+ 
+23:16:13     433 sec. FLUX2D_25.0.0 kernel finalized

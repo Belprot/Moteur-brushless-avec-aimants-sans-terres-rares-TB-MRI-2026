@@ -1,4 +1,4 @@
-\section{État de l'art}
+\section{État de l'art des aimants}
 \subsection{Caractéristiques des aimants}
 Les performances des \gls{pmsm} reposent directement sur les propriétés magnétiques des matériaux utilisés. Une bonne compréhension du comportement des matériaux ferromagnétiques, ainsi que des paramètres caractérisant les aimants permanents, est donc essentielle pour analyser et dimensionner ces systèmes. Cette section présente les notions fondamentales nécessaires, notamment les propriétés des matériaux magnétiques, le cycle d’hystérésis, le point de fonctionnement ainsi que l’influence de la température sur les performances des aimants.
 
@@ -246,11 +246,11 @@ D’autres entreprises suisses fabriquent également des moteurs utilisant des a
 % ----------------------------------------------------------
 \subsection{Rôle des terres rares dans les aimants permanents haute performance}
 
-Les aimants permanents à base de terres rares se répartissent principalement en deux familles industrielles : les aimants samarium-cobalt (SmCo) et les aimants néodyme-fer-bore (NdFeB). Dans ces deux types de matériaux, les éléments de terres rares utilisés sont principalement le néodyme (Nd) et le samarium (Sm), qui appartiennent aux terres rares légères. Dans le cas des aimants NdFeB, une addition de dysprosium (Dy), classé parmi les terres rares lourdes, est parfois réalisée afin d’améliorer certaines propriétés magnétiques. L’intérêt de cet ajout sera détaillé dans la suite de cette section.
+Les \gls{pm} à base de \gls{ree} se répartissent principalement en deux familles industrielles : les aimants samarium-cobalt (SmCo) et les aimants néodyme-fer-bore (NdFeB). Dans ces deux types de matériaux, les éléments de terres rares utilisés sont principalement le néodyme (Nd) et le samarium (Sm), qui appartiennent aux terres rares légères. Dans le cas des aimants NdFeB, une addition de dysprosium (Dy), classé parmi les \gls{hree}, est réalisée afin d’améliorer certaines propriétés magnétiques. L’intérêt de cet ajout sera détaillé dans la suite de cette section.
 
 Les terres rares possèdent des propriétés magnétiques essentielles aux performances des aimants permanents, ce qui rend leur substitution particulièrement difficile dans les applications nécessitant une forte densité de puissance. En effet, ils combinent une très forte anisotropie magnétocristalline. Sans entrer dans les détails, la contribution provient des électrons 4f que possèdent ces éléments, lesquels présentent un fort couplage spin-orbite tout en étant relativement protégés de l’environnement cristallin. Cette configuration électronique conduit à une interaction efficace entre le moment magnétique et la structure cristalline, générant ainsi une anisotropie élevée \cite{Skomski2009}.
 
-Les aimants permanents haute performance sont généralement constitués d’alliages associant des terres rares et des métaux de transition. Cette combinaison permet d’exploiter les propriétés complémentaires de ces éléments : les métaux de transition, tels que le fer ou le cobalt, assurent principalement une magnétisation élevée ainsi qu’une température de Curie suffisante, tandis que les terres rares apportent l’anisotropie magnétique nécessaire à l’obtention d’une forte coercivité \cite{Skomski2009}.
+Les \gls{pm} haute performance sont généralement constitués d’alliages associant des terres rares et des métaux de transition. Cette combinaison permet d’exploiter les propriétés complémentaires de ces éléments : les métaux de transition, tels que le fer ou le cobalt, assurent principalement une magnétisation élevée ainsi qu’une température de Curie suffisante, tandis que les terres rares apportent l’anisotropie magnétique nécessaire à l’obtention d’une forte coercivité \cite{Skomski2009}.
 
 Les aimants NdFeB sont très performants à température ambiante, mais leur stabilité thermique demeure limitée en raison d’une diminution rapide du champ coercitif lorsque la température augmente. Afin d’améliorer leur résistance à la démagnétisation dans ces conditions, une fraction du néodyme est généralement substituée par du dysprosium \cite{SteveConstantinides2012}. 
 
@@ -268,7 +268,7 @@ La quantité de dysprosium incorporée dépend principalement des conditions de 
 \end{figure}
 \FloatBarrier
 
-L’ajout de dysprosium présente toutefois une limitation intrinsèque des propriétés magnétiques, se traduisant par une diminution de l’induction rémanente (Br). Le produit énergétique maximal d’un aimant permanent étant proportionnel au carré de cette grandeur, une réduction modérée de Br peut entraîner une dégradation significative des performances magnétiques globales \cite{SteveConstantinides2012}.
+L’ajout de dysprosium présente toutefois une limitation intrinsèque des propriétés magnétiques, se traduisant par une diminution de l’induction rémanente ($B_r$). Le produit énergétique maximal d’un aimant permanent étant proportionnel au carré de cette grandeur, une réduction modérée de $B_r$ peut entraîner une dégradation significative des performances magnétiques globales \cite{SteveConstantinides2012}.
 
 Dans des applications telles que les moteurs électriques et les générateurs, la résistance à la démagnétisation constitue un critère de performance déterminant. La teneur en dysprosium est donc définie non seulement en fonction des contraintes liées au champ démagnétisant interne, mais également en fonction de la température maximale de fonctionnement attendue pour l’application.
 
@@ -301,19 +301,18 @@ Sur la caractéristique du N35, le déplacement du coude de la courbe de désaim
 \subsection{Alternatives aux aimants à base de terres rares classiques}
 Compte tenu des enjeux précédemment exposés, certains constructeurs de \gls{pmsm} s’orientent vers une réduction, voire une élimination, de l’utilisation d’aimants permanents à base de \gls{re}. Une telle transition nécessite toutefois l’identification de matériaux alternatifs capables d’offrir des performances magnétiques compatibles avec les exigences des applications visées.
 
-Dans cette section, plusieurs familles de matériaux sont étudiées à partir des données issues de la littérature scientifique, notamment les systèmes à base de MnBi, MnAl, ferrites (BaFeO, SrFeO), nitrure de fer (Fe$_{16}$N$_2$) ainsi que les aimants NdFeB à faible teneur en dysprosium. Ces matériaux présentent des niveaux de performance, des avantages et des inconvénients variés, ainsi que des degrés de maturité scientifique et industrielle différents.
+Dans cette section, plusieurs familles de matériaux sont étudiées à partir de données issues de la littérature scientifique et industrielle. Une première partie est consacrée aux matériaux déjà disponibles à l’échelle industrielle, tels que le NdFeB sans dysprosium, le FeCrCo et les hexaferrites. La seconde partie porte sur des matériaux à un stade de développement moins avancé, encore majoritairement étudiés en laboratoire, notamment le nitrure de fer (FeN), le MnBi et le MnAl.
 
 L’analyse se concentre volontairement sur des matériaux existants et présentant un potentiel d’industrialisation à moyen terme. D’autres matériaux dont certains identifiés par des approches computationnelles auraient pu être considérés, mais leur niveau de développement encore très préliminaire ne permet pas, à ce stade, d’en tirer des conclusions pertinentes pour des applications concrètes.
 
-Ainsi, les matériaux étudiés dans ce travail constituent aujourd’hui les alternatives les plus crédibles aux aimants NdFeB pour certaines applications. Néanmoins, la majorité d’entre eux demeure encore à un stade de développement limité, souvent proche du laboratoire, ce qui ne permet pas encore d’orienter clairement un choix technologique pour un développement industriel à court terme.
-
+Ainsi, les matériaux étudiés dans ce travail constituent aujourd’hui les alternatives les plus crédibles aux aimants NdFeB conventionnels pour certaines applications. 
 
 %Les physiciens expriment généralement le produit énergétique maximal $BH_{max}$ en MegaGauss-Oersted (MGOe), tandis qu’en ingénierie, il est plus couramment exprimé en kJ/m$^3$. Ici, l’unité MGOe est retenue pour l’analyse des différents aimants, afin de faciliter la comparaison avec les données issues de la littérature scientifique, majoritairement présentées dans cette unité. 
 %\[
 %	BH_{(max)} (\text{MGOe}) = \frac{100}{4\cdot \pi} \approx 7.958 \text{kJ/m$^3$}
 %\]
 
-Pour replacer ces matériaux dans leur contexte, la figure \ref{fig:materiauxaimantfctepoque} illustre l’évolution du produit énergétique maximal des aimants permanents au cours du temps. Elle met en évidence la rupture majeure introduite dans les années 1980 avec la découverte des aimants NdFeB par les laboratoires de l’US Naval, permettant d’atteindre des valeurs supérieures à 400~kJ/m$^3$ $\approx$ 50~MGOe \cite{Podmiljak2024}. Depuis, aucune technologie alternative n’a permis de dépasser significativement ces performances. Cette supériorité explique l’intérêt majeur des aimants NdFeB dans de nombreuses applications, notamment celles nécessitant une forte densité de puissance. Elle met également en évidence la difficulté associée au développement d’alternatives sans \gls{re}, dont les performances restent inférieures. Ainsi, le recours à ces matériaux alternatifs implique généralement un compromis sur les performances des systèmes dans lesquels ils sont intégrés.
+Pour replacer ces matériaux dans leur contexte, la figure \ref{fig:materiauxaimantfctepoque} illustre l’évolution du produit énergétique maximal des aimants permanents au cours du temps. Elle met en évidence la rupture majeure introduite dans les années 1980 avec la découverte des aimants NdFeB par les laboratoires de l’US Naval, permettant d’atteindre des valeurs supérieures à 400~kJ/m$^3$ (50~MGOe) \cite{Podmiljak2024}. Depuis, aucune technologie alternative n’a permis de dépasser significativement ces performances. Cette supériorité explique l’intérêt majeur des aimants NdFeB dans de nombreuses applications, notamment celles nécessitant une forte densité de puissance. Elle met également en évidence la difficulté associée au développement d’alternatives sans \gls{re}, dont les performances restent inférieures. Ainsi, le recours à ces matériaux alternatifs implique généralement un compromis sur les performances des systèmes dans lesquels ils sont intégrés.
 
 \begin{figure}[!htbp]
 	\centering
@@ -336,7 +335,208 @@ Pour replacer ces matériaux dans leur contexte, la figure \ref{fig:materiauxaim
  % cite https://www.nature.com/articles/s41598-025-20764-6
 
 %Parmi les alternatives aux aimants permanents à \gls{re}, les technologies les plus matures à ce jour sont les ferrites optimisées, les alliages AlNiCo modernes ainsi que les systèmes MnAlC et MnBi. À plus long terme, des matériaux riches en fer et de nouveaux composés, identifiés par des approches computationnelles, pourraient offrir des performances supérieures. Parmi ces derniers, des candidats tels que TaZnFe, AlFe, CoNi et FeGe ont été mis en évidence grâce à des méthodes de criblage haut débit appliquées à de larges bases de données de matériaux prédits. Ces composés, encore au stade de la recherche, présentent des propriétés prometteuses, notamment une forte aimantation, une anisotropie magnétocristalline uniaxiale élevée ainsi qu’une température de Curie importante, tout en étant dynamiquement stables \cite{Vishina2023}. Leur étude ouvre ainsi des perspectives intéressantes pour le développement d’aimants permanents sans terres rares. Néanmoins, dans le cadre de ce travail, seules les solutions reposant sur des matériaux déjà existants sont analysées.
+\newpage
 
+
+
+
+% ----------------------------------------------------------
+\subsubsection{Aimants à base de néodyme-fer-bore sans dysprosium NdFeB}
+Dans un premier temps, il est pertinent d’analyser les aimants NdFeB sans \gls{hree}. Contrairement aux autres matériaux étudiés, il ne s’agit pas d’une nouvelle famille d’aimants, mais d’une évolution des aimants NdFeB existants visant à réduire la dépendance aux éléments critiques tels que le dysprosium.
+
+Les aimants NdFeB présentent les meilleures performances magnétiques parmi les matériaux actuels, notamment en termes de produit énergétique maximal $(BH)_{\max}$, ce qui explique leur utilisation dominante dans les moteurs électriques \cite{Hioki2023}. Cependant, leur principale limitation réside dans la diminution de la coercivité à haute température, nécessitant traditionnellement l’ajout de terres rares lourdes pour garantir la stabilité thermique.
+
+Les travaux récents ne proposent pas de substitution directe du dysprosium, mais s’orientent vers une optimisation de la microstructure. En particulier, les aimants NdFeB déformés à chaud présentent des grains significativement plus fins que les aimants frittés classiques, permettant d’améliorer la coercivité sans ajout de HREE \cite{Hioki2023}. Cette amélioration repose sur un meilleur isolement magnétique des grains et une limitation de la propagation des parois de domaines.
+
+Néanmoins, ces approches introduisent des compromis importants. La rémanence reste légèrement inférieure à celle des aimants frittés, et les procédés de fabrication, basés sur des techniques telles que le melt-spinning et la déformation à chaud, sont plus complexes à maîtriser à grande échelle. 
+
+De plus, certains travaux montrent que la problématique de réduction des terres rares ne peut pas être traitée uniquement à l’échelle du matériau, mais doit être abordée de manière globale, en intégrant la conception de la machine électrique. En particulier, les architectures de type \gls{ipm} à géométrie spoke permettent de compenser des performances magnétiques plus faibles en optimisant la distribution du flux dans le rotor et en exploitant davantage le couple de réluctance. Cette approche permet ainsi de maintenir des performances globales comparables, non pas en remplaçant directement les aimants NdFeB, mais en adaptant la machine à leurs caractéristiques \cite{Galioto2014}.
+
+Ces travaux mettent en évidence un compromis fondamental entre rémanence et coercivité dans les aimants sans dysprosium. Certains matériaux présentent une forte rémanence mais une faible résistance à la désaimantation, tandis que d’autres offrent une coercivité plus élevée au détriment de la densité de flux. Cela impacte directement le fonctionnement de la machine, notamment en régime de forte charge ou à haute température, où le risque de désaimantation devient critique.
+
+La figure ci-dessous \ref{fig:ndfebetudegalioto} illustre un exemple de courbes de désaimantation pour différents types d’aimants. On distingue un NdFeB avec dysprosium, un NdFeB sans Dy à forte rémanence et faible coercivité (type I), un NdFeB sans Dy à faible rémanence mais coercivité élevée (type II), ainsi que des ferrites.
+
+Les paramètres clés sont disponibles dans le tableau \ref{tab:ndfebsansdy} ci-dessous.
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| ccccccc |}
+		\hline
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		\hline
+		1 -- 1.4 & 800 -- 1400 & 200 -- 400 & 1.6 -- 1.8 & 580 -- 620 & 7400 -- 7600 & 80 -- 200 \\
+		\hline
+	\end{tabular}
+	\caption{Caractéristiques typiques des aimants NdFeB sans dysprosium à température ambiante \cite{Galioto2014}}
+	\label{tab:ndfebsansdy}
+\end{table}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{contenu/figures/etat_de_l_art/NdFeB_etude_Galioto}
+	\caption{Courbes de désaimantation de différents types d’aimants NdFeB et ferrites \cite{Galioto2014}}
+	\label{fig:ndfebetudegalioto}
+\end{figure}
+\newpage
+
+
+
+% ----------------------------------------------------------
+\subsubsection{Aimant à base de fer-chrome-cobalt FeCrCo}
+Les aimants à base de fer-chrome-cobalt (FeCrCo) constituent une famille de matériaux magnétiques métalliques caractérisés par leur bonne résistance mécanique, leur excellente résistance à la corrosion et leur grande ductilité. Leur densité est d’environ $7700$~kg/m$^3$ et leur température de Curie élevée, de l’ordre de $650^\circ$C, leur confère une bonne stabilité thermique. En pratique, leur température maximale d’utilisation peut atteindre environ $400^\circ$C, ce qui les rend adaptés à des environnements sévères \cite{Mohapatra2020, VegaFeCrCo}.
+
+En termes de propriétés magnétiques, ces alliages présentent une magnétisation de saturation comprise entre $10$ et $15{,}8$~kG (soit environ $1{,}0$ à $1{,}58$~T), mais une coercivité relativement faible, typiquement entre $0{,}7$ et $0{,}9$~kOe (soit $56$ à $72$~kA/m). Par conséquent, leur produit énergétique maximal $(BH)_{\max}$ reste limité, avec des valeurs comprises entre $2{,}1$ et $11{,}4$~MGOe, nettement inférieures à celles des aimants NdFeB \cite{Mohapatra2020}. Leurs performances sont ainsi comparables à celles des aimants AlNiCo, tout en nécessitant généralement une quantité plus faible de cobalt, ce qui peut représenter un avantage économique \cite{VegaFeCrCo}.
+
+L’un des principaux atouts des alliages FeCrCo réside dans la possibilité d’ajuster leurs propriétés magnétiques par modification de leur composition chimique. En particulier, la teneur en chrome et en cobalt influence directement la rémanence et la coercivité. Par exemple, un alliage Fe–40Cr–23Co isotrope présente une aimantation rémanente de $7{,}4$~kG, une coercivité de $650$~Oe ($51{,}7$~kA/m) et un produit énergétique maximal de $2{,}1$~MGOe ($16{,}7$~kJ/m$^3$). À l’inverse, un alliage Fe–28Cr–7Co développe une rémanence plus élevée ($9{,}7$~kG), mais une coercivité plus faible ($330$~Oe, soit $26{,}2$~kA/m), illustrant le compromis classique entre ces propriétés \cite{Mohapatra2020}.
+
+Enfin, leur grande ductilité constitue un avantage technologique majeur. Contrairement à de nombreux aimants permanents, les alliages FeCrCo peuvent être usinés ou formés en géométries complexes avec des tolérances élevées. Ils peuvent notamment être extrudés sous forme de fils très fins (jusqu’à environ $0{,}1$~mm), de tubes, de barres ou de rubans, ce qui ouvre des possibilités intéressantes pour des applications spécifiques nécessitant des formes non conventionnelles \cite{VegaFeCrCo}.
+
+Ils sont actuellement commercialisés par plusieurs fabricants spécialisés, généralement sous forme de produits sur mesure destinés à des applications spécifiques. Des entreprises telles que Vega Technik proposent notamment ces matériaux sous différentes formes (fils, barres, rubans), illustrant leur positionnement dans des niches industrielles où leurs propriétés mécaniques et leur tenue en température sont privilégiées par rapport à leurs performances magnétiques.
+
+Les paramètres clés sont disponibles dans le tableau \ref{tab:fecrco} ci-dessous.
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| ccccccc |}
+		\hline
+		$B_r$ [T]  & $H_{cB}$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		\hline
+		0.85 -- 1.5 & 8 -- 53 & 4 -- 55 & 1.0 -- 1.6 & 900 -- 950 & 7700 & --- \\
+		\hline
+	\end{tabular}
+	\caption{Caractéristiques typiques des aimants FeCrCo à température ambiante \cite{Mohapatra2020, VegaFeCrCo}}
+	\label{tab:fecrco}
+\end{table}
+\newpage
+
+
+
+% ----------------------------------------------------------
+\subsubsection{Aimants à base d’hexaferrites}
+Les hexaferrites dures de type BaFe$_{12}$O$_{19}$ et SrFe$_{12}$O$_{19}$ constituent aujourd’hui la famille d’aimants permanents la plus utilisée en termes de volume à l’échelle industrielle. Ces matériaux céramiques présentent des propriétés magnétiques intermédiaires, caractérisées par une rémanence modérée, généralement comprise entre 0,4 et 0,48~T, une coercivité élevée pouvant atteindre environ 380~kA/m, ainsi qu’un produit énergétique maximal de l’ordre de 44~kJ/m$^3$ \cite{deJulinFernndez2021}.
+
+Ces performances, bien que significativement inférieures à celles des aimants à base de terres rares tels que les NdFeB, s’accompagnent d’un ensemble d’avantages déterminants. En particulier, les hexaferrites reposent sur des éléments abondants et peu coûteux, ce qui garantit une excellente disponibilité et une forte compétitivité économique. De plus, leur nature oxydique leur confère une grande stabilité chimique, ainsi qu’une résistance élevée à la corrosion. Leur forte résistivité électrique permet également de limiter les pertes par courants de Foucault, ce qui est particulièrement avantageux dans certaines applications électrotechniques. Enfin, ces matériaux présentent une bonne tenue en température, avec des propriétés magnétiques relativement stables dans une large gamme de conditions de fonctionnement \cite{deJulinFernndez2021}.
+
+En raison de cet équilibre entre performances magnétiques, coût et robustesse, les hexaferrites apparaissent comme des candidats particulièrement pertinents pour des applications de grande diffusion ne nécessitant pas de fortes densités de puissance, telles que les moteurs électriques de faible à moyenne puissance \cite{deJulinFernndez2021}.
+
+Les paramètres clés sont disponibles dans le tableau \ref{tab:hexaferritesdurescaract} ci-dessous.
+%Anisotropie magnétocristalline: 1.7 - 1.8 T
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| ccccccc |}
+		\hline
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		\hline
+		0.4 -- 0.48 & 200 -- 380 	      & 30 -- 44 						& 1.7 -- 1.8 & 720 (450°C) & 4800 -- 5100		& 1.5 -- 10 \\
+		\hline
+	\end{tabular}
+	\caption{Caractéristiques des hexaferrites dures à température ambiante  \cite{deJulinFernndez2021}}
+	\label{tab:hexaferritesdurescaract}
+\end{table}
+
+Le tableau présenté à la figure \ref{fig:ferritestdk} regroupe plusieurs caractéristiques d’aimants ferrites commercialisés par TDK. Parmi ces matériaux, seules les trois dernières références sont exemptes de terres rares (\gls{re}). En effet, les premières correspondent à des ferrites dopées au lanthane et au cobalt (La–Co), utilisées afin d’améliorer légèrement certaines propriétés magnétiques telles que la coercivité et le produit énergétique.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=1\linewidth]{contenu/figures/etat_de_l_art/ferrites_TDK}
+	\caption{Aperçu de valeurs d'aimant à base d'hexaferrites dures disponibles chez TDK (source: \href{https://product.tdk.com}{https://product.tdk.com})}
+	\label{fig:ferritestdk}
+\end{figure}
+\newpage
+
+
+
+% ----------------------------------------------------------
+\subsubsection{Aimant à base de samarium-fer-azote Sm$_2$Fe$_17$N$_3$}
+Les \gls{pm} à base de samarium-fer-azote constituent une alternative crédible aux aimants NdFeB. Bien qu’ils ne soient pas totalement exempts de \gls{re}, ils utilisent principalement le samarium, un élément relativement plus abondant et actuellement en fort excédent sur le marché des terres rares, au même titre que le cérium et l’yttrium, contrairement au néodyme ou au dysprosium \cite{Saito2025}.
+
+Les \gls{pm} à base de samarium-fer-azote constituent une alternative crédible aux aimants NdFeB. Bien qu’ils ne soient pas totalement exempts de \gls{re}, ils utilisent principalement le samarium, un élément aujourd’hui en excédent sur le marché des terres rares, au même titre que le cérium (Ce) et l’yttrium (Y), contrairement au néodyme ou au dysprosium \cite{Saito2025}.
+
+La phase Sm$_2$Fe$_{17}$N$_3$ présente des propriétés intrinsèques particulièrement intéressantes. Elle possède une magnétisation de saturation d’environ $1{,}5$~T, comparable à celle des NdFeB, ainsi qu’une anisotropie magnétocristalline élevée pouvant atteindre $8{,}6$~MJ/m$^3$, ce qui est même supérieur à celle des NdFeB \cite{Saito2025}. Sa température de Curie est également élevée, de l’ordre de $740$ à $750$~K, ce qui lui confère un bon potentiel pour des applications à température modérée à élevée \cite{Saito2025}. 
+
+En termes de propriétés magnétiques mesurées sur poudres, la rémanence peut atteindre environ $1{,}0$ à $1{,}1$~T, tandis que la coercivité intrinsèque se situe typiquement entre $750$ et $840$~kA/m \cite{Saito2025}. Des optimisations récentes permettent même d’atteindre des coercivités supérieures à $1{,}4$~MA/m dans certaines conditions expérimentales. 
+
+Cependant, malgré ces propriétés intrinsèques favorables, les performances des aimants SmFeN restent limitées en pratique. La phase nitrurée est en effet métastable et se décompose à haute température, ce qui empêche le recours au frittage conventionnel. Par conséquent, les aimants sont principalement élaborés sous forme d’aimants liés (bonded magnets), intégrant une fraction importante de liant non magnétique.
+
+Cette contrainte de fabrication se traduit par des performances réduites à l’échelle macroscopique. Les aimants SmFeN industriels présentent typiquement une rémanence comprise entre $0{,}78$ et $0{,}84$~T, une coercivité de l’ordre de $570$ à $870$~kA/m et un produit énergétique maximal $(BH)_{\max}$ situé entre $85$ et $115$~kJ/m$^3$ \cite{Saito2025}. Des approches récentes utilisant des liants métalliques ont permis d’atteindre des valeurs plus élevées, jusqu’à environ $200$~kJ/m$^3$, mais ces procédés restent encore en développement.
+
+Ainsi, bien que les propriétés intrinsèques de Sm$_2$Fe$_{17}$N$_3$ soient comparables, voire supérieures sur certains aspects, à celles des NdFeB, les limitations liées à la mise en forme empêchent aujourd’hui d’exploiter pleinement son potentiel. Ces aimants apparaissent néanmoins comme une solution intermédiaire intéressante, notamment pour des applications ne nécessitant pas les performances maximales des aimants frittés.
+
+Les paramètres clés sont disponibles dans le tableau \ref{tab:smfen} ci-dessous.
+
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| cccccc |}
+		\hline
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] & $\rho$ [kg/m³] \\
+		\hline
+		0.75 -- 0.85 & 550 -- 900 & 85 -- 120 -- ($\sim$200) & 1.5 -- 1.6 & 730 -- 750 & 4500 -- 5000 \\
+		\hline
+	\end{tabular}
+	\caption{Caractéristiques typiques des aimants Sm$_2$Fe$_{17}$N$_3$ à température ambiante \cite{Saito2025}}
+	\label{tab:smfen}
+\end{table}
+
+Le fabricant japonais Sumitomo Metal Mining propose des aimants SmFeN sous forme liée, la figure \ref{fig:smfens3a12mb}, représentant une courbe de démagnétisation d’un de leurs aimants de type S3A12MB, illustre les performances actuellement atteignables. Elle met en évidence des propriétés intéressantes, mais inférieures à celles des aimants NdFeB frittés, en raison des limitations liées à leur mode de fabrication.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.8\linewidth]{contenu/figures/etat_de_l_art/SmFeN_S3A12MB}
+	\caption{Aimant permanent SmFeN S3A12MB (source: \href{https://crossmining.smm-g.com}{https://crossmining.smm-g.com/})}
+	\label{fig:smfens3a12mb}
+\end{figure}
+
+Le graphe présenté à la figure \ref{fig:smfenproduitenergtemps} illustre l’évolution du produit énergétique $(BH)_{\max}$ au cours du temps pour les poudres SmFeN ainsi que pour les aimants permanents liés. Il apparaît que les valeurs obtenues pour les aimants liés sont significativement inférieures à celles des poudres, avec un produit énergétique typiquement environ deux fois plus faible.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{contenu/figures/etat_de_l_art/SmFeN_produit_energ_temps}
+	\caption{Progression au fil du temps de l'avancement des produits énergétiques des poudres SmFeN et des aimants permanents. \cite{Coey2020}}
+	\label{fig:smfenproduitenergtemps}
+\end{figure}
+\newpage
+
+
+
+% ----------------------------------------------------------
+%\subsubsection{Aimant à base de nitrure de fer $\alpha ''$Fe$_{16}$N$_2$}
+\subsubsection{Aimants à base de nitrure de fer Fe$_{16}$N$_2$}
+Les aimants à base de nitrure de fer, et en particulier la phase $\alpha''$-Fe$_{16}$N$_2$, constituent une alternative prometteuse aux aimants permanents à base de terres rares. Cette phase correspond à une organisation cristalline spécifique du fer et de l’azote, à l’origine de propriétés magnétiques remarquables. Ce matériau suscite un intérêt important en raison de sa magnétisation de saturation exceptionnellement élevée, ce qui en fait un candidat potentiel pour des applications nécessitant une forte densité de flux magnétique. De plus, il est composé d’éléments abondants et non critiques.
+
+Du point de vue des propriétés intrinsèques, ce matériau peut atteindre une magnétisation de saturation de l’ordre de $2{,}9$~T, supérieure à celle des aimants NdFeB. Toutefois, les performances magnétiques globales restent limitées par une coercivité plutot faible, fortement dépendante du procédé de fabrication. Les valeurs expérimentales de coercivité $H_c$ se situent généralement entre $850$ et $2200$~Oe (soit environ $68$ à $175$~kA/m), atteignant typiquement $1$ à $2$~kOe pour des matériaux optimisés \cite{Wang2020}.
+
+Le produit énergétique maximal $(BH)_{max}$ varie également selon la forme du matériau et le procédé utilisé. Les valeurs expérimentales rapportées restent modestes, avec environ $5$~MGOe pour des poudres compactées, $9$~MGOe pour des structures anisotropes (fils contraints) et jusqu’à $20$~MGOe pour des films ou des feuilles optimisés \cite{Wang2020, }. Ces performances demeurent inférieures à celles des aimants NdFeB commerciaux, mais comparables à celles des ferrites.
+
+D’un point de vue thermique, Fe$_{16}$N$_2$ présente une température de Curie d’environ $653$~K (380$^\circ$C), ainsi qu’un faible coefficient de température de la coercivité, indiquant une certaine stabilité thermique. Néanmoins, la phase Fe$_{16}$N$_2$ est métastable et peut se décomposer à des températures relativement modérées (de l’ordre de $150^\circ$C), ce qui limite son utilisation à des applications à température modérée \cite{Wang2020}.
+
+Les données précises concernant la masse volumique et le coût ne sont pas explicitement disponibles. Toutefois, l’utilisation d’éléments abondants comme le fer et l’azote laisse entrevoir un potentiel de réduction des coûts et de l’impact environnemental par rapport aux aimants à base de terres rares.
+
+\begin{wrapfigure}[15]{r}{0.6\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{contenu/figures/etat_de_l_art/predictionBHmaxFeN}
+	\caption{Prédiction théorique du produit énergétique maximal \cite{Wang2020}}
+	\label{fig:predictionbhmaxfen}
+\end{wrapfigure}
+
+Ainsi, Fe$_{16}$N$_2$ se distingue par une magnétisation intrinsèque très élevée et un potentiel magnétique remarquable. Cependant, les performances actuellement obtenues en laboratoire restent limitées par une coercivité insuffisante, la métastabilité de la phase et des difficultés de mise en forme à grande échelle.
+
+Malgré ces limitations, ce matériau demeure un candidat prometteur pour des aimants sans terres rares. En effet, des estimations théoriques suggèrent que son produit énergétique maximal pourrait atteindre des valeurs jusqu’à deux fois supérieures à celles des meilleurs aimants à terres rares actuels. Néanmoins, cet écart important entre performances théoriques et expérimentales souligne que d’importants verrous scientifiques et technologiques restent à lever avant toute application industrielle.
+
+L’entreprise Niron Magnetics (USA) développe actuellement des aimants sans terres rares basés sur la phase Fe$_{16}$N$_2$. Après une phase de développement en laboratoire et à l’échelle pilote, une première usine de production industrielle est en cours de construction, avec une mise en service prévue à l’horizon 2027. Actuellement, les caractéristiques de ces aimants ne sont pas publiques. 
+
+Les paramètres clés sont disponibles dans le tableau \ref{tab:fencaractcc} ci-dessous.
+
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| cccccc |}
+		\hline
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] & $\rho$ [kg/m³] \\
+		\hline
+		0.8 -- 1.2 & 70 -- 200 & 40 -- 80 (bulk) / 160 (films) & 2.4 -- 2.9 & 653* (380°C) & 5900 -- 6100 \\
+		\hline
+	\end{tabular}
+	\caption{Caractéristiques des $\alpha''$-Fe$_{16}$N$_2$ à température ambiante  \cite{Wang2020, Saito2024, Saito2024_2}}
+	\label{tab:fencaractcc}
+\end{table}
+* \emph{La phase se dégrade bien avant, au alentour de 539~K (266°C) \cite{Saito2024_2}}. 
 \newpage
 
 
@@ -402,7 +602,6 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-d
 	\caption{Caractéristiques des aimants MnBi à température ambiante \cite{Brody2022, Park2014}}
 	\label{tab:mnbicaract}
 \end{table}
-
 \newpage
 
 
@@ -444,149 +643,7 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-d
 	\caption{Caractéristiques des aimants MnAl à température ambiante \cite{Kontos2020}}
 	\label{tab:mnalcaract}
 \end{table}
-
 \newpage
-
-
-% ----------------------------------------------------------
-\subsubsection{Aimant à base d'oxyde de baryum BaFe$_{12}$O$_{19}$ et de fer ou d'oxyde de strontium et de fer SrFe$_{12}$O$_{19}$}
-Les hexaferrites dures de type BaFe$_{12}$O$_{19}$ et SrFe$_{12}$O$_{19}$ constituent aujourd’hui la famille d’aimants permanents la plus utilisée en termes de volume à l’échelle industrielle. Ces matériaux céramiques présentent des propriétés magnétiques intermédiaires, caractérisées par une rémanence modérée, généralement comprise entre 0,4 et 0,48~T, une coercivité élevée pouvant atteindre environ 380~kA/m, ainsi qu’un produit énergétique maximal de l’ordre de 44~kJ/m$^3$ \cite{deJulinFernndez2021}.
-
-Ces performances, bien que significativement inférieures à celles des aimants à base de terres rares tels que les NdFeB, s’accompagnent d’un ensemble d’avantages déterminants. En particulier, les hexaferrites reposent sur des éléments abondants et peu coûteux, ce qui garantit une excellente disponibilité et une forte compétitivité économique. De plus, leur nature oxydique leur confère une grande stabilité chimique, ainsi qu’une résistance élevée à la corrosion. Leur forte résistivité électrique permet également de limiter les pertes par courants de Foucault, ce qui est particulièrement avantageux dans certaines applications électrotechniques. Enfin, ces matériaux présentent une bonne tenue en température, avec des propriétés magnétiques relativement stables dans une large gamme de conditions de fonctionnement \cite{deJulinFernndez2021}.
-
-En raison de cet équilibre entre performances magnétiques, coût et robustesse, les hexaferrites apparaissent comme des candidats particulièrement pertinents pour des applications de grande diffusion ne nécessitant pas de fortes densités de puissance, telles que les moteurs électriques de faible à moyenne puissance \cite{deJulinFernndez2021}.
-
-Les paramètres clés sont disponibles dans le tableau \ref{tab:hexaferritesdurescaract} ci-dessous.
-%Anisotropie magnétocristalline: 1.7 - 1.8 T
-\begin{table}[!htbp]
-	\centering
-	\begin{tabular}{| ccccccc |}
-		\hline
-		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
-		\hline
-		0.4 -- 0.48 & 200 -- 380 	      & 30 -- 44 						& 1.7 -- 1.8 & 720 (450°C) & 4800 -- 5100		& 1.5 -- 10 \\
-		\hline
-	\end{tabular}
-	\caption{Caractéristiques des hexaferrites dures à température ambiante  \cite{deJulinFernndez2021}}
-	\label{tab:hexaferritesdurescaract}
-\end{table}
-
-Le tableau présenté à la figure \ref{fig:ferritestdk} regroupe plusieurs caractéristiques d’aimants ferrites commercialisés par TDK. Parmi ces matériaux, seules les trois dernières références sont exemptes de terres rares (\gls{re}). En effet, les premières correspondent à des ferrites dopées au lanthane et au cobalt (La–Co), utilisées afin d’améliorer légèrement certaines propriétés magnétiques telles que la coercivité et le produit énergétique.
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=1\linewidth]{contenu/figures/etat_de_l_art/ferrites_TDK}
-	\caption{Aperçu de valeurs d'aimant à base d'hexaferrites dures disponibles chez TDK (source: \href{https://product.tdk.com}{https://product.tdk.com})}
-	\label{fig:ferritestdk}
-\end{figure}
-
-\newpage
-
-
-
-% ----------------------------------------------------------
-%\subsubsection{Aimant à base de nitrure de fer $\alpha ''$Fe$_{16}$N$_2$}
-\subsubsection{Aimants à base de nitrure de fer Fe$_{16}$N$_2$}
-Les aimants à base de nitrure de fer, et en particulier la phase $\alpha''$-Fe$_{16}$N$_2$, constituent une alternative prometteuse aux aimants permanents à base de terres rares. Cette phase correspond à une organisation cristalline spécifique du fer et de l’azote, à l’origine de propriétés magnétiques remarquables. Ce matériau suscite un intérêt important en raison de sa magnétisation de saturation exceptionnellement élevée, ce qui en fait un candidat potentiel pour des applications nécessitant une forte densité de flux magnétique. De plus, il est composé d’éléments abondants et non critiques.
-
-Du point de vue des propriétés intrinsèques, ce matériau peut atteindre une magnétisation de saturation de l’ordre de $2{,}9$~T, supérieure à celle des aimants NdFeB. Toutefois, les performances magnétiques globales restent limitées par une coercivité plutot faible, fortement dépendante du procédé de fabrication. Les valeurs expérimentales de coercivité $H_c$ se situent généralement entre $850$ et $2200$~Oe (soit environ $68$ à $175$~kA/m), atteignant typiquement $1$ à $2$~kOe pour des matériaux optimisés \cite{Wang2020}.
-
-Le produit énergétique maximal $(BH)_{max}$ varie également selon la forme du matériau et le procédé utilisé. Les valeurs expérimentales rapportées restent modestes, avec environ $5$~MGOe pour des poudres compactées, $9$~MGOe pour des structures anisotropes (fils contraints) et jusqu’à $20$~MGOe pour des films ou des feuilles optimisés \cite{Wang2020, }. Ces performances demeurent inférieures à celles des aimants NdFeB commerciaux, mais comparables à celles des ferrites.
-
-D’un point de vue thermique, Fe$_{16}$N$_2$ présente une température de Curie d’environ $653$~K (380$^\circ$C), ainsi qu’un faible coefficient de température de la coercivité, indiquant une certaine stabilité thermique. Néanmoins, la phase Fe$_{16}$N$_2$ est métastable et peut se décomposer à des températures relativement modérées (de l’ordre de $150^\circ$C), ce qui limite son utilisation à des applications à température modérée \cite{Wang2020}.
-
-Les données précises concernant la masse volumique et le coût ne sont pas explicitement disponibles. Toutefois, l’utilisation d’éléments abondants comme le fer et l’azote laisse entrevoir un potentiel de réduction des coûts et de l’impact environnemental par rapport aux aimants à base de terres rares.
-
-\begin{wrapfigure}[15]{r}{0.6\textwidth}
-	\centering
-	\includegraphics[width=1\linewidth]{contenu/figures/etat_de_l_art/predictionBHmaxFeN}
-	\caption{Prédiction théorique du produit énergétique maximal \cite{Wang2020}}
-	\label{fig:predictionbhmaxfen}
-\end{wrapfigure}
-
-Ainsi, Fe$_{16}$N$_2$ se distingue par une magnétisation intrinsèque très élevée et un potentiel magnétique remarquable. Cependant, les performances actuellement obtenues en laboratoire restent limitées par une coercivité insuffisante, la métastabilité de la phase et des difficultés de mise en forme à grande échelle.
-
-Malgré ces limitations, ce matériau demeure un candidat prometteur pour des aimants sans terres rares. En effet, des estimations théoriques suggèrent que son produit énergétique maximal pourrait atteindre des valeurs jusqu’à deux fois supérieures à celles des meilleurs aimants à terres rares actuels. Néanmoins, cet écart important entre performances théoriques et expérimentales souligne que d’importants verrous scientifiques et technologiques restent à lever avant toute application industrielle.
-
-L’entreprise Niron Magnetics (USA) développe actuellement des aimants sans terres rares basés sur la phase Fe$_{16}$N$_2$. Après une phase de développement en laboratoire et à l’échelle pilote, une première usine de production industrielle est en cours de construction, avec une mise en service prévue à l’horizon 2027. Actuellement, les caractéristiques de ces aimants ne sont pas publiques. 
-
-Les paramètres clés sont disponibles dans le tableau \ref{tab:fencaractcc} ci-dessous.
-
-\begin{table}[!htbp]
-	\centering
-	\begin{tabular}{| cccccc |}
-		\hline
-		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] & $\rho$ [kg/m³] \\
-		\hline
-		0.8 -- 1.2 & 70 -- 200 & 40 -- 80 (bulk) / 160 (films) & 2.4 -- 2.9 & 653* (380°C) & 5900 -- 6100 \\
-		\hline
-	\end{tabular}
-	\caption{Caractéristiques des $\alpha''$-Fe$_{16}$N$_2$ à température ambiante  \cite{Wang2020, Saito2024, Saito2024_2}}
-	\label{tab:fencaractcc}
-\end{table}
-* \emph{La phase se dégrade bien avant, au alentour de 539~K (266°C) \cite{Saito2024_2}}. 
-
-\newpage
-
-
-
-% ----------------------------------------------------------
-\subsubsection{Aimant à base de samarium-fer-azote Sm$_2$-Fe$_17$-N$_3$}
-Les \gls{pm} à base de samarium-fer-azote constituent une alternative crédible aux aimants NdFeB. Bien qu’ils ne soient pas totalement exempts de \gls{re}, ils utilisent principalement le samarium, un élément relativement plus abondant et actuellement en fort excédent sur le marché des terres rares, au même titre que le cérium et l’yttrium, contrairement au néodyme ou au dysprosium \cite{Saito2025}.
-
-Les \gls{pm} à base de samarium-fer-azote constituent une alternative crédible aux aimants NdFeB. Bien qu’ils ne soient pas totalement exempts de \gls{re}, ils utilisent principalement le samarium, un élément aujourd’hui en excédent sur le marché des terres rares, au même titre que le cérium (Ce) et l’yttrium (Y), contrairement au néodyme ou au dysprosium \cite{Saito2025}.
-
-La phase Sm$_2$Fe$_{17}$N$_3$ présente des propriétés intrinsèques particulièrement intéressantes. Elle possède une magnétisation de saturation d’environ $1{,}5$~T, comparable à celle des NdFeB, ainsi qu’une anisotropie magnétocristalline élevée pouvant atteindre $8{,}6$~MJ/m$^3$, ce qui est même supérieur à celle des NdFeB \cite{Saito2025}. Sa température de Curie est également élevée, de l’ordre de $740$ à $750$~K, ce qui lui confère un bon potentiel pour des applications à température modérée à élevée \cite{Saito2025}. 
-
-En termes de propriétés magnétiques mesurées sur poudres, la rémanence peut atteindre environ $1{,}0$ à $1{,}1$~T, tandis que la coercivité intrinsèque se situe typiquement entre $750$ et $840$~kA/m \cite{Saito2025}. Des optimisations récentes permettent même d’atteindre des coercivités supérieures à $1{,}4$~MA/m dans certaines conditions expérimentales. 
-
-Cependant, malgré ces propriétés intrinsèques favorables, les performances des aimants SmFeN restent limitées en pratique. La phase nitrurée est en effet métastable et se décompose à haute température, ce qui empêche le recours au frittage conventionnel. Par conséquent, les aimants sont principalement élaborés sous forme d’aimants liés (bonded magnets), intégrant une fraction importante de liant non magnétique.
-
-Cette contrainte de fabrication se traduit par des performances réduites à l’échelle macroscopique. Les aimants SmFeN industriels présentent typiquement une rémanence comprise entre $0{,}78$ et $0{,}84$~T, une coercivité de l’ordre de $570$ à $870$~kA/m et un produit énergétique maximal $(BH)_{\max}$ situé entre $85$ et $115$~kJ/m$^3$ \cite{Saito2025}. Des approches récentes utilisant des liants métalliques ont permis d’atteindre des valeurs plus élevées, jusqu’à environ $200$~kJ/m$^3$, mais ces procédés restent encore en développement.
-
-Ainsi, bien que les propriétés intrinsèques de Sm$_2$Fe$_{17}$N$_3$ soient comparables, voire supérieures sur certains aspects, à celles des NdFeB, les limitations liées à la mise en forme empêchent aujourd’hui d’exploiter pleinement son potentiel. Ces aimants apparaissent néanmoins comme une solution intermédiaire intéressante, notamment pour des applications ne nécessitant pas les performances maximales des aimants frittés.
-
-Les paramètres clés sont disponibles dans le tableau \ref{tab:smfen} ci-dessous.
-
-\begin{table}[!htbp]
-	\centering
-	\begin{tabular}{| cccccc |}
-		\hline
-		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] & $\rho$ [kg/m³] \\
-		\hline
-		0.75 -- 0.85 & 550 -- 900 & 85 -- 120 ($\sim$200) & 1.5 -- 1.6 & 730 -- 750 & --- \\
-		\hline
-	\end{tabular}
-	\caption{Caractéristiques typiques des aimants Sm$_2$Fe$_{17}$N$_3$ à température ambiante \cite{Saito2025}}
-	\label{tab:smfen}
-\end{table}
-
-Le fabricant japonais Sumitomo Metal Mining propose des aimants SmFeN sous forme liée, la figure \ref{fig:smfens3a12mb}, représentant une courbe de démagnétisation d’un de leurs aimants de type S3A12MB, illustre les performances actuellement atteignables. Elle met en évidence des propriétés intéressantes, mais inférieures à celles des aimants NdFeB frittés, en raison des limitations liées à leur mode de fabrication.
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=1\linewidth]{contenu/figures/etat_de_l_art/SmFeN_S3A12MB}
-	\caption{Aimant permanent SmFeN S3A12MB (source: \href{https://crossmining.smm-g.com}{https://crossmining.smm-g.com/})}
-	\label{fig:smfens3a12mb}
-\end{figure}
-
-Le graphe illustré sur la figure \ref{fig:smfenproduitenergtemps} montre la progression au fil du temps de l'avancement des produits énergétiques des poudres SmFeN et des \gls{pm}.
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.7\linewidth]{contenu/figures/etat_de_l_art/SmFeN_produit_energ_temps}
-	\caption{Progression au fil du temps de l'avancement des produits énergétiques des poudres SmFeN et des aimants permanents. \cite{Coey2020}}
-	\label{fig:smfenproduitenergtemps}
-\end{figure}
-
-
-\newpage
-
-
-
-
-
-
 
 
 
@@ -604,15 +661,6 @@ Ainsi, la variabilité des procédés de fabrication, des compositions exactes e
 
 
 
-% ----------------------------------------------------------
-\subsubsection{Synthèse des matériaux}
-...
-
-
-
-\newpage
-
-
 
 
 
@@ -621,22 +669,6 @@ Ainsi, la variabilité des procédés de fabrication, des compositions exactes e
 
 %REVOIR !!!! REVOIR
 % ----------------------------------------------------------
-\subsubsection{Comparaison des performances}
-D’après les relations de dimensionnement des machines électriques, le couple électromagnétique peut être exprimé comme proportionnel au produit de la charge magnétique, de la charge électrique et du volume actif du rotor, soit :
-
-\[
-T \propto B_{g1} \, K_s \, V_r
-\]
-
-où $B_{g1}$ représente la densité de flux dans l’entrefer, $K_s$ la charge électrique et $V_r$ le volume du rotor. Dans ce contexte, $B_{g1}$ est fortement dépendant de la rémanence $B_r$ des aimants utilisés.
-
-Ainsi, l’utilisation de matériaux tels que les ferrites ou le MnBi, caractérisés par une rémanence plus faible que celle des aimants NdFeB, entraîne une diminution de $B_{g1}$ et donc du couple pour une géométrie donnée. À titre d’exemple, pour un moteur de référence initialement conçu avec des aimants NdFeB, le remplacement par des aimants MnBi ou ferrites conduit à une réduction du couple d’environ 280~Nm à respectivement 200~Nm et 165~Nm.
-
-Afin de compenser cette diminution et de maintenir un niveau de couple équivalent, une augmentation du volume actif $V_r$ est nécessaire. Cela se traduit par un facteur d’échelle d’environ 1.4 dans le cas du MnBi et 1.7 pour les ferrites. Cependant, une optimisation de la géométrie du rotor ainsi que de l'architecture mangétique permet de compenser partiellement diminuer le volume nécessaire.
- %Ce résultat met en évidence le compromis fondamental entre performances magnétiques et compacité : une réduction de la rémanence impose une augmentation du volume pour conserver la densité de couple.
-
-Il convient toutefois de noter que ces facteurs ne sont pas strictement fixes et peuvent être partiellement compensés par une optimisation de la géométrie du rotor et de l’architecture magnétique, permettant d’augmenter localement la densité de flux dans l’entrefer sans dégrader les contraintes thermiques ou matériaux.
-
 
 
 \newpage
@@ -647,7 +679,7 @@ Il convient toutefois de noter que ces facteurs ne sont pas strictement fixes et
 
 
 % ----------------------------------------------------------
-\subsection{Résultats existants de moteur sans RE}
+%\subsection{Résultats existants de moteur sans RE}
 
 \newpage
  

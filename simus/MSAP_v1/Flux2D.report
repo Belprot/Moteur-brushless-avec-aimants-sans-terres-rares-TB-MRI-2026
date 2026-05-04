@@ -1,0 +1,146 @@
+[12|1777929383797|28|CONFIG     ][ApplicationConfiguration|LookandFeelEnum.setCurrentLookAndFeel] : Applying look&feel: (PLASTIC_3D, com.jgoodies.plaf.plastic.Plastic3DLookAndFeel)
+[13|1777929383889|1|CONFIG     ][Application|CoreApplication.internalLaunchApplication] : Application modes:   Debug: false   Advanced: false   Beta: false   Server: false   Batch: false   New project: false Dynamic Memory: false
+[14|1777929383889|1|CONFIG     ][Application|MainFlux.initEnvironment] : User name: ricch
+[15|1777929383889|1|CONFIG     ][Application|CoreApplication.validateDirectory] : Install directory: C:\Program Files\Altair\2025\flux\Flux\Resources
+[16|1777929383889|1|CONFIG     ][Application|CoreApplication.validateDirectory] : User home: C:\Users\ricch
+[17|1777929383889|1|CONFIG     ][Application|CoreApplication.validateDirectory] : Running directory: C:\Users\ricch\Desktop\TB\simus\MSAP_v1
+[18|1777929383889|1|CONFIG     ][Application|CoreApplication.validateDirectory] : Temporary directory: C:\Users\ricch\AppData\Local\Temp
+[19|1777929383889|1|CONFIG     ][Application|MainFlux.initEnvironment] : Environment variable CAO_DEFLAN: 2
+[20|1777929383889|1|CONFIG     ][Application|MainFlux.initEnvironment] : Extension directory:   Defined: C:\Program Files\Altair\2025\flux\Flux\extensions   Final: C:\Users\ricch
+[21|1777929383889|1|CONFIG     ][Application|MainFlux.initEnvironment] : Certified overlay directory:   Defined: C:\Program Files\Altair\2025\flux\Flux\Overlays   Final: C:\Program Files\Altair\2025\flux\Flux\Overlays
+[22|1777929383889|1|CONFIG     ][Application|MainFlux.initEnvironment] : User overlay directory:   Defined: C:\Program Files\Altair\2025\flux\Extensions\Overlays   Final: C:\Program Files\Altair\2025\flux\Extensions\Overlays
+[23|1777929383889|1|CONFIG     ][Application|MainFlux.initEnvironment] : Macro directory:   Defined: C:\Program Files\Altair\2025\flux\Extensions\Macros   Final: C:\Program Files\Altair\2025\flux\Extensions\Macros
+[24|1777929384010|1|WARNING    ][Selection|DocumentSelectionManager.attachSelectionClient] : Already attached, client: cad.core.frontal.graphic.view.GraphicViewsManager$EventHandler@5852c06f
+Loading data model 'Flux_model.stp'
+Recording commands in 'C:/Users/ricch/Desktop/TB/simus/MSAP_v1/Flux2D_log.py'
+ 
+/--------------------------------------------------------------------------------------------------------------------------\
+| FLUX2D_25.0.0 : 2D Finite Element Electromagnetism                                                                       |
+| 2048 MiB N. + 127 MiB C. + 1024 MiB J.                                                                                   |
+| Build 2411291110 Release/2025.0  Change 247 (e1261698a) Setup Change 253 (5544832a1) Win64 4/16 cores OSIRIS:11820 ricch |
+\--------------------------------------------------------------------------------------------------------------------------/
+ 
+23:16:30       0 sec. FLUX2D_25.0.0 kernel initialized
+[67018|1777929390300|1|INFO       ][ApplicationConfiguration|ApplicationConfiguration.getApplicationConfiguration] : Application: (Flux2D, 2025.0)
+[67019|1777929390316|1|CONFIG     ][ApplicationConfiguration|ApplicationConfiguration.updateGroupPreferences] : Application configuration updated:   Application: (Flux2D, 2025.0)   Groups: 7
+[67021|1777929390395|28|WARNING    ][IconLoader|DefaultFrontalIconLoader.loadImage] : Icon file does not exist: C:\Program Files\Altair\2025\flux\Flux\Resources/Images/FluxSupervisor/Background_Flux2D_2025_en.png
+[67022|1777929390777|28|WARNING    ][IconLoader|DefaultFrontalIconLoader.loadImage] : Icon file does not exist: C:\Program Files\Altair\2025\flux\Flux\Resources/Images/FluxSupervisor/Background_Flux2D_2025_en.png
+[67023|1777929390796|28|WARNING    ][Selection|DocumentSelectionManager.attachSelectionClient] : Already attached, client: cad.core.frontal.components.box.frontaldialog.FrontalDialogBoxManager$EventHandler@2e134660
+
+Flux2D (application 2025.0) running
+
+[67032|1777929390885|28|WARNING    ][Selection|DocumentSelectionManager.attachSelectionClient] : Already attached, client: cad.core.frontal.components.tree.TreeManager$EventHandler@ae76736
+[67052|1777929391503|1|WARNING    ][Document|Document.updateInstances] : No project loaded
+[67058|1777929391550|1|WARNING    ][Document|Document.updateInstances] : No project loaded
+[67061|1777929391597|32|WARNING    ][UseCase|UseCaseManager.changeUseCase] : No use case transaction found
+Loading project 'C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.FLU'
+23:16:32       1 sec. Start reading ...
+23:16:32       2 sec. ... end reading
+Updating the data structure: merge standard database
+[67069|1777929392963|32|WARNING    ][UseCase|UseCaseManager.changeUseCase] : No use case transaction found
+... end loading project
+   ParameterGeom[ALPHA_DEG] modified
+Saving project 'C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.FLU'
+23:17:01      31 sec. Start save ...
+23:17:01      31 sec. ... end save
+... end saving project
+Saving project 'C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.FLU'
+23:17:02      32 sec. Start save ...
+23:17:02      32 sec. ... end save
+... end saving project
+   Line[16] created
+   Line[14] deleted
+   Line[15] deleted
+Saving project 'C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.FLU'
+23:17:35      65 sec. Start save ...
+23:17:35      65 sec. ... end save
+... end saving project
+[68421|1777929464105|28|WARNING    ][Tree|TreeViewControl.treeWillCollapse] : Expand veto: Path: [MultiTreeRoot{activeGroup=General data}, Geometry, Geometric entities]
+   Symmetry[SymmetryYaxis_1] deleted
+Saving project 'C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.FLU'
+23:17:58      88 sec. Start save ...
+23:17:58      88 sec. ... end save
+... end saving project
+   Line[1] deleted
+Creation of 143 line(s) done :
+1  14  15  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37  38  39  40  41  42  43  44  45  46  47  48  49  50  51  52  53  54  55  56  57  58  59  60  61  62  63  64  65  66  67  68  69  70  71  72  73
+74  75  76  77  78  79  80  81  82  83  84  85  86  87  88  89  90  91  92  93  94  95  96  97  98  99  100  101  102  103  104  105  106  107  108  109  110  111  112  113  114  115  116  117  118  119  120  121  122  123  124  125  126
+127  128  129  130  131  132  133  134  135  136  137  138  139  140  141  142  143  144  145  146  147  148  149  150  151  152  153  154  155  156
+   propagate executed
+Saving project as 'MSAP_v1.1.FLU'
+23:19:13     163 sec. Start save ...
+23:19:13     163 sec. ... end save
+... end saving project
+   InfiniteBox[InfiniteBoxDisc] created
+Creation of 28 FACES :
+1  2  3  4  5  6  7  8  9  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28
+   buildFaces executed
+Saving project 'MSAP_v1.1.FLU'
+23:20:13     223 sec. Start save ...
+23:20:14     224 sec. ... end save
+... end saving project
+Saving project as 'MSAP_v1.2.FLU'
+23:20:45     255 sec. Start save ...
+23:20:45     255 sec. ... end save
+... end saving project
+   RegionFace[STATOR_FERRO] created
+   RegionFace[AIR] created
+   RegionFace[COIL_1] created
+   RegionFace[COIL_2] created
+   RegionFace[COIL_3] created
+[70459|1777929710659|28|WARNING    ][Tree|TreeViewControl.treeWillCollapse] : Expand veto: Path: [MultiTreeRoot{activeGroup=General data}, Geometry, Geometric entities, Face]
+[70460|1777929716109|28|WARNING    ][Tree|TreeViewControl.treeWillCollapse] : Expand veto: Path: [MultiTreeRoot{activeGroup=General data}, Mesh]
+   RegionFace[COIL_1] modified
+   assignRegionToFaces executed
+   assignRegionToFaces executed
+   assignRegionToFaces executed
+   assignRegionToFaces executed
+   assignRegionToFaces executed
+[72740|1777929845492|32|WARNING    ][Selection|DocumentSelectionManager.setFilterType] : Unable to change filter type, selection locked: Selection: DocumentSelectionManager{type=Face, locker=cad.core.frontal.components.box.frontaldialog.FrontalDialogBoxManager$EventHandler@2e134660} Requested type: Reg_surf
+[72741|1777929845492|32|WARNING    ][Type.Selection|Type.selectInstances] : Instance is not among selection potential values: Type: Face Instance: 4
+Saving project 'MSAP_v1.2.FLU'
+23:24:07     457 sec. Start save ...
+23:24:07     457 sec. ... end save
+... end saving project
+   ParameterGeom[S3] modified
+   ParameterGeom[S5] modified
+Saving project 'MSAP_v1.2.FLU'
+23:27:52     682 sec. Start save ...
+23:27:52     682 sec. ... end save
+... end saving project
+   ParameterGeom[S4] modified
+   ParameterGeom[S5] modified
+   ParameterGeom[S6] modified
+   ParameterGeom[S3] modified
+Saving project 'MSAP_v1.2.FLU'
+23:29:23     773 sec. Start save ...
+23:29:24     773 sec. ... end save
+... end saving project
+Closing project
+Close of MSAP_v1.2
+[74559|1777930165018|32|WARNING    ][Document|Document.updateInstances] : No project loaded
+[74584|1777930165034|32|WARNING    ][Document|Document.updateInstances] : No project loaded
+... end closing project
+Maximum use of 305 MiB. in numerical memory
+For the dynamic table ID 572664
+Maximum use of 7 MiB. in character memory
+For the dynamic table ID 541210
+ 
+   NUMZM         ADRES    SUIV    PREC    CODE          LONG           UID     PROP4   ...
+ 
+       1             5       6       4   R08 5             0             0
+       2             1       5       5   C80 8             0             0
+       4     268435457       1       6   R08 5             0             0
+       5       1677722       2       2   C80 8             0             0
+       6             5       4       1   I04 2        600037             0
+Numerical memory: Total length                   = 268435456
+(8 byte words)    Present length                 =    600041
+                  Useful length                  =    600041
+                  Number of numerical arrays     =         3
+Character memory: Total length                   =   1677721
+(80 byte words)   Present length                 =         0
+                  Useful length                  =         0
+                  Number of character arrays     =         2
+Maximum number of arrays (num+char)              =    100006
+ 
+23:29:25     775 sec. FLUX2D_25.0.0 kernel finalized
