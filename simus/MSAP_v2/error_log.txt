@@ -1,0 +1,1331 @@
+Error message :
+  *** Too many values : String too long
+Failed execution
+Asind(0.5*TOOTH_TIP_THICK/(STATOR_DIA/2-YOKE_THICK-TOOTH_LENGTH-TOOTH_TIP_LENGTH))
+Asind(0.5*TOOTH_TIP_THICK/(STATOR_DIA/2-YOKE_THICK-TOOTH_LENGTH-TOOTH_TIP_LENGTH
+Failed to modify an instance.
+Can not execute the following command :
+startMacroTransaction()
+Point[6].uvw=['STATOR_DIA/2-YOKE_THICK-TOOTH_LENGTH-TOOTH_TIP_thick',
+              'Asind(0.5*TOOTH_TIP_THICK/(STATOR_DIA/2-YOKE_THICK-TOOTH_LENGTH-TOOTH_TIP_LENGTH))',
+              '0']
+
+endMacroTransaction()
+
+##########################################################################
+Stack trace :
+copystringarrayjavatofortran => Java to Fortran conversion string failed
+setFieldStringValue => failed
+stdcom.error.SoftwareFortranException:   *** Too many values : String too long
+Failed execution
+Asind(0.5*TOOTH_TIP_THICK/(STATOR_DIA/2-YOKE_THICK-TOOTH_LENGTH-TOOTH_TIP_LENGTH))
+Asind(0.5*TOOTH_TIP_THICK/(STATOR_DIA/2-YOKE_THICK-TOOTH_LENGTH-TOOTH_TIP_LENGTH
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.setFieldStringValue(Native Method)
+	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.convertPseudoIntrinsicTypes(FGCProjectDbAdapter.java:5319)
+	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.setFieldSingleValue(FGCProjectDbAdapter.java:4480)
+	at cad.core.kernel.dbmanager.DbManager.setFieldSingleValue(DbManager.java:2321)
+	at cad.core.kernel.components.TransactionModifyInstance.executeDBModification(TransactionModifyInstance.java:883)
+	at cad.core.kernel.components.TransactionModifyInstance.processDBModification(TransactionModifyInstance.java:810)
+	at cad.core.kernel.components.TransactionManager.processTransactionModifyInstance(TransactionManager.java:449)
+	at cad.core.kernel.components.TransactionManager.setFieldValue(TransactionManager.java:483)
+	at cad.core.kernel.Supervisor.setFieldValue(Supervisor.java:1709)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:521)
+	at org.python.core.PyObject.__call__(PyObject.java:526)
+	at org.python.core.PyMethod.__call__(PyMethod.java:171)
+	at pydb$py.setFieldValue$227(pydb.py:1838)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
+	at org.python.core.PyFunction.__call__(PyFunction.java:485)
+	at org.python.core.PyMethod.__call__(PyMethod.java:187)
+	at pydb$py.__setattr__$87(pydb.py:886)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
+	at org.python.core.PyFunction.__call__(PyFunction.java:437)
+	at org.python.core.PyFunction.__call__(PyFunction.java:431)
+	at org.python.core.PyInstance.instance___setattr__(PyInstance.java:303)
+	at org.python.core.PyInstance.__setattr__(PyInstance.java:280)
+	at org.python.pycode._pyx20.f$0(<string>:1)
+	at org.python.pycode._pyx20.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.EditInstanceAction.doAction(EditInstanceAction.java:152)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.postAct(EditInstanceAction.java:164)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.postAct(FGEditInstanceAction.java:199)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.interpret(EditInstanceAction.java:182)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.interpret(FGEditInstanceAction.java:122)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:296)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+Center is not equidistant from the ends of line
+Failed to create a new instance of Line.
+Can not execute the following command :
+lastInstance = LineArcPivotCoord(color=Color['Grey'],
+                  visibility=Visibility['VISIBLE'],
+                  coordSys=CoordSys['STATOR'],
+                  pivotCoord=['0',
+                              '0'],
+                  defPoint=[Point[4],
+                            Point[2]],
+                  nature=Nature['STANDARD'])
+
+##########################################################################
+Stack trace :
+None
+##########################################################################
+
+Error message :
+Failed execution
+ 
+Failed to create a new instance of Line.
+Can not execute the following command :
+lastInstance = LineArcPivotCoord(color=Color['Grey'],
+                  visibility=Visibility['VISIBLE'],
+                  coordSys=CoordSys['STATOR'],
+                  pivotCoord=['0',
+                              '0'],
+                  defPoint=[Point[4],
+                            Point[2]],
+                  nature=Nature['STANDARD'])
+
+##########################################################################
+Stack trace :
+stdcom.error.SoftwareFortranException: Failed execution
+ 
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.evaluateInstances(Native Method)
+	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.evaluateInstances(FGCProjectDbAdapter.java:1145)
+	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.evaluateProjectInstances(FGCProjectDbAdapter.java:1069)
+	at cad.core.kernel.dbmanager.DbManager.evaluateProjectInstances(DbManager.java:2096)
+	at cad.core.kernel.components.TransactionCreateInstance.processDBEvaluation(TransactionCreateInstance.java:423)
+	at cad.core.kernel.components.TransactionCreateInstance.commit(TransactionCreateInstance.java:337)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:306)
+	at cad.core.kernel.components.TransactionManager.processTransactionCreateInstance(TransactionManager.java:681)
+	at cad.core.kernel.components.TransactionManager.newProjectInstance(TransactionManager.java:768)
+	at cad.flux.kernel.FGSupervisor.newProjectInstance(FGSupervisor.java:3691)
+	at jdk.internal.reflect.GeneratedMethodAccessor374.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:503)
+	at org.python.core.PyObject.__call__(PyObject.java:507)
+	at org.python.core.PyMethod.__call__(PyMethod.java:156)
+	at pydb$py.newObject$215(pydb.py:1750)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
+	at org.python.core.PyFunction.__call__(PyFunction.java:437)
+	at org.python.core.PyMethod.__call__(PyMethod.java:156)
+	at pydb$py.__call__$171(pydb.py:1396)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
+	at org.python.core.PyFunction.__call__(PyFunction.java:485)
+	at org.python.core.PyMethod.instancemethod___call__(PyMethod.java:237)
+	at org.python.core.PyMethod.__call__(PyMethod.java:228)
+	at org.python.core.PyMethod.__call__(PyMethod.java:223)
+	at org.python.core.PyObject.invoke(PyObject.java:3634)
+	at org.python.core.PyInstance.instance___call__(PyInstance.java:377)
+	at org.python.core.PyInstance.__call__(PyInstance.java:372)
+	at org.python.core.PyObject.__call__(PyObject.java:409)
+	at org.python.pycode._pyx182.f$0(<input>:1)
+	at org.python.pycode._pyx182.call_function(<input>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:277)
+	at cad.core.kernel.components.PythonWrapper.runCode(PythonWrapper.java:655)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:650)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:625)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:620)
+	at cad.core.kernel.components.PythonWrapper.execute(PythonWrapper.java:665)
+	at cad.core.kernel.components.PythonWrapper.executeNewCommand(PythonWrapper.java:783)
+	at cad.core.kernel.KernelModule.executeNewCommand(KernelModule.java:104)
+	at cad.core.kernel.actions.implementation.type.CreateInstanceAction.doAction(CreateInstanceAction.java:108)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.flux.frontal.actions.implementation.type.CreateLineBoxAction.postAct(CreateLineBoxAction.java:105)
+	at cad.flux.frontal.actions.implementation.type.CreateLineBoxAction.interpret(CreateLineBoxAction.java:142)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:296)
+	at cad.core.frontal.frontalthread.WorkerThreadsManager.requestExecuteImplementer(WorkerThreadsManager.java:247)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDialogBox.doAction(FrontalDialogBox.java:259)
+	at cad.core.frontal.components.box.validator.AutoCloseFrontalDialogBoxValidator$DisposeAction.internalRun(AutoCloseFrontalDialogBoxValidator.java:66)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+Delete the following entities is impossible :
+Line[3]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+##########################################################################
+Stack trace :
+stdcom.error.JavaException: Delete the following entities is impossible :
+Line[3]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+	at cad.core.kernel.components.TransactionDeleteInstance.addWarningUndeletebaleInstances(TransactionDeleteInstance.java:641)
+	at cad.core.kernel.components.TransactionDeleteInstance.commit(TransactionDeleteInstance.java:450)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:286)
+	at cad.core.kernel.components.TransactionManager.processTransactionDeleteInstance(TransactionManager.java:812)
+	at cad.core.kernel.components.TransactionManager.deleteProjectInstance(TransactionManager.java:831)
+	at cad.core.kernel.Supervisor.deleteProjectInstance(Supervisor.java:1616)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:486)
+	at org.python.core.PyObject.__call__(PyObject.java:490)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.deleteObject$247(pydb.py:2234)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:150)
+	at org.python.core.PyFunction.__call__(PyFunction.java:426)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.delete$88(pydb.py:892)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:134)
+	at org.python.core.PyFunction.__call__(PyFunction.java:416)
+	at org.python.core.PyMethod.__call__(PyMethod.java:126)
+	at org.python.pycode._pyx192.f$0(<string>:1)
+	at org.python.pycode._pyx192.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.DeleteInstanceAction.doAction(DeleteInstanceAction.java:79)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.actDelete(DeleteInstanceAction.java:183)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.act(DeleteInstanceAction.java:214)
+	at cad.core.frontal.actions.implementation.ModlessImplementer.internalRun(ModlessImplementer.java:64)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+Delete the following entities is impossible :
+Line[3]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+##########################################################################
+Stack trace :
+stdcom.error.JavaException: Delete the following entities is impossible :
+Line[3]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+	at cad.core.kernel.components.TransactionDeleteInstance.addWarningUndeletebaleInstances(TransactionDeleteInstance.java:641)
+	at cad.core.kernel.components.TransactionDeleteInstance.commit(TransactionDeleteInstance.java:450)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:286)
+	at cad.core.kernel.components.TransactionManager.processTransactionDeleteInstance(TransactionManager.java:812)
+	at cad.core.kernel.components.TransactionManager.deleteProjectInstance(TransactionManager.java:831)
+	at cad.core.kernel.Supervisor.deleteProjectInstance(Supervisor.java:1616)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:486)
+	at org.python.core.PyObject.__call__(PyObject.java:490)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.deleteObject$247(pydb.py:2234)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:150)
+	at org.python.core.PyFunction.__call__(PyFunction.java:426)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.delete$88(pydb.py:892)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:134)
+	at org.python.core.PyFunction.__call__(PyFunction.java:416)
+	at org.python.core.PyMethod.__call__(PyMethod.java:126)
+	at org.python.pycode._pyx195.f$0(<string>:1)
+	at org.python.pycode._pyx195.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.DeleteInstanceAction.doAction(DeleteInstanceAction.java:79)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.actDelete(DeleteInstanceAction.java:183)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.act(DeleteInstanceAction.java:214)
+	at cad.core.frontal.actions.implementation.ModlessImplementer.internalRun(ModlessImplementer.java:64)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+Delete the following entities is impossible :
+Point[8]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+##########################################################################
+Stack trace :
+stdcom.error.JavaException: Delete the following entities is impossible :
+Point[8]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+	at cad.core.kernel.components.TransactionDeleteInstance.addWarningUndeletebaleInstances(TransactionDeleteInstance.java:641)
+	at cad.core.kernel.components.TransactionDeleteInstance.commit(TransactionDeleteInstance.java:450)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:286)
+	at cad.core.kernel.components.TransactionManager.processTransactionDeleteInstance(TransactionManager.java:812)
+	at cad.core.kernel.components.TransactionManager.deleteProjectInstance(TransactionManager.java:831)
+	at cad.core.kernel.Supervisor.deleteProjectInstance(Supervisor.java:1616)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:486)
+	at org.python.core.PyObject.__call__(PyObject.java:490)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.deleteObject$247(pydb.py:2234)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:150)
+	at org.python.core.PyFunction.__call__(PyFunction.java:426)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.delete$88(pydb.py:892)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:134)
+	at org.python.core.PyFunction.__call__(PyFunction.java:416)
+	at org.python.core.PyMethod.__call__(PyMethod.java:126)
+	at org.python.pycode._pyx213.f$0(<string>:1)
+	at org.python.pycode._pyx213.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.DeleteInstanceAction.doAction(DeleteInstanceAction.java:79)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.actDelete(DeleteInstanceAction.java:183)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.act(DeleteInstanceAction.java:214)
+	at cad.core.frontal.actions.implementation.ModlessImplementer.internalRun(ModlessImplementer.java:64)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+POINT already existing
+Failed to create a new instance of Point.
+Can not execute the following command :
+lastInstance = PointCoordinates(color=Color['Grey'],
+                 visibility=Visibility['VISIBLE'],
+                 coordSys=CoordSys['STATOR'],
+                 uvw=['STAT_DIA/2-YOKE_THICK-TOOTH_LEN',
+                      '-Asind(0.5*TOOTH_TIP_THICK/(STAT_DIA/2-YOKE_THICK-TOOTH_LEN))-R'],
+                 nature=Nature['STANDARD'])
+
+##########################################################################
+Stack trace :
+None
+##########################################################################
+
+Error message :
+Zero angle or angle greater than 2 PI
+Failed to modify an instance.
+Can not execute the following command :
+startMacroTransaction()
+Line[6].angle='-90'
+
+endMacroTransaction()
+
+##########################################################################
+Stack trace :
+None
+##########################################################################
+
+Error message :
+Failed execution
+ 
+Failed to modify an instance.
+Can not execute the following command :
+startMacroTransaction()
+Line[6].angle='-90'
+
+endMacroTransaction()
+
+##########################################################################
+Stack trace :
+stdcom.error.SoftwareFortranException: Failed execution
+ 
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.evaluateInstances(Native Method)
+	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.evaluateInstances(FGCProjectDbAdapter.java:1145)
+	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.evaluateProjectInstances(FGCProjectDbAdapter.java:1069)
+	at cad.core.kernel.dbmanager.DbManager.evaluateProjectInstances(DbManager.java:2096)
+	at cad.flux.kernel.components.FGTransactionModifyInstance.processDBEvaluation(FGTransactionModifyInstance.java:408)
+	at cad.core.kernel.components.TransactionModifyInstance.commit(TransactionModifyInstance.java:660)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:298)
+	at cad.core.kernel.components.TransactionManager.processTransactionModifyInstance(TransactionManager.java:450)
+	at cad.core.kernel.components.TransactionManager.setFieldValue(TransactionManager.java:483)
+	at cad.core.kernel.Supervisor.setFieldValue(Supervisor.java:1709)
+	at jdk.internal.reflect.GeneratedMethodAccessor371.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:521)
+	at org.python.core.PyObject.__call__(PyObject.java:526)
+	at org.python.core.PyMethod.__call__(PyMethod.java:171)
+	at pydb$py.setFieldValue$227(pydb.py:1838)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
+	at org.python.core.PyFunction.__call__(PyFunction.java:485)
+	at org.python.core.PyMethod.__call__(PyMethod.java:187)
+	at pydb$py.__setattr__$87(pydb.py:886)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
+	at org.python.core.PyFunction.__call__(PyFunction.java:437)
+	at org.python.core.PyFunction.__call__(PyFunction.java:431)
+	at org.python.core.PyInstance.instance___setattr__(PyInstance.java:303)
+	at org.python.core.PyInstance.__setattr__(PyInstance.java:280)
+	at org.python.pycode._pyx343.f$0(<string>:1)
+	at org.python.pycode._pyx343.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.EditInstanceAction.doAction(EditInstanceAction.java:152)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.postAct(EditInstanceAction.java:164)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.postAct(FGEditInstanceAction.java:199)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.interpret(EditInstanceAction.java:182)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.interpret(FGEditInstanceAction.java:122)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:296)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+Delete the following entities is impossible :
+ParameterGeom[R1]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+##########################################################################
+Stack trace :
+stdcom.error.JavaException: Delete the following entities is impossible :
+ParameterGeom[R1]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+	at cad.core.kernel.components.TransactionDeleteInstance.addWarningUndeletebaleInstances(TransactionDeleteInstance.java:641)
+	at cad.core.kernel.components.TransactionDeleteInstance.commit(TransactionDeleteInstance.java:450)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:286)
+	at cad.core.kernel.components.TransactionManager.processTransactionDeleteInstance(TransactionManager.java:812)
+	at cad.core.kernel.components.TransactionManager.deleteProjectInstance(TransactionManager.java:831)
+	at cad.core.kernel.Supervisor.deleteProjectInstance(Supervisor.java:1616)
+	at jdk.internal.reflect.GeneratedMethodAccessor380.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:486)
+	at org.python.core.PyObject.__call__(PyObject.java:490)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.deleteObject$247(pydb.py:2234)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:150)
+	at org.python.core.PyFunction.__call__(PyFunction.java:426)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.delete$88(pydb.py:892)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:134)
+	at org.python.core.PyFunction.__call__(PyFunction.java:416)
+	at org.python.core.PyMethod.__call__(PyMethod.java:126)
+	at org.python.pycode._pyx451.f$0(<string>:1)
+	at org.python.pycode._pyx451.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.DeleteInstanceAction.doAction(DeleteInstanceAction.java:79)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.actDelete(DeleteInstanceAction.java:183)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.act(DeleteInstanceAction.java:214)
+	at cad.core.frontal.actions.implementation.ModlessImplementer.internalRun(ModlessImplementer.java:64)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+name : this name has already been used by another entity. 
+Transaction failed.
+Failed to modify an instance.
+Can not execute the following command :
+startMacroTransaction()
+ParameterGeom['R'].name='R1'
+
+endMacroTransaction()
+
+##########################################################################
+Stack trace :
+stdcom.error.JavaException: name : this name has already been used by another entity. 
+Transaction failed.
+	at cad.core.kernel.components.TransactionModifyInstance.processDBModification(TransactionModifyInstance.java:801)
+	at cad.core.kernel.components.TransactionManager.processTransactionModifyInstance(TransactionManager.java:449)
+	at cad.core.kernel.components.TransactionManager.setFieldValue(TransactionManager.java:483)
+	at cad.core.kernel.Supervisor.setFieldValue(Supervisor.java:1709)
+	at jdk.internal.reflect.GeneratedMethodAccessor371.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:521)
+	at org.python.core.PyObject.__call__(PyObject.java:526)
+	at org.python.core.PyMethod.__call__(PyMethod.java:171)
+	at pydb$py.setFieldValue$227(pydb.py:1838)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
+	at org.python.core.PyFunction.__call__(PyFunction.java:485)
+	at org.python.core.PyMethod.__call__(PyMethod.java:187)
+	at pydb$py.__setattr__$87(pydb.py:886)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
+	at org.python.core.PyFunction.__call__(PyFunction.java:437)
+	at org.python.core.PyFunction.__call__(PyFunction.java:431)
+	at org.python.core.PyInstance.instance___setattr__(PyInstance.java:303)
+	at org.python.core.PyInstance.__setattr__(PyInstance.java:280)
+	at org.python.pycode._pyx454.f$0(<string>:1)
+	at org.python.pycode._pyx454.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.EditInstanceAction.doAction(EditInstanceAction.java:152)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.postAct(EditInstanceAction.java:164)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.postAct(FGEditInstanceAction.java:199)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.interpret(EditInstanceAction.java:182)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.interpret(FGEditInstanceAction.java:122)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:296)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+  *** Too many values : String too long
+Failed execution
+Asind(0.5*TOOTH_THICK/(STAT_DIA/2-YOKE_THICK)) + 180/pi * 5/(STAT_DIA/2-YOKE_THICK)
+Asind(0.5*TOOTH_THICK/(STAT_DIA/2-YOKE_THICK)) + 180/pi * 5/(STAT_DIA/2-YOKE_THI
+Failed to modify an instance.
+Can not execute the following command :
+startMacroTransaction()
+Point[2].uvw=['STAT_DIA/2-YOKE_THICK',
+              'Asind(0.5*TOOTH_THICK/(STAT_DIA/2-YOKE_THICK)) + 180/pi * 5/(STAT_DIA/2-YOKE_THICK)',
+              '0']
+
+endMacroTransaction()
+
+##########################################################################
+Stack trace :
+copystringarrayjavatofortran => Java to Fortran conversion string failed
+setFieldStringValue => failed
+stdcom.error.SoftwareFortranException:   *** Too many values : String too long
+Failed execution
+Asind(0.5*TOOTH_THICK/(STAT_DIA/2-YOKE_THICK)) + 180/pi * 5/(STAT_DIA/2-YOKE_THICK)
+Asind(0.5*TOOTH_THICK/(STAT_DIA/2-YOKE_THICK)) + 180/pi * 5/(STAT_DIA/2-YOKE_THI
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.setFieldStringValue(Native Method)
+	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.convertPseudoIntrinsicTypes(FGCProjectDbAdapter.java:5319)
+	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.setFieldSingleValue(FGCProjectDbAdapter.java:4480)
+	at cad.core.kernel.dbmanager.DbManager.setFieldSingleValue(DbManager.java:2321)
+	at cad.core.kernel.components.TransactionModifyInstance.executeDBModification(TransactionModifyInstance.java:883)
+	at cad.core.kernel.components.TransactionModifyInstance.processDBModification(TransactionModifyInstance.java:810)
+	at cad.core.kernel.components.TransactionManager.processTransactionModifyInstance(TransactionManager.java:449)
+	at cad.core.kernel.components.TransactionManager.setFieldValue(TransactionManager.java:483)
+	at cad.core.kernel.Supervisor.setFieldValue(Supervisor.java:1709)
+	at jdk.internal.reflect.GeneratedMethodAccessor371.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:521)
+	at org.python.core.PyObject.__call__(PyObject.java:526)
+	at org.python.core.PyMethod.__call__(PyMethod.java:171)
+	at pydb$py.setFieldValue$227(pydb.py:1838)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
+	at org.python.core.PyFunction.__call__(PyFunction.java:485)
+	at org.python.core.PyMethod.__call__(PyMethod.java:187)
+	at pydb$py.__setattr__$87(pydb.py:886)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
+	at org.python.core.PyFunction.__call__(PyFunction.java:437)
+	at org.python.core.PyFunction.__call__(PyFunction.java:431)
+	at org.python.core.PyInstance.instance___setattr__(PyInstance.java:303)
+	at org.python.core.PyInstance.__setattr__(PyInstance.java:280)
+	at org.python.pycode._pyx597.f$0(<string>:1)
+	at org.python.pycode._pyx597.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.EditInstanceAction.doAction(EditInstanceAction.java:152)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.postAct(EditInstanceAction.java:164)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.postAct(FGEditInstanceAction.java:199)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.interpret(EditInstanceAction.java:182)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.interpret(FGEditInstanceAction.java:122)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:306)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+  *** Too many values : String too long
+Failed execution
+Asind(0.5*TOOTH_THICK/(STAT_DIA/2-YOKE_THICK)) + 180/pi() * 5/(STAT_DIA/2-YOKE_THICK)
+Asind(0.5*TOOTH_THICK/(STAT_DIA/2-YOKE_THICK)) + 180/pi() * 5/(STAT_DIA/2-YOKE_T
+Failed to modify an instance.
+Can not execute the following command :
+startMacroTransaction()
+Point[2].uvw=['STAT_DIA/2-YOKE_THICK',
+              'Asind(0.5*TOOTH_THICK/(STAT_DIA/2-YOKE_THICK)) + 180/pi() * 5/(STAT_DIA/2-YOKE_THICK)',
+              '0']
+
+endMacroTransaction()
+
+##########################################################################
+Stack trace :
+copystringarrayjavatofortran => Java to Fortran conversion string failed
+setFieldStringValue => failed
+stdcom.error.SoftwareFortranException:   *** Too many values : String too long
+Failed execution
+Asind(0.5*TOOTH_THICK/(STAT_DIA/2-YOKE_THICK)) + 180/pi() * 5/(STAT_DIA/2-YOKE_THICK)
+Asind(0.5*TOOTH_THICK/(STAT_DIA/2-YOKE_THICK)) + 180/pi() * 5/(STAT_DIA/2-YOKE_T
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.setFieldStringValue(Native Method)
+	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.convertPseudoIntrinsicTypes(FGCProjectDbAdapter.java:5319)
+	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.setFieldSingleValue(FGCProjectDbAdapter.java:4480)
+	at cad.core.kernel.dbmanager.DbManager.setFieldSingleValue(DbManager.java:2321)
+	at cad.core.kernel.components.TransactionModifyInstance.executeDBModification(TransactionModifyInstance.java:883)
+	at cad.core.kernel.components.TransactionModifyInstance.processDBModification(TransactionModifyInstance.java:810)
+	at cad.core.kernel.components.TransactionManager.processTransactionModifyInstance(TransactionManager.java:449)
+	at cad.core.kernel.components.TransactionManager.setFieldValue(TransactionManager.java:483)
+	at cad.core.kernel.Supervisor.setFieldValue(Supervisor.java:1709)
+	at jdk.internal.reflect.GeneratedMethodAccessor371.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:521)
+	at org.python.core.PyObject.__call__(PyObject.java:526)
+	at org.python.core.PyMethod.__call__(PyMethod.java:171)
+	at pydb$py.setFieldValue$227(pydb.py:1838)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
+	at org.python.core.PyFunction.__call__(PyFunction.java:485)
+	at org.python.core.PyMethod.__call__(PyMethod.java:187)
+	at pydb$py.__setattr__$87(pydb.py:886)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
+	at org.python.core.PyFunction.__call__(PyFunction.java:437)
+	at org.python.core.PyFunction.__call__(PyFunction.java:431)
+	at org.python.core.PyInstance.instance___setattr__(PyInstance.java:303)
+	at org.python.core.PyInstance.__setattr__(PyInstance.java:280)
+	at org.python.pycode._pyx600.f$0(<string>:1)
+	at org.python.pycode._pyx600.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.EditInstanceAction.doAction(EditInstanceAction.java:152)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.postAct(EditInstanceAction.java:164)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.postAct(FGEditInstanceAction.java:199)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.interpret(EditInstanceAction.java:182)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.interpret(FGEditInstanceAction.java:122)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:306)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+Delete the following entities is impossible :
+Point[1]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+##########################################################################
+Stack trace :
+stdcom.error.JavaException: Delete the following entities is impossible :
+Point[1]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+	at cad.core.kernel.components.TransactionDeleteInstance.addWarningUndeletebaleInstances(TransactionDeleteInstance.java:641)
+	at cad.core.kernel.components.TransactionDeleteInstance.commit(TransactionDeleteInstance.java:450)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:286)
+	at cad.core.kernel.components.TransactionManager.processTransactionDeleteInstance(TransactionManager.java:812)
+	at cad.core.kernel.components.TransactionManager.deleteProjectInstance(TransactionManager.java:831)
+	at cad.core.kernel.Supervisor.deleteProjectInstance(Supervisor.java:1616)
+	at jdk.internal.reflect.GeneratedMethodAccessor380.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:486)
+	at org.python.core.PyObject.__call__(PyObject.java:490)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.deleteObject$247(pydb.py:2234)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:150)
+	at org.python.core.PyFunction.__call__(PyFunction.java:426)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.delete$88(pydb.py:892)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:134)
+	at org.python.core.PyFunction.__call__(PyFunction.java:416)
+	at org.python.core.PyMethod.__call__(PyMethod.java:126)
+	at org.python.pycode._pyx762.f$0(<string>:1)
+	at org.python.pycode._pyx762.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.DeleteInstanceAction.doAction(DeleteInstanceAction.java:79)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.actDelete(DeleteInstanceAction.java:183)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.act(DeleteInstanceAction.java:214)
+	at cad.core.frontal.actions.implementation.ModlessImplementer.internalRun(ModlessImplementer.java:64)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+MAGNET_ANGLE is not a valid parameter name
+Failed to modify an instance.
+Can not execute the following command :
+startMacroTransaction()
+Point[247].uvw=['ROTOR_DIA/2+MANGNET_THICK',
+                'MAGNET_ANGLE',
+                '0']
+
+endMacroTransaction()
+
+##########################################################################
+Stack trace :
+setFieldStringValue => failed
+##########################################################################
+
+Error message :
+PH1-P
+PH1?P
+Invalid character(s) in the name
+Failed to create a new instance of Face region.
+Can not execute the following command :
+lastInstance = RegionFace(name='PH1-P',
+           visibility=Visibility['VISIBLE'])
+
+##########################################################################
+Stack trace :
+None
+##########################################################################
+
+Error message :
+Delete the following entities is impossible :
+Transf[PROPAGATION_ROTOR]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+##########################################################################
+Stack trace :
+stdcom.error.JavaException: Delete the following entities is impossible :
+Transf[PROPAGATION_ROTOR]  used by others entities.
+.
+Check that they are not used by another objects by using "Find usages" method.
+	at cad.core.kernel.components.TransactionDeleteInstance.addWarningUndeletebaleInstances(TransactionDeleteInstance.java:641)
+	at cad.core.kernel.components.TransactionDeleteInstance.commit(TransactionDeleteInstance.java:450)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:286)
+	at cad.core.kernel.components.TransactionManager.processTransactionDeleteInstance(TransactionManager.java:812)
+	at cad.core.kernel.components.TransactionManager.deleteProjectInstance(TransactionManager.java:831)
+	at cad.core.kernel.Supervisor.deleteProjectInstance(Supervisor.java:1616)
+	at jdk.internal.reflect.GeneratedMethodAccessor380.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:486)
+	at org.python.core.PyObject.__call__(PyObject.java:490)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.deleteObject$247(pydb.py:2234)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:150)
+	at org.python.core.PyFunction.__call__(PyFunction.java:426)
+	at org.python.core.PyMethod.__call__(PyMethod.java:141)
+	at pydb$py.delete$88(pydb.py:892)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:134)
+	at org.python.core.PyFunction.__call__(PyFunction.java:416)
+	at org.python.core.PyMethod.__call__(PyMethod.java:126)
+	at org.python.pycode._pyx1035.f$0(<string>:1)
+	at org.python.pycode._pyx1035.call_function(<string>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.DeleteInstanceAction.doAction(DeleteInstanceAction.java:79)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.actDelete(DeleteInstanceAction.java:183)
+	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.act(DeleteInstanceAction.java:214)
+	at cad.core.frontal.actions.implementation.ModlessImplementer.internalRun(ModlessImplementer.java:64)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+WARNING Geometry is not correct and needs to be corrected.
+Face-point intersection(s)
+Point 304 intersects face 37
+Point 305 intersects face 37
+Point 306 intersects face 37
+Point 307 intersects face 37
+Point 308 intersects face 37
+Point 309 intersects face 37
+Point 310 intersects face 37
+Point 311 intersects face 37
+
+##########################################################################
+Stack trace :
+None
+##########################################################################
+
+Error message :
+loadCoordTriangTopo : Execution failed.
+Failed execution
+##########################################################################
+Stack trace :
+LoadCoordTriangTopo => Incorrect number of normal vector
+LoadCoordTriangTopo => Failed
+loadCoordTriangTopo => failed
+stdcom.error.SoftwareFortranException: loadCoordTriangTopo : Execution failed.
+Failed execution
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.loadCoordTriangTopo(Native Method)
+	at jdk.internal.reflect.GeneratedMethodAccessor388.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at cad.core.kernel.exporteddata.entity.DataManager.updateSimpleCoordinates(DataManager.java:1242)
+	at cad.core.kernel.exporteddata.entity.DataManager.setField(DataManager.java:618)
+	at cad.flux.kernel.exporteddata.entity.FGDataManager.setField(FGDataManager.java:662)
+	at cad.core.kernel.exporteddata.DocumentManager.getAllInstances(DocumentManager.java:1250)
+	at cad.flux.kernel.exporteddata.FGDocumentManager.getAllInstances(FGDocumentManager.java:312)
+	at cad.core.kernel.encoder.InstanceServerRequestsInputPlug.getAllInstances(InstanceServerRequestsInputPlug.java:152)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsRouter.getAllInstances(InstanceServerRequestsRouter.java:41)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsOutputPlug.getAllInstances(InstanceServerRequestsOutputPlug.java:66)
+	at cad.core.frontal.decoder.FrontalDecoder.getAllInstances(FrontalDecoder.java:733)
+	at cad.core.frontal.data.Type.updateInstances(Type.java:805)
+	at cad.core.frontal.data.TypesManager.updateModifiedInstancesTypes(TypesManager.java:452)
+	at cad.core.frontal.document.Document.updateInstances(Document.java:1122)
+	at cad.core.frontal.document.Document.updateDatabase(Document.java:1140)
+	at cad.core.frontal.document.display.DisplaysComponentManager.displaysListUpdated(DisplaysComponentManager.java:293)
+	at cad.core.frontal.encoder.DisplayListenerNotificationsInputPlug.displaysListUpdated(DisplayListenerNotificationsInputPlug.java:92)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsRouter.displaysListUpdated(DisplayListenerNotificationsRouter.java:50)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsOutputPlug.displaysListUpdated(DisplayListenerNotificationsOutputPlug.java:71)
+	at cad.core.kernel.decoder.KernelDecoder.displaysListUpdated(KernelDecoder.java:882)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.internalUpdateDisplays(DefaultDisplaysManager.java:214)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.updateDisplays(DefaultDisplaysManager.java:677)
+	at cad.core.kernel.exporteddata.DocumentManager.stateChanged(DocumentManager.java:498)
+	at cad.core.kernel.Supervisor.stateChanged(Supervisor.java:1038)
+	at cad.core.common.dynamic.states.StateProject.manageState(StateProject.java:411)
+	at cad.core.common.dynamic.states.StateProject.setState(StateProject.java:544)
+	at cad.core.kernel.Supervisor.executeUndo(Supervisor.java:1790)
+	at cad.core.kernel.encoder.UndoRequestsInputPlug.executeUndoCommand(UndoRequestsInputPlug.java:64)
+	at stdcom.protocole.undorequests.UndoRequestsRouter.executeUndoCommand(UndoRequestsRouter.java:32)
+	at stdcom.protocole.undorequests.UndoRequestsOutputPlug.executeUndoCommand(UndoRequestsOutputPlug.java:57)
+	at cad.core.frontal.decoder.FrontalDecoder.executeUndoCommand(FrontalDecoder.java:1594)
+	at cad.core.frontal.document.undo.UndoManager$UndoMultithreadedAction.internalRun(UndoManager.java:239)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+LoadCoordTriangTopo => Incorrect number of normal vector
+LoadCoordTriangTopo => Failed
+loadCoordTriangTopo => failed
+stdcom.error.SoftwareFortranException: loadCoordTriangTopo : Execution failed.
+Failed execution
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.loadCoordTriangTopo(Native Method)
+	at jdk.internal.reflect.GeneratedMethodAccessor388.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at cad.core.kernel.exporteddata.entity.DataManager.updateSimpleCoordinates(DataManager.java:1242)
+	at cad.core.kernel.exporteddata.entity.DataManager.setField(DataManager.java:618)
+	at cad.flux.kernel.exporteddata.entity.FGDataManager.setField(FGDataManager.java:662)
+	at cad.core.kernel.exporteddata.DocumentManager.getAllInstances(DocumentManager.java:1250)
+	at cad.flux.kernel.exporteddata.FGDocumentManager.getAllInstances(FGDocumentManager.java:312)
+	at cad.core.kernel.encoder.InstanceServerRequestsInputPlug.getAllInstances(InstanceServerRequestsInputPlug.java:152)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsRouter.getAllInstances(InstanceServerRequestsRouter.java:41)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsOutputPlug.getAllInstances(InstanceServerRequestsOutputPlug.java:66)
+	at cad.core.frontal.decoder.FrontalDecoder.getAllInstances(FrontalDecoder.java:733)
+	at cad.core.frontal.data.Type.updateInstances(Type.java:805)
+	at cad.core.frontal.data.TypesManager.updateModifiedInstancesTypes(TypesManager.java:452)
+	at cad.core.frontal.document.Document.updateInstances(Document.java:1122)
+	at cad.core.frontal.document.Document.updateDatabase(Document.java:1140)
+	at cad.core.frontal.document.display.DisplaysComponentManager.displaysListUpdated(DisplaysComponentManager.java:293)
+	at cad.core.frontal.encoder.DisplayListenerNotificationsInputPlug.displaysListUpdated(DisplayListenerNotificationsInputPlug.java:92)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsRouter.displaysListUpdated(DisplayListenerNotificationsRouter.java:50)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsOutputPlug.displaysListUpdated(DisplayListenerNotificationsOutputPlug.java:71)
+	at cad.core.kernel.decoder.KernelDecoder.displaysListUpdated(KernelDecoder.java:882)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.internalUpdateDisplays(DefaultDisplaysManager.java:214)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.updateDisplays(DefaultDisplaysManager.java:677)
+	at cad.core.kernel.exporteddata.DocumentManager.stateChanged(DocumentManager.java:498)
+	at cad.core.kernel.Supervisor.stateChanged(Supervisor.java:1038)
+	at cad.core.common.dynamic.states.StateProject.manageState(StateProject.java:411)
+	at cad.core.common.dynamic.states.StateProject.setState(StateProject.java:544)
+	at cad.core.kernel.Supervisor.executeUndo(Supervisor.java:1790)
+	at cad.core.kernel.encoder.UndoRequestsInputPlug.executeUndoCommand(UndoRequestsInputPlug.java:64)
+	at stdcom.protocole.undorequests.UndoRequestsRouter.executeUndoCommand(UndoRequestsRouter.java:32)
+	at stdcom.protocole.undorequests.UndoRequestsOutputPlug.executeUndoCommand(UndoRequestsOutputPlug.java:57)
+	at cad.core.frontal.decoder.FrontalDecoder.executeUndoCommand(FrontalDecoder.java:1594)
+	at cad.core.frontal.document.undo.UndoManager$UndoMultithreadedAction.internalRun(UndoManager.java:239)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+loadCoordTriangTopo : Execution failed.
+Failed execution
+##########################################################################
+Stack trace :
+LoadCoordTriangTopo => Incorrect number of normal vector
+LoadCoordTriangTopo => Failed
+loadCoordTriangTopo => failed
+stdcom.error.SoftwareFortranException: loadCoordTriangTopo : Execution failed.
+Failed execution
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.loadCoordTriangTopo(Native Method)
+	at jdk.internal.reflect.GeneratedMethodAccessor388.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at cad.core.kernel.exporteddata.entity.DataManager.updateSimpleCoordinates(DataManager.java:1242)
+	at cad.core.kernel.exporteddata.entity.DataManager.setField(DataManager.java:618)
+	at cad.flux.kernel.exporteddata.entity.FGDataManager.setField(FGDataManager.java:662)
+	at cad.core.kernel.exporteddata.DocumentManager.getAllInstances(DocumentManager.java:1250)
+	at cad.flux.kernel.exporteddata.FGDocumentManager.getAllInstances(FGDocumentManager.java:312)
+	at cad.core.kernel.encoder.InstanceServerRequestsInputPlug.getAllInstances(InstanceServerRequestsInputPlug.java:152)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsRouter.getAllInstances(InstanceServerRequestsRouter.java:41)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsOutputPlug.getAllInstances(InstanceServerRequestsOutputPlug.java:66)
+	at cad.core.frontal.decoder.FrontalDecoder.getAllInstances(FrontalDecoder.java:733)
+	at cad.core.frontal.data.Type.updateInstances(Type.java:805)
+	at cad.core.frontal.data.TypesManager.updateModifiedInstancesTypes(TypesManager.java:452)
+	at cad.core.frontal.document.Document.updateInstances(Document.java:1122)
+	at cad.core.frontal.document.Document.updateDatabase(Document.java:1140)
+	at cad.core.frontal.document.display.DisplaysComponentManager.displaysListUpdated(DisplaysComponentManager.java:293)
+	at cad.core.frontal.encoder.DisplayListenerNotificationsInputPlug.displaysListUpdated(DisplayListenerNotificationsInputPlug.java:92)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsRouter.displaysListUpdated(DisplayListenerNotificationsRouter.java:50)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsOutputPlug.displaysListUpdated(DisplayListenerNotificationsOutputPlug.java:71)
+	at cad.core.kernel.decoder.KernelDecoder.displaysListUpdated(KernelDecoder.java:882)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.internalUpdateDisplays(DefaultDisplaysManager.java:214)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.updateDisplays(DefaultDisplaysManager.java:677)
+	at cad.core.kernel.exporteddata.DocumentManager.stateChanged(DocumentManager.java:486)
+	at cad.core.kernel.Supervisor.stateChanged(Supervisor.java:1038)
+	at cad.core.common.dynamic.states.StateProject.manageState(StateProject.java:411)
+	at cad.core.common.dynamic.states.StateProject.setState(StateProject.java:522)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:332)
+	at cad.core.kernel.components.TransactionManager.processTransactionCreateInstance(TransactionManager.java:681)
+	at cad.core.kernel.components.TransactionManager.newProjectInstance(TransactionManager.java:768)
+	at cad.flux.kernel.FGSupervisor.newProjectInstance(FGSupervisor.java:3691)
+	at jdk.internal.reflect.GeneratedMethodAccessor374.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:503)
+	at org.python.core.PyObject.__call__(PyObject.java:507)
+	at org.python.core.PyMethod.__call__(PyMethod.java:156)
+	at pydb$py.newObject$215(pydb.py:1750)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
+	at org.python.core.PyFunction.__call__(PyFunction.java:437)
+	at org.python.core.PyMethod.__call__(PyMethod.java:156)
+	at pydb$py.__call__$171(pydb.py:1396)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
+	at org.python.core.PyFunction.__call__(PyFunction.java:485)
+	at org.python.core.PyMethod.instancemethod___call__(PyMethod.java:237)
+	at org.python.core.PyMethod.__call__(PyMethod.java:228)
+	at org.python.core.PyMethod.__call__(PyMethod.java:223)
+	at org.python.core.PyObject.invoke(PyObject.java:3634)
+	at org.python.core.PyInstance.instance___call__(PyInstance.java:377)
+	at org.python.core.PyInstance.__call__(PyInstance.java:372)
+	at org.python.core.PyObject.__call__(PyObject.java:409)
+	at org.python.pycode._pyx1328.f$0(<input>:1)
+	at org.python.pycode._pyx1328.call_function(<input>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:277)
+	at cad.core.kernel.components.PythonWrapper.runCode(PythonWrapper.java:655)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:650)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:625)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:620)
+	at cad.core.kernel.components.PythonWrapper.execute(PythonWrapper.java:665)
+	at cad.core.kernel.components.PythonWrapper.executeNewCommand(PythonWrapper.java:783)
+	at cad.core.kernel.KernelModule.executeNewCommand(KernelModule.java:104)
+	at cad.core.kernel.actions.implementation.type.CreateInstanceAction.doAction(CreateInstanceAction.java:108)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.flux.frontal.actions.implementation.algo.project.CreationLigneSegment.interpret(CreationLigneSegment.java:207)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:296)
+	at cad.core.frontal.frontalthread.WorkerThreadsManager.requestExecuteImplementer(WorkerThreadsManager.java:247)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDialogBox.doAction(FrontalDialogBox.java:259)
+	at cad.core.frontal.components.box.validator.AutoCloseFrontalDialogBoxValidator$DisposeAction.internalRun(AutoCloseFrontalDialogBoxValidator.java:66)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+LoadCoordTriangTopo => Incorrect number of normal vector
+LoadCoordTriangTopo => Failed
+loadCoordTriangTopo => failed
+stdcom.error.SoftwareFortranException: loadCoordTriangTopo : Execution failed.
+Failed execution
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.loadCoordTriangTopo(Native Method)
+	at jdk.internal.reflect.GeneratedMethodAccessor388.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at cad.core.kernel.exporteddata.entity.DataManager.updateSimpleCoordinates(DataManager.java:1242)
+	at cad.core.kernel.exporteddata.entity.DataManager.setField(DataManager.java:618)
+	at cad.flux.kernel.exporteddata.entity.FGDataManager.setField(FGDataManager.java:662)
+	at cad.core.kernel.exporteddata.DocumentManager.getAllInstances(DocumentManager.java:1250)
+	at cad.flux.kernel.exporteddata.FGDocumentManager.getAllInstances(FGDocumentManager.java:312)
+	at cad.core.kernel.encoder.InstanceServerRequestsInputPlug.getAllInstances(InstanceServerRequestsInputPlug.java:152)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsRouter.getAllInstances(InstanceServerRequestsRouter.java:41)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsOutputPlug.getAllInstances(InstanceServerRequestsOutputPlug.java:66)
+	at cad.core.frontal.decoder.FrontalDecoder.getAllInstances(FrontalDecoder.java:733)
+	at cad.core.frontal.data.Type.updateInstances(Type.java:805)
+	at cad.core.frontal.data.TypesManager.updateModifiedInstancesTypes(TypesManager.java:452)
+	at cad.core.frontal.document.Document.updateInstances(Document.java:1122)
+	at cad.core.frontal.document.Document.updateDatabase(Document.java:1140)
+	at cad.core.frontal.document.display.DisplaysComponentManager.displaysListUpdated(DisplaysComponentManager.java:293)
+	at cad.core.frontal.encoder.DisplayListenerNotificationsInputPlug.displaysListUpdated(DisplayListenerNotificationsInputPlug.java:92)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsRouter.displaysListUpdated(DisplayListenerNotificationsRouter.java:50)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsOutputPlug.displaysListUpdated(DisplayListenerNotificationsOutputPlug.java:71)
+	at cad.core.kernel.decoder.KernelDecoder.displaysListUpdated(KernelDecoder.java:882)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.internalUpdateDisplays(DefaultDisplaysManager.java:214)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.updateDisplays(DefaultDisplaysManager.java:677)
+	at cad.core.kernel.exporteddata.DocumentManager.stateChanged(DocumentManager.java:486)
+	at cad.core.kernel.Supervisor.stateChanged(Supervisor.java:1038)
+	at cad.core.common.dynamic.states.StateProject.manageState(StateProject.java:411)
+	at cad.core.common.dynamic.states.StateProject.setState(StateProject.java:522)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:332)
+	at cad.core.kernel.components.TransactionManager.processTransactionCreateInstance(TransactionManager.java:681)
+	at cad.core.kernel.components.TransactionManager.newProjectInstance(TransactionManager.java:768)
+	at cad.flux.kernel.FGSupervisor.newProjectInstance(FGSupervisor.java:3691)
+	at jdk.internal.reflect.GeneratedMethodAccessor374.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:503)
+	at org.python.core.PyObject.__call__(PyObject.java:507)
+	at org.python.core.PyMethod.__call__(PyMethod.java:156)
+	at pydb$py.newObject$215(pydb.py:1750)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
+	at org.python.core.PyFunction.__call__(PyFunction.java:437)
+	at org.python.core.PyMethod.__call__(PyMethod.java:156)
+	at pydb$py.__call__$171(pydb.py:1396)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
+	at org.python.core.PyFunction.__call__(PyFunction.java:485)
+	at org.python.core.PyMethod.instancemethod___call__(PyMethod.java:237)
+	at org.python.core.PyMethod.__call__(PyMethod.java:228)
+	at org.python.core.PyMethod.__call__(PyMethod.java:223)
+	at org.python.core.PyObject.invoke(PyObject.java:3634)
+	at org.python.core.PyInstance.instance___call__(PyInstance.java:377)
+	at org.python.core.PyInstance.__call__(PyInstance.java:372)
+	at org.python.core.PyObject.__call__(PyObject.java:409)
+	at org.python.pycode._pyx1328.f$0(<input>:1)
+	at org.python.pycode._pyx1328.call_function(<input>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:277)
+	at cad.core.kernel.components.PythonWrapper.runCode(PythonWrapper.java:655)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:650)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:625)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:620)
+	at cad.core.kernel.components.PythonWrapper.execute(PythonWrapper.java:665)
+	at cad.core.kernel.components.PythonWrapper.executeNewCommand(PythonWrapper.java:783)
+	at cad.core.kernel.KernelModule.executeNewCommand(KernelModule.java:104)
+	at cad.core.kernel.actions.implementation.type.CreateInstanceAction.doAction(CreateInstanceAction.java:108)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.flux.frontal.actions.implementation.algo.project.CreationLigneSegment.interpret(CreationLigneSegment.java:207)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:296)
+	at cad.core.frontal.frontalthread.WorkerThreadsManager.requestExecuteImplementer(WorkerThreadsManager.java:247)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDialogBox.doAction(FrontalDialogBox.java:259)
+	at cad.core.frontal.components.box.validator.AutoCloseFrontalDialogBoxValidator$DisposeAction.internalRun(AutoCloseFrontalDialogBoxValidator.java:66)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+loadCoordTriangTopo : Execution failed.
+Failed execution
+##########################################################################
+Stack trace :
+LoadCoordTriangTopo => Incorrect number of normal vector
+LoadCoordTriangTopo => Failed
+loadCoordTriangTopo => failed
+stdcom.error.SoftwareFortranException: loadCoordTriangTopo : Execution failed.
+Failed execution
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.loadCoordTriangTopo(Native Method)
+	at jdk.internal.reflect.GeneratedMethodAccessor388.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at cad.core.kernel.exporteddata.entity.DataManager.updateSimpleCoordinates(DataManager.java:1242)
+	at cad.core.kernel.exporteddata.entity.DataManager.setField(DataManager.java:618)
+	at cad.flux.kernel.exporteddata.entity.FGDataManager.setField(FGDataManager.java:662)
+	at cad.core.kernel.exporteddata.DocumentManager.getAllInstances(DocumentManager.java:1250)
+	at cad.flux.kernel.exporteddata.FGDocumentManager.getAllInstances(FGDocumentManager.java:312)
+	at cad.core.kernel.encoder.InstanceServerRequestsInputPlug.getAllInstances(InstanceServerRequestsInputPlug.java:152)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsRouter.getAllInstances(InstanceServerRequestsRouter.java:41)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsOutputPlug.getAllInstances(InstanceServerRequestsOutputPlug.java:66)
+	at cad.core.frontal.decoder.FrontalDecoder.getAllInstances(FrontalDecoder.java:733)
+	at cad.core.frontal.data.Type.updateInstances(Type.java:805)
+	at cad.core.frontal.data.TypesManager.updateModifiedInstancesTypes(TypesManager.java:452)
+	at cad.core.frontal.document.Document.updateInstances(Document.java:1122)
+	at cad.core.frontal.document.Document.updateDatabase(Document.java:1140)
+	at cad.core.frontal.document.display.DisplaysComponentManager.displaysListUpdated(DisplaysComponentManager.java:293)
+	at cad.core.frontal.encoder.DisplayListenerNotificationsInputPlug.displaysListUpdated(DisplayListenerNotificationsInputPlug.java:92)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsRouter.displaysListUpdated(DisplayListenerNotificationsRouter.java:50)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsOutputPlug.displaysListUpdated(DisplayListenerNotificationsOutputPlug.java:71)
+	at cad.core.kernel.decoder.KernelDecoder.displaysListUpdated(KernelDecoder.java:882)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.internalUpdateDisplays(DefaultDisplaysManager.java:214)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.updateDisplays(DefaultDisplaysManager.java:677)
+	at cad.core.kernel.exporteddata.DocumentManager.stateChanged(DocumentManager.java:498)
+	at cad.core.kernel.Supervisor.stateChanged(Supervisor.java:1038)
+	at cad.core.common.dynamic.states.StateProject.manageState(StateProject.java:411)
+	at cad.core.common.dynamic.states.StateProject.setState(StateProject.java:544)
+	at cad.core.kernel.Supervisor.executeUndo(Supervisor.java:1790)
+	at cad.core.kernel.encoder.UndoRequestsInputPlug.executeUndoCommand(UndoRequestsInputPlug.java:64)
+	at stdcom.protocole.undorequests.UndoRequestsRouter.executeUndoCommand(UndoRequestsRouter.java:32)
+	at stdcom.protocole.undorequests.UndoRequestsOutputPlug.executeUndoCommand(UndoRequestsOutputPlug.java:57)
+	at cad.core.frontal.decoder.FrontalDecoder.executeUndoCommand(FrontalDecoder.java:1594)
+	at cad.core.frontal.document.undo.UndoManager$UndoMultithreadedAction.internalRun(UndoManager.java:239)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+LoadCoordTriangTopo => Incorrect number of normal vector
+LoadCoordTriangTopo => Failed
+loadCoordTriangTopo => failed
+stdcom.error.SoftwareFortranException: loadCoordTriangTopo : Execution failed.
+Failed execution
+	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
+	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.loadCoordTriangTopo(Native Method)
+	at jdk.internal.reflect.GeneratedMethodAccessor388.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at cad.core.kernel.exporteddata.entity.DataManager.updateSimpleCoordinates(DataManager.java:1242)
+	at cad.core.kernel.exporteddata.entity.DataManager.setField(DataManager.java:618)
+	at cad.flux.kernel.exporteddata.entity.FGDataManager.setField(FGDataManager.java:662)
+	at cad.core.kernel.exporteddata.DocumentManager.getAllInstances(DocumentManager.java:1250)
+	at cad.flux.kernel.exporteddata.FGDocumentManager.getAllInstances(FGDocumentManager.java:312)
+	at cad.core.kernel.encoder.InstanceServerRequestsInputPlug.getAllInstances(InstanceServerRequestsInputPlug.java:152)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsRouter.getAllInstances(InstanceServerRequestsRouter.java:41)
+	at stdcom.protocole.instanceserverrequests.InstanceServerRequestsOutputPlug.getAllInstances(InstanceServerRequestsOutputPlug.java:66)
+	at cad.core.frontal.decoder.FrontalDecoder.getAllInstances(FrontalDecoder.java:733)
+	at cad.core.frontal.data.Type.updateInstances(Type.java:805)
+	at cad.core.frontal.data.TypesManager.updateModifiedInstancesTypes(TypesManager.java:452)
+	at cad.core.frontal.document.Document.updateInstances(Document.java:1122)
+	at cad.core.frontal.document.Document.updateDatabase(Document.java:1140)
+	at cad.core.frontal.document.display.DisplaysComponentManager.displaysListUpdated(DisplaysComponentManager.java:293)
+	at cad.core.frontal.encoder.DisplayListenerNotificationsInputPlug.displaysListUpdated(DisplayListenerNotificationsInputPlug.java:92)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsRouter.displaysListUpdated(DisplayListenerNotificationsRouter.java:50)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsOutputPlug.displaysListUpdated(DisplayListenerNotificationsOutputPlug.java:71)
+	at cad.core.kernel.decoder.KernelDecoder.displaysListUpdated(KernelDecoder.java:882)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.internalUpdateDisplays(DefaultDisplaysManager.java:214)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.updateDisplays(DefaultDisplaysManager.java:677)
+	at cad.core.kernel.exporteddata.DocumentManager.stateChanged(DocumentManager.java:498)
+	at cad.core.kernel.Supervisor.stateChanged(Supervisor.java:1038)
+	at cad.core.common.dynamic.states.StateProject.manageState(StateProject.java:411)
+	at cad.core.common.dynamic.states.StateProject.setState(StateProject.java:544)
+	at cad.core.kernel.Supervisor.executeUndo(Supervisor.java:1790)
+	at cad.core.kernel.encoder.UndoRequestsInputPlug.executeUndoCommand(UndoRequestsInputPlug.java:64)
+	at stdcom.protocole.undorequests.UndoRequestsRouter.executeUndoCommand(UndoRequestsRouter.java:32)
+	at stdcom.protocole.undorequests.UndoRequestsOutputPlug.executeUndoCommand(UndoRequestsOutputPlug.java:57)
+	at cad.core.frontal.decoder.FrontalDecoder.executeUndoCommand(FrontalDecoder.java:1594)
+	at cad.core.frontal.document.undo.UndoManager$UndoMultithreadedAction.internalRun(UndoManager.java:239)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+##########################################################################
+
+Error message :
+WARNING Geometry is not correct and needs to be corrected.
+Face-point intersection(s)
+Point 304 intersects face 37
+Point 305 intersects face 37
+Point 306 intersects face 37
+Point 307 intersects face 37
+Point 308 intersects face 37
+Point 309 intersects face 37
+Point 310 intersects face 37
+Point 311 intersects face 37
+
+##########################################################################
+Stack trace :
+None
+##########################################################################
+

@@ -1,122 +1,141 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.FLU')
+loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.31.FLU')
 
-ParameterGeom['ALPHA_DEG'].expression='ALPHA*(360/(2*Pi()))'
+deleteMesh()
+
+PointCoordinates[9,8,13,12].color=Color['Red']
 
 
-saveProject()
+deleteMesh()
 
-saveProject()
+lastInstance = TransfRotation3AnglesPivotCoord(name='A_ROTATION_STATOR',
+                                coordSys=CoordSys['STATOR'],
+                                pivotCoord=['0',
+                                            '0'],
+                                rotationAngles=RotationAngles(angleZ='ALPHA_DEG'))
 
-lastInstance = LineArcPivotPoint(color=Color['Grey'],
-                  visibility=Visibility['VISIBLE'],
-                  coordSys=CoordSys['STATOR'],
-                  defPoint=[Point[9],
-                            Point[8],
-                            Point[5]],
-                  nature=Nature['STANDARD'])
+TransfRotation3AnglesPivotPoint['ROTATION_STATOR'].deleteForce()
+lastInstance = LineSegment(color=Color['Grey'],
+            visibility=Visibility['VISIBLE'],
+            defPoint=[Point[1],
+                      Point[2]],
+            nature=Nature['STANDARD'])
 
-LineSegment[14].delete()
-LineSegment[15].delete()
-saveProject()
+lastInstance = LineSegment(color=Color['Grey'],
+            visibility=Visibility['VISIBLE'],
+            defPoint=[Point[2],
+                      Point[7]],
+            nature=Nature['STANDARD'])
 
-SymmetryYaxis['SymmetryYaxis_1'].delete()
-saveProject()
-
-LineSegment[1].delete()
-result = Line[ALL].propagate(transformation=Transf['ROTATION'],
-          repetitionNumber=11)
-
-saveProjectAs('MSAP_v1.1.FLU')
-
-lastInstance = InfiniteBoxDisc(DISCOID=['(S1+S2+S3)*2',
-                         '(S1+S2+S3)*2+2'])
+lastInstance = LineSegment(color=Color['Grey'],
+            visibility=Visibility['VISIBLE'],
+            defPoint=[Point[3],
+                      Point[6]],
+            nature=Nature['STANDARD'])
 
 buildFaces()
 
-saveProject()
+result = PointCoordinates[9].computePointDistance(point=[Point[8]])
 
-saveProjectAs('MSAP_v1.2.FLU')
+result = PointCoordinates[12].computePointDistance(point=[Point[13]])
 
-lastInstance = RegionFace(name='STATOR_FERRO',
-           visibility=Visibility['VISIBLE'],
-           color=Color['Grey'])
+lastInstance = LineArcPivotCoord(color=Color['Grey'],
+                  visibility=Visibility['VISIBLE'],
+                  coordSys=CoordSys['STATOR'],
+                  pivotCoord=['0',
+                              '0'],
+                  defPoint=[Point[141],
+                            Point[142]],
+                  nature=Nature['STANDARD'])
 
-lastInstance = RegionFace(name='AIR',
-           visibility=Visibility['VISIBLE'],
-           color=Color['Blue_Light'])
+PointCoordinates[135].deleteForce()
+lastInstance = LineArcPivotCoord(color=Color['Grey'],
+                  visibility=Visibility['VISIBLE'],
+                  coordSys=CoordSys['STATOR'],
+                  pivotCoord=['0',
+                              '0'],
+                  defPoint=[Point[138],
+                            Point[169]],
+                  nature=Nature['STANDARD'])
 
-lastInstance = RegionFace(name='COIL_1',
-           visibility=Visibility['VISIBLE'])
+buildFaces()
 
-lastInstance = RegionFace(name='COIL_2',
-           visibility=Visibility['VISIBLE'],
-           color=Color['Blue'])
+result = FaceAutomatic[5].propagate(transformation=Transf['ROTATION_ROTOR'],
+          repetitionNumber=11,
+          buildingOption='FacesWithMeshGenerator',
+          regionPropagation='None')
 
-lastInstance = RegionFace(name='COIL_3',
-           visibility=Visibility['VISIBLE'],
-           color=Color['Red'])
-
-RegionFace['COIL_1'].color=Color['Green']
-
-
-assignRegionToFaces(face=[Face[7],
-                          Face[6]],
-                    region=RegionFace['AIR'])
-
-assignRegionToFaces(face=[Face[1],
-                          Face[3],
-                          Face[4],
-                          Face[26],
-                          Face[16],
-                          Face[17],
-                          Face[14],
-                          Face[19]],
-                    region=RegionFace['COIL_1'])
-
-assignRegionToFaces(face=[Face[27],
-                          Face[24],
-                          Face[25],
-                          Face[22],
-                          Face[10],
-                          Face[13],
-                          Face[12],
-                          Face[15]],
-                    region=RegionFace['COIL_2'])
-
-assignRegionToFaces(face=[Face[2],
-                          Face[9],
-                          Face[8],
-                          Face[11],
-                          Face[23],
-                          Face[20],
-                          Face[21],
-                          Face[18]],
-                    region=RegionFace['COIL_3'])
-
-assignRegionToFaces(face=[Face[5]],
-                    region=RegionFace['STATOR_FERRO'])
-
-saveProject()
-
-ParameterGeom['S3'].expression='3'
+InfiniteBox['InfiniteBoxDisc'].DISCOID=['2*(S1+S2+S3)',
+                                        '2*(S1+S2+S3)+20']
 
 
-ParameterGeom['S5'].expression='0.5'
+InfiniteBox['InfiniteBoxDisc'].DISCOID=['2*(S1+S2+S3)',
+                                        '2*(S1+S2+S3)+30']
 
 
-saveProject()
+lastInstance = CoordSysCylindrical(name='stator_cbn',
+                    parentCoordSys=Local(coordSys=CoordSys['XY1']),
+                    origin=['0',
+                            '0'],
+                    rotationAngles=RotationAngles(angleZ='0'),
+                    visibility=Visibility['VISIBLE'])
 
-ParameterGeom['S4'].expression='3'
+saveProjectAs('aaaa.FLU')
+
+lastInstance = ParameterGeom(name='dent_ep',
+              expression='5')
+
+lastInstance = ParameterGeom(name='Stator_dia',
+              expression='125')
+
+lastInstance = ParameterGeom(name='Stator_ep_culasse',
+              expression='5')
+
+lastInstance = PointCoordinates(color=Color['Grey'],
+                 visibility=Visibility['VISIBLE'],
+                 coordSys=CoordSys['STATOR_CBN'],
+                 uvw=['STATOR_DIA/2',
+                      '0'],
+                 nature=Nature['STANDARD'])
+
+lastInstance = PointCoordinates(color=Color['Grey'],
+                 visibility=Visibility['VISIBLE'],
+                 coordSys=CoordSys['STATOR_CBN'],
+                 uvw=['STATOR_DIA/2-STATOR_EP_CULASSE',
+                      'Asind(0.5*DENT_EP/(STATOR_DIA/2-STATOR_EP_CULASSE))'],
+                 nature=Nature['STANDARD'])
+
+lastInstance = PointCoordinates(color=Color['Grey'],
+                 visibility=Visibility['VISIBLE'],
+                 coordSys=CoordSys['STATOR_CBN'],
+                 uvw=['STATOR_DIA/2-STATOR_EP_CULASSE',
+                      '-Asind(0.5*DENT_EP/(STATOR_DIA/2-STATOR_EP_CULASSE))'],
+                 nature=Nature['STANDARD'])
+
+ParameterGeom(name='dent_long',
+              expression='10')
+
+lastInstance = PointCoordinates(color=Color['Grey'],
+                 visibility=Visibility['VISIBLE'],
+                 coordSys=CoordSys['STATOR_CBN'],
+                 uvw=['STATOR_DIA/2-STATOR_EP_CULASSE-DENT_LONG',
+                      'Asind(0.5*DENT_EP/(STATOR_DIA/2-STATOR_EP_CULASSE-dent_long))'],
+                 nature=Nature['STANDARD'])
+
+lastInstance = PointCoordinates(color=Color['Grey'],
+                 visibility=Visibility['VISIBLE'],
+                 coordSys=CoordSys['STATOR_CBN'],
+                 uvw=['STATOR_DIA/2-STATOR_EP_CULASSE-DENT_LONG',
+                      '-Asind(0.5*DENT_EP/(STATOR_DIA/2-STATOR_EP_CULASSE-DENT_LONG))'],
+                 nature=Nature['STANDARD'])
+
+ParameterGeom['DENT_EP'].expression='6'
 
 
-ParameterGeom['S5'].expression='1'
+ParameterGeom['DENT_EP'].expression='4'
 
 
-ParameterGeom['S6'].expression='2'
-
-
-ParameterGeom['S3'].expression='2'
+ParameterGeom['STATOR_EP_CULASSE'].expression='10'
 
 
 saveProject()
