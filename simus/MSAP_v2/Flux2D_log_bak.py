@@ -1,169 +1,130 @@
 #! Flux2D 25.0
-newProject()
+loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v2/MSAP_v2.5.FLU')
 
-GeomMeshOptions[1].meshRelativeEpsilon=1.00000e-05
+cleanAllMeshInformation()
 
-AidedMesh[1].aidedMeshState=AidedMeshInactivated()
+Point[ALL].assignMeshPoint(meshPoint=MeshPoint['MEDIUM'])
 
-SketcherOption[1].magnetizationGrid=MagnetizationGrid(gridActivation='OUI',lengthGridCell=10.0,cellSubdivision=10,subdivisionPoint=10)
+meshLines()
 
-saveProjectAs('MSAP_v2.0.FLU')
+meshFaces()
 
-lastInstance = ParameterGeom(name='EXT_DIA_STAT',
-              expression='125')
+deleteMesh()
 
-lastInstance = ParameterGeom(name='CYL_HEAD_THICKNESS_STAT',
-              expression='5')
-
-lastInstance = ParameterGeom(name='tooth_thickness',
-              expression='2')
-
-lastInstance = ParameterGeom(name='tooth_length',
-              expression='10')
-
-lastInstance = ParameterGeom(name='air_gap_thickness',
-              expression='1')
-
-lastInstance = CoordSysCylindrical(name='STATOR',
-                    parentCoordSys=Local(coordSys=CoordSys['XY1']),
-                    origin=['0',
-                            '0'],
-                    rotationAngles=RotationAngles(angleZ='0'),
-                    visibility=Visibility['VISIBLE'])
-
-lastInstance = CoordSysCylindrical(name='ROTOR',
-                    parentCoordSys=Local(coordSys=CoordSys['XY1']),
-                    origin=['0',
-                            '0'],
-                    rotationAngles=RotationAngles(angleZ='0'),
-                    visibility=Visibility['VISIBLE'])
-
-viewGeometry['MAINVIEW'].setProperties(properties=['fullDevice=true'])
-
-viewGeometry['MAINVIEW'].setProperties(properties=['fullDevice=false'])
-
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['XY1'],
-                 uvw=['EXT_DIA_STAT',
-                      '0'],
-                 nature=Nature['STANDARD'])
-
-Point[1].coordSys=CoordSys['STATOR']
+Point[62,44,43,32,31,22,1,10,214,196,195,177,176,158,157,139,138,120,119,101,100,82,81,63,64,65,66,79,80,45,46,47,60,61,33,34,35,30,29,23,18,2,4,20,21,215,216,229,230,197,198,199,212,213,178,180,179,193,194,159,160,161,174,175,140,141,142,156,155,121,122,123,102,137,136,103,104,117,118,83,84,85,98,99].mesh=MeshPoint['STATOR_IRON_MEDIUM']
 
 
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['STATOR'],
-                 uvw=['EXT_DIA_STAT-CYL_HEAD_THICKNESS_STAT',
-                      '0'],
-                 nature=Nature['STANDARD'])
-
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['STATOR'],
-                 uvw=['EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT',
-                      '0'],
-                 nature=Nature['STANDARD'])
-
-PointCoordinates[3].delete()
-Point[2].uvw=['EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT',
-              '0',
-              '0']
-
-
-Point[1].uvw=['EXT_DIA_STAT/2',
-              '0',
-              '0']
-
-
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['STATOR'],
-                 uvw=['EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT',
-                      '5'],
-                 nature=Nature['STANDARD'])
-
-Point[2].uvw=['EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT',
-              'Asind(0.5*TOOTH_THICKNESS/(EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT))',
-              '0']
-
-
-PointCoordinates[3].delete()
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['XY1'],
-                 uvw=['EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT',
-                      '0'],
-                 nature=Nature['STANDARD'])
-
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['XY1'],
-                 uvw=['EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT',
-                      '-Asind(0.5*TOOTH_THICKNESS/(EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT))'],
-                 nature=Nature['STANDARD'])
-
-PointCoordinates[3].delete()
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['STATOR'],
-                 uvw=['EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT-TOOTH_LENGTH',
-                      'Asind(0.5*TOOTH_THICKNESS/(EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT-TOOTH_LENGTH))'],
-                 nature=Nature['STANDARD'])
-
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['STATOR'],
-                 uvw=['EXT_DIA_STAT/2-CYL_HEAD_THICKNESS_STAT-TOOTH_LENGTH',
-                      '-5'],
-                 nature=Nature['STANDARD'])
-
-ParameterGeom['CYL_HEAD_THICKNESS_STAT'].name='CYL_HEAD_THICK_STAT'
-
-
-ParameterGeom['AIR_GAP_THICKNESS'].name='AIR_GAP_THICK'
-
-
-ParameterGeom['TOOTH_THICKNESS'].name='TOOTH_THICK'
-
-
-Point[5].uvw=['EXT_DIA_STAT/2-CYL_HEAD_THICK_STAT-TOOTH_LENGTH',
-              '-Asind(0.5*TOOTH_THICK/(EXT_DIA_STAT/2-CYL_HEAD_THICK_STAT-TOOTH_LENGTH))',
-              '0']
+PointInfiniteBox[314,318,313,317,312,316,319,315].mesh=MeshPoint['INFINITE']
 
 
 saveProject()
 
-lastInstance = ParameterGeom(name='ALPHA',
-              expression='Pi()/6')
+meshLines()
 
-lastInstance = ParameterGeom(name='ALPHA_DEG',
-              expression='ALPHA*(180/Pi())')
+meshFaces()
 
-ParameterGeom['CYL_HEAD_THICK_STAT'].name='yoke_thick'
+deleteMesh()
 
-
-ParameterGeom['EXT_DIA_STAT'].name='STATOR_DIA'
+Point[257,250,244,241,281,277,273,269,265,261].mesh=MeshPoint['AIR']
 
 
-lastInstance = ParameterGeom(name='TOOTH_TIP_LENGH',
-              expression='7')
+meshLines()
 
-ParameterGeom['TOOTH_TIP_LENGH'].name='TOOTH_TIP_LENGHT'
+meshFaces()
+
+saveProject()
+
+deleteMesh()
+
+meshLines()
+
+PointCoordinates[320].delete()
+saveProject()
+
+Point[114,113,112,326,234,89,88,90,111,91,306,95,94,93,92,233,325,97,96,86,87,70,69,67,68,71,72,73,74,75,76,77,78,232,324,53,52,51,50,49,54,55,56,338,58,48,59,323,231,41,40,38,39,37,36,27,28,26,7,6,42,24,321,3,5,11,334,13,14,15,16,8,9,19,17,25,303,302,304,305,105,106,107,108,109,110,307,235,327,133,135,134,132,131,130,126,124,125,127,128,129,236,328,152,151,150,149,308,148,147,146,145,144,143,329,237,168,169,171,170,309,167,166,165,164,163,162,330,238,189,190,188,187,191,192,181,182,351,184,185,310,239,186,331,206,207,208,209,210,211,201,200,202,203,204,311,205,240,332,223,224,225,226,227,228,217,218,219,220,221,222,322,116,115,154,153,173,172].mesh=MeshPoint['AIR_GAP']
 
 
-ParameterGeom['TOOTH_TIP_LENGHT'].name='TOOTH_TIP_LENGTH'
+Point[291,262,260,259,288,289,258,256,255,286,254,287,251,252,284,253,242,285,245,247,246,248,243,283,300,282,301,280,279,298,278,299,275,276,296,297,274,272,271,294,295,268,270,267,292,293,290,263,264,266].mesh=MeshPoint['MAGNET']
 
 
-lastInstance = ParameterGeom(name='TOOTH_TIP_THICK',
-              expression='4')
+PointCoordinates[249].delete()
+saveProject()
+
+meshLines()
+
+deleteMesh()
+
+meshFaces()
+
+deleteMesh()
+
+FaceAutomatic[73,76,79,82,85,88,91,93,67,71].meshGenerator=MeshGenerator['MAPPED']
+
+
+meshLines()
+
+meshFaces()
 
 saveProject()
 
 saveProject()
 
+checkMesh()
+
+saveProjectAs('MSAP_v2.6.FLU')
+
+meshFaces()
+
+displayArrowsOnMagnet()
+
+Face[68].region=RegionFace['AIR']
+
+
+displayArrowsOnMagnet()
+
+deleteArrows()
+
 saveProject()
+
+Scenario['REFERENCEVALUES'].solve(projectName='MSAP_v2.6.FLU')
+
+displayIsovalues()
+
+saveProjectAs('MSAP_v2.7.FLU')
+
+displayIsovalues()
+
+displayIsolines()
+
+lastInstance = SensorPredefinedMagForce(name='Force',
+                         support=ComputationSupportFaceRegion(region=[RegionFace['MAGNET_1'],
+                                                                      RegionFace['MAGNET_2'],
+                                                                      RegionFace['MAGNET_3'],
+                                                                      RegionFace['MAGNET_4'],
+                                                                      RegionFace['MAGNET_5'],
+                                                                      RegionFace['MAGNET_6'],
+                                                                      RegionFace['MAGNET_7'],
+                                                                      RegionFace['MAGNET_8'],
+                                                                      RegionFace['MAGNET_9'],
+                                                                      RegionFace['MAGNET_10'],
+                                                                      RegionFace['STATOR_IRON']]))
+
+Scenario['REFERENCEVALUES'].deleteAllResults()
+
+Scenario['REFERENCEVALUES'].solve(projectName='MSAP_v2.7.FLU')
+
+saveProject()
+
+evaluateSensors()
+
+predefine['FORCE'].delete()
+saveProject()
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+Scenario['REFERENCEVALUES'].solve(projectName='MSAP_v2.7.FLU')
+
+Scenario['REFERENCEVALUES'].deleteAllResults()
 
 closeProject()
 
