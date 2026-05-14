@@ -1,4 +1,8 @@
-# LaTeX build files
+# =================================================
+# GLOBAL .gitignore - LaTeX & Altair Flux 2D
+# =================================================
+
+# ========= LATEX BUILD FILES =========
 *.aux
 *.log
 *.out
@@ -6,24 +10,12 @@
 *.fls
 *.fdb_latexmk
 *.synctex.gz
-
-# bibliography
 *.bbl
 *.blg
 
-
-
-
-# =========================
-
-# Altair Flux - COMPLETE .gitignore
-
-# =========================
-
-# ========= CORE PROJECT FILES =========
-
-# (à garder explicitement)
-
+# ========= CORE FLUX PROJECT FILES =========
+# On ignore tout par défaut pour ne garder que le nécessaire
+# (S'assurer que les fichiers sources ne sont pas dans des dossiers ignorés plus bas)
 !*.F2D
 !*.F3D
 !*.FLU
@@ -32,11 +24,16 @@
 !*.txt
 !*.md
 
-# ========= RESULTS & SOLVERS =========
-
+# ========= FLUX RESULTS & SOLVER (IGNORE) =========
+# Les fichiers .EFL sont les résultats d'entités (souvent lourds)
+*.efl
+*.EFL
+*.efl_info
 *.res
 *.RES
 *.results
+*.sol
+*.solution
 *.out
 *.OUT
 *.log
@@ -44,54 +41,52 @@
 *.err
 *.ERR
 
-# ========= COMPUTATION / SOLVER FILES =========
+# ========= SESSION & LOCKS (CRUCIAL) =========
+# Pour éviter les conflits d'ouverture de projet entre collègues
+*.lock
+*.LCK
+*.lck
+*.state
+*.states
+*.session
+*.repro
 
+# ========= MESH & INTERMEDIATE FILES =========
+*.msh
+*.mesh
+*.MSH
+*.mshdata
+*.meshdata
 *.flu~
 *.bak
 *.tmp
 *.TMP
 *.sav
 *.SAVE
-*.state
-*.states
-*.sol
-*.solution
+*.autosave
 
-# ========= MESH =========
+# ========= DATA EXPORTS (EXCEL & CSV) =========
+# Tu stockes tout en Excel, on les garde donc explicitement.
+# Si tes Excel deviennent trop lourds (>50Mo), envisage Git LFS.
+!*.xlsx
+!*.xls
+!*.csv
+!*.CSV
 
-*.msh
-*.mesh
-*.MSH
-*.mshdata
-*.meshdata
-
-# ========= POST PROCESSING =========
-
+# On ignore les autres formats de post-process lourds
 *.plt
 *.PLT
 *.dat
 *.DAT
-*.csv
-*.CSV
 *.vtk
 *.VTK
-
-# ========= TRANSIENT / FIELD EXPORT =========
-
 *.fld
 *.FLD
 *.field
 *.FIELD
 
-# ========= PARAMETRIC / OPTIMIZATION =========
-
-*.opt
-*.OPT
-*.param
-*.PARAM
-
-# ========= GENERATED DIRECTORIES =========
-
+# ========= DIRECTORIES (AUTO-GENERATED) =========
+# Flux crée souvent ces dossiers lors des calculs
 /results/
 /Results/
 /RESU/
@@ -99,70 +94,32 @@
 /output/
 /Output/
 /post/
-/postpro/
 /mesh/
 /Mesh/
 /solver/
-/Solvers/
-/computation/
-/Computation/
+*_work/
+*_temp/
 
-# ========= TEMP / CACHE =========
-
-*.cache
-*.autosave
-*.temp
-*.TMP
-*.lock
-
-# ========= PYTHON CACHE =========
-
-**pycache**/
+# ========= PYTHON & SYSTEM =========
+__pycache__/
 *.pyc
 *.pyo
-
-# ========= EXPORTS =========
-
-*.png
-*.jpg
-*.jpeg
-*.bmp
-*.gif
-*.tiff
-
-# ========= SYSTEM =========
-
 .DS_Store
 Thumbs.db
-
-# ========= IDE =========
-
 .vscode/
 .idea/
 *.swp
 *~
 
-# =========================
+# ========= FLUX REPORTS =========
+*.report
+*.REPORT
 
-# OPTIONAL (décommenter si besoin)
+# ========= POST-FLUX CONFIGURATION =========
+*.pfl
+*.PFL
 
-# =========================
-
-# gros exports
-
-# *.h5
-
-# *.hdf5
-
-# *.mat
-
-# =========================
-
-# SECURITY
-
-# =========================
-
-# licence / config locale
-
+# ========= SECURITY & CONFIG =========
 license.dat
 *.lic
+*.lic_info

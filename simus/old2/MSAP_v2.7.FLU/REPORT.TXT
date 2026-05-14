@@ -1,0 +1,2 @@
+SOFTWARE : FLUX2D_25.0.0 : 2D Finite Element Electromagnetism
+USECASE  : Flux2DMagneticDCCartSolv3DSolved

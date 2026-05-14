@@ -126,8 +126,8 @@
       \strng{authornamehash}{f6dbb90c88094017deccdd246b27ee0b}
       \strng{authorfullhash}{f6dbb90c88094017deccdd246b27ee0b}
       \strng{authorfullhashraw}{f6dbb90c88094017deccdd246b27ee0b}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Rare earth elements: {Mendeleev}'s bane, modern marvels}
@@ -165,8 +165,8 @@
       \strng{authornamehash}{47330aa4bac22a42532bc7eac86bde70}
       \strng{authorfullhash}{47330aa4bac22a42532bc7eac86bde70}
       \strng{authorfullhashraw}{47330aa4bac22a42532bc7eac86bde70}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{Rare earth elements (REE) include the lanthanide series elements (La, Ce, Pr, Nd, Pm, Sm, Eu, Gd, Tb, Dy, Ho, Er, Tm, Yb, and Lu) plus Sc and Y.}
@@ -322,6 +322,36 @@
       \endverb
       \keyw{Environmental concerns,Rare earth applications,Rare earth demand,Rare earth deposits and genesis,Rare earth elements (REEs)}
     \endentry
+    \entry{wikipedia_senkaku_2010}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://en.wikipedia.org/wiki/2010_Senkaku_boat_collision_incident}}
+      \field{note}{Accessed: 2026-05-13}
+      \field{title}{2010 Senkaku boat collision incident}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/2010_Senkaku_boat_collision_incident
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/2010_Senkaku_boat_collision_incident
+      \endverb
+    \endentry
     \entry{GeologicalSurvey2026}{report}{}{}
       \name{author}{1}{}{%
         {{hash=70059cebf3a2d539e15a2aa53ea762b7}{%
@@ -388,6 +418,7 @@
       \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
       \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
       \strng{authorfullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{2}
       \field{sortinit}{3}
       \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
@@ -790,8 +821,8 @@
       \strng{authornamehash}{97e959315ba8aa946c5bd9e226cc7a78}
       \strng{authorfullhash}{97e959315ba8aa946c5bd9e226cc7a78}
       \strng{authorfullhashraw}{97e959315ba8aa946c5bd9e226cc7a78}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.vegatechnik.com/en/products/magnet-FeCrCo/}}
@@ -880,8 +911,8 @@
       \strng{authornamehash}{d9e85fb00deae5999b1705945b3fce57}
       \strng{authorfullhash}{d9e85fb00deae5999b1705945b3fce57}
       \strng{authorfullhashraw}{d9e85fb00deae5999b1705945b3fce57}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{High-performance but expensive neodymium-iron-boron (Nd-Fe-B) magnets are widely used in automotive and electrical applications. Prospective candidates for rare-earth-free magnets include Fe-based magnets such as L1 0-FeNi and α ′′-Fe 16 N 2 phase. However, these rare-earth-free magnets cannot replace Nd-Fe-B magnets due to their lower coercivity. Thus, the development of Sm-based magnets, using the relatively abundant rare-earth element Sm, has become a focus of attention. A promising, cheaper alternative with excellent magnetic properties is the Samarium-iron-nitride (Sm-Fe-N) magnet. This paper describes the production and magnetic properties of Sm-Fe-N powders with Th 2 Zn 17 and TbCu 7 phases. The production process and magnetic properties of Sm-Fe-N bonded magnets prepared from the powders are also described. Current approaches for producing Sm-Fe-N sintered magnets are included.}
@@ -955,8 +986,8 @@
       \strng{authornamehash}{6828b8d9f742632937a80eb2c3aedc59}
       \strng{authorfullhash}{6828b8d9f742632937a80eb2c3aedc59}
       \strng{authorfullhashraw}{6828b8d9f742632937a80eb2c3aedc59}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{alpha"-Fe16N2 had been viewed as a mystery material because of inconclusive arguments in the 1990s, including many controversial reports at two MMM conference symposia, and the topic was then largely dropped by the magnetic research community. The key controversies around this material have now been successfully addressed through our long and persistent efforts from 2002 to 2012, first reported in APS 2010 and then at INTERMAG 2012. Since then, alpha"-Fe16N2 has been picked up as one of the most promising rare-earth-free magnet candidates because of its use of environment-friendly raw materials, confirmed giant saturation magnetic flux density (2.9 T), and reasonably high magnetic anisotropy constant (1.8 MJ/m3). Its coercivity temperature coefficient (~0.4 Oe/°C) in the range of 27–152 °C is two orders of magnitude lower than that of commercial NdFeB magnets (e.g. N40 ~ −81.9 Oe/K). The iron nitride magnet is of great interest as a magnetic material for applications working at relatively low temperature (<150 °C) and not requesting high coercivity. These applications range from speaker magnets to magnets in hard disk drives, electrical motors, wind turbines, smart phones, audio devices, and other power generation machines. A perspective review on the synthesis of the bulk alpha"-Fe16N2 compound permanent magnet is presented here on the aspects of material processing and magnetic characterizations. Specifically, we introduce and discuss our efforts to prepare the bulk Fe16N2 compound permanent magnet by using four different approaches, including an ion implantation method, a nanoparticle based approach, a high-temperature nitridation method based on foils, wires, and melt-spun ribbons, and a low-temperature nitridation method based on foils and ribbons. With our recent progress and many on-going activities by researchers worldwide, we believe that the alpha"-Fe16N2 compound permanent magnet is in an accelerating stage to be an alternative environment-friendly magnet candidate.}
