@@ -1,43 +1,30 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A.FLU')
+loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
 
-CoilConductor['COIL_PH_B'].rmsModulus='current'
+DeleteAllResults(deletePostprocessingResults='yes')
 
+deleteMesh()
 
-CoilConductor['COIL_PH_C'].rmsModulus='current'
-
-
-saveProject()
-
-cleanInvalidPaths()
-
-cleanInvalidPaths()
-
-CompoundPath['AIR_GAP_PATH'].paths=[Path['PATH_2']]
+ParameterGeom['MAGNET_ANGLE'].expression='32.5'
 
 
-cleanInvalidPaths()
+InfiniteBoxDisc['InfiniteBoxDisc'].complete2D(buildingOption='Faces',
+           coordSys=CoordSys['GEOM_CORRECT_1'],
+           linkMesh='LinkMesh')
 
-Scenario(name='REFERENCEVALUES_6')
+InfiniteBoxDisc['InfiniteBoxDisc'].complete2D(buildingOption='Faces',
+           coordSys=CoordSys['GEOM_CORRECT_1'],
+           linkMesh='LinkMesh')
 
-Scenario['REFERENCEVALUES_6'].adaptive = InactivatedAdaptive()
+result = checkGeometry()
 
-Scenario['REFERENCEVALUES_6'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A.FLU')
+checkMesh()
 
-SpatialCurve(name='SpatialCurve_1',
-             compoundPath=CompoundPath['AIR_GAP_PATH'],
-             formula=['B*N'])
+meshLines()
 
-result = SpectrumAnalysis(curve=Curve2d['SPATIALCURVE_1'],
-                 component='B*N',
-                 cycle=FullCycle(),
-                 numberHarmonics=50,
-                 computeDCComponent=NonContinue(),
-                 scaleDecibel=FirstHarmonic(firstHarmonicValue=100.0),
-                 nameRebuiltCurve='Extrapolated_curve',
-                 nameFourierTransform='Spectrum')
+meshFaces()
 
-saveProject()
+checkMesh()
 
 closeProject()
 

@@ -1,7 +1,173 @@
+% --------------------------------------------------------------------------- 
 \section{Moteur de référence}
-Le moteur de référence utilisé dans ce travail est un \gls{pmsm} avec aimant en NdFeB. Son architecture repose sur un moteur existant et produit par une entreprise. Son diamètre extérieur est de 125 mm pour une prodondeur de 40 mm.
+Le moteur de référence utilisé dans ce travail est une machine synchrone à aimants permanents NdFeB à rotor interne. Sa topologie est inspirée d’un moteur industriel existant et commercialisé, utilisé ici comme base de référence pour l’étude et le développement du modèle. Le moteur présente un diamètre extérieur de 125 mm ainsi qu’une longueur axiale de 40 mm. Il comporte 10 pôles magnétiques, soit 5 paires de pôles, ainsi qu’un stator de 12 encoches équipé d’un bobinage concentrique réparti sur chaque dent. La conception a ensuite été adaptée et optimisée afin de satisfaire certains critères fonctionnels de base, sans imposer de contraintes de conception strictes. La figure \ref{fig:topologieref} illustre la topologie complète du moteur.
 
-\subsection{Design moteur de référence}
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/Topologie_ref}
+	\caption{Moteur de référence modélisé}
+	\label{fig:topologieref}
+\end{figure}
 
-\subsubsection{Architecture}
-\subsubsection{Caractéristiques techniques}
+Le choix d’une architecture à rotor interne s’explique notamment par la présence d’un volume disponible au niveau du rotor, pouvant être exploité ultérieurement pour l’intégration d’aimants de plus grande dimension ou pour l’implémentation d’une topologie de type spoke.
+\newpage
+
+
+% --------------------------------------------------------------------------- 
+\subsection{Architecture}
+Les dimensions des éléments du rotor sont présentées à la figure \ref{fig:dimentionsrotor}, tandis que celles du stator sont illustrées à la figure \ref{fig:dimentionsstator}. L'entrefer n'étant pas mentionné sur les deux images est de 1 mm. Toutes le cotes sont en millimètres.
+
+\begin{minipage}[t]{0.5\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../documentation_produite/dimentions_rotor}}
+	\captionof{figure}{}
+	\label{fig:dimentionsrotor}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../documentation_produite/dimentions_stator}}
+	\captionof{figure}{}
+	\label{fig:dimentionsstator}
+\end{minipage}
+
+Les différentes cotes, telles que la taille des dents ainsi que l’épaisseur du rotor et du stator, ont été définies en collaboration avec Christophe Besson puis optimisées afin d’obtenir des performances optimales, notamment en évitant la saturation du matériau ferromagnétique.
+
+L’angle d’ouverture des aimants, fixé à 32.5°, résulte également d’une phase d’optimisation visant à minimiser l’ondulation du couple. Cette configuration permet d’atteindre une ondulation d’environ 3\% avec le courant de référence.
+\newpage
+
+
+% ---------------------------------------------------------------------------
+\subsection{Bobinage}
+Le bobinage du moteur est de type concentrique et est réalisé sur chaque dent du stator. La section d’air disponible dans chaque encoche pour le passage des enroulements est de 169.1 mm$^2$. Le facteur de remplissage en cuivre, noté $k_{cu}$, est égal à 0.375. Le conducteur utilisé présente un diamètre $d_{fil}$ de 1.2 mm.
+
+La section du fil de cuivre est donnée par:
+\begin{equation}
+	S_{fil} = \frac{\pi\cdot d_{fil}^2}{4} = \frac{\pi\cdot 1.2^2}{4} = 1.13 \,\text{mm}^2
+\end{equation}
+avec:\\[2mm]
+\begin{tabular}{l l l}
+	$S_{fil}$ & section du fil de cuivre & [mm$^2$] \\
+	$d_{fil}$ & diamètre du fil de cuivre & [mm] \\[2mm]
+\end{tabular}
+
+La section de cuivre disponible dans l’encoche est ensuite calculée comme suit:
+\begin{equation}
+	S_{cu} = S_{enc} \cdot k_{cu} = 169.1 \cdot 0.375 = 63.4 \,\text{mm}^2
+\end{equation}
+avec:\\[2mm]
+\begin{tabular}{l l l}
+	$S_{enc}$ & section de l'encoche & [mm$^2$] \\
+	$k_{cu}$ & facteur de remplissage & [-] \\[2mm]
+\end{tabular}
+
+Enfin, le nombre de spires par dent est déterminé par:
+\begin{equation}
+	N_{sp} = \frac{S_{cu}}{S_{fil}} = \frac{63.4}{1.3} \approx 56
+\end{equation}
+
+La configuration du moteur est composé de 4 bobines en série de $N_{sp}$ spires, le nombre totale de spires sur une phase est de:
+\begin{equation}
+	N_{sp/ph} = 4 \cdot N_{sp} = 4 \cdot 56 = 224
+\end{equation} 
+
+\newpage
+
+La résistance d’une phase à 20~°C peut être déterminée sur la base de plusieurs hypothèses. Le calcul repose d’abord sur la prise en compte du chemin moyen du bobinage, puis sur l’estimation de la longueur de cuivre reliant les quatre bobines, assimilée à un cercle complet de rayon moyen du stator.
+
+Le rayon d’arrondi $r_{arr} = 3.15~\text{mm}$ est obtenu en considérant une zone d’enroulement de forme rectangulaire, dans laquelle les spires présentent un arrondi moyen aux angles. Le rectangle de référence retenu est de $6.3 \times 18~\text{mm}$.
+
+La longueur de cuivre d'une phase est obtenue selon la relation suivante:
+\begin{equation}
+	L_{tot} = N_{b} \cdot N_{sp} \cdot (2 L_z + 2 L_{epp} + L_{arr}) + L_{est} = N_{b} \cdot N_{sp} \cdot (2 L_z + 2 l + 2\pi r_{arr}) + 2\pi r_{stat}
+\end{equation} 
+avec:\\[2mm]
+\begin{tabular}{l l l}
+	$L_{tot}$ & longueur totale d'une phase & [m] \\
+	$N_{b}$ & nombre de bobines en série & [-] \\
+	$L_{z}$ & profondeur du moteur & [m] \\
+	$L_{epp}$ & épaisseur d'une dent & [m] \\
+	$L_{arr}$ & longueur des arrondis & [m] \\
+	$r_{arr}$ & rayon des arrondis & [m] \\
+	$L_{est}$ & longueur estimée entre bobines & [m] \\
+	$r_{stat}$ & rayon moyen du stator & [m] \\
+	$N_{b}$ & nombre de bobines en série par phase & [-] \\[2mm]
+\end{tabular}
+
+La longueur de cuivre d'une phase est donc:
+\[
+	4 \cdot 56 \cdot (2 \cdot 40\times 10^{-3} + 2 \cdot 8\times 10^{-3} + 2\pi\cdot 3.15\times 10^{-3}) + 2\pi \cdot 26\times 10^{-3} = 26.1 \text{m}
+\]
+
+À partir de ces éléments, la résistance d’une phase peut être calculée. La résistivité du cuivre utilisée est celle fournie par le CRM, $\rho$ de 1.68e-8 $\Omega$m.
+\begin{equation}
+	R_{ph} = \rho \cdot \frac{L_{tot}}{S_{fil}} = 1.68\times 10^{-8} \cdot \frac{26.1}{1.13\times 10^{-6}} = 388 \text{m$\Omega$}
+\end{equation}
+
+
+
+
+
+$J_{ref}$ définie est de 5 A/mm$^2$. Le courant de référence est ainsi obtenu avec la relation suivante:
+\begin{equation}
+	I_{ref} = J_{ref} \cdot S_{fil} = 5 \cdot 1.13 = 6.65 \,\text{A}
+\end{equation}
+avec:\\[2mm]
+\begin{tabular}{l l l}
+	$I_{ref}$ & courant de référence & [A] \\
+	$J_{ref}$ & densité de courant & [A/mm$^2$] \\[2mm]
+\end{tabular}
+
+\newpage
+
+
+% ---------------------------------------------------------------------------
+\subsection{Aimants}
+Comme dans ce cas-ci, il s'agit du moteur de référence, des aimants au NdFeB sont utilisés. Leur caractéristiques sont celles illustrées dans la figure ....
+
+
+% --------------------------------------------------------------------------- 
+\subsection{Maillage}
+Le maillage du domaine a été réalisé de manière à obtenir une forte densité dans les zones d’intérêt afin d’assurer une grande précision des calculs et de permettre une analyse correcte des résultats. Les régions particulièrement raffinées sont notamment l’entrefer ainsi que l’extrémité des dents.
+
+À l’inverse, les zones présentant un maillage moins fin correspondent principalement aux régions de vide, telles que le centre du rotor et l’extérieur du moteur. Ce choix permet de réduire le temps de calcul des simulations, puisqu’un maillage plus fin augmente significativement le temps nécessaire aux calculs. De plus, ces régions présentent peu d’intérêt pour l’analyse des performances du moteur, car elles ne fournissent pas d’informations pertinentes.
+
+Les figures \ref{fig:meshrefzoom} et \ref{fig:meshrefzoom} illustrent le résultat obtenu après le maillage du domaine.
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mesh_ref}
+	\caption{Maillage du domaine}
+	\label{fig:meshref}
+\end{figure}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mesh_ref_zoom}
+	\caption{Maillage du domaine avec zoom sur une dent}
+	\label{fig:meshrefzoom}
+\end{figure}
+
+\newpage
+
+% --------------------------------------------------------------------------- 
+\subsection{Analyse}
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=\linewidth]{../../simus/pics/magnetostatic_flux_densitiy}
+	\caption{Induction magnétique en simulation magnétostatique sans courant}
+	\label{fig:magnetostaticfluxdensitiy}
+\end{figure}
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0\linewidth]{../../simus/pics/magnetostatic_vector_potential}
+	\caption{Lignes de champ en simulation magnétostatique sans courant}
+	\label{fig:magnetostaticvectorpotential}
+\end{figure}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=\linewidth]{../../matlab/winding_stator}
+	\caption{Topologie de bobinage du stator}
+	\label{fig:windingstator}
+\end{figure}
+

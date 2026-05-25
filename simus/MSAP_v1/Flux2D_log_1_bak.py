@@ -1,41 +1,34 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_GEN_OC.FLU')
+loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER.FLU')
 
-EvolutiveCurve3D(name='EvolutiveCurve3D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterYVariable(paramEvol=VariationParameter['SPEED_RPM'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=1000.0),
-                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.03)]),
-                 formula=['U(RESISTOR_1)',
-                          'U(RESISTOR_2)',
-                          'U(RESISTOR_3)'])
+displayIsovalues()
 
-Curve3d['EVOLUTIVECURVE3D_1'].visible=0
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\Topologie_ref_zoom.png',width=1500,height=1000)
+FaceAutomatic[1,2,3,4,5,6,8,9,10].setVisible()
 
-EvolutiveCurve3D(name='EvolutiveCurve3D_2',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterYVariable(paramEvol=VariationParameter['SPEED_RPM'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=1000.0),
-                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.01,
-                                                                                 limitMax=0.03)]),
-                 formula=['U(RESISTOR_1)',
-                          'U(RESISTOR_2)',
-                          'U(RESISTOR_3)'])
+FaceAutomatic[ALL].setInvisible()
 
-DeleteAllResults(deletePostprocessingResults='yes')
+FaceAutomatic[1,2,3,4,5,6,8].setVisible()
 
-startMacroTransaction()
-Scenario['TENSION_INDUITE'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                       intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                     maxValue=0.18,
-                                                                                     stepNumber=301)])
-endMacroTransaction()
+FaceAutomatic[6].setInvisible()
 
-Scenario['TENSION_INDUITE'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_GEN_OC.FLU')
+FaceAutomatic[8].setInvisible()
 
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\Topologie_ref_zoom_stator.png',width=1500,height=1000)
+FaceAutomatic[2,4,1,3,5].setVisible()
+
+FaceAutomatic[5,1,3,4,2].setInvisible()
+
+FaceAutomatic[ALL].setVisible()
+
+FaceAutomatic[8,84,64,82].setVisible()
+
+FaceAutomatic[ALL].setInvisible()
+
+FaceAutomatic[82,84,64,8].setVisible()
+
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\Topologie_ref_zoom_rotor.png',width=1500,height=1000)
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\Topologie_ref_zoom_rotor.png',width=1500,height=1000)
 saveProject()
 
 closeProject()
