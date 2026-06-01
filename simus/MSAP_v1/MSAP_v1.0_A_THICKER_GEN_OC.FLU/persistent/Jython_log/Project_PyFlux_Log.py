@@ -159,3 +159,34 @@ result = SpectrumAnalysis(curve=Curve2d['EVOLUTIVECURVE2D_1'],
 
 saveProject()
 
+#! Thu May 28 17:38:53 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_OC.FLU')
+
+selectCurrentStep(activeScenario=Scenario['TENSION_INDUITE_600RPM'],
+                  parameterValue=['TIME=0.03'])
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+startMacroTransaction()
+Scenario['TENSION_INDUITE_600RPM'].parametricDistribution='yes'
+endMacroTransaction()
+
+Scenario['TENSION_INDUITE_600RPM'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_OC.FLU')
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+Scenario['TENSION_INDUITE_600RPM'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_OC.FLU')
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+startMacroTransaction()
+Scenario['TENSION_INDUITE_600RPM'].parametricDistribution='no'
+endMacroTransaction()
+
+Scenario['TENSION_INDUITE_600RPM'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_OC.FLU')
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+startMacroTransaction()
+Scenario['TENSION_INDUITE_600RPM'].parametricDistribution='yes'
+endMacroTransaction()
+

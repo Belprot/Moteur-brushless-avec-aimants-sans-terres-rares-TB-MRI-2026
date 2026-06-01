@@ -57,3 +57,97 @@ result = LineArcAngle[6].computeLengthLines()
 
 result = Line[14,6].computeLengthLines()
 
+#! Tue May 26 23:43:08 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
+
+Scenario['ONDULATION_COUPLE_IREF_32_5DEG'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+Scenario['COUPLE_FCT_COURANT'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+startMacroTransaction()
+Scenario['COUPLE_FCT_COURANT'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
+                                                          intervals=[IntervalStepNumber(minValue=0.0,
+                                                                                        maxValue=0.02,
+                                                                                        stepNumber=51)])
+endMacroTransaction()
+
+Scenario['COUPLE_FCT_COURANT'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+startMacroTransaction()
+Scenario['COUPLE_FCT_COURANT'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
+                                                          intervals=[IntervalStepNumber(minValue=0.0,
+                                                                                        maxValue=0.02,
+                                                                                        stepNumber=101)])
+endMacroTransaction()
+
+Scenario(name='COURANT_MAX')
+
+startMacroTransaction()
+
+Scenario['COURANT_MAX'].addPilot(pilot=MultiValues(parameter=VariationParameter['TIME'],
+                                                   intervals=[IntervalStepNumber(minValue=0.0,
+                                                                                 maxValue=0.02,
+                                                                                 stepNumber=51)]))
+
+endMacroTransaction()
+
+Scenario['COURANT_MAX'].printConfiguration(mode=-1)
+
+VariationParameter['CURRENT'].referenceValue=28.25
+
+
+Scenario['COURANT_MAX'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
+
+displayIsovalues()
+
+saveProject()
+
+lastInstance = GroupRegionFace(name='MAGNETS',
+                regionface=[RegionFace['MAGNET_10'],
+                            RegionFace['MAGNET_1'],
+                            RegionFace['MAGNET_2'],
+                            RegionFace['MAGNET_3'],
+                            RegionFace['MAGNET_4'],
+                            RegionFace['MAGNET_5'],
+                            RegionFace['MAGNET_6'],
+                            RegionFace['MAGNET_7'],
+                            RegionFace['MAGNET_8'],
+                            RegionFace['MAGNET_9']])
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_1',
+                     formula='B',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['MAGNETS']])
+
+saveProject()
+
+#! Wed May 27 09:01:33 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
+
+selectCurrentStep(activeScenario=Scenario['COURANT_MAX'],
+                  parameterValue=['TIME=0.0'])
+
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\induction_aimants.png',width=1000,height=1000)
+saveProject()
+
+displayIsovalues()
+
+result = PointPropagated[90].computePointDistance(point=[Point[5]])
+
+saveProject()
+
+#! Fri May 29 09:22:05 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
+
+cleanInvalidPaths()
+
+saveProject()
+
+#! Sun May 31 15:15:02 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
+
+saveProject()
+
