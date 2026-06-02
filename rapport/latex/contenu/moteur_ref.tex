@@ -1,62 +1,67 @@
 % --------------------------------------------------------------------------- 
 \section{Moteur de référence}
-Le moteur de référence utilisé dans ce travail est une machine synchrone à aimants permanents NdFeB à rotor interne. Sa topologie est inspirée d’un moteur industriel existant et commercialisé, utilisé ici comme base de référence pour l’étude et le développement du modèle. Le moteur présente un diamètre extérieur de 125 mm ainsi qu’une longueur axiale de 40 mm. Il comporte 10 pôles magnétiques, soit 5 paires de pôles, ainsi qu’un stator de 12 encoches équipé d’un bobinage concentrique réparti sur chaque dent. La conception a ensuite été adaptée et optimisée afin de satisfaire certains critères fonctionnels de base, sans imposer de contraintes de conception strictes. La figure \ref{fig:topologieref} illustre la topologie complète du moteur.
+
+Le moteur de référence utilisé dans ce travail est une machine synchrone à aimants permanents NdFeB à rotor interne. Sa topologie est inspirée d’un moteur industriel existant et commercialisé, utilisé ici comme base de référence pour l’étude et le développement du modèle.
+
+
+% --------------------------------------------------------------------------- 
+\subsection{Géométrie du moteur}
+
+Le moteur présente un diamètre extérieur de 125 mm ainsi qu’une longueur axiale de 40 mm. Il comporte 10 pôles magnétiques, soit 5 paires de pôles, ainsi qu’un stator de 12 encoches équipé d’un bobinage concentrique réparti sur chaque dent. La conception a ensuite été adaptée et optimisée afin de satisfaire certains critères fonctionnels de base, sans imposer de contraintes de conception strictes. La figure \ref{fig:topologieref} illustre la topologie complète du moteur.
 
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/Topologie_ref_annote}
+	\includegraphics[width=0.65\linewidth]{../../simus/pics/Topologie_ref_annote}
 	\caption{Moteur de référence modélisé sur Flux2D}
 	\label{fig:topologieref}
 \end{figure}
 
 Le choix d’une architecture à rotor interne s’explique notamment par la présence d’un volume disponible au niveau du rotor, pouvant être exploité ultérieurement pour l’intégration d’aimants de plus grande dimension ou pour l’implémentation d’une topologie de type spoke.
-\newpage
 
-
-% --------------------------------------------------------------------------- 
-\subsection{Physique du moteur}
 Les dimensions des éléments du rotor sont présentées à la figure \ref{fig:dimentionsrotor}, tandis que celles du stator sont illustrées à la figure \ref{fig:dimentionsstator}. L'entrefer n'étant pas mentionné sur les deux images est de $\delta = 1$ mm. Toutes le cotes sont en millimètres.
+
+Les différentes cotes géométriques, telles que la largeur des dents ainsi que les épaisseurs du rotor et du stator, ont été définies en collaboration avec Christophe Besson puis optimisées afin d’obtenir des performances satisfaisantes, notamment en limitant la saturation des parties ferromagnétiques.
 
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
-	\boxed{\includegraphics[width=0.95\linewidth]{../../documentation_produite/dimentions_rotor}}
-	\captionof{figure}{}
+	\boxed{\includegraphics[width=0.8\linewidth]{../../documentation_produite/dimentions_rotor}}
+	\captionof{figure}{Dimensions du rotor}
 	\label{fig:dimentionsrotor}
 \end{minipage}
 \hfill
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
-	\boxed{\includegraphics[width=0.95\linewidth]{../../documentation_produite/dimentions_stator}}
-	\captionof{figure}{}
+	\boxed{\includegraphics[width=0.8\linewidth]{../../documentation_produite/dimentions_stator}}
+	\captionof{figure}{Dimensions du stator}
 	\label{fig:dimentionsstator}
 \end{minipage}
 
-Les différentes cotes géométriques, telles que la largeur des dents ainsi que les épaisseurs du rotor et du stator, ont été définies en collaboration avec Christophe Besson puis optimisées afin d’obtenir des performances satisfaisantes, notamment en limitant la saturation des parties ferromagnétiques.
-
-L’angle d’ouverture des aimants, fixé à \(32.5^\circ\), résulte également d’une phase d’optimisation visant à minimiser le couple de détente ainsi que l’ondulation du couple électromagnétique. Cette configuration permet d’atteindre une ondulation inférieure à \(3\,\%\) pour le courant de référence \(I_{ref}=5.65~\text{A}\).
-
-La position initiale du rotor a également été déterminée au cours de cette phase d’optimisation. Celle-ci correspond à une position mécanique de \(\gamma = -3^\circ\), obtenue à partir de l’analyse du couple de détente en absence de courant statorique.
-\newpage
 
 
 % ---------------------------------------------------------------------------
-\subsubsection{Matériaux du stator et rotor}
+\subsection{Matériaux du stator et rotor}
+
 Le stator est composé d’un assemblage de tôles en acier électrique de nuance M400-50A, dont le facteur d’empilage est de 0,97. Cette nuance de tôle, largement utilisée dans les machines électriques industrielles, présente des caractéristiques magnétiques adaptées aux applications de conversion électromécanique tout en conservant un coût de production modéré.
 
-Le coefficient de 0.97, signifie que sur le volume total du stator, 97\,\% est constitué d'acier magnétique pur et 3\,\% correspond à l'isolant verni qui sépare les plaques. L'utilisation de cette référence spécifique de 0,50 mm d'épaisseur permet de diviser le bloc en fines couches isolées afin de bloquer les courants de Foucault. La courbe $B(H)$ de ce matériau est illsutré sur la figure ci-dessous (\ref{fig:m400-50aplot}).
+Le coefficient de 0.97, signifie que sur le volume total du stator, 97\,\% est constitué d'acier magnétique pur et 3\,\% correspond à l'isolant verni qui sépare les plaques. L'utilisation de cette référence spécifique de 0,50 mm d'épaisseur permet de diviser le bloc en fines couches isolées afin de bloquer les courants de Foucault. La courbe $B(H)$ de ce matériau est illsutré sur la figure  \ref{fig:magneticfluxdensityvsmagneticfieldintensitym40050a}.\vspace{5mm}
 
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/M400-50A_plot}
-	\caption{Courbe $B(H)$ du M400-50A}
-	\label{fig:m400-50aplot}
+	\includegraphics[width=1\linewidth]{../../simus/pics/magnetic_flux_density_vs_magnetic_field_intensity_M400_50A}
+	\caption{Courbe $B(H)$ de la tôle M400-50A}
+	\label{fig:magneticfluxdensityvsmagneticfieldintensitym40050a}
 \end{figure}
 
 Le rotor est réalisé en acier de type ST52, un acier de construction standard. Les variations de champ magnétique y étant plus faibles que dans le stator, ce matériau répond adéquatement aux exigences mécaniques tout en assurant une bonne résistance aux efforts centrifuges.
+\clearpage
+
+
+
 
 % ---------------------------------------------------------------------------
-\subsubsection{Bobinage}
-Comme mentionné précédemment, le moteur étudié possède un bobinage concentrique réalisé autour de chaque dent du stator. Cette configuration permet de déterminer les principaux paramètres électromagnétiques du bobinage, notamment le facteur de bobinage, le facteur de distribution ainsi que le facteur de raccourcissement.
+\subsection{Bobinage}\label{sec:Bobinage}
+
+Le moteur étudié possède un bobinage concentrique réalisé autour de chaque dent du stator. Cette configuration permet de déterminer les principaux paramètres électromagnétiques du bobinage, notamment le facteur de bobinage, le facteur de distribution ainsi que le facteur de raccourcissement.
 
 Le moteur étant inspiré d’une machine synchrone existante, certains paramètres géométriques et électromagnétiques sont déjà imposés et ne sont donc considérés ici qu’à titre indicatif. La machine comporte un nombre de paires de pôles \(p = 5\) ainsi qu’un nombre de dents statoriques \(Z = 12\).
 
@@ -83,83 +88,77 @@ L’application génère également une représentation de la topologie des enro
 	\label{fig:windingstator}
 \end{figure}
 
-\vspace{2cm}
+La section d’air disponible dans chaque encoche pour le passage des enroulements est de $S_{enc} = 169.1$ mm$^2$. Le conducteur de cuivre utilisé présente un diamètre $d_{fil} = 1.2$ mm.
 
-
-
-La section d’air disponible dans chaque encoche pour le passage des enroulements est de $S_{enc} = 169.1$ mm$^2$. Le facteur de remplissage en cuivre $k_{cu} = 0.375$. Le conducteur utilisé présente un diamètre $d_{fil} = 1.2$ mm.
-
-La section du fil de cuivre est donnée par:
+La section du fil de cuivre est donnée par la relation:
 \begin{equation}
-	S_{fil} = \frac{\pi\cdot d_{fil}^2}{4} = \frac{\pi\cdot 1.2^2}{4} = 1.13 \,\text{mm}^2
+	S_{fil} = \frac{\pi\cdot d_{fil}^2}{4} = 1.13 \,\text{mm}^2
 \end{equation}
 où:\\[2mm]
 \begin{tabular}{l l l}
 	$S_{fil}$ & section du fil de cuivre & [mm$^2$] \\
 	$d_{fil}$ & diamètre du fil de cuivre & [mm] \\[2mm]
 \end{tabular}
-
-La section de cuivre disponible dans l’encoche est ensuite calculée comme suit:
-\begin{equation}
-	S_{cu} = S_{enc} \cdot k_{cu} = 169.1 \cdot 0.375 = 63.4 \,\text{mm}^2
-\end{equation}
-où:\\[2mm]
-\begin{tabular}{l l l}
-	$S_{enc}$ & section de l'encoche & [mm$^2$] \\
-	$k_{cu}$ & facteur de remplissage & [-] \\[2mm]
-\end{tabular}
-
-Enfin, le nombre de spires par dent est déterminé par:
-\begin{equation}
-	N_{sp} = \frac{S_{cu}}{S_{fil}} = \frac{63.4}{1.3} \approx 56
-\end{equation}
-
-La configuration du moteur est composé de 4 bobines en série de $N_{sp}$ spires, le nombre totale de spires sur une phase est de:
-\begin{equation}
-	N_{sp/ph} = 4 \cdot N_{sp} = 4 \cdot 56 = 224
-\end{equation} 
-
 \newpage
 
-La résistance d’une phase à 20~°C peut être déterminée sur la base de plusieurs hypothèses. Le calcul repose d’abord sur la prise en compte du chemin moyen du bobinage, puis sur l’estimation de la longueur de cuivre reliant les quatre bobines, assimilée à un cercle complet de rayon moyen du stator.
+En ayant défini au préalable le nombre de spires par bobine $N_{sp} = 56$, il est ainsi possible de calculer le facteur de remplissage:
+\begin{equation}
+	k_{cu} = \frac{S_{cu}}{S_{en}} = 0.3742
+\end{equation}
 
-Le rayon d’arrondi $r_{arr} = 3.15~\text{mm}$ est obtenu en considérant une zone d’enroulement de forme rectangulaire, dans laquelle les spires présentent un arrondi moyen aux angles. Le rectangle de référence retenu est de $6.3 \times 18~\text{mm}$, illustré sur la figure \ref{fig:bobinagedent}. L'épaisseur de bobinage est considéré constant sur toute la longueur de la dent.
+Chaque phase est constituée de \(N_b = 4\) bobines connectées en série, comportant chacune \(N_{sp}\) spires. Le nombre total de spires par phase s'écrit alors :
+\begin{equation}
+	N_{sp/ph} = N_b \cdot N_{sp} = 224
+\end{equation}
+
+La résistance d’une phase à \(20\,^\circ\mathrm{C}\) peut être estimée à partir de plusieurs hypothèses géométriques relatives au bobinage. Le calcul tient tout d’abord compte de l’ajout de clavettes plastiques d’épaisseur \(E_{clav} = 1~\text{mm}\) de part et d’autre de chaque dent, ainsi que d’un isolant d’épaisseur \(E_{iso} = 0.3~\text{mm}\) interposé entre le circuit magnétique et les conducteurs.
+
+L’estimation repose ensuite sur le calcul de la longueur moyenne d’une spire, à laquelle s’ajoute la longueur de cuivre nécessaire au raccordement des quatre bobines constituant une phase. Cette longueur supplémentaire est assimilée à la circonférence d’un cercle de rayon égal au rayon externe du stator.
+
+Le calcul de la longueur d’une spire est réalisé en assimilant la zone d’enroulement à un rectangle à angles arrondis. Le rayon moyen des arrondis est estimé à \(r_{arr}=3.125~\text{mm}\), en tenant compte de l’épaisseur des clavettes et de l’isolant entourant la dent.
+
+Les dimensions retenues pour la dent sont \(L_{mot}=40~\text{mm}\), correspondant à la profondeur active de la machine, et \(E_{dent}=8~\text{mm}\), correspondant à l’épaisseur de la dent. L’épaisseur du bobinage est supposée constante sur toute la longueur de la dent.
+
+Enfin, le rayon extérieur du stator est fixé à \(r_{stat}=62.5~\text{mm}\).
 
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=0.6\linewidth]{contenu/figures/moteur_ref/bobinage_dent}
+	\includegraphics[width=0.8\linewidth]{contenu/figures/moteur_ref/bobinage_dent}
 	\caption{Vue en coupe d'une dent avec bobinage et chemin moyen}
 	\label{fig:bobinagedent}
 \end{figure}
 
-
 La longueur de cuivre d'une phase est obtenue selon la relation suivante:
-\begin{equation}
-	L_{tot} = N_{b} \cdot N_{sp} \cdot (2 L_z + 2 L_{epp} + L_{arr}) + L_{est} = N_{b} \cdot N_{sp} \cdot (2 L_z + 2 l + 2\pi r_{arr}) + 2\pi r_{stat}
-\end{equation} 
+\begin{align}
+	L_{tot} &= N_{b} \cdot N_{sp} \cdot (2 L_{mot} + 4 E_{clav} + 2E_{dent} + 4E_{iso} + L_{arr}) + L_{stat} \\
+	        &= N_{b} \cdot N_{sp} \cdot (2 L_{mot} + 4 E_{clav} + 2E_{dent} + 4 E_{iso} + 2\pi r_{arr}) + 2\pi r_{stat}
+\end{align} 
 où:\\[2mm]
 \begin{tabular}{l l l}
-	$L_{tot}$ & longueur totale d'une phase & [m] \\
-	$N_{b}$ & nombre de bobines en série par phase & [-] \\
-	$L_{z}$ & profondeur du moteur & [m] \\
-	$L_{epp}$ & épaisseur d'une dent & [m] \\
-	$L_{arr}$ & longueur des arrondis & [m] \\
-	$r_{arr}$ & rayon des arrondis & [m] \\
-	$L_{est}$ & longueur estimée entre bobines & [m] \\
+	$L_{tot}$ & longueur totale de cuivre d'une phase & [m] \\
+	$N_b$ & nombre de bobines en série par phase & [-] \\
+	$N_{sp}$ & nombre de spires par bobine & [-] \\
+	$L_{mot}$ & longueur active (profondeur) de la machine & [m] \\
+	$E_{clav}$ & épaisseur d'une clavette plastique & [m] \\
+	$E_{dent}$ & épaisseur d'une dent & [m] \\
+	$E_{iso}$ & épaisseur de l'isolant & [m] \\
+	$L_{arr}$ & longueur totale des arrondis d'une spire & [m] \\
+	$r_{arr}$ & rayon moyen des arrondis & [m] \\
+	$L_{stat}$ & longueur estimée des connexions entre les bobines d'une phase & [m] \\
 	$r_{stat}$ & rayon moyen du stator & [m] \\[2mm]
 \end{tabular}
 
 La longueur de cuivre d'une phase est donc:
 \[
-	4 \cdot 56 \cdot (2 \cdot 40\times 10^{-3} + 2 \cdot 8\times 10^{-3} + 2\pi\cdot 3.15\times 10^{-3}) + 2\pi \cdot 26\times 10^{-3} = 26.1 \text{m}
+	L_{tot} = 27.46 \text{m}
 \]
 
-À partir de ces éléments, la résistance d’une phase à 20°C peut être calculée. La résistivité du cuivre utilisée est celle fournie par le CRM, $\rho$ de 1.68e-8 $\Omega$m.
+À partir de ces éléments, la résistance d’une phase à 20°C peut être calculée. La résistivité du cuivre utilisée est celle fournie par le CRM $\rho = 1.68e-8~\Omega$m.
 \begin{equation}
 	R_{ph,20\degres C} = \rho \cdot \frac{L_{tot}}{S_{fil}}
 \end{equation}
 \begin{equation*}
-	R_{ph,20\degres C} = 1.68\times 10^{-8} \cdot \frac{26.1}{1.13\times 10^{-6}} = 388 \text{m$\Omega$}
+	R_{ph,20\degres C} = 408 \text{ m$\Omega$}
 \end{equation*}
 
 La résistance de phase à d'autres températures se calcule donc comme suite, en prenant comme coefficient de température de la résistivité du cuivre $\alpha_{cu}$ de 0.004 1/K.
@@ -173,9 +172,7 @@ où:\\[2mm]
 	$R_{ph,T\degres C}$ & résistance de phase à la température $T$ & [$\Omega$] \\[2mm]
 \end{tabular}
 
-\vspace{2cm}
-
-$J_{ref}$ définie est de 5 A/mm$^2$. Le courant de référence est ainsi obtenu avec la relation suivante:
+La densité de courant $J_{ref}$ définie est de 5 A/mm$^2$. Le courant de référence est ainsi obtenu avec la relation suivante:
 \begin{equation}
 	I_{ref} = J_{ref} \cdot S_{fil} = 5 \cdot 1.13 = 6.65 \,\text{A}
 \end{equation}
@@ -188,59 +185,56 @@ où:\\[2mm]
 
 
 % ---------------------------------------------------------------------------
-\subsubsection{Aimants}
-Comme il s’agit ici du moteur de référence, des aimants de type NdFeB sont utilisés de la famille des N35. Ceux-ci ont comment valeurs:
+\subsection{Aimants}
+
+Les aimants utilisés sont des aimants permanents en NdFeB de grade N35. Les principales caractéristiques du matériau sont présentées à la figure \ref{fig:n35tab}, tandis que la figure \ref{fig:n35Arnolds} montre la courbe de démagnétisation \(B(H)\) utilisée pour la caractérisation magnétique du matériau.
+
+La perméabilité de l'aimant $\mu_r$ s'obtient avec la relation suivante:
+\begin{equation}
+	\mu_r = \frac{-B_r}{\mu_0 \cdot H_c}
+\end{equation}
+
+où :\\[2mm]
+\begin{tabular}{l l l}
+	$\mu_r$ & perméabilité relative de l'aimant & [-] \\
+	$B_r$ & induction rémanente de l'aimant & [T] \\
+	$\mu_0$ & perméabilité magnétique du vide (\(4\pi \times 10^{-7}\)) & [H/m] \\
+	$H_c$ & champ coercitif de l'aimant & [A/m] \\[2mm]
+\end{tabular}
+
+La valeur de la perméabilité est donc:
 \[
-	B_r = 1.17~\text{T} \hspace{1cm} \mu_r = 1.0826 
+	\mu_r = 1.0826 
 \]
 
- Le choix de la classe d’aimant a été réalisé à l’aide d’une analyse de démagnétisation par éléments finis. Cette méthode consiste à imposer au modèle un courant statorique élevé correspondant au courant maximal admissible par le moteur:
+La valeur de l'induction rémanante est sélectionné minimale pour prendre le cas le plus critique:
 \[
-I = 5 \times I_{ref}
+	B_r = 1.17~\text{T}
 \]
 
-Cette condition permet d’évaluer le comportement des aimants lors de fortes surcharges susceptibles d’entraîner une démagnétisation partielle.
-
-La figure~\ref{fig:inductionaimants} présente la distribution de l’induction magnétique dans les aimants pour cette condition de fonctionnement. Les simulations montrent qu’une induction minimale d’environ
-\[
-B_{min} \approx 0.1~\text{T}
-\]
-est atteinte dans certaines zones des aimants.
-\newpage
-
-Le critère retenu consiste à vérifier que le point de fonctionnement reste dans la zone linéaire de la courbe de désaimantation \(B(H)\). Le coude de la caractéristique ne doit donc pas être atteint pour une induction de \(0.1~\text{T}\), afin d’éviter tout risque de démagnétisation irréversible. Illustration de la courbe \(B(H)\) du N35H avec mise en évidence du point de fonctionnement à 60°C sur la figure \ref{fig:N35Hcontrolzoom}.
-
-\begin{minipage}[t]{0.5\textwidth}
+\begin{figure}[H]
 	\centering
-	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants}}
-	\captionof{figure}{Champ d'induction dans les aimants à $I = 5 \times I_{ref}$}
-	\label{fig:inductionaimants}
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.5\textwidth}
+	\includegraphics[width=1\linewidth]{../../ressources/datasheet_aimants/N35}
+	\caption{Caractéristique $B(H)$ de l'aimant NdFeB N35 (source: \href{https://www.arnoldmagnetics.com}{https://www.arnoldmagnetics.com})}
+	\label{fig:n35Arnolds}
+\end{figure}
+
+\begin{figure}[H]
 	\centering
-	\boxed{\includegraphics[width=0.95\linewidth]{../../documentation_produite/N35H_control_zoom}}
-	\captionof{figure}{Caractéristique \(B(H)\) du N35H (source: \href{https://www.arnoldmagnetics.com}{https://www.arnoldmagnetics.com})}
-	\label{fig:N35Hcontrolzoom}
-\end{minipage}
-\vspace*{5mm}
+	\includegraphics[width=0.6\linewidth]{../../ressources/datasheet_aimants/N35_tab}
+	\caption{Résumé des grandeurs clés de l'aimant NdFeB N35 (source: \href{https://www.arnoldmagnetics.com}{https://www.arnoldmagnetics.com})}
+	\label{fig:n35tab}
+\end{figure}
 
-À l’issue des simulations, la classe minimale d’aimant NdFeB compatible avec les conditions de fonctionnement considérées correspond à la classe N35. Le tableau \ref{tab:classeaimants} résume les différentes classes d’aimants compatibles en fonction de la température maximale d’utilisation du moteur.
+Comme le montre la figure \ref{fig:aimantation}, les aimants sont modélisés avec une aimantation parallèle, une solution généralement plus simple et moins coûteuse à produire qu'une aimantation radiale.
 
-\begin{table}[!htbp]
+\begin{figure}[!htbp]
 	\centering
-	\begin{tabular}{| l | l | l | l | l | l |}
-		\hline
-		Température de fonctionnement & 60°C & 80°C & 100°C & 120°C & 150°C \\
-		\hline
-		Classe d'aimant NdFeB & N35H & N35SH & N35SH & N35UH & N35EH \\[2mm]
-		\hline
-	\end{tabular}
-	\caption{Classes d’aimants NdFeB compatibles selon la température maximale de fonctionnement}
-	\label{tab:classeaimants}
-\end{table}
+	\boxed{\includegraphics[width=0.35\linewidth]{../../simus/pics/aimantation}}
+	\caption{Aimantation des aimants}
+	\label{fig:aimantation}
+\end{figure}
 
-\newpage
 
 
 % --------------------------------------------------------------------------- 
@@ -255,24 +249,26 @@ Tout le maillage est du deuxième ordre, cela signifie qu'il y a 6 nœuds de cal
 
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=0.85\linewidth]{../../simus/pics/mesh_ref}
+	\includegraphics[width=0.8\linewidth]{../../simus/pics/mesh_ref}
 	\caption{Maillage du domaine complet}
 	\label{fig:meshref}
 \end{figure}
+
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mesh_ref_zoom}
+	\includegraphics[width=0.8\linewidth]{../../simus/pics/mesh_ref_zoom}
 	\caption{Maillage du domaine avec zoom sur une dent}
 	\label{fig:meshrefzoom}
 \end{figure}
+
 
 \clearpage
 
 
 % --------------------------------------------------------------------------- 
-\subsection{Analyses}
+\subsection{Simulations}
 
-Cette section présente l’analyse des résultats obtenus. Dans un premier temps, une étude magnéto-statique est réalisée afin d’observer la distribution du champ d’induction magnétique dans les différentes parties métalliques ainsi que dans les aimants. Les lignes de champ circulant à travers les différentes zones du moteur sont également analysées.
+Cette section présente les simulation du moteur de référence. Dans un premier temps, une étude magnéto-statique est réalisée afin d’observer la distribution du champ d’induction magnétique dans les différentes parties métalliques ainsi que dans les aimants. Les lignes de champ circulant à travers les différentes zones du moteur sont également analysées.
 
 Cette analyse est ensuite complétée par une étude de la force électromotrice en fonctionnement génératrice, permettant d’évaluer la forme des tensions induites, leurs caractéristiques fréquentielles ainsi que la constante de tension induite \(K_u\).
 
@@ -282,9 +278,9 @@ Enfin, le comportement de la machine en fonctionnement moteur est étudié à tr
 \newpage
 
 % --------------------------------------------------------------------------- 
-\subsubsection{Analyse magnéto-statique}
+\subsubsection{Simulation magnéto-statique}
 
-Dans cette analyse, aucun courant n’est injecté dans les bobines, seul le champ magnétique généré par les aimants permanents est considéré. Le rotor est maintenu fixe, ce qui permet d’étudier une position mécanique donnée sans prise en compte des effets dynamiques liés à la rotation.
+Dans cette simulation, aucun courant n’est injecté dans les bobines, seul le champ magnétique généré par les aimants permanents est considéré. Le rotor est maintenu fixe, ce qui permet d’étudier une position mécanique donnée sans prise en compte des effets dynamiques liés à la rotation.
 
 Cette simulation permet de calculer la répartition du champ d’induction magnétique dans l’ensemble du circuit magnétique. Elle est notamment utilisée pour identifier les zones de concentration du flux et évaluer les éventuelles régions de saturation du matériau.
 
@@ -401,7 +397,7 @@ Ainsi la constante de de tension induite:
 
 
 % --------------------------------------------------------------------------- 
-\subsubsection{Analyse transitoire en génératrice C.O.}
+\subsubsection{Simulation transitoire en génératrice à vide}
 
 Dans cette analyse, la machine n'est pas alimentée électriquement et les enroulements sont laissés à vide. Le rotor est entraîné à vitesse constante par un système mécanique externe. Le mouvement des aimants permanents par rapport aux enroulements du stator induit alors une force électromotrice dans les phases de la machine.
 
@@ -424,17 +420,17 @@ Ainsi en utilisant la formule \ref{eq:ku}:
 	K_u = \frac{24.04}{20\pi} = 382.6~\text{mV/rad/s} = 40.07~\text{mV/RPM}
 \end{equation*}
 
-Les résultats obtenus par l'approche magnétostatique basée sur l'induction dans l'entrefer et par l'approche fondée sur la tension induite en mode génératrice présentent un écart relatif de 2.9~\%. Cet écart peut s'expliquer par les approximations réalisées lors du calcul du flux dans l'entrefer, ainsi que par les effets pris en compte différemment dans les deux méthodes, notamment la répartition réelle du champ magnétique et le couplage du flux avec les enroulements.
+Les résultats obtenus par l'approche magnétostatique basée sur l'induction dans l'entrefer et par l'approche fondée sur la tension induite en mode génératrice présentent un écart relatif de 2.9~\%. Cet écart peut s'expliquer par les approximations réalisées lors du calcul du flux dans l'entrefer, ainsi que par les effets pris en compte différemment dans les deux méthodes, notamment la répartition réelle du champ magnétique et le couplage du flux avec les enroulements. Cette dernière valeur étant plus précise est retenue.
 
 En effectuant une analyse spectrale d'une des trois phases, le résultat fourni des informations sur les différentes harmoniques présentes. La figure \ref{fig:spectretensioninduite} illustre principalement la valeur du fondamental qui est:
 \[
-	^1\hat{U}_{im}=33.98~\text{V} \hspace{1cm} ^1U_{im}=24.03~\text{VRMS}
+	^1\hat{U}_{im}=33.98~\text{V} \hspace{1cm} ^1U_{im}=24.03~V_{\mathrm{RMS}}
 \]
 
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/spectre_tension_induite}
-	\caption{Spectre de la tension induite de mouvement dans la résistance 1}
+	\caption{Spectre de la tension induite de mouvement}
 	\label{fig:spectretensioninduite}
 \end{figure}
 
@@ -443,7 +439,7 @@ La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre 
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/spectre_tension_induite_without_fundamental}
-	\caption{Spectre de la tension induite de mouvement dans la résistance 1 sans le fondamental}
+	\caption{Spectre de la tension induite de mouvement sans le fondamental}
 	\label{fig:spectretensioninduitewithoutfundamental}
 \end{figure}
 
@@ -464,7 +460,7 @@ La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre 
 
 
 % --------------------------------------------------------------------------- 
-\subsubsection{Analyse transitoire en génératrice C.C.}
+\subsubsection{Simulation transitoire en génératrice en court-circuit}
 
 Dans cette analyse, la machine n'est pas alimentée électriquement et les enroulements sont court-circuités. Le rotor est entraîné à vitesse constante par un système mécanique externe, ce qui induit des courants dans les phases en raison du mouvement relatif entre les aimants permanents et les conducteurs du stator.
 
@@ -480,7 +476,7 @@ ccc fondamental : 24.1 A pic = 17.04 A RMS
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/spectre_courant_ph1_cc}
-	\caption{Spectre du courant dans la phase 1}
+	\caption{Spectre du courant dans les phases}
 	\label{fig:spectrecourantph1cc}
 \end{figure}
 
@@ -488,11 +484,12 @@ ccc fondamental : 24.1 A pic = 17.04 A RMS
 
 
 \paragraph{Inductance du bobinage}
-
+L'impédance se calcule avec la tension induite de mouvement à 600 RPM en circuit ouvert et le courant de court-circuit à 600 RPM également:
 \begin{equation}
 	Z = \frac{U_{CO}}{I_{CC}} = \frac{24.04}{17.04} = 1.41~\Omega
 \end{equation}
 
+La valeur de résistance de l'enroulement calculée dans le chapitre \ref{sec:Bobinage} sur le bobinage. 
 \begin{equation}
 	X_d = \sqrt{Z^2 - R^2} = \sqrt{1.41^2 - 0.388^2} = 1.36~\Omega
 \end{equation}
@@ -507,7 +504,7 @@ ccc fondamental : 24.1 A pic = 17.04 A RMS
 
 
 % --------------------------------------------------------------------------- 
-\subsubsection{Analyse transitoire en moteur}
+\subsubsection{Simulation transitoire en moteur}
 
 Dans cette analyse, la machine est alimentée par des courants triphasés, tandis que le rotor est libre de tourner sous l’action du couple électromagnétique. Le modèle prend en compte le couplage entre les courants statoriques et le champ magnétique créé par les aimants permanents.
 
@@ -533,9 +530,10 @@ Le graphique illustré sur la figure \ref{fig:torquevstimefordiffcurrents} montr
 		$T_{moy}$ [Nm] & 0.00 & 3.23 & 6.41 & 12.36 & 17.50 & 21.77 & 25.16 \\
 		$\Delta T$ [Nm] & 0.02 & 0.10 & 0.19 & 0.24 & 0.21 & 0.41 & 0.64 \\
 		Ondulation [\%] & -- & 3.06 & 2.98 & 1.95 & 1.20 & 1.87 & 2.54 \\
+		$T_{moy}/I$ [Nm/A]  & -- & 1.14 & 1.14 & 1.09 & 1.03 & 0.96 & 0.89 \\
 		\hline
 	\end{tabular}
-	\caption{Évolution du couple en fonction du courant et ondulation associée}
+	\caption{Évolution du couple en fonction du courant, ondulation et $K_T$ associées}
 	\label{tab:torque_ripple}
 \end{table}
 
@@ -552,9 +550,61 @@ On obtient ainsi :
 \]
 \newpage
 
+
+
+Le choix de la classe d’aimant a été réalisé à l’aide d’une analyse de démagnétisation par éléments finis. Cette méthode consiste à imposer au modèle un courant statorique élevé correspondant au courant maximal admissible par le moteur:
+\[
+I = 5 \times I_{ref}
+\]
+
+Cette condition permet d’évaluer le comportement des aimants lors de fortes surcharges susceptibles d’entraîner une démagnétisation partielle.
+
+La figure~\ref{fig:inductionaimants} présente la distribution de l’induction magnétique dans les aimants pour cette condition de fonctionnement. Les simulations montrent qu’une induction minimale d’environ
+\[
+B_{min} \approx 0.1~\text{T}
+\]
+est atteinte dans certaines zones des aimants.
+
+Le critère retenu consiste à vérifier que le point de fonctionnement reste dans la zone linéaire de la courbe de désaimantation \(B(H)\). Le coude de la caractéristique ne doit donc pas être atteint pour une induction de \(0.1~\text{T}\), afin d’éviter tout risque de démagnétisation irréversible. Illustration de la courbe \(B(H)\) du N35H avec mise en évidence du point de fonctionnement à 60°C sur la figure \ref{fig:N35Hcontrolzoom}.
+
+\begin{minipage}[t]{0.5\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants}}
+	\captionof{figure}{Champ d'induction dans les aimants à $I = 5 \times I_{ref}$}
+	\label{fig:inductionaimants}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.5\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../documentation_produite/N35H_control_zoom}}
+	\captionof{figure}{Caractéristique \(B(H)\) du N35H (source: \href{https://www.arnoldmagnetics.com}{https://www.arnoldmagnetics.com})}
+	\label{fig:N35Hcontrolzoom}
+\end{minipage}
+\vspace*{5mm}
+
+À l’issue des simulations, la classe minimale d’aimant NdFeB compatible avec les conditions de fonctionnement considérées correspond à la classe N35. Le tableau \ref{tab:classeaimants} résume les différentes classes d’aimants compatibles en fonction de la température maximale d’utilisation du moteur.
+
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| l | l | l | l | l | l |}
+		\hline
+		Température de fonctionnement & 60°C & 80°C & 100°C & 120°C & 150°C \\
+		\hline
+		Classe d'aimant NdFeB & N35H & N35SH & N35SH & N35UH & N35EH \\[2mm]
+		\hline
+	\end{tabular}
+	\caption{Classes d’aimants NdFeB compatibles selon la température maximale de fonctionnement}
+	\label{tab:classeaimants}
+\end{table}
+
+
 % ---------------------------------------------------------------------------
 \subsubsection{Synthèse des paramètres du moteur}
+A MIEUX PLACER
 
+L’angle d’ouverture des aimants, fixé à \(32.5^\circ\), résulte également d’une phase d’optimisation visant à minimiser le couple de détente ainsi que l’ondulation du couple électromagnétique. Cette configuration permet d’atteindre une ondulation inférieure à \(3\,\%\) pour le courant de référence \(I_{ref}=5.65~\text{A}\).
+
+La position initiale du rotor a également été déterminée au cours de cette phase d’optimisation. Celle-ci correspond à une position mécanique de \(\gamma = -3^\circ\), obtenue à partir de l’analyse du couple de détente en absence de courant statorique.
 
 
 

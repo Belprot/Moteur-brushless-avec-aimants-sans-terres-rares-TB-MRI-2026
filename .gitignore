@@ -2,7 +2,7 @@
 # GLOBAL .gitignore - LaTeX & Altair Flux 2D
 # =================================================
 
-/Exemples_TB/
+Exemples_TB/
 
 # ========= LATEX BUILD FILES =========
 *.aux
