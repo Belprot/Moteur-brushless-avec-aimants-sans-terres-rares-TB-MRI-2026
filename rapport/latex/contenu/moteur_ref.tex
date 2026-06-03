@@ -401,6 +401,16 @@ Ainsi la constante de de tension induite:
 
 Dans cette analyse, la machine n'est pas alimentée électriquement et les enroulements sont laissés à vide. Le rotor est entraîné à vitesse constante par un système mécanique externe. Le mouvement des aimants permanents par rapport aux enroulements du stator induit alors une force électromotrice dans les phases de la machine.
 
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.7\linewidth]{../../simus/pics/schema_generatrice_oc}
+	\caption{Schéma électrique simulé de la génératrice en circuit ouvert}
+	\label{fig:schemageneratriceoc}
+\end{figure}
+
+Les résistances, illustrées sur la figure \ref{fig:tensioninduiteref}, sont volontairement élevées (1e6 $\Omega$) afin de simuler le circuit ouvert. Les résistances des bobines sont à la valeur calculée dans le chapitres sur le bobinage \ref{sec:Bobinage}.
+
+
 \paragraph{Tension induite de mouvement}
 Le graphe ci-dessous illustre les trois tensions induites dans les enroulements statoriques. Les formes d’onde présentent un léger aplatissement au niveau de leurs extrema, ce qui suggère la présence d’harmoniques dans le signal.
 
@@ -462,10 +472,19 @@ La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre 
 % --------------------------------------------------------------------------- 
 \subsubsection{Simulation transitoire en génératrice en court-circuit}
 
-Dans cette analyse, la machine n'est pas alimentée électriquement et les enroulements sont court-circuités. Le rotor est entraîné à vitesse constante par un système mécanique externe, ce qui induit des courants dans les phases en raison du mouvement relatif entre les aimants permanents et les conducteurs du stator.
+Dans cette analyse, la machine n'est pas alimentée électriquement et les enroulements sont court-circuités. Le rotor est entraîné à vitesse constante par un système mécanique externe, ce qui induit des courants dans les phases en raison du mouvement relatif entre les aimants permanents et les conducteurs du stator. La vitesse de rotation n'est plus de 600 rpm mais 100 rpm afin d'obtenir un courant de court-circuit pas trop élevé afin d'éviter la saturation XXXXXXXXXXXX A COMPLETER ET CORRIGER.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.7\linewidth]{../../simus/pics/schema_generatrice_cc}
+	\caption{Schéma électrique simulé de la génératrice en court-circuit}
+	\label{fig:schemageneratricecc}
+\end{figure}
+
+Les résistances, illustrées sur la figure \ref{fig:schemageneratricecc}, sont volontairement très faibles (0.001 $\Omega$) afin de simuler le court-circuit. Les résistances des bobines sont à la valeur calculée dans le chapitres sur le bobinage \ref{sec:Bobinage}.
 
 \paragraph{Courant dans les phases}
-ccc fondamental : 24.1 A pic = 17.04 A RMS
+ccc fondamental : 11.98 A pic = 8.47 A RMS
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/current_vs_time_cc}
@@ -484,18 +503,28 @@ ccc fondamental : 24.1 A pic = 17.04 A RMS
 
 
 \paragraph{Inductance du bobinage}
-L'impédance se calcule avec la tension induite de mouvement à 600 RPM en circuit ouvert et le courant de court-circuit à 600 RPM également:
+
+Rapport à xxx rpm:
 \begin{equation}
-	Z = \frac{U_{CO}}{I_{CC}} = \frac{24.04}{17.04} = 1.41~\Omega
+	U_{100RPM} = U_{600RPM} \cdot \frac{100}{600} = 24.04 \cdot \frac{100}{600} = 4.01~\text{V}
+\end{equation}
+\begin{equation}
+	U_{50RPM} = U_{600RPM} \cdot \frac{50}{600} = 24.04 \cdot \frac{50}{600} = 2.00~\text{V}
+\end{equation}
+
+L'impédance se calcule avec la tension induite de mouvement à 600 RPM en circuit ouvert et le courant de court-circuit à 600 RPM également:
+
+\begin{equation}
+	Z = \frac{U_{CO}}{I_{CC}} = \frac{24.04}{17.04} = 1.41~\Omega --> \frac{4.01}{8.47} = 0.47~\Omega --> \frac{2.00}{4.24} = 0.47~\Omega
 \end{equation}
 
 La valeur de résistance de l'enroulement calculée dans le chapitre \ref{sec:Bobinage} sur le bobinage. 
 \begin{equation}
-	X_d = \sqrt{Z^2 - R^2} = \sqrt{1.41^2 - 0.388^2} = 1.36~\Omega
+	X_d = \sqrt{Z^2 - R^2} = \sqrt{1.41^2 - 0.408^2} = 1.35~\Omega --> \sqrt{0.47^2 - 0.408^2} = 0.23~\Omega 
 \end{equation}
 
 \begin{equation}
-	\frac{X_d}{2\pi\cdot f} = \frac{1.36}{2\pi\cdot 50} = 4.33~\text{mH}
+	\frac{X_d}{2\pi\cdot f} = \frac{1.35}{2\pi\cdot 50} = 4.30~\text{mH} --> \frac{0.23}{2\pi\cdot 8.33} = 4.39~\text{mH}
 \end{equation}
 
 
@@ -507,6 +536,15 @@ La valeur de résistance de l'enroulement calculée dans le chapitre \ref{sec:Bo
 \subsubsection{Simulation transitoire en moteur}
 
 Dans cette analyse, la machine est alimentée par des courants triphasés, tandis que le rotor est libre de tourner sous l’action du couple électromagnétique. Le modèle prend en compte le couplage entre les courants statoriques et le champ magnétique créé par les aimants permanents.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.7\linewidth]{../../simus/pics/schema_moteur}
+	\caption{}
+	\label{fig:schemamoteur}
+\end{figure}
+
+La figure \ref{fig:schemamoteur} illustre le schéma du moteur simulé. Les deux sources de courant sont configuré de sorte à ce que les signaux soient décalés de $\pi/3$ afin de générer un signal triphasé équilibré de sorte à alimenter les bobines du moteur. Le troisième courant est calculé automatiquement par le logiciel Flux2D.
 
 \paragraph{Couple en fonction du courant}
 
@@ -548,9 +586,6 @@ On obtient ainsi :
 \[
 	K_T = \frac{6.41}{5.65} = 1.135~\text{Nm/A}
 \]
-\newpage
-
-
 
 Le choix de la classe d’aimant a été réalisé à l’aide d’une analyse de démagnétisation par éléments finis. Cette méthode consiste à imposer au modèle un courant statorique élevé correspondant au courant maximal admissible par le moteur:
 \[

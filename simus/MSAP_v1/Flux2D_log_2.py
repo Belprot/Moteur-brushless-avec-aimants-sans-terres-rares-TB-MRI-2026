@@ -1,125 +1,132 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_GEN_OC.FLU')
+loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
 
 DeleteAllResults(deletePostprocessingResults='yes')
 
-saveProjectAs('MSAP_v1.0_A_THICKER_GEN_OC.FLU')
-
-deleteMesh()
-
-ParameterGeom['TOOTH_THICK'].expression='8'
+CoilConductor['PH1'].resistanceFormula=None
 
 
-ParameterGeom['TOOTH_TIP_LEN'].expression='3.2'
+CoilConductor['PH2'].resistanceFormula=None
 
 
-VariationParameter['TURNS_NBR'].referenceValue=56.0
+CoilConductor['PH3'].resistanceFormula=None
 
 
-startMacroTransaction()
-RegionFace['PH_A_M'].magneticTransient2D=MagneticTransient2DFaceCoilConductor(coilConductor=CoilConductor2DNegative(turnNumber='4*TURNS_NBR',
-                                                                                                                    seriesParallel=AllInSeries(),
-                                                                                                                    electricComponent=CoilConductor['PH1']))
-
-RegionFace['PH_A_P'].magneticTransient2D=MagneticTransient2DFaceCoilConductor(coilConductor=CoilConductor2DPositive(turnNumber='4*TURNS_NBR',
-                                                                                                                    seriesParallel=AllInSeries(),
-                                                                                                                    electricComponent=CoilConductor['PH1']))
-
-RegionFace['PH_B_M'].magneticTransient2D=MagneticTransient2DFaceCoilConductor(coilConductor=CoilConductor2DNegative(turnNumber='4*TURNS_NBR',
-                                                                                                                    seriesParallel=AllInSeries(),
-                                                                                                                    electricComponent=CoilConductor['PH2']))
-
-RegionFace['PH_B_P'].magneticTransient2D=MagneticTransient2DFaceCoilConductor(coilConductor=CoilConductor2DPositive(turnNumber='4*TURNS_NBR',
-                                                                                                                    seriesParallel=AllInSeries(),
-                                                                                                                    electricComponent=CoilConductor['PH2']))
-
-RegionFace['PH_C_M'].magneticTransient2D=MagneticTransient2DFaceCoilConductor(coilConductor=CoilConductor2DNegative(turnNumber='4*TURNS_NBR',
-                                                                                                                    seriesParallel=AllInSeries(),
-                                                                                                                    electricComponent=CoilConductor['PH3']))
-
-RegionFace['PH_C_P'].magneticTransient2D=MagneticTransient2DFaceCoilConductor(coilConductor=CoilConductor2DPositive(turnNumber='4*TURNS_NBR',
-                                                                                                                    seriesParallel=AllInSeries(),
-                                                                                                                    electricComponent=CoilConductor['PH3']))
-
-endMacroTransaction()
-
-saveProject()
-
-VariationParameter['TURNS_NBR'].name='TURNS_NBR_COIL'
+Resistor['RESISTOR_1'].resistance='0.408'
 
 
-saveProject()
-
-ParameterGeom['MAGNET_ANGLE'].expression='32.5'
+Resistor['RESISTOR_2'].resistance='0.408'
 
 
-ParameterGeom['MAGNET_ANGLE'].name='MAGNET_ANGLE : Thicker 32.5 mm'
+Resistor['RESISTOR_3'].resistance='0.408'
 
 
 saveProject()
 
 startMacroTransaction()
-Scenario['TENSION_INDUITE'].removePilot(parameter=VariationParameter['SPEED_RPM'])
-Scenario['TENSION_INDUITE'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
+Scenario['COURANT_BOBINES'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
                                                        intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                     maxValue=0.18,
+                                                                                     maxValue=0.03,
                                                                                      stepNumber=101)])
 endMacroTransaction()
 
-startMacroTransaction()
-Scenario['TENSION_INDUITE'].name='TENSION_INDUITE_600RPM'
-endMacroTransaction()
-
-saveProject()
-
-meshDomain()
-
-Scenario['TENSION_INDUITE_600RPM'].solve(projectName='MSAP_v1.0_A_THICKER_GEN_OC.FLU')
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-Scenario['TENSION_INDUITE_600RPM'].solve(projectName='MSAP_v1.0_A_THICKER_GEN_OC.FLU')
+Scenario['COURANT_BOBINES'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
 
 EvolutiveCurve2D(name='EvolutiveCurve2D_1',
                  evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
                                                                                  limitMin=0.0,
-                                                                                 limitMax=0.18)]),
-                 formula=['U(RESISTOR_1)',
-                          'U(RESISTOR_2)',
-                          'U(RESISTOR_3)'])
+                                                                                 limitMax=0.021)]),
+                 formula=['I(PH1)',
+                          'I(PH2)',
+                          'I(PH3)'])
+
+Curve2d['EVOLUTIVECURVE2D_1'].visible=0
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+Resistor['RESISTOR_1'].resistance='0.001'
+
+
+Resistor['RESISTOR_2'].resistance='0.001'
+
+
+Resistor['RESISTOR_3'].resistance='0.001'
+
+
+CoilConductor['PH1'].resistanceFormula='0.408'
+
+
+CoilConductor['PH2'].resistanceFormula='0.408'
+
+
+CoilConductor['PH3'].resistanceFormula='0.408'
+
+
+saveProject()
+
+VariationParameter['SPEED_RPM'].referenceValue=44.0
+
+
+Scenario['COURANT_BOBINES'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
 
 DeleteAllResults(deletePostprocessingResults='yes')
 
 startMacroTransaction()
-Scenario['TENSION_INDUITE_600RPM'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                              intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                            maxValue=0.03,
-                                                                                            stepNumber=101)])
+Scenario['COURANT_BOBINES'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
+                                                       intervals=[IntervalStepNumber(minValue=0.0,
+                                                                                     maxValue=0.3,
+                                                                                     stepNumber=101)])
 endMacroTransaction()
 
-Scenario['TENSION_INDUITE_600RPM'].solve(projectName='MSAP_v1.0_A_THICKER_GEN_OC.FLU')
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-startMacroTransaction()
-Scenario['TENSION_INDUITE_600RPM'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                              intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                            maxValue=0.03,
-                                                                                            stepNumber=151)])
-endMacroTransaction()
-
-Scenario['TENSION_INDUITE_600RPM'].solve(projectName='MSAP_v1.0_A_THICKER_GEN_OC.FLU')
+Scenario['COURANT_BOBINES'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
 
 EvolutiveCurve2D(name='EvolutiveCurve2D_1',
                  evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.01,
-                                                                                 limitMax=0.03)]),
-                 formula=['U(RESISTOR_1)',
-                          'U(RESISTOR_2)',
-                          'U(RESISTOR_3)'])
+                                                                                 limitMin=0.0,
+                                                                                 limitMax=0.3)]),
+                 formula=['I(PH1)',
+                          'I(PH2)',
+                          'I(PH3)'])
+
+saveProject()
 
 result = SpectrumAnalysis(curve=Curve2d['EVOLUTIVECURVE2D_1'],
-                 component='U(RESISTOR_1)',
+                 component='I(PH1)',
+                 cycle=FullCycle(),
+                 numberHarmonics=50,
+                 computeDCComponent=NonContinue(),
+                 scaleDecibel=FirstHarmonic(firstHarmonicValue=100.0),
+                 nameRebuiltCurve='Extrapolated_curve',
+                 nameFourierTransform='Spectrum')
+
+Curve2d['EXTRAPOLATED_CURVE'].visible=0
+
+Curve2d['EVOLUTIVECURVE2D_1'].visible=0
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+VariationParameter['SPEED_RPM'].referenceValue=45.0
+
+
+startMacroTransaction()
+Scenario['COURANT_BOBINES'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
+                                                       intervals=[IntervalStepNumber(minValue=0.0,
+                                                                                     maxValue=0.4,
+                                                                                     stepNumber=151)])
+endMacroTransaction()
+
+Scenario['COURANT_BOBINES'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
+
+EvolutiveCurve2D(name='EvolutiveCurve2D_1',
+                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
+                                                                                 limitMin=0.133333333333333,
+                                                                                 limitMax=0.4)]),
+                 formula=['I(PH1)',
+                          'I(PH2)',
+                          'I(PH3)'])
+
+result = SpectrumAnalysis(curve=Curve2d['EVOLUTIVECURVE2D_1'],
+                 component='I(PH1)',
                  cycle=FullCycle(),
                  numberHarmonics=50,
                  computeDCComponent=NonContinue(),
