@@ -221,7 +221,7 @@ La valeur de l'induction rémanante est sélectionné minimale pour prendre le c
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.6\linewidth]{../../ressources/datasheet_aimants/N35_tab}
+	\includegraphics[width=0.8\linewidth]{../../ressources/datasheet_aimants/N35_tab}
 	\caption{Résumé des grandeurs clés de l'aimant NdFeB N35 (source: \href{https://www.arnoldmagnetics.com}{https://www.arnoldmagnetics.com})}
 	\label{fig:n35tab}
 \end{figure}
@@ -230,12 +230,121 @@ Comme le montre la figure \ref{fig:aimantation}, les aimants sont modélisés av
 
 \begin{figure}[!htbp]
 	\centering
-	\boxed{\includegraphics[width=0.35\linewidth]{../../simus/pics/aimantation}}
+	\boxed{\includegraphics[width=0.4\linewidth]{../../simus/pics/aimantation}}
 	\caption{Aimantation des aimants}
 	\label{fig:aimantation}
 \end{figure}
 
 
+\subsection{Synthèse des matériaux}
+
+
+
+\begin{tcolorbox}[colback=white,colframe=black,boxrule=0.6pt,left=0mm,right=0mm,top=0mm,bottom=0mm]
+	\begin{minipage}{0.35\linewidth}
+		\centering
+		\includegraphics[width=0.9\linewidth]{../../simus/pics/geom_stator}
+	\end{minipage}%
+	\begin{minipage}{0.6\linewidth}
+		\centering\textbf{Stator}\\[5mm]
+		\raggedright
+		Matériau:\\
+		\begin{itemize}
+			\item Tôles M400-50A\\[5mm]
+		\end{itemize}
+		Paramètres Flux2D:\\
+		\begin{itemize}
+			\item Saturation isotrope spline, matériau issu de \emph{Material Manager}
+		\end{itemize}
+	\end{minipage}
+\end{tcolorbox}
+
+\begin{tcolorbox}[colback=white,colframe=black,boxrule=0.6pt,left=0mm,right=0mm,top=0mm,bottom=0mm]
+	\begin{minipage}{0.35\linewidth}
+		\centering
+		\includegraphics[width=0.9\linewidth]{../../simus/pics/geom_rotor}
+	\end{minipage}%
+	\begin{minipage}{0.6\linewidth}
+		\centering\textbf{Rotor}\\[5mm]
+		\raggedright
+		Matériau:\\
+		\begin{itemize}
+			\item Acier ST52\\[5mm]
+		\end{itemize}
+		Paramètres Flux2D:\\
+		\begin{itemize}
+			\item Saturation isotrope analytique\\
+			\item Polarisation magnétique à saturation $J_s = 1.65$ T\\
+			\item Perméabilité relative $\mu_r = 1500$
+		\end{itemize}
+	\end{minipage}
+\end{tcolorbox}
+
+\begin{tcolorbox}[colback=white,colframe=black,boxrule=0.6pt,left=0mm,right=0mm,top=0mm,bottom=0mm]
+	\begin{minipage}{0.35\linewidth}
+		\centering
+		\includegraphics[width=0.9\linewidth]{../../simus/pics/geom_aimants}
+	\end{minipage}%
+	\begin{minipage}{0.6\linewidth}
+		\centering\textbf{Aimants}\\[5mm]
+		\raggedright
+		Matériau:\\
+		\begin{itemize}
+			\item NeFeB N35\\[5mm]
+		\end{itemize}
+		Paramètres Flux2D:\\
+		\begin{itemize}
+			\item Aimant linéaire décrit par le module de $B_r$\\
+			\item Induction rémanente $B_r = 1.17$ T\\
+			\item Perméabilité relative $\mu_r = 1.0826$
+		\end{itemize}
+	\end{minipage}
+\end{tcolorbox}
+
+\begin{tcolorbox}[colback=white,colframe=black,boxrule=0.6pt,left=0mm,right=0mm,top=0mm,bottom=0mm]
+	\begin{minipage}{0.35\linewidth}
+		\centering
+		\includegraphics[width=0.9\linewidth]{../../simus/pics/geom_bobines}
+	\end{minipage}%
+	\begin{minipage}{0.6\linewidth}
+		\centering\textbf{Bobines}\\[5mm]
+		\raggedright
+		Matériau:\\
+		\begin{itemize}
+			\item Cuivre\\[5mm]
+		\end{itemize}
+		Paramètres Flux2D:\\
+		\begin{itemize}
+			\item Linéaire isotrope\\
+			\item Perméabilité relative $\mu_r = 1$
+		\end{itemize}
+	\end{minipage}
+\end{tcolorbox}
+
+\begin{tcolorbox}[colback=white,colframe=black,boxrule=0.6pt,left=0mm,right=0mm,top=0mm,bottom=0mm]
+	\begin{minipage}{0.35\linewidth}
+		\centering
+		\includegraphics[width=0.9\linewidth]{../../simus/pics/geom_air}
+	\end{minipage}%
+	\begin{minipage}{0.6\linewidth}
+		\centering\textbf{Entrefer}\\[5mm]
+		\raggedright
+		Matériau:\\
+		\begin{itemize}
+			\item Air\\[5mm]
+		\end{itemize}
+		Paramètres Flux2D:\\
+		\begin{itemize}
+			\item Région air ou vide
+		\end{itemize}
+	\end{minipage}
+\end{tcolorbox}
+
+
+
+
+
+\newpage
 
 % --------------------------------------------------------------------------- 
 \subsection{Maillage}
@@ -350,49 +459,102 @@ Afin d’obtenir des grandeurs représentatives, il est nécessaire de réaliser
 	\label{fig:spectremagneticfluxdensityentrefer}
 \end{figure}
 
-Le résultat de la FFT donne un flux fondamental crête de:
+L'analyse FFT de la densité de flux dans l'entrefer permet d'extraire la composante fondamentale de l'induction magnétique. La valeur crête obtenue est :
 \[
-	^1\hat{B} = 0.928~\text{T}
+^1\hat{B} = 0.928~\text{T}
 \]
-Avec cette valeur, il est possible de calculer la tension induite de mouvement en valeur efficace:
+Le pas polaire de la machine vaut :
 \begin{equation}
-	^1U_{im} = 4.44 \cdot f \cdot ^1k_{w} \cdot N_{sp} \cdot N_b \cdot ^1\hat{\phi}
+	\tau_p = \frac{\pi D}{2p}
 \end{equation}
 \begin{equation*}
-	^1U_{im} = 4.44 \cdot 50 \cdot 0.933 \cdot 56 \cdot 4 \cdot 471.7\cdot 10^{-6} = 23.42~\text{V}
+	\tau_p = \frac{\pi \cdot 0.0655}{2\cdot 5}
+	= 20.58~\text{mm}
 \end{equation*}
-avec le flux fondamental:
+Le flux fondamental par pôle peut alors être déterminé à partir de la composante fondamentale de l'induction :
 \begin{equation}
-	^1\hat{\phi} = \frac{2}{\pi} \cdot \tau_p \cdot l \cdot ^1\hat{B}
+	^1\hat{\phi}
+	=
+	\frac{2}{\pi}\cdot\tau_p\cdot l\cdot{}^1\hat{B}
 \end{equation}
 \begin{equation*}
-	^1\hat{\phi} = \frac{2}{\pi} \cdot 20.58\cdot10^{-3} \cdot 38.8\cdot 10^{-3} \cdot 0.928 = 471.7\cdot 10^{-6}~\text{Wb}
+	^1\hat{\phi}
+	=
+	\frac{2}{\pi}
+	\cdot 20.58\cdot10^{-3}
+	\cdot 38.8\cdot10^{-3}
+	\cdot 0.928
+	=
+	471.7\cdot10^{-6}~\text{Wb}
 \end{equation*}
-avec la fréquence électrique:
+La fréquence électrique est obtenue à partir de la vitesse mécanique et du nombre de paires de pôles :
 \begin{equation}
 	f = p \cdot n
 \end{equation}
 \begin{equation*}
 	f = 5 \cdot 10 = 50~\text{Hz}
 \end{equation*}
-avec le pas polaire:
+La tension induite de mouvement fondamentale en valeur efficace est alors calculée à l'aide de l'équation de la FEM :
 \begin{equation}
-	\tau_p = \frac{\pi D}{2p} 
+	^1U_{im}
+	=
+	4.44 \cdot f \cdot {}^1k_w
+	\cdot N_{sp}
+	\cdot N_b
+	\cdot {}^1\hat{\phi}
 \end{equation}
+où le facteur de bobinage \( ^1k_w \) est obtenu à l'aide du calculateur \emph{Matlab} présenté au chapitre~\ref{sec:Bobinage}.
 \begin{equation*}
-	\tau_p = \frac{\pi \cdot 0.0655}{2\cdot 5} = 20.58~\text{mm}
+	^1U_{im}
+	=
+	4.44
+	\cdot 50
+	\cdot 0.933
+	\cdot 56
+	\cdot 4
+	\cdot 471.7\cdot10^{-6}
+	=
+	23.42~\text{V}
 \end{equation*}
-Ainsi la constante de de tension induite:
+La constante de tension induite de la machine peut finalement être déterminée par :
 \begin{equation}
 	K_u = \frac{^1U_{im}}{\Omega}
 	\label{eq:ku}
 \end{equation}
 \begin{equation*}
-	K_u = \frac{23.42}{20\pi} = 372.7~\text{mV/rad/s} = 39.03~\text{mV/RPM}
+	K_u
+	=
+	\frac{23.42}{20\pi}
+	=
+	372.7~\text{mV/(rad/s)}
+	=
+	39.03~\text{mV/RPM}
 \end{equation*}
 
 \pagebreak
-\newpage
+
+
+\paragraph{Couple de détente}
+Le graphe de la figure \ref{fig:coggingtorque} présente l’évolution du couple de détente en fonction de la position du rotor, pour un angle d’ouverture des aimants de \(32.5^\circ\). Les oscillations observées résultent de la variation périodique de la réluctance magnétique dans l'entrefer et mettent en évidence la présence d’un couple parasite même en l’absence d’alimentation des enroulements statoriques.
+
+L’angle d’ouverture des aimants a fait l’objet d’une phase d’optimisation visant à réduire simultanément le couple de détente et l’ondulation du couple électromagnétique. La valeur retenue de \(32.5^\circ\) constitue un compromis permettant d’obtenir une ondulation de couple inférieure à \(3\,\%\) pour le courant de référence \(I_{ref}=5.65~\text{A}\). L’analyse de l’ondulation du couple électromagnétique est présentée dans la section \ref{sec:transitoire_ref}.
+
+À titre de comparaison, l’amplitude minimale du couple de détente est obtenue pour un angle d’ouverture de \(32^\circ\). Toutefois, cette configuration n’offre pas les meilleures performances vis-à-vis de l’ondulation du couple électromagnétique, ce qui justifie le choix final d’un angle de \(32.5^\circ\).
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/cogging_torque}
+	\caption{Couple réluctant en fonction de la position du rotor avec angle d'ouverture de \(32.5^\circ\)}
+	\label{fig:coggingtorque}
+\end{figure}
+
+La valeur efficace du couple réluctant s'élève à:
+\[
+	4.82~\text{mNm}
+\]
+
+\pagebreak
+
 
 
 
@@ -410,9 +572,11 @@ Dans cette analyse, la machine n'est pas alimentée électriquement et les enrou
 
 Les résistances, illustrées sur la figure \ref{fig:tensioninduiteref}, sont volontairement élevées (1e6 $\Omega$) afin de simuler le circuit ouvert. Les résistances des bobines sont à la valeur calculée dans le chapitres sur le bobinage \ref{sec:Bobinage}.
 
+\paragraph{Position initiale du rotor}
+La position initiale du rotor a été déterminée au cours de la phase d’optimisation. Celle-ci correspond à une position mécanique de \(\gamma = -3^\circ\), obtenue à partir de l’analyse du couple de détente en absence de courant statorique en simulation transitoire.
 
 \paragraph{Tension induite de mouvement}
-Le graphe ci-dessous illustre les trois tensions induites dans les enroulements statoriques. Les formes d’onde présentent un léger aplatissement au niveau de leurs extrema, ce qui suggère la présence d’harmoniques dans le signal.
+Le graphe de la figure \ref{fig:tensioninduiteref} illustre les trois tensions induites dans les enroulements statoriques. Les formes d’onde présentent un léger aplatissement au niveau de leurs extrema, ce qui suggère la présence d’harmoniques dans le signal.
 
 \begin{figure}[!htbp]
 	\centering
@@ -432,19 +596,12 @@ Ainsi en utilisant la formule \ref{eq:ku}:
 
 Les résultats obtenus par l'approche magnétostatique basée sur l'induction dans l'entrefer et par l'approche fondée sur la tension induite en mode génératrice présentent un écart relatif de 2.9~\%. Cet écart peut s'expliquer par les approximations réalisées lors du calcul du flux dans l'entrefer, ainsi que par les effets pris en compte différemment dans les deux méthodes, notamment la répartition réelle du champ magnétique et le couplage du flux avec les enroulements. Cette dernière valeur étant plus précise est retenue.
 
-En effectuant une analyse spectrale d'une des trois phases, le résultat fourni des informations sur les différentes harmoniques présentes. La figure \ref{fig:spectretensioninduite} illustre principalement la valeur du fondamental qui est:
+En effectuant une analyse spectrale d'une des trois phases, le résultat fourni des informations sur les différentes harmoniques présentes. Le fondamental a une valeur de:
 \[
 	^1\hat{U}_{im}=33.98~\text{V} \hspace{1cm} ^1U_{im}=24.03~V_{\mathrm{RMS}}
 \]
 
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/spectre_tension_induite}
-	\caption{Spectre de la tension induite de mouvement}
-	\label{fig:spectretensioninduite}
-\end{figure}
-
-La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre d'amplitude en pourcentage du fondamental des harmoniques du signal. Le fondamental a été supprimé afin d'améliorer la visibilité. L'harmonique la plus importante est la 5ème qui s'élève à 1.12 \%. Le tableau \ref{tab:harmoniquesrel} résume les cinq harmoniques notables.
+La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre d'amplitude en pourcentage du fondamental des harmoniques du signal. Le fondamental a été supprimé afin d'améliorer la visibilité. L'harmonique la plus importante est la 5ème qui s'élève à 1.12 \%. Le tableau \ref{tab:harmoniquesrel} résume le fondamental et les cinq harmoniques notables.
 
 \begin{figure}[!htbp]
 	\centering
@@ -455,16 +612,57 @@ La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre 
 
 \begin{table}[!htbp]
 	\centering
-	\begin{tabular}{| l | c | c | c | c | c |}
+	\begin{tabular}{| l | c | c | c | c | c | c |}
 		\hline
-		Rang de l'harmonique [-] & 5 & 7 & 9 & 11 & 13 \\
+		Rang de l'harmonique [-] & $^1\hat{U}$ & $^5\hat{U}$ & $^7\hat{U}$ & $^9\hat{U}$ & $^{11}\hat{U}$ & $^{13}\hat{U}$ \\
 		\hline
-		Amplitude relative [\%] & 1.12 & 0.35 & 0.01 & 0.16 & 0.44 \\[2mm]
+		Amplitude [V] & 33.985 & 0.379 & 0.120 & 0.004 & 0.056 & 0.150 \\
+		\hline
+		Amplitude relative [\%] & 100 & 1.12 & 0.35 & 0.01 & 0.16 & 0.44 \\[2mm]
 		\hline
 	\end{tabular}
 	\caption{Amplitudes relatives des harmoniques}
 	\label{tab:harmoniquesrel}
 \end{table}
+
+\paragraph{Constante moteur}
+La constante moteur constitue un indicateur des performances électromécaniques de la machine. Elle permet d'évaluer la capacité du moteur à produire du couple tout en tenant compte des pertes par effet Joule dans les enroulements. Une valeur élevée de cette constante traduit une production de couple plus importante pour un même niveau de pertes cuivre.
+
+La constante moteur peut être déterminée à partir du couple électromagnétique développé par la machine et des pertes cuivre selon la relation :
+
+\begin{equation}
+	K_{m} = \frac{T_{em}}{\sqrt{P_{cu}}}
+\end{equation}
+
+où \(T_{em}\) représente le couple électromagnétique et \(P_{cu}\) les pertes par effet Joule dans les enroulements statoriques.
+
+En utilisant la constante de couple \(K_T\) ainsi que la résistance de phase \(R_{ph}\), la constante moteur peut également s'exprimer sous la forme :
+
+\begin{equation}
+	K_{m} = \frac{K_{T}}{\sqrt{3 \cdot R_{ph}}}
+	\label{eq:Km}
+\end{equation}
+
+Cette formulation met en évidence l'influence directe de la constante de couple et de la résistance des enroulements sur les performances globales de la machine.
+
+La constante de couple totale de la machine est donnée par :
+
+\begin{equation}
+	K_T = 3 \cdot K_u
+\end{equation}
+
+En utilisant la valeur précédemment déterminée pour \(K_u\), on obtient :
+
+\[
+K_T = 3 \cdot 0.3727 = 1.118~\mathrm{Nm/A}
+\]
+
+La constante moteur est alors calculée à l'aide de l'équation~\ref{eq:Km} :
+
+\[
+K_{m} = \frac{1.118}{\sqrt{3 \cdot 0.408}}
+= 1.01~\mathrm{Nm}/\sqrt{\mathrm{W}}
+\]
 \clearpage
 
 
@@ -472,7 +670,7 @@ La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre 
 % --------------------------------------------------------------------------- 
 \subsubsection{Simulation transitoire en génératrice en court-circuit}
 
-Dans cette analyse, la machine n'est pas alimentée électriquement et les enroulements sont court-circuités. Le rotor est entraîné à vitesse constante par un système mécanique externe, ce qui induit des courants dans les phases en raison du mouvement relatif entre les aimants permanents et les conducteurs du stator. La vitesse de rotation n'est plus de 600 rpm mais 100 rpm afin d'obtenir un courant de court-circuit pas trop élevé afin d'éviter la saturation XXXXXXXXXXXX A COMPLETER ET CORRIGER.
+Dans cette analyse, la machine n'est pas alimentée électriquement et les enroulements sont court-circuités. Le rotor est entraîné à vitesse constante par un système mécanique externe, ce qui induit des courants dans les phases en raison du mouvement relatif entre les aimants permanents et les conducteurs du stator. La vitesse de rotation n'est plus de 600 rpm mais 60 rpm afin d'obtenir un courant de court-circuit pas trop élevé afin d'éviter la saturation.
 
 \begin{figure}[!htbp]
 	\centering
@@ -484,52 +682,71 @@ Dans cette analyse, la machine n'est pas alimentée électriquement et les enrou
 Les résistances, illustrées sur la figure \ref{fig:schemageneratricecc}, sont volontairement très faibles (0.001 $\Omega$) afin de simuler le court-circuit. Les résistances des bobines sont à la valeur calculée dans le chapitres sur le bobinage \ref{sec:Bobinage}.
 
 \paragraph{Courant dans les phases}
-ccc fondamental : 11.98 A pic = 8.47 A RMS
-\begin{figure}[!htbp]
+
+Les résultats de la simulation, présentés aux figures \ref{fig:currentvstimecc} et \ref{fig:spectrecourantph1cc}, montrent respectivement l'évolution temporelle des courants de phase et leur spectre d'amplitude. L'amplitude du fondamental du courant statorique est de:
+
+\[
+\hat{I}_{cc}=7.84~\text{A} \hspace{1cm} I_{cc}=5.55~\text{A}
+\]
+
+où \(I_{cc}\) désigne la valeur efficace du courant de court-circuit.
+
+Cette valeur est très proche du courant nominal de la machine. Les effets de saturation magnétique restent ainsi limités, ce qui permet d'identifier les paramètres électriques dans des conditions de fonctionnement représentatives du régime nominal.
+
+\begin{figure}[H]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/current_vs_time_cc}
 	\caption{Courant en fonction du temps en court-circuit}
 	\label{fig:currentvstimecc}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/spectre_courant_ph1_cc}
 	\caption{Spectre du courant dans les phases}
 	\label{fig:spectrecourantph1cc}
 \end{figure}
 
-\newpage
 
 
-\paragraph{Inductance du bobinage}
+\paragraph{Inductance synchrone du bobinage}
 
-Rapport à xxx rpm:
-\begin{equation}
-	U_{100RPM} = U_{600RPM} \cdot \frac{100}{600} = 24.04 \cdot \frac{100}{600} = 4.01~\text{V}
-\end{equation}
-\begin{equation}
-	U_{50RPM} = U_{600RPM} \cdot \frac{50}{600} = 24.04 \cdot \frac{50}{600} = 2.00~\text{V}
-\end{equation}
-
-L'impédance se calcule avec la tension induite de mouvement à 600 RPM en circuit ouvert et le courant de court-circuit à 600 RPM également:
+À partir de la constante de tension déterminée lors de l'essai à vide, la tension induite à \(60~\text{RPM}\) est obtenue par adaptation d'échelle:
 
 \begin{equation}
-	Z = \frac{U_{CO}}{I_{CC}} = \frac{24.04}{17.04} = 1.41~\Omega --> \frac{4.01}{8.47} = 0.47~\Omega --> \frac{2.00}{4.24} = 0.47~\Omega
+	U_{60\mathrm{RPM}} = U_{600\mathrm{RPM}} \cdot \frac{60}{600}
+	= 2.40~\text{V}
 \end{equation}
 
-La valeur de résistance de l'enroulement calculée dans le chapitre \ref{sec:Bobinage} sur le bobinage. 
-\begin{equation}
-	X_d = \sqrt{Z^2 - R^2} = \sqrt{1.41^2 - 0.408^2} = 1.35~\Omega --> \sqrt{0.47^2 - 0.408^2} = 0.23~\Omega 
-\end{equation}
+L'impédance synchrone est ensuite calculée à partir de la tension induite et du courant de court-circuit mesuré à \(60~\text{RPM}\) :
 
 \begin{equation}
-	\frac{X_d}{2\pi\cdot f} = \frac{1.35}{2\pi\cdot 50} = 4.30~\text{mH} --> \frac{0.23}{2\pi\cdot 8.33} = 4.39~\text{mH}
+	Z = \frac{U_{60\mathrm{RPM}}}{I_{CC}}
+	= 0.43~\Omega
 \end{equation}
 
+où \(U_{60\mathrm{RPM}}\) est la tension induite à \(60~\text{RPM}\) et \(I_{CC}\) le courant de court-circuit correspondant.
 
+La résistance de phase \(R\), déterminée au chapitre \ref{sec:Bobinage}, permet d'en déduire la réactance synchrone :
 
-\newpage
+\begin{equation}
+	X_d = \sqrt{Z^2 - R^2}
+	= 0.136~\Omega
+\end{equation}
+
+La fréquence électrique associée à l'essai vaut :
+
+\begin{equation}
+	f = p \cdot n = 5~\text{Hz}
+\end{equation}
+
+L'inductance synchrone est finalement obtenue à partir de la relation:
+
+\begin{equation}
+	L_d = \frac{X_d}{2\pi f}
+	= 4.33~\text{mH}
+\end{equation}
+
 
 
 % --------------------------------------------------------------------------- 
@@ -546,11 +763,11 @@ Dans cette analyse, la machine est alimentée par des courants triphasés, tandi
 
 La figure \ref{fig:schemamoteur} illustre le schéma du moteur simulé. Les deux sources de courant sont configuré de sorte à ce que les signaux soient décalés de $\pi/3$ afin de générer un signal triphasé équilibré de sorte à alimenter les bobines du moteur. Le troisième courant est calculé automatiquement par le logiciel Flux2D.
 
-\paragraph{Couple en fonction du courant}
+\paragraph{Couple en fonction du courant}\label{sec:transitoire_ref}
 
 Le graphique illustré sur la figure \ref{fig:torquevstimefordiffcurrents} montre l'allure du couple pour différentes valeur de courant statorique. Le courant $I_{ref}$ est de 5.65 A.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/torque_vs_time_for_diff_currents}
 	\caption{Couple en fonction du temps pour différentes valeurs de courant}
@@ -575,32 +792,42 @@ Le graphique illustré sur la figure \ref{fig:torquevstimefordiffcurrents} montr
 	\label{tab:torque_ripple}
 \end{table}
 
-Les résultats montrent une évolution globalement linéaire du couple moyen en fonction du courant statorique, en accord avec le comportement attendu d’une machine à aimants permanents en régime non saturé. Pour les courants les plus élevés, une légère déviation par rapport à cette linéarité est observée. Celle-ci peut être attribuée à des effets de saturation locale dans les dents du stator. L’ondulation de couple reste globalement faible et atteint son minimum au voisinage du courant nominal.
+Les résultats montrent une évolution globalement linéaire du couple moyen en fonction du courant statorique sur les 4 premiers points, en accord avec le comportement attendu d’une machine à aimants permanents en régime non saturé. Pour les courants plus élevés, une légère déviation par rapport à cette linéarité est observée. Celle-ci peut être attribuée à des effets de saturation locale dans les dents du stator. L’ondulation de couple reste globalement faible et atteint son minimum au voisinage de $3 I_{ref}$ courant nominal.\\
 
-À partir des valeurs obtenues, la constante de couple peut être déterminée en exploitant la relation suivante :
-\begin{equation}
-	K_T = \frac{T_{moy}}{I}
-\end{equation}
-
-On obtient ainsi :
+Selon les résultats précédents, le couple moyen en fonction du courant est illustré sur la figure \ref{fig:torquevscurrent}. La droite de régression linéaire sur les quatres premiers points est également affichée avec son équation qui correspond à la constante de couple:
 \[
-	K_T = \frac{6.41}{5.65} = 1.135~\text{Nm/A}
+	K_T = 1.104~\text{Nm/A}
 \]
 
-Le choix de la classe d’aimant a été réalisé à l’aide d’une analyse de démagnétisation par éléments finis. Cette méthode consiste à imposer au modèle un courant statorique élevé correspondant au courant maximal admissible par le moteur:
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/torque_vs_current}
+	\caption{Couple en fonction du courant}
+	\label{fig:torquevscurrent}
+\end{figure}
+
+
+\paragraph{Choix du grade d’aimant NdFeB}
+
+Le choix du grade d’aimant est effectué en considérant un cas de surcharge sévère défini par :
 \[
-I = 5 \times I_{ref}
+I = 5 \, I_{ref}
 \]
 
-Cette condition permet d’évaluer le comportement des aimants lors de fortes surcharges susceptibles d’entraîner une démagnétisation partielle.
+Cette condition représente un scénario extrême permettant d’évaluer la tenue des aimants face à une réaction d’induit importante susceptible d’entraîner une réduction locale du champ dans les aimants.
 
-La figure~\ref{fig:inductionaimants} présente la distribution de l’induction magnétique dans les aimants pour cette condition de fonctionnement. Les simulations montrent qu’une induction minimale d’environ
+La figure~\ref{fig:inductionaimants} présente la distribution de l’induction magnétique dans les aimants pour ce régime de fonctionnement. Une valeur minimale de l’ordre de
+
 \[
 B_{min} \approx 0.1~\text{T}
 \]
-est atteinte dans certaines zones des aimants.
 
-Le critère retenu consiste à vérifier que le point de fonctionnement reste dans la zone linéaire de la courbe de désaimantation \(B(H)\). Le coude de la caractéristique ne doit donc pas être atteint pour une induction de \(0.1~\text{T}\), afin d’éviter tout risque de démagnétisation irréversible. Illustration de la courbe \(B(H)\) du N35H avec mise en évidence du point de fonctionnement à 60°C sur la figure \ref{fig:N35Hcontrolzoom}.
+est observée dans certaines zones localisées.
+
+L’analyse consiste à vérifier que le point de fonctionnement reste suffisamment éloigné de la zone de coude de la caractéristique de désaimantation \(B(H)\), associée à l’apparition de phénomènes irréversibles de démagnétisation. La figure~\ref{fig:N35Hcontrolzoom} permet de comparer ce point de fonctionnement à la courbe matériau à température élevée.
+
+À l’issue de cette analyse, le grade minimal d’aimant NdFeB garantissant l’absence de risque de démagnétisation dans les conditions étudiées est le grade N35. Les grades compatibles en fonction de la température maximale d’utilisation sont synthétisés dans le tableau~\ref{tab:classeaimants}.
+
 
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
@@ -617,7 +844,9 @@ Le critère retenu consiste à vérifier que le point de fonctionnement reste da
 \end{minipage}
 \vspace*{5mm}
 
-À l’issue des simulations, la classe minimale d’aimant NdFeB compatible avec les conditions de fonctionnement considérées correspond à la classe N35. Le tableau \ref{tab:classeaimants} résume les différentes classes d’aimants compatibles en fonction de la température maximale d’utilisation du moteur.
+À l’issue des simulations, le grade minimal d’aimant NdFeB compatible avec les conditions de fonctionnement considérées est le grade N35. Le tableau \ref{tab:classeaimants} présente les différents grades compatibles en fonction de la température maximale de l’aimant.
+
+Il convient de noter que la température des aimants reste généralement inférieure à celle des enroulements du moteur, en raison de leur position dans le rotor et de leur éloignement des principales sources de pertes thermiques.
 
 \begin{table}[!htbp]
 	\centering
@@ -631,15 +860,25 @@ Le critère retenu consiste à vérifier que le point de fonctionnement reste da
 	\caption{Classes d’aimants NdFeB compatibles selon la température maximale de fonctionnement}
 	\label{tab:classeaimants}
 \end{table}
+\newpage
 
 
 % ---------------------------------------------------------------------------
-\subsubsection{Synthèse des paramètres du moteur}
-A MIEUX PLACER
+\subsubsection{Synthèse des paramètres principaux du moteur}
 
-L’angle d’ouverture des aimants, fixé à \(32.5^\circ\), résulte également d’une phase d’optimisation visant à minimiser le couple de détente ainsi que l’ondulation du couple électromagnétique. Cette configuration permet d’atteindre une ondulation inférieure à \(3\,\%\) pour le courant de référence \(I_{ref}=5.65~\text{A}\).
+Les paramètres électromécaniques principaux du moteur sont regroupés ci-dessous. Ils permettent de caractériser les performances en tension, en couple et en efficacité énergétique de la machine.
 
-La position initiale du rotor a également été déterminée au cours de cette phase d’optimisation. Celle-ci correspond à une position mécanique de \(\gamma = -3^\circ\), obtenue à partir de l’analyse du couple de détente en absence de courant statorique.
+\begin{align*}
+	K_u &= 382.6~\text{mV/rad/s} \quad \text{(constante de tension induite)} \\
+	K_T &= 1.104~\text{Nm/A} \quad \text{(constante de couple)} \\
+	K_m &= 1.01~\text{Nm}/\sqrt{\text{W}} \quad \text{(constante moteur)}
+\end{align*}
+
+
+
+
+
+
 
 
 

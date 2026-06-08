@@ -101,3 +101,67 @@ result = SpectrumAnalysis(curve=Curve2d['EVOLUTIVECURVE2D_2'],
 
 saveProject()
 
+#! Thu Jun 04 09:20:25 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC_B.FLU')
+
+Curve2d['EVOLUTIVECURVE2D_2'].visible=0
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+VariationParameter['SPEED_RPM'].referenceValue=60.0
+
+
+startMacroTransaction()
+Scenario['COURANT_BOBINES'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
+                                                       intervals=[IntervalStepNumber(minValue=0.0,
+                                                                                     maxValue=0.3,
+                                                                                     stepNumber=151)])
+endMacroTransaction()
+
+Scenario['COURANT_BOBINES'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC_B.FLU')
+
+EvolutiveCurve2D(name='EvolutiveCurve2D_1',
+                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
+                                                                                 limitMin=0.1,
+                                                                                 limitMax=0.3)]),
+                 formula=['I(PH1)',
+                          'I(PH2)',
+                          'I(PH3)'])
+
+result = SpectrumAnalysis(curve=Curve2d['ELTORQ_ROTOR'],
+                 component='ELTORQ_ROTOR',
+                 cycle=FullCycle(),
+                 numberHarmonics=50,
+                 computeDCComponent=NonContinue(),
+                 scaleDecibel=FirstHarmonic(firstHarmonicValue=100.0),
+                 nameRebuiltCurve='Extrapolated_curve',
+                 nameFourierTransform='Spectrum')
+
+Curve2d['SPECTRUM'].visible=0
+
+Curve2d['EXTRAPOLATED_CURVE'].visible=0
+
+result = SpectrumAnalysis(curve=Curve2d['EVOLUTIVECURVE2D_1'],
+                 component='I(PH1)',
+                 cycle=FullCycle(),
+                 numberHarmonics=50,
+                 computeDCComponent=NonContinue(),
+                 scaleDecibel=FirstHarmonic(firstHarmonicValue=100.0),
+                 nameRebuiltCurve='Extrapolated_curve',
+                 nameFourierTransform='Spectrum')
+
+saveProject()
+
+displayArrows()
+
+displayArrows()
+
+displayIsolines()
+
+displayIsolines()
+
+displayIsovalues()
+
+displayIsovalues()
+
+saveProject()
+

@@ -1,155 +1,31 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
+loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER.FLU')
 
-VariationParameter['SPEED_RPM'].referenceValue=600.0
+FaceAutomatic[84,22,33,1,2,3,4,5,6,9,10,11,12,13,14,15,16,17,18,19,20,21,23,24,25,26,27,28,29,30,31,32,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,82,83,92,93,94].setInvisible()
 
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\geom_aimants.png',width=500,height=500)
+FaceAutomatic[ALL].setVisible()
 
-saveProject()
+FaceAutomatic[2,3,4,5,6,8,9,10,11,12,13,14,15,16,17,18,19,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,92,93,94].setInvisible()
 
-DeleteAllResults(deletePostprocessingResults='yes')
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\geom_stator.png',width=500,height=500)
+FaceAutomatic[ALL].setVisible()
 
-Scenario['COURANT_BOBINES'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
+FaceAutomatic[1,2,3,4,5,6,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,92,93,94].setInvisible()
 
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.5)]),
-                 formula=['I(PH1)',
-                          'I(PH2)',
-                          'I(PH3)'])
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\geom_rotor.png',width=500,height=500)
+FaceAutomatic[ALL].setVisible()
 
-DeleteAllResults(deletePostprocessingResults='yes')
+FaceAutomatic[1,2,3,4,5,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,73,74,75,76,77,78,79,80,81,84,92,93,94].setInvisible()
 
-startMacroTransaction()
-Scenario['COURANT_BOBINES'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                       intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                     maxValue=0.1,
-                                                                                     stepNumber=31)])
-endMacroTransaction()
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\geom_air.png',width=500,height=500)
+FaceAutomatic[ALL].setInvisible()
 
-Scenario['COURANT_BOBINES'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
+FaceAutomatic[ALL].setVisible()
 
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.1)]),
-                 formula=['I(PH1)',
-                          'I(PH2)',
-                          'I(PH3)'])
+FaceAutomatic[1,2,5,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,28,29,30,53,54,55,56,57,58,59,60,61,62,63,73,74,75,76,77,78,79,80,81,84,92,93,94,6,64,65,66,67,68,69,70,71,72,82,83,27].setInvisible()
 
-DeleteAllResults(deletePostprocessingResults='yes')
-
-startMacroTransaction()
-Scenario['COURANT_BOBINES'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                       intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                     maxValue=0.02,
-                                                                                     stepNumber=51)])
-endMacroTransaction()
-
-Scenario['COURANT_BOBINES'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.02)]),
-                 formula=['I(PH1)',
-                          'I(PH2)',
-                          'I(PH3)'])
-
-saveProjectAs('MSAP_v1.0_A_THICKER_GEN_CC_B.FLU')
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-VariationParameter['SPEED_RPM'].referenceValue=144.0
-
-
-startMacroTransaction()
-Scenario['COURANT_BOBINES'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                       intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                     maxValue=0.01,
-                                                                                     stepNumber=61)])
-endMacroTransaction()
-
-Scenario['COURANT_BOBINES'].solve(projectName='MSAP_v1.0_A_THICKER_GEN_CC_B.FLU')
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.01)]),
-                 formula=['I(PH1)',
-                          'I(PH2)',
-                          'I(PH3)'])
-
-Curve2d['EVOLUTIVECURVE2D_1'].visible=0
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-startMacroTransaction()
-Scenario['COURANT_BOBINES'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                       intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                     maxValue=0.1,
-                                                                                     stepNumber=101)])
-endMacroTransaction()
-
-Scenario['COURANT_BOBINES'].solve(projectName='MSAP_v1.0_A_THICKER_GEN_CC_B.FLU')
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.1)]),
-                 formula=['I(PH1)',
-                          'I(PH2)',
-                          'I(PH3)'])
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-VariationParameter['SPEED_RPM'].referenceValue=100.0
-
-
-Scenario['COURANT_BOBINES'].solve(projectName='MSAP_v1.0_A_THICKER_GEN_CC_B.FLU')
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-startMacroTransaction()
-Scenario['COURANT_BOBINES'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                       intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                     maxValue=0.18,
-                                                                                     stepNumber=151)])
-endMacroTransaction()
-
-Scenario['COURANT_BOBINES'].solve(projectName='MSAP_v1.0_A_THICKER_GEN_CC_B.FLU')
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.18)]),
-                 formula=['I(PH1)',
-                          'I(PH2)',
-                          'I(PH3)'])
-
-saveProject()
-
-Curve2d['EVOLUTIVECURVE2D_1'].visible=0
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_2',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.06,
-                                                                                 limitMax=0.18)]),
-                 formula=['I(PH1)',
-                          'I(PH2)',
-                          'I(PH3)'])
-
-result = SpectrumAnalysis(curve=Curve2d['EVOLUTIVECURVE2D_2'],
-                 component='I(PH1)',
-                 cycle=FullCycle(),
-                 numberHarmonics=50,
-                 computeDCComponent=NonContinue(),
-                 scaleDecibel=FirstHarmonic(firstHarmonicValue=100.0),
-                 nameRebuiltCurve='Extrapolated_curve',
-                 nameFourierTransform='Spectrum')
-
-saveProject()
-
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\geom_bobines.png',width=500,height=500)
 closeProject()
 
 exit()

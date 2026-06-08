@@ -190,3 +190,7 @@ startMacroTransaction()
 Scenario['TENSION_INDUITE_600RPM'].parametricDistribution='yes'
 endMacroTransaction()
 
+#! Mon Jun 08 13:36:49 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_OC.FLU')
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
