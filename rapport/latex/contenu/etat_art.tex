@@ -78,23 +78,32 @@ où $B$ est l’induction magnétique (en T), $H$ le champ magnétique appliqué
 
 % ------------------------------------------------------------------------------- 
 \subsubsection{Point de fonctionnement d'un aimant permanent}
+
 \begin{wrapfigure}[16]{r}{0.35\textwidth}
+	\centering
 	\includegraphics[width=1\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_point_fonct.png}
-	\caption{Point de fonctionnement de l'aimant à l'intersection de la droite de charge et la caractéristique $B(H)$ \cite{ChristopheBesson_materiaux}}
+	\caption{Point de fonctionnement de l'aimant à l'intersection de la droite de charge et de la caractéristique $B(H)$ \cite{ChristopheBesson_materiaux}}
 	\label{fig:B-H_2eme_quadr_point_fonct}
 \end{wrapfigure}
 
-Le point de fonctionnement d’un aimant dépend du circuit magnétique dans lequel il est intégré. Ainsi, si le circuit est très perméable, typiquement constitué de matériaux ferromagnétiques doux, le point se déplace vers le haut sur la courbe du cycle $B-H$, en s’approchant de l’induction rémanente $B_r$. À l’inverse, si le circuit présente une perméabilité plus faible, le point se déplace vers le bas, en s’approchant du champ coercitif négatif $-H_c$. Ce principe est illustré sur la Figure \ref{fig:B-H_2eme_quadr_point_fonct}.
+Le point de fonctionnement d’un aimant permanent est défini par l’intersection entre sa caractéristique de désaimantation $B(H)$ et la droite de charge imposée par le circuit magnétique. Il dépend donc directement de l’environnement magnétique dans lequel l’aimant est inséré.
 
-Le point de fonctionnement dépend donc des caractéristiques du circuit magnétique dans lequel l’aimant est intégré, mais il peut également être influencé par un champ magnétique externe. Dans le cas d’un moteur électrique, les bobines parcourues par un courant génèrent un champ d’excitation qui se superpose au champ interne de l’aimant. Cette interaction modifie la position du point de fonctionnement sur la courbe $B-H$. 
+Dans le cas d’un circuit magnétique fortement perméable, constitué principalement de matériaux ferromagnétiques doux, la réluctance globale est faible. La droite de charge présente alors une pente élevée, ce qui conduit à un point de fonctionnement proche de l’induction rémanente $B_r$. À l’inverse, lorsque la réluctance du circuit augmente (présence d’un entrefer important ou de matériaux moins perméables), la pente de la droite de charge diminue et le point de fonctionnement se déplace vers des valeurs de champ plus élevées en module, se rapprochant du domaine proche du champ coercitif $-H_c$. Ce comportement est illustré à la Figure \ref{fig:B-H_2eme_quadr_point_fonct}.
 
-La figure \ref{fig:pointfonctionnementenfonctionbobine} illustre le phénomène avec un aimant placé dans un circuit magnétique composé d'un élément ferromagnétique, d'une bobine et d'un entrefer. Selon l'intensité du courant, la droite de charge se déplace, influençant ainsi le point de fonctionnement.
+Le point de fonctionnement peut également être modifié par la présence de champs magnétiques externes. Dans une machine électrique, les courants statoriques génèrent un champ d’induit qui se superpose au champ de l’aimant. Cette superposition modifie la répartition du flux dans le circuit magnétique et entraîne un déplacement dynamique de la droite de charge, influençant ainsi la position instantanée du point de fonctionnement sur la courbe $B(H)$.
+
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.4\linewidth]{contenu/figures/theorie_aimants/point_fonctionnement_en_fonction_bobine}
-	\caption{Point de fonctionnement en fonction du courant dans la bobine $B(H)$ \cite{ChristopheBesson_materiaux}}
+	\caption{Évolution du point de fonctionnement en fonction du courant dans la bobine sur la caractéristique $B(H)$ \cite{ChristopheBesson_materiaux}}
 	\label{fig:pointfonctionnementenfonctionbobine}
 \end{figure}
+
+Dans ce cadre, le choix du type d’aimant (par exemple ferrite, SmCo ou NdFeB) joue un rôle déterminant dans le positionnement du point de fonctionnement nominal. Ces matériaux présentent en effet des caractéristiques $B(H)$ et des pentes de recul différentes, ce qui influence leur sensibilité au champ d’induit et à la réluctance du circuit.
+
+L’optimisation du point de fonctionnement consiste ainsi à choisir un couple matériau–géométrie permettant de garantir un fonctionnement stable dans la zone linéaire de la caractéristique de désaimantation, tout en évitant les risques de défluxage irréversible. Dans les aimants à forte induction rémanente (type NdFeB), cette optimisation vise généralement à exploiter un niveau de flux élevé tout en assurant une marge suffisante vis-à-vis du coude de désaimantation. À l’inverse, pour des aimants de type ferrite, moins performants mais plus robustes thermiquement et moins coûteux, le dimensionnement du circuit magnétique doit compenser la faible induction rémanente afin de maintenir un point de fonctionnement stable.
+
+
 
 
 
@@ -274,7 +283,7 @@ Dans des applications telles que les moteurs électriques et les générateurs, 
 
 % NDFEB WHY??
 
-Les figures \ref{fig:n35} et \ref{fig:n35sh} présentent un exemple comparatif de deux aimants de même grade nominal, dont la principale différence réside dans la teneur en dysprosium. Le grade N35 ne contient pas de dysprosium, tandis que le grade N35SH en intègre une proportion comprise entre 3,5 et 6\%.
+Les figures \ref{fig:n35} et \ref{fig:n35sh} présentent un exemple comparatif de deux aimants de même grade nominal, dont la principale différence réside dans la teneur en dysprosium. Le grade N35 ne contient pas de dysprosium, tandis que le grade N35SH en intègre une proportion comprise proche de 5\%.
 
 Sur la caractéristique du N35, le déplacement du coude de la courbe de désaimantation apparaît dès 60 °C, indiquant une dégradation précoce de la stabilité thermique. En revanche, pour le N35SH, ce phénomène n’apparaît qu’à partir d’environ 120 °C, mettant en évidence l’amélioration de la tenue en température apportée par l’ajout de dysprosium.
 
@@ -301,7 +310,7 @@ Sur la caractéristique du N35, le déplacement du coude de la courbe de désaim
 \subsection{Alternatives aux aimants à base de terres rares classiques}
 Compte tenu des enjeux précédemment exposés, certains constructeurs de \gls{pmsm} s’orientent vers une réduction, voire une élimination, de l’utilisation d’aimants permanents à base de \gls{re}. Une telle transition nécessite toutefois l’identification de matériaux alternatifs capables d’offrir des performances magnétiques compatibles avec les exigences des applications visées.
 
-Dans cette section, plusieurs familles de matériaux sont étudiées à partir de données issues de la littérature scientifique et industrielle. Une première partie est consacrée aux matériaux déjà disponibles à l’échelle industrielle, tels que le NdFeB sans dysprosium, le FeCrCo et les hexaferrites. La seconde partie porte sur des matériaux à un stade de développement moins avancé, encore majoritairement étudiés en laboratoire, notamment le nitrure de fer (FeN), le MnBi et le MnAl.
+Dans cette section, plusieurs familles de matériaux sont étudiées à partir de données issues de la littérature scientifique et industrielle. Une première partie est consacrée aux matériaux déjà disponibles à l’échelle industrielle, tels que le NdFeB sans dysprosium, le FeCrCo, l'AlNiCo et les hexaferrites. La seconde partie porte sur des matériaux à un stade de développement moins avancé, encore majoritairement étudiés en laboratoire, notamment le nitrure de fer (FeN), le MnBi et le MnAl.
 
 L’analyse se concentre volontairement sur des matériaux existants et présentant un potentiel d’industrialisation à moyen terme. D’autres matériaux dont certains identifiés par des approches computationnelles auraient pu être considérés, mais leur niveau de développement encore très préliminaire ne permet pas, à ce stade, d’en tirer des conclusions pertinentes pour des applications concrètes.
 
@@ -312,7 +321,7 @@ Ainsi, les matériaux étudiés dans ce travail constituent aujourd’hui les al
 %	BH_{(max)} (\text{MGOe}) = \frac{100}{4\cdot \pi} \approx 7.958 \text{kJ/m$^3$}
 %\]
 
-Pour replacer ces matériaux dans leur contexte, la figure \ref{fig:materiauxaimantfctepoque} illustre l’évolution du produit énergétique maximal des aimants permanents au cours du temps. Elle met en évidence la rupture majeure introduite dans les années 1980 avec la découverte des aimants NdFeB par les laboratoires de l’US Naval, permettant d’atteindre des valeurs supérieures à 400~kJ/m$^3$ (50~MGOe) \cite{Podmiljak2024}. Depuis, aucune technologie alternative n’a permis de dépasser significativement ces performances. Cette supériorité explique l’intérêt majeur des aimants NdFeB dans de nombreuses applications, notamment celles nécessitant une forte densité de puissance. Elle met également en évidence la difficulté associée au développement d’alternatives sans \gls{re}, dont les performances restent inférieures. Ainsi, le recours à ces matériaux alternatifs implique généralement un compromis sur les performances des systèmes dans lesquels ils sont intégrés.
+Pour replacer ces matériaux dans leur contexte, la figure \ref{fig:materiauxaimantfctepoque} illustre l’évolution du produit énergétique maximal des aimants permanents au cours du temps. Elle met en évidence la rupture majeure introduite dans les années 1980 avec la découverte des aimants NdFeB par les laboratoires de l’US Naval, permettant d’atteindre des valeurs supérieures à 400~kJ/m$^3$ (50~MGOe) \cite{Podmiljak2024}. Depuis, aucune technologie alternative n’a permis de dépasser ces performances. Cette supériorité explique l’intérêt majeur des aimants NdFeB dans de nombreuses applications, notamment celles nécessitant une forte densité de puissance. Elle met également en évidence la difficulté associée au développement d’alternatives sans \gls{re}, dont les performances restent inférieures. Ainsi, le recours à ces matériaux alternatifs implique généralement un compromis sur les performances des systèmes dans lesquels ils sont intégrés, ainsi que des conceptions de moteurs différentes nécessitant une quantité de matière plus importante.
 
 \begin{figure}[!htbp]
 	\centering
@@ -388,7 +397,7 @@ En termes de propriétés magnétiques, ces alliages présentent une magnétisat
 
 L’un des principaux atouts des alliages FeCrCo réside dans la possibilité d’ajuster leurs propriétés magnétiques par modification de leur composition chimique. En particulier, la teneur en chrome et en cobalt influence directement la rémanence et la coercivité. Par exemple, un alliage Fe–40Cr–23Co isotrope présente une aimantation rémanente de $7{,}4$~kG, une coercivité de $650$~Oe ($51{,}7$~kA/m) et un produit énergétique maximal de $2{,}1$~MGOe ($16{,}7$~kJ/m$^3$). À l’inverse, un alliage Fe–28Cr–7Co développe une rémanence plus élevée ($9{,}7$~kG), mais une coercivité plus faible ($330$~Oe, soit $26{,}2$~kA/m), illustrant le compromis classique entre ces propriétés \cite{Mohapatra2020}.
 
-Enfin, leur grande ductilité constitue un avantage technologique majeur. Contrairement à de nombreux aimants permanents, les alliages FeCrCo peuvent être usinés ou formés en géométries complexes avec des tolérances élevées. Ils peuvent notamment être extrudés sous forme de fils très fins (jusqu’à environ $0{,}1$~mm), de tubes, de barres ou de rubans, ce qui ouvre des possibilités intéressantes pour des applications spécifiques nécessitant des formes non conventionnelles \cite{VegaFeCrCo}.
+Enfin, leur grande ductilité constitue un avantage technologique majeur. Contrairement à de nombreux aimants permanents, les alliages FeCrCo peuvent être usinés ou formés en géométries complexes avec des tolérances larges. Ils peuvent notamment être extrudés sous forme de fils très fins (jusqu’à environ $0{,}1$~mm), de tubes, de barres ou de rubans, ce qui ouvre des possibilités intéressantes pour des applications spécifiques nécessitant des formes non conventionnelles \cite{VegaFeCrCo}.
 
 Ils sont actuellement commercialisés par plusieurs fabricants spécialisés, généralement sous forme de produits sur mesure destinés à des applications spécifiques. Des entreprises telles que Vega Technik proposent notamment ces matériaux sous différentes formes (fils, barres, rubans), illustrant leur positionnement dans des niches industrielles où leurs propriétés mécaniques et leur tenue en température sont privilégiées par rapport à leurs performances magnétiques.
 
@@ -405,6 +414,34 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:fecrco} ci-desso
 	\caption{Caractéristiques typiques des aimants FeCrCo à température ambiante \cite{Mohapatra2020, VegaFeCrCo}}
 	\label{tab:fecrco}
 \end{table}
+
+
+% ----------------------------------------------------------
+\subsubsection{Aimants AlNiCo (Aluminium-Nickel-Cobalt)}
+
+Les aimants AlNiCo (Aluminium-Nickel-Cobalt) constituent une famille d’aimants permanents métalliques sans terres rares, présentant des caractéristiques proches de celles des alliages FeCrCo en termes de niveau de performance magnétique et en stabilité thermique. Leur produit énergétique maximal est de l’ordre de $(BH)_{\max} \approx 56~\mathrm{kJ/m^3}$ (soit environ $7~\mathrm{MGOe}$), ce qui les place dans une gamme comparable à celle des FeCrCo, mais nettement en dessous des aimants à base de terres rares \cite{Cui2022}.
+
+Ils présentent une densité d’environ $7300~\mathrm{kg/m^3}$ et se distinguent par une bonne tenue en température ainsi qu’une forte stabilité magnétique à long terme. En revanche, leurs performances restent limitées en termes de densité d’énergie magnétique, ce qui restreint leur utilisation aux applications où la compacité n’est pas un critère principal \cite{Cui2022}.
+
+Sur le plan économique, les AlNiCo présentent un coût moyen d’environ $56~\$/\mathrm{kg}$, soit environ $408\,800~\$/\mathrm{m^3}$, ce qui conduit à un ratio prix/performance de l’ordre de $7300~\$/(\mathrm{m^3}\cdot \mathrm{MGOe})$. Ce rapport met en évidence un coût relativement élevé au regard de leur niveau de performance magnétique, expliquant leur positionnement de niche dans les applications industrielles \cite{Cui2022}.
+
+Ainsi, bien que les AlNiCo soient technologiquement matures et très robustes thermiquement, ils sont aujourd’hui principalement utilisés dans des applications spécifiques (capteurs, instrumentation, moteurs spéciaux), où la stabilité prime sur la performance volumique.
+
+Les paramètres clés sont disponibles dans le tableau \ref{tab:alnico} ci-dessous.
+
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| ccccccc |}
+		\hline
+		$B_r$ [T]  & $H_{cB}$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		\hline
+		0.8 -- 1.5 & 8 -- 53 & $\approx$56 & 1.0 -- 1.6 & 450 -- 550 & 7300 & 56 \\
+		\hline
+	\end{tabular}
+	\caption{Caractéristiques typiques des aimants AlNiCo à température ambiante \cite{Cui2022}}
+	\label{tab:alnico}
+\end{table}
+
 \newpage
 
 
@@ -445,7 +482,7 @@ Le tableau présenté à la figure \ref{fig:ferritestdk} regroupe plusieurs cara
 
 
 % ----------------------------------------------------------
-\subsubsection{Aimant à base de samarium-fer-azote Sm$_2$Fe$_17$N$_3$}
+\subsubsection{Aimant à base de samarium-fer-azote Sm$_2$Fe$_{17}$N$_3$}
 Les \gls{pm} à base de samarium-fer-azote constituent une alternative crédible aux aimants NdFeB. Bien qu’ils ne soient pas totalement exempts de \gls{re}, ils utilisent principalement le samarium, un élément relativement plus abondant et actuellement en fort excédent sur le marché des terres rares, au même titre que le cérium et l’yttrium, contrairement au néodyme ou au dysprosium \cite{Saito2025}.
 
 Les \gls{pm} à base de samarium-fer-azote constituent une alternative crédible aux aimants NdFeB. Bien qu’ils ne soient pas totalement exempts de \gls{re}, ils utilisent principalement le samarium, un élément aujourd’hui en excédent sur le marché des terres rares, au même titre que le cérium (Ce) et l’yttrium (Y), contrairement au néodyme ou au dysprosium \cite{Saito2025}.
@@ -518,7 +555,7 @@ Les données précises concernant la masse volumique et le coût ne sont pas exp
 
 Ainsi, Fe$_{16}$N$_2$ se distingue par une magnétisation intrinsèque très élevée et un potentiel magnétique remarquable. Cependant, les performances actuellement obtenues en laboratoire restent limitées par une coercivité insuffisante, la métastabilité de la phase et des difficultés de mise en forme à grande échelle.
 
-Malgré ces limitations, ce matériau demeure un candidat prometteur pour des aimants sans terres rares. En effet, des estimations théoriques suggèrent que son produit énergétique maximal pourrait atteindre des valeurs jusqu’à deux fois supérieures à celles des meilleurs aimants à terres rares actuels. Néanmoins, cet écart important entre performances théoriques et expérimentales souligne que d’importants verrous scientifiques et technologiques restent à lever avant toute application industrielle.
+Malgré ces limitations, ce matériau demeure un candidat prometteur pour des aimants sans terres rares. En effet, des estimations théoriques suggèrent que son produit énergétique maximal pourrait atteindre des valeurs jusqu’à deux fois supérieures à celles des meilleurs aimants à terres rares actuels, comme illustré sur la figure \ref{fig:predictionbhmaxfen}. Néanmoins, cet écart important entre performances théoriques et expérimentales souligne que d’importants verrous scientifiques et technologiques restent à lever avant toute application industrielle.
 
 L’entreprise Niron Magnetics (USA) développe actuellement des aimants sans terres rares basés sur la phase Fe$_{16}$N$_2$. Après une phase de développement en laboratoire et à l’échelle pilote, une première usine de production industrielle est en cours de construction, avec une mise en service prévue à l’horizon 2027. Actuellement, les caractéristiques de ces aimants ne sont pas publiques. 
 
@@ -657,6 +694,16 @@ Par ailleurs, les publications ne distinguent pas toujours clairement les valeur
 En revanche, les données provenant de fabricants d’aimants, correspondant à des matériaux déjà industrialisés, présentent généralement une meilleure fiabilité. Elles sont issues de procédés maîtrisés et reproductibles, et sont donc plus représentatives des performances réellement atteignables en application.
 
 Ainsi, la variabilité des procédés de fabrication, des compositions exactes et des microstructures influence fortement les propriétés magnétiques mesurées. Ces éléments rendent difficile l’établissement de données homogènes pour une comparaison rigoureuse entre matériaux.
+
+% ----------------------------------------------------------
+\paragraph{Commentaire}
+
+Cette partie de l’état de l’art consacrée aux différentes technologies d’aimants n’a pas été simple à réaliser, en raison des difficultés mentionnées précédemment, mais également parce que l’étude des matériaux n’a pas été abordée au cours de la formation suivie.
+
+Il serait pertinent de confier ce type de travail à un étudiant disposant de bases plus solides en science des matériaux, afin d’approfondir et de structurer davantage l’analyse des technologies émergentes telles que les aimants MnBi, FeN, SmFeN ou MnAl, encore majoritairement au stade de développement en laboratoire.
+
+L’utilisation d’outils d’intelligence artificielle comme \emph{Consensus} a constitué une aide appréciable pour orienter les recherches et identifier des sources pertinentes. Toutefois, elle ne permet pas de se substituer à une revue approfondie de la littérature scientifique, laquelle requiert un temps significatif de lecture, de tri et de validation des informations.
+
 \newpage
 
 

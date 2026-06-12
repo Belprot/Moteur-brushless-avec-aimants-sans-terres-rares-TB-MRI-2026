@@ -119,3 +119,39 @@ result = SpectrumAnalysis(curve=Curve2d['EVOLUTIVECURVE2D_1'],
 
 saveProject()
 
+#! Wed Jun 10 09:25:45 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+CoilConductor['PH1'].resistanceFormula='0.425'
+
+
+CoilConductor['PH2'].resistanceFormula='0.425'
+
+
+CoilConductor['PH3'].resistanceFormula='0.425'
+
+
+saveProject()
+
+Scenario['COURANT_BOBINES'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_CC.FLU')
+
+EvolutiveCurve2D(name='EvolutiveCurve2D_1',
+                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
+                                                                                 limitMin=0.12,
+                                                                                 limitMax=0.36)]),
+                 formula=['I(PH1)',
+                          'I(PH2)',
+                          'I(PH3)'])
+
+result = SpectrumAnalysis(curve=Curve2d['EVOLUTIVECURVE2D_1'],
+                 component='I(PH1)',
+                 cycle=FullCycle(),
+                 numberHarmonics=50,
+                 computeDCComponent=NonContinue(),
+                 scaleDecibel=FirstHarmonic(firstHarmonicValue=100.0),
+                 nameRebuiltCurve='Extrapolated_curve',
+                 nameFourierTransform='Spectrum')
+
+saveProject()
+

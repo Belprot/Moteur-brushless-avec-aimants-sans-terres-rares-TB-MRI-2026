@@ -1,20 +1,36 @@
 #! Flux2D 25.0
 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
 
-CoilConductor['PH1'].resistanceFormula='0.408'
+Scenario['AAA'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT.FLU')
+
+selectCurrentStep(activeScenario=Scenario['AAA'],
+                  parameterValue=['TIME=0.0'])
+
+selectCurrentStep(activeScenario=Scenario['AAA'],
+                  parameterValue=['TIME=0.013'])
+
+selectCurrentStep(activeScenario=Scenario['AAA'],
+                  parameterValue=['TIME=0.008'])
+
+selectCurrentStep(activeScenario=Scenario['AAA'],
+                  parameterValue=['TIME=0.003'])
+
+selectCurrentStep(activeScenario=Scenario['AAA'],
+                  parameterValue=['TIME=0.005'])
+
+selectCurrentStep(activeScenario=Scenario['AAA'],
+                  parameterValue=['TIME=0.008'])
+
+VariationParameter['CURRENT'].referenceValue=5.25
 
 
-CoilConductor['PH2'].resistanceFormula='0.408'
+EvolutiveCurve2D(name='EvolutiveCurve2D_1',
+                 evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['TIME'],
+                                                                                 limitMin=0.0,
+                                                                                 limitMax=0.02)]),
+                 formula=['TorqueElecMag(ROTOR)'])
 
-
-CoilConductor['PH3'].resistanceFormula='0.408'
-
-
-Curve2d['PROPMAG_COGENT_M400_50A_50HZ_1'].visible=0
-
-Curve2d['PROPMAG_N35H_MAGNET_1'].visible=0
-
-saveProject()
+DeleteAllResults(deletePostprocessingResults='yes')
 
 closeProject()
 

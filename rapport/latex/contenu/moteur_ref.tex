@@ -24,14 +24,14 @@ Les différentes cotes géométriques, telles que la largeur des dents ainsi que
 
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
-	\boxed{\includegraphics[width=0.8\linewidth]{../../documentation_produite/dimentions_rotor}}
+	\boxed{\includegraphics[width=0.9\linewidth]{../../documentation_produite/dimentions_rotor}}
 	\captionof{figure}{Dimensions du rotor}
 	\label{fig:dimentionsrotor}
 \end{minipage}
 \hfill
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
-	\boxed{\includegraphics[width=0.8\linewidth]{../../documentation_produite/dimentions_stator}}
+	\boxed{\includegraphics[width=0.9\linewidth]{../../documentation_produite/dimentions_stator}}
 	\captionof{figure}{Dimensions du stator}
 	\label{fig:dimentionsstator}
 \end{minipage}
@@ -39,7 +39,7 @@ Les différentes cotes géométriques, telles que la largeur des dents ainsi que
 
 
 % ---------------------------------------------------------------------------
-\subsection{Matériaux du stator et rotor}
+\subsection{Stator}
 
 Le stator est composé d’un assemblage de tôles en acier électrique de nuance M400-50A, dont le facteur d’empilage est de 0,97. Cette nuance de tôle, largement utilisée dans les machines électriques industrielles, présente des caractéristiques magnétiques adaptées aux applications de conversion électromécanique tout en conservant un coût de production modéré.
 
@@ -51,8 +51,45 @@ Le coefficient de 0.97, signifie que sur le volume total du stator, 97\,\% est c
 	\caption{Courbe $B(H)$ de la tôle M400-50A}
 	\label{fig:magneticfluxdensityvsmagneticfieldintensitym40050a}
 \end{figure}
+\newpage
 
-Le rotor est réalisé en acier de type ST52, un acier de construction standard. Les variations de champ magnétique y étant plus faibles que dans le stator, ce matériau répond adéquatement aux exigences mécaniques tout en assurant une bonne résistance aux efforts centrifuges.
+% ---------------------------------------------------------------------------
+\subsection{Rotor}
+
+Le rotor est réalisé en acier ST52, un acier de construction couramment utilisé. Les variations de champ magnétique y étant plus faibles que dans le stator, ce matériau répond aux exigences mécaniques de l'application tout en offrant une résistance suffisante aux efforts centrifuges.
+
+Dans Flux2D, le comportement magnétique du ST52 est représenté à l'aide d'une courbe analytique de saturation définie par:
+
+\begin{equation}
+	B(H)=\mu_0 H+\frac{2J_s}{\pi}
+	\arctan\!\left(
+	\frac{\pi(\mu_r-1)\mu_0 H}{2J_s}
+	\right)
+\end{equation}
+
+où \(J_s\) est la polarisation à saturation et \(\mu_r\) la perméabilité relative initiale du matériau.
+
+Les paramètres retenus pour le ST52 sont :
+
+\[
+J_s = 1.65~\text{T}
+\qquad
+\mu_r = 1500
+\]
+
+Cette formulation permet de reproduire le comportement non linéaire du matériau ainsi que sa saturation magnétique à partir d'un nombre limité de paramètres.
+
+La courbe \(B(H)\) obtenue à partir de ces paramètres est représentée à la figure \ref{fig:st52plot}.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/ST52_plot}
+	\caption{Courbe \(B(H)\) de l'acier ST52}
+	\label{fig:st52plot}
+\end{figure}
+
+
+
 \clearpage
 
 
@@ -119,7 +156,7 @@ Le calcul de la longueur d’une spire est réalisé en assimilant la zone d’e
 
 Les dimensions retenues pour la dent sont \(L_{mot}=40~\text{mm}\), correspondant à la profondeur active de la machine, et \(E_{dent}=8~\text{mm}\), correspondant à l’épaisseur de la dent. L’épaisseur du bobinage est supposée constante sur toute la longueur de la dent.
 
-Enfin, le rayon extérieur du stator est fixé à \(r_{stat}=62.5~\text{mm}\).
+Enfin, le rayon extérieur du stator est fixé à \(r_{stat}=62.5~\text{mm}\).\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -133,32 +170,18 @@ La longueur de cuivre d'une phase est obtenue selon la relation suivante:
 	L_{tot} &= N_{b} \cdot N_{sp} \cdot (2 L_{mot} + 4 E_{clav} + 2E_{dent} + 4E_{iso} + L_{arr}) + L_{stat} \\
 	        &= N_{b} \cdot N_{sp} \cdot (2 L_{mot} + 4 E_{clav} + 2E_{dent} + 4 E_{iso} + 2\pi r_{arr}) + 2\pi r_{stat}
 \end{align} 
-où:\\[2mm]
-\begin{tabular}{l l l}
-	$L_{tot}$ & longueur totale de cuivre d'une phase & [m] \\
-	$N_b$ & nombre de bobines en série par phase & [-] \\
-	$N_{sp}$ & nombre de spires par bobine & [-] \\
-	$L_{mot}$ & longueur active (profondeur) de la machine & [m] \\
-	$E_{clav}$ & épaisseur d'une clavette plastique & [m] \\
-	$E_{dent}$ & épaisseur d'une dent & [m] \\
-	$E_{iso}$ & épaisseur de l'isolant & [m] \\
-	$L_{arr}$ & longueur totale des arrondis d'une spire & [m] \\
-	$r_{arr}$ & rayon moyen des arrondis & [m] \\
-	$L_{stat}$ & longueur estimée des connexions entre les bobines d'une phase & [m] \\
-	$r_{stat}$ & rayon moyen du stator & [m] \\[2mm]
-\end{tabular}
 
 La longueur de cuivre d'une phase est donc:
 \[
 	L_{tot} = 27.46 \text{m}
 \]
 
-À partir de ces éléments, la résistance d’une phase à 20°C peut être calculée. La résistivité du cuivre utilisée est celle fournie par le CRM $\rho = 1.68e-8~\Omega$m.
+À partir de ces éléments, la résistance d’une phase à 20°C peut être calculée. La résistivité du cuivre utilisée est de $\rho = 1.75e-8~\Omega$m.
 \begin{equation}
 	R_{ph,20\degres C} = \rho \cdot \frac{L_{tot}}{S_{fil}}
 \end{equation}
 \begin{equation*}
-	R_{ph,20\degres C} = 408 \text{ m$\Omega$}
+	R_{ph,20\degres C} = 425 \text{ m$\Omega$}
 \end{equation*}
 
 La résistance de phase à d'autres températures se calcule donc comme suite, en prenant comme coefficient de température de la résistivité du cuivre $\alpha_{cu}$ de 0.004 1/K.
@@ -171,6 +194,11 @@ où:\\[2mm]
 	$\Delta T$ & différence de température avec 20°C & [K]\\
 	$R_{ph,T\degres C}$ & résistance de phase à la température $T$ & [$\Omega$] \\[2mm]
 \end{tabular}
+
+À une température de fonctionnement usuelle de \(130^\circ\mathrm{C}\), la résistance de phase atteint :
+\[
+R_{ph,130^\circ\mathrm{C}} = 442~\mathrm{m\Omega}.
+\]
 
 La densité de courant $J_{ref}$ définie est de 5 A/mm$^2$. Le courant de référence est ainsi obtenu avec la relation suivante:
 \begin{equation}
@@ -238,7 +266,7 @@ Comme le montre la figure \ref{fig:aimantation}, les aimants sont modélisés av
 
 \subsection{Synthèse des matériaux}
 
-
+Les différentes matériaux utilisés dans ce moteur de référence sont synthétisé dans le tableau \ref{tab:synthese_materiaux}.
 
 \begin{tcolorbox}[colback=white,colframe=black,boxrule=0.6pt,left=0mm,right=0mm,top=0mm,bottom=0mm]
 	\begin{minipage}{0.35\linewidth}
@@ -254,7 +282,7 @@ Comme le montre la figure \ref{fig:aimantation}, les aimants sont modélisés av
 		\end{itemize}
 		Paramètres Flux2D:\\
 		\begin{itemize}
-			\item Saturation isotrope spline, matériau issu de \emph{Material Manager}
+			\item Saturation isotrope spline, matériau issu de \emph{Material Manager} de Flux2D
 		\end{itemize}
 	\end{minipage}
 \end{tcolorbox}
@@ -321,17 +349,24 @@ Comme le montre la figure \ref{fig:aimantation}, les aimants sont modélisés av
 	\end{minipage}
 \end{tcolorbox}
 
+\begin{table}[htbp]
+	\centering
 \begin{tcolorbox}[colback=white,colframe=black,boxrule=0.6pt,left=0mm,right=0mm,top=0mm,bottom=0mm]
 	\begin{minipage}{0.35\linewidth}
 		\centering
 		\includegraphics[width=0.9\linewidth]{../../simus/pics/geom_air}
 	\end{minipage}%
 	\begin{minipage}{0.6\linewidth}
-		\centering\textbf{Entrefer}\\[5mm]
+		\centering\textbf{Air}\\[2mm]
 		\raggedright
+		Régions:\\
+		\begin{itemize}
+			\item Entrefer (air mobile du rotor, air statique du stator)\\
+			\item Centre du rotor\\[2mm]
+		\end{itemize}
 		Matériau:\\
 		\begin{itemize}
-			\item Air\\[5mm]
+			\item Air\\[2mm]
 		\end{itemize}
 		Paramètres Flux2D:\\
 		\begin{itemize}
@@ -339,6 +374,9 @@ Comme le montre la figure \ref{fig:aimantation}, les aimants sont modélisés av
 		\end{itemize}
 	\end{minipage}
 \end{tcolorbox}
+\caption{Synthèse des matériaux du moteur de référence}
+\label{tab:synthese_materiaux}
+\end{table}
 
 
 
@@ -350,7 +388,7 @@ Comme le montre la figure \ref{fig:aimantation}, les aimants sont modélisés av
 \subsection{Maillage}
 Le maillage du domaine a été réalisé de manière à obtenir une forte densité dans les zones d’intérêt afin d’assurer une grande précision des calculs et de permettre une analyse correcte des résultats. Les régions particulièrement raffinées sont notamment l’entrefer ainsi que l’extrémité des dents.
 
-À l’inverse, les zones présentant un maillage moins fin correspondent principalement aux régions de vide, telles que le centre du rotor et l’extérieur du moteur. Ce choix permet de réduire le temps de simulation, puisqu’un maillage plus fin augmente significativement le temps nécessaire aux calculs. De plus, ces régions présentent peu d’intérêt pour l’analyse des performances du moteur, car elles ne fournissent pas d’informations pertinentes.
+À l’inverse, les zones présentant un maillage moins fin correspondent principalement aux régions de vide, telles que le centre du rotor et l’extérieur du moteur (boîte infinie). Ce choix permet de réduire le temps de simulation, puisqu’un maillage plus fin augmente significativement le temps nécessaire aux calculs. De plus, ces régions présentent peu d’intérêt pour l’analyse des performances du moteur, car elles ne fournissent pas d’informations pertinentes.
 
 La figure \ref{fig:meshref} présente une vue d’ensemble du domaine maillé, tandis que la figure \ref{fig:meshrefzoom} montre un agrandissement local au niveau d’une dent du stator et d’un aimant. Le maillage de cette zone est identique à celui appliqué aux autres dents et aimants. Cette discrétisation est ensuite reproduite de manière identique sur l’ensemble des onze autres dents et des neuf autres aimants, garantissant ainsi une cohérence du maillage sur l’ensemble de la machine.
 
@@ -379,11 +417,9 @@ Tout le maillage est du deuxième ordre, cela signifie qu'il y a 6 nœuds de cal
 
 Cette section présente les simulation du moteur de référence. Dans un premier temps, une étude magnéto-statique est réalisée afin d’observer la distribution du champ d’induction magnétique dans les différentes parties métalliques ainsi que dans les aimants. Les lignes de champ circulant à travers les différentes zones du moteur sont également analysées.
 
-Cette analyse est ensuite complétée par une étude de la force électromotrice en fonctionnement génératrice, permettant d’évaluer la forme des tensions induites, leurs caractéristiques fréquentielles ainsi que la constante de tension induite \(K_u\).
+Cette analyse est ensuite complétée par une étude de la tension induite de mouvement en fonctionnement génératrice, permettant d’évaluer la forme des tensions induites, leurs caractéristiques fréquentielles ainsi que la constante de tension induite \(K_u\).
 
 Enfin, le comportement de la machine en fonctionnement moteur est étudié à travers l’analyse des courants, du couple électromagnétique et des performances globales de la machine, afin de déterminer la constante de couple \(K_T\).
-
-?? Il y a également le moteur sur FluxMotor ??
 \newpage
 
 % --------------------------------------------------------------------------- 
@@ -395,18 +431,25 @@ Cette simulation permet de calculer la répartition du champ d’induction magn�
 
 L’analyse magnéto-statique constitue ainsi une étape de référence pour caractériser le fonctionnement à vide de la machine et vérifier la cohérence de la conception magnétique avant l’introduction des effets de courant ou de mouvement. 
 
+\paragraph{Lignes de champ} Les lignes de champ représentées sur la figure \ref{fig:magnetostaticvectorpotential} montrent une bonne canalisation du flux magnétique dans les parties ferromagnétiques. Le champ suit principalement le circuit magnétique défini par le stator et le rotor, avec une fuite limitée dans l’air, ce qui traduit un comportement conforme à la conception attendue.
+
 \paragraph{Saturation dans le fer}
 La figure \ref{fig:magnetostaticfluxdensitiy} présente la distribution du champ d’induction magnétique dans les parties ferromagnétiques ainsi que dans les aimants pour la position initiale du rotor, correspondant à un angle mécanique de \(0^\circ\).
 
 Les zones présentant les valeurs les plus élevées de l’induction magnétique se situent au niveau des dents du stator alignées avec le centre des aimants. Dans ces régions, l’induction atteint localement des valeurs aux alentours de \(1.6~\text{T}\), traduisant un régime de forte sollicitation magnétique du matériau.
 
-Afin de mettre en évidence les zones de saturation magnétique légère et plus prononcée, l’échelle de visualisation est ajustée de manière à accentuer les régions où l’induction dépasse un niveau caractéristique du matériau sur la figure \ref{fig:magnetostaticfluxdensitiy125t}. À titre indicatif, le début de la saturation de la tôle du stator (M400-50A) est observé autour de \(1.25~\text{T}\), en accord avec la courbe \(B(H)\) présentée en figure \ref{fig:m400-50aplot}. Ce seuil ne constitue pas une limite nette, la transition vers la saturation étant progressive.
+Afin de mettre en évidence les zones de saturation magnétique légère et plus prononcée, l’échelle de visualisation est ajustée de manière à accentuer les régions où l’induction dépasse un niveau caractéristique du matériau sur la figure \ref{fig:magnetostaticfluxdensitiy125t}. À titre indicatif, le début de la saturation de la tôle du stator (M400-50A) est observé autour de \(1.25~\text{T}\), en accord avec la courbe \(B(H)\) présentée en figure \ref{fig:magneticfluxdensityvsmagneticfieldintensitym40050a}. Ce seuil ne constitue pas une limite nette, la transition vers la saturation étant progressive.
 
 Les résultats montrent néanmoins que, selon la position du rotor, des zones localisées peuvent atteindre un régime de saturation plus marqué. Ces phénomènes restent toutefois spatialement limités et ne traduisent pas nécessairement une saturation globale du circuit magnétique. Leur influence sur les performances globales de la machine est donc supposée limitée.
 
-\paragraph{Lignes de champ} Les lignes de champ représentées sur la figure \ref{fig:magnetostaticvectorpotential} montrent une bonne canalisation du flux magnétique dans les parties ferromagnétiques. Le champ suit principalement le circuit magnétique défini par le stator et le rotor, avec une fuite limitée dans l’air, ce qui traduit un comportement globalement conforme à la conception attendue.
-
 \paragraph{Vecteurs d’induction magnétique} Les vecteurs d’induction magnétique permettent de visualiser la direction et le sens du flux magnétique dans les différentes parties de la machine. La figure \ref{fig:vecteursinductionaimants} présente un agrandissement d’une portion du moteur comprenant deux aimants permanents de polarités opposées. Le changement de direction des vecteurs au niveau de ces aimants met en évidence l’inversion du sens du flux magnétique entre les deux pôles.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/magnetostatic_vector_potential}
+	\caption{Lignes de champ en simulation magnétostatique sans courant}
+	\label{fig:magnetostaticvectorpotential}
+\end{figure}
 
 \begin{figure}[htbp]
 	\centering
@@ -420,13 +463,6 @@ Les résultats montrent néanmoins que, selon la position du rotor, des zones lo
 	\includegraphics[width=1\linewidth]{../../simus/pics/magnetostatic_flux_densitiy_1_25T}
 	\caption{Induction magnétique en simulation magnéto-statique sans courant avec échelle ajustée}
 	\label{fig:magnetostaticfluxdensitiy125t}
-\end{figure}
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/magnetostatic_vector_potential}
-	\caption{Lignes de champ en simulation magnétostatique sans courant}
-	\label{fig:magnetostaticvectorpotential}
 \end{figure}
 
 \begin{figure}[!htbp]
@@ -494,7 +530,7 @@ La fréquence électrique est obtenue à partir de la vitesse mécanique et du n
 \begin{equation*}
 	f = 5 \cdot 10 = 50~\text{Hz}
 \end{equation*}
-La tension induite de mouvement fondamentale en valeur efficace est alors calculée à l'aide de l'équation de la FEM :
+La tension induite de mouvement fondamentale en valeur efficace est alors calculée à l'aide de l'équation suivante:
 \begin{equation}
 	^1U_{im}
 	=
@@ -535,23 +571,36 @@ La constante de tension induite de la machine peut finalement être déterminée
 
 
 \paragraph{Couple de détente}
-Le graphe de la figure \ref{fig:coggingtorque} présente l’évolution du couple de détente en fonction de la position du rotor, pour un angle d’ouverture des aimants de \(32.5^\circ\). Les oscillations observées résultent de la variation périodique de la réluctance magnétique dans l'entrefer et mettent en évidence la présence d’un couple parasite même en l’absence d’alimentation des enroulements statoriques.
 
-L’angle d’ouverture des aimants a fait l’objet d’une phase d’optimisation visant à réduire simultanément le couple de détente et l’ondulation du couple électromagnétique. La valeur retenue de \(32.5^\circ\) constitue un compromis permettant d’obtenir une ondulation de couple inférieure à \(3\,\%\) pour le courant de référence \(I_{ref}=5.65~\text{A}\). L’analyse de l’ondulation du couple électromagnétique est présentée dans la section \ref{sec:transitoire_ref}.
+La figure \ref{fig:coggingtorque} illustre l’évolution du couple de détente en fonction de la position angulaire du rotor pour un angle d’ouverture des aimants fixé à \(32.5^\circ\). Les oscillations observées traduisent la variation périodique de la réluctance magnétique dans l’entrefer et mettent en évidence la présence d’un couple parasite, même en l’absence d’alimentation des enroulements statoriques.
 
-À titre de comparaison, l’amplitude minimale du couple de détente est obtenue pour un angle d’ouverture de \(32^\circ\). Toutefois, cette configuration n’offre pas les meilleures performances vis-à-vis de l’ondulation du couple électromagnétique, ce qui justifie le choix final d’un angle de \(32.5^\circ\).
+L’angle d’ouverture des aimants a été optimisé afin de réduire simultanément le couple de détente et l’ondulation du couple électromagnétique. La valeur retenue de \(32.5^\circ\) correspond à un compromis satisfaisant, permettant d’obtenir une ondulation du couple inférieure à \(3\,\%\) pour le courant de référence \(I_{ref}=5.65~\text{A}\) efficace. L’analyse détaillée de l’ondulation du couple électromagnétique est présentée en section \ref{sec:transitoire_ref}.
+
+À titre de comparaison, le minimum du couple de détente est obtenu pour un angle d’ouverture de \(32^\circ\). Cependant, cette configuration dégrade les performances en termes d’ondulation du couple électromagnétique, ce qui justifie le choix final de \(32.5^\circ\).
+
+La période mécanique du couple de détente est déterminée à partir de la relation suivante :
+\begin{equation}
+	\tau_{rel} = \frac{360}{\mathrm{PPCM}(Z,p)}
+	\label{eq:tau_rel}
+\end{equation}
+où :\\[2mm]
+\begin{tabular}{l l l}
+	$\tau_{rel}$ & période mécanique du couple de détente & [$^\circ$] \\
+	$Z$ & nombre d'encoches & [-] \\
+	$p$ & nombre de paires de pôles & [-] \\
+	$\mathrm{PPCM}(Z,p)$ & plus petit commun multiple de $Z$ et $p$ & [-]\\[5mm]
+\end{tabular}
+
+Ainsi avec l'équation \ref{eq:tau_rel}, pour \(Z=12\) et \(p=5\), on obtient \(\tau_{rel} = 6^\circ\). La simulation est donc réalisée sur l’intervalle \([-3^\circ, +3^\circ]\), de manière à couvrir une période complète.
 
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/cogging_torque}
-	\caption{Couple réluctant en fonction de la position du rotor avec angle d'ouverture de \(32.5^\circ\)}
+	\caption{Couple de détente en fonction de la position du rotor pour un angle d’ouverture de \(32.5^\circ\)}
 	\label{fig:coggingtorque}
 \end{figure}
 
-La valeur efficace du couple réluctant s'élève à:
-\[
-	4.82~\text{mNm}
-\]
+Enfin, le couple de détente présente une valeur de crête d’environ \(T_{\max}=8~\text{mNm}\), tandis que sa valeur efficace est de \(T_{\mathrm{RMS}}=4.82~\text{mNm}\).
 
 \pagebreak
 
@@ -561,7 +610,7 @@ La valeur efficace du couple réluctant s'élève à:
 % --------------------------------------------------------------------------- 
 \subsubsection{Simulation transitoire en génératrice à vide}
 
-Dans cette analyse, la machine n'est pas alimentée électriquement et les enroulements sont laissés à vide. Le rotor est entraîné à vitesse constante par un système mécanique externe. Le mouvement des aimants permanents par rapport aux enroulements du stator induit alors une force électromotrice dans les phases de la machine.
+Dans cette analyse, la machine n'est pas alimentée électriquement et les enroulements sont laissés à vide. Le rotor est entraîné à vitesse constante par un système mécanique externe. Le mouvement des aimants permanents par rapport aux enroulements du stator induit alors une tension (tension induite de mouvement).
 
 \begin{figure}[!htbp]
 	\centering
@@ -571,9 +620,6 @@ Dans cette analyse, la machine n'est pas alimentée électriquement et les enrou
 \end{figure}
 
 Les résistances, illustrées sur la figure \ref{fig:tensioninduiteref}, sont volontairement élevées (1e6 $\Omega$) afin de simuler le circuit ouvert. Les résistances des bobines sont à la valeur calculée dans le chapitres sur le bobinage \ref{sec:Bobinage}.
-
-\paragraph{Position initiale du rotor}
-La position initiale du rotor a été déterminée au cours de la phase d’optimisation. Celle-ci correspond à une position mécanique de \(\gamma = -3^\circ\), obtenue à partir de l’analyse du couple de détente en absence de courant statorique en simulation transitoire.
 
 \paragraph{Tension induite de mouvement}
 Le graphe de la figure \ref{fig:tensioninduiteref} illustre les trois tensions induites dans les enroulements statoriques. Les formes d’onde présentent un léger aplatissement au niveau de leurs extrema, ce qui suggère la présence d’harmoniques dans le signal.
@@ -625,44 +671,6 @@ La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre 
 	\label{tab:harmoniquesrel}
 \end{table}
 
-\paragraph{Constante moteur}
-La constante moteur constitue un indicateur des performances électromécaniques de la machine. Elle permet d'évaluer la capacité du moteur à produire du couple tout en tenant compte des pertes par effet Joule dans les enroulements. Une valeur élevée de cette constante traduit une production de couple plus importante pour un même niveau de pertes cuivre.
-
-La constante moteur peut être déterminée à partir du couple électromagnétique développé par la machine et des pertes cuivre selon la relation :
-
-\begin{equation}
-	K_{m} = \frac{T_{em}}{\sqrt{P_{cu}}}
-\end{equation}
-
-où \(T_{em}\) représente le couple électromagnétique et \(P_{cu}\) les pertes par effet Joule dans les enroulements statoriques.
-
-En utilisant la constante de couple \(K_T\) ainsi que la résistance de phase \(R_{ph}\), la constante moteur peut également s'exprimer sous la forme :
-
-\begin{equation}
-	K_{m} = \frac{K_{T}}{\sqrt{3 \cdot R_{ph}}}
-	\label{eq:Km}
-\end{equation}
-
-Cette formulation met en évidence l'influence directe de la constante de couple et de la résistance des enroulements sur les performances globales de la machine.
-
-La constante de couple totale de la machine est donnée par :
-
-\begin{equation}
-	K_T = 3 \cdot K_u
-\end{equation}
-
-En utilisant la valeur précédemment déterminée pour \(K_u\), on obtient :
-
-\[
-K_T = 3 \cdot 0.3727 = 1.118~\mathrm{Nm/A}
-\]
-
-La constante moteur est alors calculée à l'aide de l'équation~\ref{eq:Km} :
-
-\[
-K_{m} = \frac{1.118}{\sqrt{3 \cdot 0.408}}
-= 1.01~\mathrm{Nm}/\sqrt{\mathrm{W}}
-\]
 \clearpage
 
 
@@ -670,7 +678,7 @@ K_{m} = \frac{1.118}{\sqrt{3 \cdot 0.408}}
 % --------------------------------------------------------------------------- 
 \subsubsection{Simulation transitoire en génératrice en court-circuit}
 
-Dans cette analyse, la machine n'est pas alimentée électriquement et les enroulements sont court-circuités. Le rotor est entraîné à vitesse constante par un système mécanique externe, ce qui induit des courants dans les phases en raison du mouvement relatif entre les aimants permanents et les conducteurs du stator. La vitesse de rotation n'est plus de 600 rpm mais 60 rpm afin d'obtenir un courant de court-circuit pas trop élevé afin d'éviter la saturation.
+Dans la simulation transitoire en génératrice suivante, la machine n'est pas alimentée électriquement et les enroulements sont court-circuités. Le rotor est entraîné à vitesse constante par un système mécanique externe, ce qui induit des courants dans les phases en raison du mouvement relatif entre les aimants permanents et les conducteurs du stator. La vitesse de rotation n'est plus de 600 rpm mais 60 rpm afin d'obtenir un courant de court-circuit pas trop élevé afin d'éviter la saturation.
 
 \begin{figure}[!htbp]
 	\centering
@@ -683,13 +691,11 @@ Les résistances, illustrées sur la figure \ref{fig:schemageneratricecc}, sont 
 
 \paragraph{Courant dans les phases}
 
-Les résultats de la simulation, présentés aux figures \ref{fig:currentvstimecc} et \ref{fig:spectrecourantph1cc}, montrent respectivement l'évolution temporelle des courants de phase et leur spectre d'amplitude. L'amplitude du fondamental du courant statorique est de:
+Le résultat de la simulation, présenté à la figure \ref{fig:currentvstimecc}, met en évidence l’évolution temporelle des courants de phase. Une analyse spectrale par FFT a été réalisée sur l’un des courants de phase afin d’en extraire le contenu harmonique. L’amplitude du fondamental du courant statorique est de: 
 
 \[
-\hat{I}_{cc}=7.84~\text{A} \hspace{1cm} I_{cc}=5.55~\text{A}
+\hat{I}_{cc}=7.56~\text{A} \hspace{1cm} I_{cc}=5.35~\text{A$_{RMS}$}
 \]
-
-où \(I_{cc}\) désigne la valeur efficace du courant de court-circuit.
 
 Cette valeur est très proche du courant nominal de la machine. Les effets de saturation magnétique restent ainsi limités, ce qui permet d'identifier les paramètres électriques dans des conditions de fonctionnement représentatives du régime nominal.
 
@@ -699,14 +705,6 @@ Cette valeur est très proche du courant nominal de la machine. Les effets de sa
 	\caption{Courant en fonction du temps en court-circuit}
 	\label{fig:currentvstimecc}
 \end{figure}
-
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/spectre_courant_ph1_cc}
-	\caption{Spectre du courant dans les phases}
-	\label{fig:spectrecourantph1cc}
-\end{figure}
-
 
 
 \paragraph{Inductance synchrone du bobinage}
@@ -722,16 +720,16 @@ L'impédance synchrone est ensuite calculée à partir de la tension induite et 
 
 \begin{equation}
 	Z = \frac{U_{60\mathrm{RPM}}}{I_{CC}}
-	= 0.43~\Omega
+	= 0.45~\Omega
 \end{equation}
 
 où \(U_{60\mathrm{RPM}}\) est la tension induite à \(60~\text{RPM}\) et \(I_{CC}\) le courant de court-circuit correspondant.
 
-La résistance de phase \(R\), déterminée au chapitre \ref{sec:Bobinage}, permet d'en déduire la réactance synchrone :
+La résistance de phase \(R\), déterminée au chapitre \ref{sec:Bobinage}, permet d'en déduire la réactance synchrone:
 
 \begin{equation}
-	X_d = \sqrt{Z^2 - R^2}
-	= 0.136~\Omega
+	X_d = \sqrt{Z^2 - 	R_{ph,20\degres C}^2}
+	= 0.144~\Omega
 \end{equation}
 
 La fréquence électrique associée à l'essai vaut :
@@ -744,7 +742,7 @@ L'inductance synchrone est finalement obtenue à partir de la relation:
 
 \begin{equation}
 	L_d = \frac{X_d}{2\pi f}
-	= 4.33~\text{mH}
+	= 458~\mu\text{H}
 \end{equation}
 
 
@@ -762,6 +760,22 @@ Dans cette analyse, la machine est alimentée par des courants triphasés, tandi
 \end{figure}
 
 La figure \ref{fig:schemamoteur} illustre le schéma du moteur simulé. Les deux sources de courant sont configuré de sorte à ce que les signaux soient décalés de $\pi/3$ afin de générer un signal triphasé équilibré de sorte à alimenter les bobines du moteur. Le troisième courant est calculé automatiquement par le logiciel Flux2D.
+
+\paragraph{Position initiale du rotor}
+
+La position initiale du rotor a été déterminée lors de la phase d’optimisation. L’analyse de l’évolution du couple électromagnétique en fonction de l’angle rotorique a permis d’identifier une position optimale correspondant à un angle de \(\theta_r = -3^\circ\).
+
+Pour une machine synchrone à aimants permanents, le couple électromagnétique est maximal lorsque la tension induite et le courant statorique sont en phase, soit pour un angle \(\gamma = 0^\circ\). Cette condition est mise en évidence par l’expression du couple :
+
+\begin{equation}
+	T_{em} = 3 \cdot \frac{U_{im}}{\Omega} \cdot I \cdot \cos \gamma
+\end{equation}
+
+où \(U_{im}\) représente l’amplitude de la tension induite, \(\Omega\) la vitesse angulaire mécanique, \(I\) le courant statorique et \(\gamma\) l’angle entre la tension induite et le courant. Le choix d’une position initiale de \(-3^\circ\) permet ainsi d’obtenir un fonctionnement proche de la condition de couple maximal.
+
+\newpage
+
+
 
 \paragraph{Couple en fonction du courant}\label{sec:transitoire_ref}
 
@@ -785,14 +799,14 @@ Le graphique illustré sur la figure \ref{fig:torquevstimefordiffcurrents} montr
 		$T_{moy}$ [Nm] & 0.00 & 3.23 & 6.41 & 12.36 & 17.50 & 21.77 & 25.16 \\
 		$\Delta T$ [Nm] & 0.02 & 0.10 & 0.19 & 0.24 & 0.21 & 0.41 & 0.64 \\
 		Ondulation [\%] & -- & 3.06 & 2.98 & 1.95 & 1.20 & 1.87 & 2.54 \\
-		$T_{moy}/I$ [Nm/A]  & -- & 1.14 & 1.14 & 1.09 & 1.03 & 0.96 & 0.89 \\
+		$T_{moy}/I$ [Nm/Aeff]  & -- & 1.14 & 1.14 & 1.09 & 1.03 & 0.96 & 0.89 \\
 		\hline
 	\end{tabular}
 	\caption{Évolution du couple en fonction du courant, ondulation et $K_T$ associées}
 	\label{tab:torque_ripple}
 \end{table}
 
-Les résultats montrent une évolution globalement linéaire du couple moyen en fonction du courant statorique sur les 4 premiers points, en accord avec le comportement attendu d’une machine à aimants permanents en régime non saturé. Pour les courants plus élevés, une légère déviation par rapport à cette linéarité est observée. Celle-ci peut être attribuée à des effets de saturation locale dans les dents du stator. L’ondulation de couple reste globalement faible et atteint son minimum au voisinage de $3 I_{ref}$ courant nominal.\\
+Les résultats montrent une évolution globalement linéaire du couple moyen en fonction du courant statorique sur les 2 premiers points, en accord avec le comportement attendu d’une machine à aimants permanents en régime non saturé. Pour les courants plus élevés, une légère déviation par rapport à cette linéarité est observée. Celle-ci peut être attribuée à des effets de saturation locale dans les dents du stator. L’ondulation de couple reste globalement faible et atteint son minimum au voisinage de $3 I_{ref}$ courant nominal.\\
 
 Selon les résultats précédents, le couple moyen en fonction du courant est illustré sur la figure \ref{fig:torquevscurrent}. La droite de régression linéaire sur les quatres premiers points est également affichée avec son équation qui correspond à la constante de couple:
 \[
@@ -806,12 +820,55 @@ Selon les résultats précédents, le couple moyen en fonction du courant est il
 	\label{fig:torquevscurrent}
 \end{figure}
 
+\paragraph{Constante moteur}
+
+La constante moteur constitue un indicateur des performances électromécaniques de la machine. Elle caractérise la capacité du moteur à produire du couple tout en tenant compte des pertes par effet Joule dans les enroulements. Une valeur élevée de cette constante traduit une production de couple importante pour un niveau donné de pertes cuivre.
+
+La constante moteur est définie par la relation :
+
+\begin{equation}
+	K_{m} = \frac{T_{em}}{\sqrt{P_{cu}}}
+\end{equation}
+
+où \(T_{em}\) est le couple électromagnétique développé par la machine et \(P_{cu}\) les pertes cuivre totales dans les enroulements statoriques.
+
+En introduisant la constante de couple \(K_T\) ainsi que la résistance de phase \(R_{ph}\), la constante moteur peut également s'écrire :
+
+\begin{equation}
+	K_{m} = \frac{K_{T}}{\sqrt{3\,R_{ph,20^\circ}}}
+	\label{eq:Km}
+\end{equation}
+
+À partir des paramètres déterminés par calcul analytique et validés par simulation, la constante moteur vaut :
+
+\[
+K_{m}=1.01~\mathrm{Nm}/\sqrt{\mathrm{W}}.
+\]
+
+La constante de couple totale d'une machine synchrone triphasée peut également être estimée à partir de la constante de tension induite \(K_u\) selon la relation:
+
+\begin{equation}
+	K_T = 3\,K_u
+	\label{eq:3Ku}
+\end{equation}
+
+En utilisant la valeur précédemment déterminée de \(K_u\), on obtient :
+
+\[
+K_T = 1.118~\mathrm{Nm/A}.
+\]
+
+Cette valeur est ensuite comparée à celle obtenue par régression linéaire de la caractéristique couple-courant issue des simulations. L'écart relatif observé est de \(2.35\,\%\), ce qui confirme la bonne cohérence entre le modèle analytique et les résultats numériques.
+
+
+
+
 
 \paragraph{Choix du grade d’aimant NdFeB}
 
-Le choix du grade d’aimant est effectué en considérant un cas de surcharge sévère défini par :
+Le choix du grade des aimants est effectué en considérant un cas de surcharge sévère, sans défluxage, défini par :
 \[
-I = 5 \, I_{ref}
+I = 5\, I_{\mathrm{ref}}.
 \]
 
 Cette condition représente un scénario extrême permettant d’évaluer la tenue des aimants face à une réaction d’induit importante susceptible d’entraîner une réduction locale du champ dans les aimants.
@@ -846,7 +903,7 @@ L’analyse consiste à vérifier que le point de fonctionnement reste suffisamm
 
 À l’issue des simulations, le grade minimal d’aimant NdFeB compatible avec les conditions de fonctionnement considérées est le grade N35. Le tableau \ref{tab:classeaimants} présente les différents grades compatibles en fonction de la température maximale de l’aimant.
 
-Il convient de noter que la température des aimants reste généralement inférieure à celle des enroulements du moteur, en raison de leur position dans le rotor et de leur éloignement des principales sources de pertes thermiques.
+Il convient de noter que la température des aimants reste généralement inférieure à celle des enroulements du moteur, en raison de leur position dans le rotor et de leur éloignement des principales sources de pertes thermiques.\\
 
 \begin{table}[!htbp]
 	\centering
@@ -860,19 +917,57 @@ Il convient de noter que la température des aimants reste généralement infér
 	\caption{Classes d’aimants NdFeB compatibles selon la température maximale de fonctionnement}
 	\label{tab:classeaimants}
 \end{table}
-\newpage
 
 
 % ---------------------------------------------------------------------------
-\subsubsection{Synthèse des paramètres principaux du moteur}
+\subsubsection{Fiche technique du moteur}
 
-Les paramètres électromécaniques principaux du moteur sont regroupés ci-dessous. Ils permettent de caractériser les performances en tension, en couple et en efficacité énergétique de la machine.
+Les principaux paramètres électromécaniques du moteur sont regroupés dans la fiche technique présentée au tableau \ref{tab:parametres_moteur}.
 
-\begin{align*}
-	K_u &= 382.6~\text{mV/rad/s} \quad \text{(constante de tension induite)} \\
-	K_T &= 1.104~\text{Nm/A} \quad \text{(constante de couple)} \\
-	K_m &= 1.01~\text{Nm}/\sqrt{\text{W}} \quad \text{(constante moteur)}
-\end{align*}
+\begin{table}[htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.2}
+	\begin{tabular}{|l|l|c|c|}
+		\hline
+		\textbf{Symbole} & \textbf{Grandeur} & \textbf{Unités} & \textbf{Valeur} \\
+		\hline
+		
+		$T_p$ & Couple pic avec $J=25$ A/mm$^2$ & Nm & 25.52 \\
+		$T_{ref}$ & Couple nominal avec $J=5$ A/mm$^2$ & Nm & 6.41 \\
+		$T_r$ & Couple de détente pic & mNm & 8 \\
+		\hline
+		
+		$K_T$ & Constante de couple à 20°C & Nm/A & 1.104 \\
+		$K_u$ & Constante de tension induite à 20°C & mV/(rad/s) & 382.6 \\
+		$K_m$ & Constante du moteur à 20°C & Nm/pW & 1.01 \\
+		\hline
+		
+		$R_{ph,20^\circ C}$ & Résistance électrique de phase à 20°C & $\Omega$ & 0.425 \\
+		$R_{ph,130^\circ C}$ & Résistance électrique de phase à 130°C & $\Omega$ & 0.442 \\
+		
+		$L_d$ & Inductance électrique de phase & $\mu$H & 458 \\
+		$t_e$ & Constante de temps électrique & ms & 1.08 \\
+		\hline
+		
+		$I_p$ & Courant pic avec $J=25$ A/mm$^2$ & A & 28.25 \\
+		$I_{ref}$ & Courant de référence avec $J=5$ A/mm$^2$ & A & 5.65 \\
+		\hline
+		
+		$p$ & Nombre de paires de pôles & -- & 5 \\
+		$m_{act}$ & Masse de la partie active du moteur & kg &  \\
+		$m_{tot}$ & Masse totale du moteur (flasques + axe) & kg &  \\
+		$J$ & Moment d’inertie du rotor & kg·m$^2$ &  \\
+		\hline
+		
+	\end{tabular}
+	\caption{Fiche technique du moteur}
+	\label{tab:parametres_moteur}
+\end{table}
+
+
+
+
+
 
 
 

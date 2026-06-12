@@ -1,0 +1,36 @@
+Error message :
+Incoherent step versus chosen bounds
+##########################################################################
+Stack trace :
+Error message :
+Incorrect list of values
+##########################################################################
+Stack trace :
+Error message :
+Incorrect list of values
+##########################################################################
+Stack trace :
+Error message :
+Incorrect list of values
+##########################################################################
+Stack trace :
+Error message :
+Incorrect list of values
+##########################################################################
+Stack trace :
+Error message :
+Incorrect list of values
+##########################################################################
+Stack trace :
+Error message :
+Incorrect step number
+##########################################################################
+Stack trace :
+Error message :
+Solving process interrupted by user
+
+##########################################################################
+Stack trace :
+None
+##########################################################################
+
