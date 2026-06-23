@@ -1,32 +1,5 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_OC.FLU')
-
-VariationParameter['CURRENT'].referenceValue=5.65
-
-
-Scenario(name='Scenario_1')
-
-startMacroTransaction()
-
-Scenario['Scenario_1'].addPilot(pilot=MultiValues(parameter=VariationParameter['TIME'],
-                                                  intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                maxValue=0.01,
-                                                                                stepNumber=2)]))
-
-Scenario['Scenario_1'].addPilot(pilot=MultiValues(parameter=VariationParameter['POS_INIT'],
-                                                  intervals=[IntervalStepNumber(minValue=-3.0,
-                                                                                maxValue=3.0,
-                                                                                stepNumber=30)]))
-
-endMacroTransaction()
-
-Scenario['Scenario_1'].printConfiguration(mode=-1)
-
-Scenario['SCENARIO_1'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_GEN_OC.FLU')
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-saveProject()
+loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT_DEFLUX_E_TEST.FLU')
 
 closeProject()
 

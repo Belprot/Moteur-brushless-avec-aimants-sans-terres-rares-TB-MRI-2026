@@ -1,0 +1,2 @@
+SOFTWARE : FLUX2D_25.0.0 : Elements Finis en Electromagnetisme 2D
+USECASE  : Flux2DMagneticTransientCartSolv3DSolved

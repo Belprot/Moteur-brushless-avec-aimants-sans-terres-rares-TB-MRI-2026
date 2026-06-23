@@ -1,6 +1,6 @@
 \section{État de l'art des aimants}
 \subsection{Caractéristiques des aimants}
-Les performances des \gls{pmsm} reposent directement sur les propriétés magnétiques des matériaux utilisés. Une bonne compréhension du comportement des matériaux ferromagnétiques, ainsi que des paramètres caractérisant les aimants permanents, est donc essentielle pour analyser et dimensionner ces systèmes. Cette section présente les notions fondamentales nécessaires, notamment les propriétés des matériaux magnétiques, le cycle d’hystérésis, le point de fonctionnement ainsi que l’influence de la température sur les performances des aimants.
+Les performances des moteurs synchrones à aimants permanents reposent directement sur les propriétés magnétiques des matériaux utilisés. Une bonne compréhension du comportement des matériaux ferromagnétiques, ainsi que des paramètres caractérisant les aimants permanents, est donc essentielle pour analyser et dimensionner ces systèmes. Cette section présente les notions fondamentales nécessaires, notamment les propriétés des matériaux magnétiques, le cycle d’hystérésis, le point de fonctionnement ainsi que l’influence de la température sur les performances des aimants.
 
 
 
@@ -30,7 +30,7 @@ La susceptibilité magnétique $\chi$, sans dimension, caractérise la capacité
 	\vec{M} = \chi \cdot \vec{H}
 \end{equation}
 
-Dans les matériaux diamagnétiques ($-10^{-7} < \chi < -10^{-4}$) et paramagnétiques ($10^{-7} < \chi < 10^{-3}$), la susceptibilité est très faible : l’aimantation induite reste donc négligeable devant le champ appliqué. En revanche, les matériaux ferromagnétiques ($\chi \gg 1$, typiquement de l’ordre de $10^2$ à $10^5$) présentent une aimantation importante. Dans ce cas, la relation entre $M$ et $H$ devient non linéaire, notamment en raison des phénomènes de saturation et d’hystérésis, ce qui distingue fortement ces matériaux des comportements linéaires précédents.
+Dans les matériaux diamagnétiques ($-10^{-7} < \chi < -10^{-4}$) et paramagnétiques ($10^{-7} < \chi < 10^{-3}$), la susceptibilité est très faible : l’aimantation reste donc négligeable devant le champ appliqué. En revanche, les matériaux ferromagnétiques ($\chi \gg 1$, typiquement de l’ordre de $10^2$ à $10^5$) présentent une aimantation importante. Dans ce cas, la relation entre $M$ et $H$ devient non linéaire, notamment en raison des phénomènes de saturation et d’hystérésis, ce qui distingue fortement ces matériaux des comportements linéaires précédents.
 
 Les matériaux ferromagnétiques utilisés dans les machines électriques se répartissent en deux grandes catégories : les matériaux ferromagnétique doux et les matériaux ferromagnétique durs. Cette distinction repose sur l’induction rémanente $B_r$ et le champ coercitif $H_c$. L’induction rémanente correspond à l’aimantation résiduelle lorsque le champ $H$ est ramené à zéro après saturation, tandis que le champ coercitif représente l’intensité du champ magnétique nécessaire pour annuler cette aimantation. Les matériaux durs, à forte coercivité, sont utilisés pour fabriquer les aimants permanents, tandis que les matériaux doux, à faible coercivité, servent à canaliser le flux magnétique dans le circuit.
 
@@ -55,11 +55,13 @@ Les matériaux magnétiques doux se caractérisent par une perméabilité élev�
 \subsubsection{Matériaux magnétiques durs}
 Les matériaux magnétiques durs se caractérisent par un champ coercitif élevé et une forte induction rémanente, ce qui leur permet de conserver une aimantation significative en l’absence de champ externe. Leurs propriétés sont définies à partir de la courbe de désaimantation (deuxième quadrant du cycle $B-H$), notamment par le champ coercitif $H_c$, l’induction rémanente $B_r$ et le produit d’énergie maximal $(BH)_{max}$, représentant l’énergie magnétique volumique disponible (illustration sur la Figure \ref{fig:B-H_1er_quadr_aimant_perm}).
 
-\begin{wrapfigure}{r}{0.3\textwidth}
-	\includegraphics[width=1\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png}
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.3\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_aimant_perm.png}
 	\caption{Deuxième quadrant du cycle B-H pour un aimant permanent \cite{ChristopheBesson_materiaux}}
 	\label{fig:B-H_1er_quadr_aimant_perm}
-\end{wrapfigure}
+\end{figure}
+
 Leur perméabilité relative est proche de celle du vide, typiquement comprise entre 1,04 et 1,4, ce qui indique qu’ils ne concentrent pas le flux mais constituent principalement une source d’excitation magnétique.
 Les aimants de bonne qualité présentent une courbe de désaimantation proche d’une droite, pouvant s’écrire :
 \begin{equation}
@@ -88,9 +90,9 @@ où $B$ est l’induction magnétique (en T), $H$ le champ magnétique appliqué
 
 Le point de fonctionnement d’un aimant permanent est défini par l’intersection entre sa caractéristique de désaimantation $B(H)$ et la droite de charge imposée par le circuit magnétique. Il dépend donc directement de l’environnement magnétique dans lequel l’aimant est inséré.
 
-Dans le cas d’un circuit magnétique fortement perméable, constitué principalement de matériaux ferromagnétiques doux, la réluctance globale est faible. La droite de charge présente alors une pente élevée, ce qui conduit à un point de fonctionnement proche de l’induction rémanente $B_r$. À l’inverse, lorsque la réluctance du circuit augmente (présence d’un entrefer important ou de matériaux moins perméables), la pente de la droite de charge diminue et le point de fonctionnement se déplace vers des valeurs de champ plus élevées en module, se rapprochant du domaine proche du champ coercitif $-H_c$. Ce comportement est illustré à la Figure \ref{fig:B-H_2eme_quadr_point_fonct}.
+Dans le cas d’un circuit magnétique fortement perméable, constitué principalement de matériaux ferromagnétiques doux, la réluctance globale est faible. La droite de charge présente alors une pente élevée, ce qui conduit à un point de fonctionnement haut, proche de l’induction rémanente $B_r$. À l’inverse, lorsque la réluctance du circuit augmente (présence d’un entrefer important ou de matériaux moins perméables), la pente de la droite de charge diminue et le point de fonctionnement descend vers des valeurs d'induction faible de champ magnétique et plus élevées en module, se rapprochant du domaine proche du champ coercitif $-H_c$. Ce comportement est illustré à la Figure \ref{fig:B-H_2eme_quadr_point_fonct}.
 
-Le point de fonctionnement peut également être modifié par la présence de champs magnétiques externes. Dans une machine électrique, les courants statoriques génèrent un champ d’induit qui se superpose au champ de l’aimant. Cette superposition modifie la répartition du flux dans le circuit magnétique et entraîne un déplacement dynamique de la droite de charge, influençant ainsi la position instantanée du point de fonctionnement sur la courbe $B(H)$.
+Le point de fonctionnement peut également être modifié par la présence de champs magnétiques externes. Dans une machine électrique, les courants statoriques génèrent un champ d’induit qui se superpose au champ de l’aimant. Cette superposition modifie la répartition du flux dans le circuit magnétique et entraîne un déplacement de la droite de charge, influençant ainsi la position du point de fonctionnement sur la courbe $B(H)$ comme représenté sur la figure \ref{fig:pointfonctionnementenfonctionbobine}.
 
 \begin{figure}[!htbp]
 	\centering
@@ -99,9 +101,9 @@ Le point de fonctionnement peut également être modifié par la présence de ch
 	\label{fig:pointfonctionnementenfonctionbobine}
 \end{figure}
 
-Dans ce cadre, le choix du type d’aimant (par exemple ferrite, SmCo ou NdFeB) joue un rôle déterminant dans le positionnement du point de fonctionnement nominal. Ces matériaux présentent en effet des caractéristiques $B(H)$ et des pentes de recul différentes, ce qui influence leur sensibilité au champ d’induit et à la réluctance du circuit.
+Dans ce cadre, le choix du type d’aimant (par exemple ferrite, SmCo ou NdFeB) joue un rôle déterminant dans le positionnement du point de fonctionnement. Ces matériaux présentent en effet des caractéristiques $B(H)$ et des pentes de recul différentes, ce qui influence leur sensibilité au champ d’induit et à la réluctance du circuit.
 
-L’optimisation du point de fonctionnement consiste ainsi à choisir un couple matériau–géométrie permettant de garantir un fonctionnement stable dans la zone linéaire de la caractéristique de désaimantation, tout en évitant les risques de défluxage irréversible. Dans les aimants à forte induction rémanente (type NdFeB), cette optimisation vise généralement à exploiter un niveau de flux élevé tout en assurant une marge suffisante vis-à-vis du coude de désaimantation. À l’inverse, pour des aimants de type ferrite, moins performants mais plus robustes thermiquement et moins coûteux, le dimensionnement du circuit magnétique doit compenser la faible induction rémanente afin de maintenir un point de fonctionnement stable.
+L’optimisation du point de fonctionnement consiste ainsi à choisir un couple matériau–géométrie permettant de garantir un fonctionnement stable dans la zone linéaire de la caractéristique de désaimantation, tout en évitant les risques de démagnétisation irréversible. Dans les aimants à forte induction rémanente (type NdFeB), cette optimisation vise généralement à exploiter un niveau de flux élevé tout en assurant une marge suffisante vis-à-vis du coude de désaimantation. À l’inverse, pour des aimants de type ferrite, moins performants mais plus robustes thermiquement et moins coûteux, le dimensionnement du circuit magnétique doit compenser la faible induction rémanente afin de maintenir un point de fonctionnement stable.
 
 
 
@@ -109,21 +111,21 @@ L’optimisation du point de fonctionnement consiste ainsi à choisir un couple 
 
 % ------------------------------------------------------------------------------- 
 \subsubsection{Influence de la température sur les aimants permanents}
-Les performances des aimants permanents sont influencées par la température et par la position du point de fonctionnement sur la caractéristique $B(H)$. Lorsque la température augmente, l’induction rémanente $B_r$ diminue de manière quasi linéaire selon la relation :
+Les performances des aimants permanents sont influencées par la température et par la position du point de fonctionnement sur la caractéristique $B(H)$. Pour les aimants de type NdFeB et SmCo, lorsque la température augmente, l’induction rémanente $B_r$ diminue de manière quasi linéaire selon la relation :
 \begin{equation}
 	B_r = B_{r(20^\circ\mathrm{C})} \cdot  [1 + K_{Br} \cdot (T - 20)]
 \end{equation}
-où $K_{Br}$ est un coefficient négatif caractérisant la perte d’aimantation avec la température.
+où $K_{Br}$ est un coefficient négatif caractérisant la diminution de l’aimantation rémanente avec la température.
 
-De plus, la caractéristique $B(H)$ de l’aimant s'écarte de la linéarité par la présence d'un coude de désaimantation aux faibles inductions. La sensibilité thermique du matériau se manifeste par un déplacement de ce coude vers des inductions plus élevées lorsque la température augmente, comme illustré sur la figure \ref{fig:b-h2emequadrtemp} \cite{ChristopheBesson_materiaux}.
+De plus, la caractéristique $B(H)$ de l’aimant s'écarte de la linéarité par la présence d'un coude de désaimantation aux faibles inductions. La sensibilité thermique du matériau se manifeste par un déplacement de ce coude vers des inductions plus élevées lorsque la température augmente, comme illustré sur la figure \ref{fig:b-h2emequadrtemp}. % \cite{ChristopheBesson_materiaux}.
 
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.5\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_temp}
-	\caption{Déplacement du coude de désaimantation pour différentes températures}
+	\caption{Déplacement du coude de désaimantation pour différentes températures \cite{ChristopheBesson_materiaux}}
 	\label{fig:b-h2emequadrtemp}
 \end{figure}
-Si, sous l'effet des contraintes magnétiques ou thermiques, le point de fonctionnement franchit ce seuil critique, l’aimant subit une désaimantation irréversible partielle. Il en résulte une diminution de l'induction rémanente initiale, notée $\Delta B_r$. Par la suite, le matériau adopte un nouveau cycle de fonctionnement décrit par une droite de retour ou droite de recul, dont la pente reste sensiblement parallèle à la partie linéaire de la caractéristique d'origine \cite{ChristopheBesson_materiaux}. La figure \ref{fig:B-H_2eme_quadr_temp} illustre le phénomène. 
+Si, sous l'effet des contraintes magnétiques ou thermiques, le point de fonctionnement franchit ce seuil critique (descend dans le coude), l’aimant subit une désaimantation irréversible partielle. Il en résulte une diminution de l'induction rémanente initiale, notée $\Delta B_r$. Par la suite, le matériau adopte un nouveau cycle de fonctionnement décrit par une droite de retour ou droite de recul, dont la pente reste sensiblement parallèle à la partie linéaire de la caractéristique d'origine \cite{ChristopheBesson_materiaux}. La figure \ref{fig:B-H_2eme_quadr_temp} illustre le phénomène. 
 
 \begin{figure}[!htbp]
 	\centering
@@ -134,24 +136,18 @@ Si, sous l'effet des contraintes magnétiques ou thermiques, le point de fonctio
 
 À une température encore plus élevée, appelée température de Curie, le matériau perd totalement ses propriétés ferromagnétiques et devient paramagnétique, ce qui entraîne une disparition complète de son aimantation.
 
-Les courbes de désaimantation des aimants permanents sont généralement décrites à l’aide de deux représentations complémentaires : la courbe \( B(H) \) et la courbe intrinsèque \( J(H) \), noté $B-H_i$ sur la figure \ref{fig:courbesdesaimantationavecintrinseque}. La première, notée \( B(H) \), correspond à l’induction magnétique totale et est la plus utilisée en ingénierie, car elle décrit le comportement réel de l’aimant dans un circuit magnétique. La seconde, notée \( J(H) \), représente la polarisation magnétique intrinsèque du matériau, indépendante du champ appliqué.
+Les courbes de désaimantation des aimants permanents sont généralement décrites à l’aide de deux représentations complémentaires : la courbe \( B(H) \) et la courbe intrinsèque \( J(H) \), comme sur la figure \ref{fig:n35}. La première, notée \( B(H) \), correspond à l’induction magnétique totale et est la plus utilisée en ingénierie, car elle décrit le comportement réel de l’aimant dans un circuit magnétique. La seconde, notée \( J(H) \), représente la polarisation magnétique intrinsèque du matériau, indépendante du champ appliqué.
 
-Les performances des aimants permanents sont généralement évaluées à l’aide de plusieurs paramètres clés, parmi lesquels la rémanence \( B_r \), la coercivité \( H_c \), la coercivité intrinsèque \( H_{cj} \) et le produit énergétique maximal \( (BH)_{max} \). En complément de ces grandeurs, la forme de la courbe de désaimantation, et en particulier la présence d’un point de coude (noté \( H_k \)), constitue un indicateur essentiel pour évaluer la stabilité magnétique et le risque de désaimantation irréversible.
-
-\begin{figure}[!htbp]
-	\centering
-	\includegraphics[width=0.7\linewidth]{contenu/figures/theorie_aimants/CourbesDesaimantationAvecIntrinseque}
-	\caption{Courbe de désaimantation complète \cite{MagnetForever2021}}
-	\label{fig:courbesdesaimantationavecintrinseque}
-\end{figure}
-
+Les performances des aimants permanents sont généralement évaluées à l’aide de plusieurs paramètres clés, parmi lesquels la rémanence \( B_r \), la coercivité \( H_c \) et le produit énergétique maximal \( (BH)_{max} \). En complément de ces grandeurs, la forme de la courbe de désaimantation, et en particulier la présence d’un point de coude (noté \( H_k \)), constitue un indicateur essentiel pour évaluer la stabilité magnétique et le risque de désaimantation irréversible.
 
 
 % ------------------------------------------------------------------------------- 
 \subsubsection{Principaux types d'aimants permanents utilisés}
-Le tableau \ref{tab:propriéte_aimants} met en évidence les différences significatives entre les principales familles d’aimants permanents. Les ferrites et les alliages AlNiCo ne contiennent pas de terres rares, ce qui constitue un avantage en termes de coût et d’approvisionnement. Toutefois, leur énergie volumique $(BH)_{\text{max}}$ reste nettement plus faible que celle des aimants à base de terres rares, ce qui impose un volume d’aimant plus important pour une même performance. Les ferrites présentent également une induction rémanente modérée mais une bonne résistance à la démagnétisation, tandis que les AlNiCo offrent une induction relativement élevée mais une faible coercivité, les rendant plus sensibles aux champs démagnétisants.
+Le tableau \ref{tab:propriéte_aimants} met en évidence les différences significatives entre les principales familles d’aimants permanents. Les ferrites et les alliages AlNiCo ne contiennent pas de terres rares, ce qui constitue un avantage en termes de coût et d’approvisionnement. Toutefois, leur énergie volumique $(BH)_{\text{max}}$ reste nettement plus faible que celle des aimants à base de terres rares, ce qui impose un volume d’aimant plus important pour une même performance. Les ferrites présentent également une induction rémanente modérée mais une bonne résistance à la démagnétisation, tandis que les AlNiCo offrent une induction rémanente relativement élevée mais une faible coercivité, les rendant plus sensibles aux champs démagnétisants.
 
 Les aimants à base de terres rares, tels que le NdFeB et le SmCo, se distinguent par une énergie volumique et une coercivité très élevées, permettant d’atteindre des densités de puissance importantes dans les machines électriques. Le NdFeB fritté (sintered) présente les performances les plus élevées du tableau, au prix d’une plus forte sensibilité thermique. Le SmCo offre quant à lui une meilleure stabilité en température, bien que ses performances énergétiques soient légèrement inférieures à celles du NdFeB fritté. Ces différences expliquent la domination actuelle des aimants à terres rares dans les applications à haute densité de puissance.
+
+Le tableau \ref{tab:propriéte_aimants} et la figure \ref{fig:CourbesDesaimantation} illustrent plus précisément les différences entre les matériaux.\\
 
 \begin{table}[!htbp]
 	\centering
@@ -168,18 +164,12 @@ Les aimants à base de terres rares, tels que le NdFeB et le SmCo, se distinguen
 		- (bonded) & 0.4 -- 0.86 & 200 -- 640 & 23 -- 110 & -0.12 \\
 		- (sintered) & 1 -- 1.5 & 700 -- 1000 & 170 -- 420 & -0.12 \\
 		\hline
-		SmCo & 0.85 -- 1.1 & 580 -- 820 & 140 -- 240 & -0.04 \\
+		SmCo & 0.85 -- 1.1 & 580 -- 820 & 140 -- 240 & -0.04 \\[0.3cm]
 		\hline
 	\end{tabular}
 	\caption{Ordres de grandeur des propriétés des principaux aimants permanents \cite{ChristopheBesson_materiaux}}
 	\label{tab:propriéte_aimants}
 \end{table}
-
-La figure \ref{fig:CourbesDesaimantation} met en évidence les différences significatives entre les courbes de désaimantation des principales familles d’aimants permanents. Les aimants NdFeB présentent la courbe la plus étendue, avec une induction rémanente élevée et un champ coercitif important, ce qui se traduit par une énergie volumique maximale élevée. Les aimants SmCo offrent des performances légèrement inférieures en termes d’induction, mais conservent une forte coercivité, garantissant une bonne résistance à la démagnétisation.
-% CONTROLER LA REDONDANCE !!! A VOIR SELON SEANCE NDFEB ET SMCO
-Les ferrites se distinguent par une induction rémanente plus faible et une énergie volumique nettement inférieure, bien que leur coercivité reste significative. À l’inverse, les alliages AlNiCo présentent une induction relativement élevée mais un champ coercitif faible, ce qui rend leur point de fonctionnement plus sensible aux conditions du circuit magnétique.
-
-Ces caractéristiques expliquent pourquoi les aimants à base de terres rares sont privilégiés dans les machines à haute densité de couple et de puissance.
 
 \begin{figure}[!htbp]
 	\centering
@@ -195,8 +185,9 @@ Ces caractéristiques expliquent pourquoi les aimants à base de terres rares so
 % ----------------------------------------------------------
 \subsection{Technologies de moteurs à aimants permanents}
 Les moteurs à aimants permanents peuvent être classés en trois grandes catégories selon leur principe de fonctionnement et leur mode de commande : les moteurs à courant continu (DC), les moteurs brushless (BLDC ou PMSM) et les moteurs pas à pas (stepper). Les moteurs à courant continu à aimants permanents utilisent un collecteur mécanique et des balais pour commuter le courant dans les enroulements du rotor, ce qui permet de générer un couple continu proportionnel au courant. Les moteurs brushless, quant à eux, ne possèdent pas de système de commutation mécanique : la commutation du courant est réalisée électroniquement dans les enroulements du stator, tandis que le rotor est constitué d’aimants permanents. Cette architecture permet d’améliorer le rendement, la fiabilité et la durée de vie du moteur, ce qui explique leur utilisation fréquente dans les véhicules électriques, l’aéronautique ou les applications industrielles. Enfin, les moteurs pas à pas se distinguent par leur capacité à déplacer le rotor par incréments angulaires discrets, appelés pas. Ils sont généralement utilisés dans des applications nécessitant un contrôle précis de la position. Ils permettent de réaliser un contrôle de position en boucle ouverte, sans nécessiter de capteur de position ou de retour d’information.
+\newpage
 
-Ci-dessous sont présentés différents moteurs, la plupart d'entreprises suisse, qui utilisent des terres rares.
+De nombreux fabricants suisses produisent des moteurs électriques avec aimants permanents. Les figures suivantes présentes quelques exemples:
 
 \begin{minipage}{0.48\textwidth}
 	Le moteur à courant continu illustré à la figure \ref{fig:moteurdcmaxon} est fabriqué par la société Maxon. La partie verdâtre correspond à l’aimant permanent. Il apparaît que cette composante présente un volume non négligeable. Ces moteurs sont largement utilisés dans de nombreuses applications industrielles et embarquées. La taille de ces moteurs peut varier entre 4 mm et 90 mm de diamètre.
@@ -218,7 +209,7 @@ Ci-dessous sont présentés différents moteurs, la plupart d'entreprises suisse
 \end{minipage}
 \hfill
 \begin{minipage}{0.48\textwidth}
-	Le moteur illustré à la figure \ref{fig:cpm90} fait paritie de la famille CPM90 et est fabriqué par la société Sonceboz. Il s’agit d’un moteur à courant continu sans balais, équipé d’aimants, représentés en rouge et en bleu sur l’image. Ce type de moteur est principalement utilisé dans des applications mobiles et des systèmes nécessitant une bonne fiabilité, notamment en robotique et dans les dispositifs embarqués.
+	Le moteur illustré à la figure \ref{fig:cpm90} fait paritie de la famille CPM90 et est fabriqué par la société Sonceboz. Il s’agit d’un moteur synchrone à aimants permanents, ces derniers étant représentés en rouge et en bleu sur l’image. Ce type de moteur est principalement utilisé dans des applications mobiles et des systèmes nécessitant une bonne fiabilité, notamment en robotique et dans les dispositifs embarqués.
 \end{minipage}
 
 
@@ -237,16 +228,17 @@ Ci-dessous sont présentés différents moteurs, la plupart d'entreprises suisse
 \begin{minipage}{0.48\textwidth}
 	\centering
 	\includegraphics[width=0.7\linewidth]{contenu/figures/etat_de_l_art/Stepper}
-	\captionof{figure}{Moteur stepper (source: ...)}
+	\captionof{figure}{Moteur pas à pas \cite{Besson2014}}
 	\label{fig:stepper}
 \end{minipage}
 \hfill
 \begin{minipage}{0.48\textwidth}
-	Le dessin du moteur illustré à la figure \ref{fig:stepper} représente un moteur pas à pas dont l’intérieur est visible. Le rotor est composé d’une multitude d’aimants permanents, disposés de manière régulière.
+	Le dessin du moteur illustré à la figure \ref{fig:stepper} représente un moteur pas à pas dont l’intérieur est visible. Le rotor est composé d'un aimant multipolaire. Les sociétés Johnson Electric et Sonceboz produisent ce moteur.
 \end{minipage}
 
 \vspace{0.5cm}
-D’autres entreprises suisses fabriquent également des moteurs utilisant des aimants permanents. Toutefois, les images disponibles n’étant pas suffisamment explicites pour identifier clairement ces aimants, elles ne sont pas présentées ici. Parmi ces entreprises figurent notamment Electromag, Faulhaber, Portescap et Johnson Electric.
+D’autres entreprises suisses fabriquent également des moteurs utilisant des aimants permanents parmi lesquelles figurent notamment Electromag, Faulhaber, Portescap, Landert Group AG, e+a Elektromaschinen and Antriebe AG, etc.
+
 
 \newpage
 
@@ -255,7 +247,7 @@ D’autres entreprises suisses fabriquent également des moteurs utilisant des a
 % ----------------------------------------------------------
 \subsection{Rôle des terres rares dans les aimants permanents haute performance}
 
-Les \gls{pm} à base de \gls{ree} se répartissent principalement en deux familles industrielles : les aimants samarium-cobalt (SmCo) et les aimants néodyme-fer-bore (NdFeB). Dans ces deux types de matériaux, les éléments de terres rares utilisés sont principalement le néodyme (Nd) et le samarium (Sm), qui appartiennent aux terres rares légères. Dans le cas des aimants NdFeB, une addition de dysprosium (Dy), classé parmi les \gls{hree}, est réalisée afin d’améliorer certaines propriétés magnétiques. L’intérêt de cet ajout sera détaillé dans la suite de cette section.
+Les aimants permanents à base de terres rares se répartissent principalement en deux familles industrielles : les aimants samarium-cobalt (SmCo) et les aimants néodyme-fer-bore (NdFeB). Dans ces deux types de matériaux, les éléments de terres rares utilisés sont principalement le néodyme (Nd) et le samarium (Sm), qui appartiennent aux terres rares légères. Dans le cas des aimants NdFeB, une addition de dysprosium (Dy), classé parmi les terres rares lourdes, est réalisée afin d’améliorer certaines propriétés magnétiques. L’intérêt de cet ajout sera détaillé dans la suite de cette section.
 
 Les terres rares possèdent des propriétés magnétiques essentielles aux performances des aimants permanents, ce qui rend leur substitution particulièrement difficile dans les applications nécessitant une forte densité de puissance. En effet, ils combinent une très forte anisotropie magnétocristalline. Sans entrer dans les détails, la contribution provient des électrons 4f que possèdent ces éléments, lesquels présentent un fort couplage spin-orbite tout en étant relativement protégés de l’environnement cristallin. Cette configuration électronique conduit à une interaction efficace entre le moment magnétique et la structure cristalline, générant ainsi une anisotropie élevée \cite{Skomski2009}.
 
@@ -271,21 +263,38 @@ La quantité de dysprosium incorporée dépend principalement des conditions de 
 
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=\linewidth]{contenu/figures/etat_de_l_art/dysprosium_percent_graph}
+	\includegraphics[width=0.9\linewidth]{contenu/figures/etat_de_l_art/dysprosium_percent_graph}
 	\caption{Coercivité intrinsèque (HcJ) et induction résiduelle (Br) en fonction de la teneur en dysprosium \cite{SteveConstantinides2012}}
 	\label{fig:dysprosiumpercentgraph}
 \end{figure}
 \FloatBarrier
 
-L’ajout de dysprosium présente toutefois une limitation intrinsèque des propriétés magnétiques, se traduisant par une diminution de l’induction rémanente ($B_r$). Le produit énergétique maximal d’un aimant permanent étant proportionnel au carré de cette grandeur, une réduction modérée de $B_r$ peut entraîner une dégradation significative des performances magnétiques globales \cite{SteveConstantinides2012}.
+L’ajout de dysprosium présente toutefois une limitation intrinsèque des propriétés magnétiques, se traduisant par une diminution de l’induction rémanente $B_r$. Le produit énergétique maximal d’un aimant permanent étant proportionnel au carré de cette grandeur, une réduction modérée de $B_r$ peut entraîner une dégradation significative des performances magnétiques globales \cite{SteveConstantinides2012}.
 
 Dans des applications telles que les moteurs électriques et les générateurs, la résistance à la démagnétisation constitue un critère de performance déterminant. La teneur en dysprosium est donc définie non seulement en fonction des contraintes liées au champ démagnétisant interne, mais également en fonction de la température maximale de fonctionnement attendue pour l’application.
-
-% NDFEB WHY??
 
 Les figures \ref{fig:n35} et \ref{fig:n35sh} présentent un exemple comparatif de deux aimants de même grade nominal, dont la principale différence réside dans la teneur en dysprosium. Le grade N35 ne contient pas de dysprosium, tandis que le grade N35SH en intègre une proportion comprise proche de 5\%.
 
 Sur la caractéristique du N35, le déplacement du coude de la courbe de désaimantation apparaît dès 60 °C, indiquant une dégradation précoce de la stabilité thermique. En revanche, pour le N35SH, ce phénomène n’apparaît qu’à partir d’environ 120 °C, mettant en évidence l’amélioration de la tenue en température apportée par l’ajout de dysprosium.
+
+Selon les données du fabricant Arnold magnetic, les aimants N35, N35M, N35H, N35SH, N35UH et N35EH possèdent sensiblement les mêmes valeurs de $B_r$ et de $BH_{\max}$. Ces valeurs sont illustrées dans le tableau \ref{tab:aimantsArnolds}.
+
+\begin{table}[!htbp]
+	\centering
+	\begin{tabular}{| l | c | c | c | c | c | c | c |}
+		\hline
+		 & N35 & N35M & N35H & N35SH & N35UH & N35EH & N35AH\\
+		\hline
+		$B_{r}$ [T] & 1.210 & 1.210 & 1210 & 1.210 & 1.210 & 1.200 & 1.195  \\
+		\hline
+		$BH_{\max}$ [kJ/m$^3$] & 283 & 283 & 283 & 283 & 283 & 279 & 269  \\
+		\hline
+	\end{tabular}
+	\caption{Valeur nominales de $B_r$ et de $BH_{\max}$ des aimants N35 de Arnolds Magnetic Technologie à 20°C (source: \href{https://www.arnoldmagnetics.com}{https://www.arnoldmagnetics.com})}
+	\label{tab:aimantsArnolds}
+\end{table}
+
+\newpage
 
 \begin{figure}[!htbp]
 	\centering
@@ -308,7 +317,7 @@ Sur la caractéristique du N35, le déplacement du coude de la courbe de désaim
 
 % ----------------------------------------------------------
 \subsection{Alternatives aux aimants à base de terres rares classiques}
-Compte tenu des enjeux précédemment exposés, certains constructeurs de \gls{pmsm} s’orientent vers une réduction, voire une élimination, de l’utilisation d’aimants permanents à base de \gls{re}. Une telle transition nécessite toutefois l’identification de matériaux alternatifs capables d’offrir des performances magnétiques compatibles avec les exigences des applications visées.
+Compte tenu des enjeux précédemment exposés, certains fabricants de moteurs s’orientent vers une réduction, voire une élimination, de l’utilisation d’aimants permanents à base de terres rares. Une telle transition nécessite toutefois l’identification de matériaux alternatifs capables d’offrir des performances magnétiques compatibles avec les exigences des applications visées.
 
 Dans cette section, plusieurs familles de matériaux sont étudiées à partir de données issues de la littérature scientifique et industrielle. Une première partie est consacrée aux matériaux déjà disponibles à l’échelle industrielle, tels que le NdFeB sans dysprosium, le FeCrCo, l'AlNiCo et les hexaferrites. La seconde partie porte sur des matériaux à un stade de développement moins avancé, encore majoritairement étudiés en laboratoire, notamment le nitrure de fer (FeN), le MnBi et le MnAl.
 
@@ -351,11 +360,9 @@ Pour replacer ces matériaux dans leur contexte, la figure \ref{fig:materiauxaim
 
 % ----------------------------------------------------------
 \subsubsection{Aimants à base de néodyme-fer-bore sans dysprosium NdFeB}
-Dans un premier temps, il est pertinent d’analyser les aimants NdFeB sans \gls{hree}. Contrairement aux autres matériaux étudiés, il ne s’agit pas d’une nouvelle famille d’aimants, mais d’une évolution des aimants NdFeB existants visant à réduire la dépendance aux éléments critiques tels que le dysprosium.
+Dans un premier temps, il est pertinent d’analyser les aimants NdFeB sans dysprosium. Contrairement aux autres matériaux étudiés, il ne s’agit pas d’une nouvelle famille d’aimants, mais d’une évolution des aimants NdFeB existants visant à réduire la dépendance aux éléments critiques tels que le dysprosium.
 
-Les aimants NdFeB présentent les meilleures performances magnétiques parmi les matériaux actuels, notamment en termes de produit énergétique maximal $(BH)_{\max}$, ce qui explique leur utilisation dominante dans les moteurs électriques \cite{Hioki2023}. Cependant, leur principale limitation réside dans la diminution de la coercivité à haute température, nécessitant traditionnellement l’ajout de terres rares lourdes pour garantir la stabilité thermique.
-
-Les travaux récents ne proposent pas de substitution directe du dysprosium, mais s’orientent vers une optimisation de la microstructure. En particulier, les aimants NdFeB déformés à chaud présentent des grains significativement plus fins que les aimants frittés classiques, permettant d’améliorer la coercivité sans ajout de HREE \cite{Hioki2023}. Cette amélioration repose sur un meilleur isolement magnétique des grains et une limitation de la propagation des parois de domaines.
+Les travaux récents ne proposent pas de substitution directe du dysprosium, mais s’orientent vers une optimisation de la microstructure. En particulier, les aimants NdFeB déformés à chaud présentent des grains significativement plus fins que les aimants frittés classiques, permettant d’améliorer la coercivité sans ajout de terres rares lourdes \cite{Hioki2023}. Cette amélioration repose sur un meilleur isolement magnétique des grains et une limitation de la propagation des parois de domaines.
 
 Néanmoins, ces approches introduisent des compromis importants. La rémanence reste légèrement inférieure à celle des aimants frittés, et les procédés de fabrication, basés sur des techniques telles que le melt-spinning et la déformation à chaud, sont plus complexes à maîtriser à grande échelle. 
 
@@ -363,16 +370,16 @@ De plus, certains travaux montrent que la problématique de réduction des terre
 
 Ces travaux mettent en évidence un compromis fondamental entre rémanence et coercivité dans les aimants sans dysprosium. Certains matériaux présentent une forte rémanence mais une faible résistance à la désaimantation, tandis que d’autres offrent une coercivité plus élevée au détriment de la densité de flux. Cela impacte directement le fonctionnement de la machine, notamment en régime de forte charge ou à haute température, où le risque de désaimantation devient critique.
 
-La figure ci-dessous \ref{fig:ndfebetudegalioto} illustre un exemple de courbes de désaimantation pour différents types d’aimants. On distingue un NdFeB avec dysprosium, un NdFeB sans Dy à forte rémanence et faible coercivité (type I), un NdFeB sans Dy à faible rémanence mais coercivité élevée (type II), ainsi que des ferrites.
+La figure \ref{fig:ndfebetudegalioto} illustre un exemple de courbes de désaimantation pour différents types d’aimants. On distingue un NdFeB avec dysprosium, un NdFeB sans Dy à forte rémanence et faible coercivité (type I), un NdFeB sans Dy à faible rémanence mais coercivité élevée (type II), ainsi que des ferrites.
 
-Les paramètres clés sont disponibles dans le tableau \ref{tab:ndfebsansdy} ci-dessous.
+Les paramètres clés sont disponibles dans le tableau \ref{tab:ndfebsansdy}.
 \begin{table}[!htbp]
 	\centering
-	\begin{tabular}{| ccccccc |}
+	\begin{tabular}{| cccccc |}
 		\hline
-		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $T_c$ [K] & $\rho$ [kg/m³] & $C$ [\$/kg] \\
 		\hline
-		1 -- 1.4 & 800 -- 1400 & 200 -- 400 & 1.6 -- 1.8 & 580 -- 620 & 7400 -- 7600 & 80 -- 200 \\
+		1 -- 1.4 & 800 -- 1400 & 200 -- 400 & 580 -- 620 & 7400 -- 7600 & 80 -- 200 \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques typiques des aimants NdFeB sans dysprosium à température ambiante \cite{Galioto2014}}
@@ -397,18 +404,18 @@ En termes de propriétés magnétiques, ces alliages présentent une magnétisat
 
 L’un des principaux atouts des alliages FeCrCo réside dans la possibilité d’ajuster leurs propriétés magnétiques par modification de leur composition chimique. En particulier, la teneur en chrome et en cobalt influence directement la rémanence et la coercivité. Par exemple, un alliage Fe–40Cr–23Co isotrope présente une aimantation rémanente de $7{,}4$~kG, une coercivité de $650$~Oe ($51{,}7$~kA/m) et un produit énergétique maximal de $2{,}1$~MGOe ($16{,}7$~kJ/m$^3$). À l’inverse, un alliage Fe–28Cr–7Co développe une rémanence plus élevée ($9{,}7$~kG), mais une coercivité plus faible ($330$~Oe, soit $26{,}2$~kA/m), illustrant le compromis classique entre ces propriétés \cite{Mohapatra2020}.
 
-Enfin, leur grande ductilité constitue un avantage technologique majeur. Contrairement à de nombreux aimants permanents, les alliages FeCrCo peuvent être usinés ou formés en géométries complexes avec des tolérances larges. Ils peuvent notamment être extrudés sous forme de fils très fins (jusqu’à environ $0{,}1$~mm), de tubes, de barres ou de rubans, ce qui ouvre des possibilités intéressantes pour des applications spécifiques nécessitant des formes non conventionnelles \cite{VegaFeCrCo}.
+Enfin, les alliages FeCrCo présentent une ductilité élevée, ce qui facilite leur mise en forme par des procédés métallurgiques conventionnels. Contrairement aux aimants frittés tels que le NdFeB ou le SmCo, généralement fragiles et difficiles à usiner, ils peuvent être fabriqués sous des formes complexes telles que des fils, tubes, barres ou rubans. Cette aptitude à la mise en forme constitue un avantage important pour les applications nécessitant des géométries particulières ou de très faibles dimensions \cite{VegaFeCrCo}.
 
 Ils sont actuellement commercialisés par plusieurs fabricants spécialisés, généralement sous forme de produits sur mesure destinés à des applications spécifiques. Des entreprises telles que Vega Technik proposent notamment ces matériaux sous différentes formes (fils, barres, rubans), illustrant leur positionnement dans des niches industrielles où leurs propriétés mécaniques et leur tenue en température sont privilégiées par rapport à leurs performances magnétiques.
 
-Les paramètres clés sont disponibles dans le tableau \ref{tab:fecrco} ci-dessous.
+Les paramètres clés sont disponibles dans le tableau \ref{tab:fecrco}.
 \begin{table}[!htbp]
 	\centering
-	\begin{tabular}{| ccccccc |}
+	\begin{tabular}{| cccccc |}
 		\hline
-		$B_r$ [T]  & $H_{cB}$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		$B_r$ [T]  & $H_{cB}$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
 		\hline
-		0.85 -- 1.5 & 8 -- 53 & 4 -- 55 & 1.0 -- 1.6 & 900 -- 950 & 7700 & --- \\
+		0.85 -- 1.5 & 8 -- 53 & 4 -- 55 & 900 -- 950 & 7700 & --- \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques typiques des aimants FeCrCo à température ambiante \cite{Mohapatra2020, VegaFeCrCo}}
@@ -427,15 +434,15 @@ Sur le plan économique, les AlNiCo présentent un coût moyen d’environ $56~\
 
 Ainsi, bien que les AlNiCo soient technologiquement matures et très robustes thermiquement, ils sont aujourd’hui principalement utilisés dans des applications spécifiques (capteurs, instrumentation, moteurs spéciaux), où la stabilité prime sur la performance volumique.
 
-Les paramètres clés sont disponibles dans le tableau \ref{tab:alnico} ci-dessous.
+Les paramètres clés sont disponibles dans le tableau \ref{tab:alnico}.
 
 \begin{table}[!htbp]
 	\centering
-	\begin{tabular}{| ccccccc |}
+	\begin{tabular}{| cccccc |}
 		\hline
-		$B_r$ [T]  & $H_{cB}$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		$B_r$ [T]  & $H_{cB}$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $T_c$ [K] & $\rho$ [kg/m³] & $C$ [\$/kg] \\
 		\hline
-		0.8 -- 1.5 & 8 -- 53 & $\approx$56 & 1.0 -- 1.6 & 450 -- 550 & 7300 & 56 \\
+		0.8 -- 1.5 & 8 -- 53 & $\approx$56 & 450 -- 550 & 7300 & 56 \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques typiques des aimants AlNiCo à température ambiante \cite{Cui2022}}
@@ -458,11 +465,11 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:hexaferritesdure
 %Anisotropie magnétocristalline: 1.7 - 1.8 T
 \begin{table}[!htbp]
 	\centering
-	\begin{tabular}{| ccccccc |}
+	\begin{tabular}{| cccccc |}
 		\hline
-		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
 		\hline
-		0.4 -- 0.48 & 200 -- 380 	      & 30 -- 44 						& 1.7 -- 1.8 & 720 (450°C) & 4800 -- 5100		& 1.5 -- 10 \\
+		0.4 -- 0.48 & 200 -- 380 & 30 -- 44  & 720 (450°C) & 4800 -- 5100		& 1.5 -- 10 \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques des hexaferrites dures à température ambiante  \cite{deJulinFernndez2021}}
@@ -483,9 +490,7 @@ Le tableau présenté à la figure \ref{fig:ferritestdk} regroupe plusieurs cara
 
 % ----------------------------------------------------------
 \subsubsection{Aimant à base de samarium-fer-azote Sm$_2$Fe$_{17}$N$_3$}
-Les \gls{pm} à base de samarium-fer-azote constituent une alternative crédible aux aimants NdFeB. Bien qu’ils ne soient pas totalement exempts de \gls{re}, ils utilisent principalement le samarium, un élément relativement plus abondant et actuellement en fort excédent sur le marché des terres rares, au même titre que le cérium et l’yttrium, contrairement au néodyme ou au dysprosium \cite{Saito2025}.
-
-Les \gls{pm} à base de samarium-fer-azote constituent une alternative crédible aux aimants NdFeB. Bien qu’ils ne soient pas totalement exempts de \gls{re}, ils utilisent principalement le samarium, un élément aujourd’hui en excédent sur le marché des terres rares, au même titre que le cérium (Ce) et l’yttrium (Y), contrairement au néodyme ou au dysprosium \cite{Saito2025}.
+Les aimants à base de samarium-fer-azote constituent une alternative crédible aux aimants NdFeB. Bien qu’ils ne soient pas totalement exempts de terres rares, ils utilisent principalement le samarium, un élément relativement plus abondant et actuellement en fort excédent sur le marché des terres rares, au même titre que le cérium et l’yttrium, contrairement au néodyme ou au dysprosium \cite{Saito2025}.
 
 La phase Sm$_2$Fe$_{17}$N$_3$ présente des propriétés intrinsèques particulièrement intéressantes. Elle possède une magnétisation de saturation d’environ $1{,}5$~T, comparable à celle des NdFeB, ainsi qu’une anisotropie magnétocristalline élevée pouvant atteindre $8{,}6$~MJ/m$^3$, ce qui est même supérieur à celle des NdFeB \cite{Saito2025}. Sa température de Curie est également élevée, de l’ordre de $740$ à $750$~K, ce qui lui confère un bon potentiel pour des applications à température modérée à élevée \cite{Saito2025}. 
 
@@ -495,24 +500,24 @@ Cependant, malgré ces propriétés intrinsèques favorables, les performances d
 
 Cette contrainte de fabrication se traduit par des performances réduites à l’échelle macroscopique. Les aimants SmFeN industriels présentent typiquement une rémanence comprise entre $0{,}78$ et $0{,}84$~T, une coercivité de l’ordre de $570$ à $870$~kA/m et un produit énergétique maximal $(BH)_{\max}$ situé entre $85$ et $115$~kJ/m$^3$ \cite{Saito2025}. Des approches récentes utilisant des liants métalliques ont permis d’atteindre des valeurs plus élevées, jusqu’à environ $200$~kJ/m$^3$, mais ces procédés restent encore en développement.
 
-Ainsi, bien que les propriétés intrinsèques de Sm$_2$Fe$_{17}$N$_3$ soient comparables, voire supérieures sur certains aspects, à celles des NdFeB, les limitations liées à la mise en forme empêchent aujourd’hui d’exploiter pleinement son potentiel. Ces aimants apparaissent néanmoins comme une solution intermédiaire intéressante, notamment pour des applications ne nécessitant pas les performances maximales des aimants frittés.
+Ainsi, bien que les propriétés intrinsèques de Sm$_2$Fe$_{17}$N$_3$ soient intéressantes, les limitations liées à la mise en forme empêchent aujourd’hui d’exploiter pleinement son potentiel. Ces aimants apparaissent néanmoins comme une solution intermédiaire intéressante, notamment pour des applications ne nécessitant pas les performances maximales des aimants frittés.
 
 Les paramètres clés sont disponibles dans le tableau \ref{tab:smfen} ci-dessous.
 
 \begin{table}[!htbp]
 	\centering
-	\begin{tabular}{| cccccc |}
+	\begin{tabular}{| ccccc |}
 		\hline
-		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] & $\rho$ [kg/m³] \\
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $T_c$ [K] & $\rho$ [kg/m³] \\
 		\hline
-		0.75 -- 0.85 & 550 -- 900 & 85 -- 120 -- ($\sim$200) & 1.5 -- 1.6 & 730 -- 750 & 4500 -- 5000 \\
+		0.75 -- 0.85 & 550 -- 900 & 85 -- 120 -- ($\sim$200) & 730 -- 750 & 4500 -- 5000 \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques typiques des aimants Sm$_2$Fe$_{17}$N$_3$ à température ambiante \cite{Saito2025}}
 	\label{tab:smfen}
 \end{table}
 
-Le fabricant japonais Sumitomo Metal Mining propose des aimants SmFeN sous forme liée, la figure \ref{fig:smfens3a12mb}, représentant une courbe de démagnétisation d’un de leurs aimants de type S3A12MB, illustre les performances actuellement atteignables. Elle met en évidence des propriétés intéressantes, mais inférieures à celles des aimants NdFeB frittés, en raison des limitations liées à leur mode de fabrication.
+Le fabricant japonais Sumitomo Metal Mining propose des aimants SmFeN sous forme liée. La figure \ref{fig:smfens3a12mb}, représentant une courbe de démagnétisation de l'aimant S3A12MB, afin d'illustrer les performances actuellement atteignables. Elle met en évidence des propriétés intéressantes, mais inférieures à celles des aimants NdFeB frittés, en raison des limitations liées à leur mode de fabrication.
 
 \begin{figure}[!htbp]
 	\centering
@@ -563,11 +568,11 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:fencaractcc} ci-
 
 \begin{table}[!htbp]
 	\centering
-	\begin{tabular}{| cccccc |}
+	\begin{tabular}{| ccccc |}
 		\hline
-		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] & $\rho$ [kg/m³] \\
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $T_c$ [K] & $\rho$ [kg/m³] \\
 		\hline
-		0.8 -- 1.2 & 70 -- 200 & 40 -- 80 (bulk) / 160 (films) & 2.4 -- 2.9 & 653* (380°C) & 5900 -- 6100 \\
+		0.8 -- 1.2 & 70 -- 200 & 40 -- 80 (bulk) / 160 (films) & 653* (380°C) & 5900 -- 6100 \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques des $\alpha''$-Fe$_{16}$N$_2$ à température ambiante  \cite{Wang2020, Saito2024, Saito2024_2}}
@@ -589,7 +594,7 @@ Les paramètres clés sont disponibles dans le tableau \ref{tab:fencaractcc} ci-
 	\label{fig:coerciviteintrinsequemnbi}
 \end{wrapfigure}
 
-Les \gls{pm} à base de manganèse-bismuth sont des aimants sans \gls{re}. L'intérêt principal du MnBi réside dans son comportement à haute température. Contrairement aux aimants NdFeB, dont les performances se dégradent avec l’élévation de la température, le MnBi conserve une coercivité intrinsèque élevée, qui augmente même avec cette dernière, comme illustré à la figure \ref{fig:coerciviteintrinsequemnbi} \cite{Park2014}. À 450~K (176{,}85~°C), sa coercivité devient largement supérieure à celle du NdFeB et reste proche de celle mesurée pour ce dernier à température ambiante. Cette stabilité thermique rapproche le MnBi du comportement des aimants SmCo \cite{Brody2022}.
+Les aimants à base de manganèse-bismuth sont des aimants sans terres rares. L'intérêt principal du MnBi réside dans son comportement à haute température. Contrairement aux aimants NdFeB, dont les performances se dégradent avec l’élévation de la température, le MnBi conserve une coercivité intrinsèque élevée, qui augmente même avec cette dernière, comme illustré à la figure \ref{fig:coerciviteintrinsequemnbi} \cite{Park2014}. À 450~K (176{,}85~°C), sa coercivité devient largement supérieure à celle du NdFeB et reste proche de celle mesurée pour ce dernier à température ambiante. Cette stabilité thermique rapproche le MnBi du comportement des aimants SmCo \cite{Brody2022}.
 
 Selon le procédé de fabrication, l’induction rémanente varie, ce qui influence directement le produit énergétique maximal $(BH)_{\max}$. À température ambiante, $(BH)_{\max}$ du MnBi se situe généralement dans une plage comprise entre environ 11 et 18~MGOe. Les valeurs les plus élevées, proches de 17--18~MGOe, sont obtenues pour des matériaux à microstructure optimisée, par exemple issus de procédés de solidification dirigée. À l’inverse, les aimants élaborés à partir de poudres ou sous forme liée présentent des performances plus faibles, typiquement comprises entre 7 et 12~MGOe \cite{Park2014}.
 
@@ -629,11 +634,11 @@ Les aimants MnBi, bien que prometteurs pour les applications à haute températu
 Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-dessous.
 \begin{table}[!htbp]
 	\centering
-	\begin{tabular}{| ccccccc |}
+	\begin{tabular}{| cccccc |}
 		\hline
-		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
 		\hline
-		0.61 & 450 	        & 88 -- 140 						     & 0.8 -- 0.85 & 711 (438°C)       & 9000   &  1.5 -- 10 \\
+		0.61 & 450 	        & 88 -- 140 						     & 711 (438°C)       & 9000   &  1.5 -- 10 \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques des aimants MnBi à température ambiante \cite{Brody2022, Park2014}}
@@ -670,11 +675,11 @@ Ainsi, le MnAl apparaît comme une alternative pertinente aux ferrites, offrant 
 Les paramètres clés sont disponibles dans le tableau \ref{tab:mnalcaract} ci-dessous.
 \begin{table}[!htbp]
 	\centering
-	\begin{tabular}{| ccccccc |}
+	\begin{tabular}{| cccccc |}
 		\hline
-		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $M_s$ [T] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
+		$B_r$ [T]  & $H_c$ [kA/m] & $(BH)_{\text{max}}$ [kJ/m$^3$] & $T_c$ [K] 	   & $\rho$ [kg/m³] & $C$ [\$/kg] \\
 		\hline
-		0.71 -- 0.88 & 380 	        & 10 -- 20 						     & 0.62 & 558 -- 653      & 5000 -- 5100   & - \\
+		0.71 -- 0.88 & 380 	        & 10 -- 20 						      & 558 -- 653      & 5000 -- 5100   & - \\
 		\hline
 	\end{tabular}
 	\caption{Caractéristiques des aimants MnAl à température ambiante \cite{Kontos2020}}
