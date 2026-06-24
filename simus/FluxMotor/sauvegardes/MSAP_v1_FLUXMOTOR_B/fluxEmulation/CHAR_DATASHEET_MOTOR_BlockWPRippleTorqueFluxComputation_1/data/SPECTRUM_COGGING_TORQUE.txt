@@ -1,0 +1,43 @@
+
+16/06/26 08:42:14
+
+Formula: TORQUE_VIRTUAL_WORKS
+Parameter on the abscissa: HARMONIC_NUMBER                                      
+Fundamental: 0.083333333333333 Hz                                               
+Calculated harmonics: 7                                                         
+Creation information                                                            
+   Associated curve: CURVE_RIPPLE_TORQUE_VS_POSITION                            
+   Period: Full period                                                          
+   User's harmonics: 7                                                          
+   DC component: Yes                                                            
+   Reference value: Set with respect to the first harmonic                      
+   Amplitude of the harmonic: 100                                               
+
+SPECTRUM_COGGING_TORQUE
+
+Column labels
+  Column 1 = HARMONIC_NUMBER
+  Column 2 = AMPLITUDE(TORQUE_VIRTUAL_WORKS)
+  Column 3 = Decibel / Magnitude \\ AMPLITUDE_DB(TORQUE_VIRTUAL_WORKS) : dB
+  Column 4 = Phase / Phase \\ PHASE(TORQUE_VIRTUAL_WORKS) : rad
+  Column 5 = Frequency / Frequency \\ FREQUENCY : Hz
+
+Values
+            Column 1            Column 2            Column 3            Column 4            Column 5
+      0.00000000E+00      6.47068943E+00      0.00000000E+00      0.00000000E+00      0.00000000E+00
+      1.00000000E+00      4.63957008E-02      1.00000000E+02      4.69714314E-01      8.33333333E-02
+      2.00000000E+00      3.06943722E-02      9.82058102E+01     -2.17867839E+00      1.66666667E-01
+      3.00000000E+00      4.16285689E-04      7.95291374E+01      5.27400424E-01      2.50000000E-01
+      4.00000000E+00      1.25930394E-02      9.43365282E+01      2.08839174E+00      3.33333333E-01
+      5.00000000E+00      5.35818170E-03      9.06253970E+01     -2.97527577E+00      4.16666667E-01
+      6.00000000E+00      1.70277196E-03      8.56467875E+01      1.74485095E+00      5.00000000E-01
+      7.00000000E+00      1.62054692E-03      8.54318387E+01      1.84732734E+00      5.83333333E-01
+
+Additional information:
+    curve type = evolutive
+    item number = 4
+    1. formula=AMPLITUDE(TORQUE_VIRTUAL_WORKS), component number=1, scalar by component=1, label=C1, factor convert=1.00000000:0.00,
+    2. formula=AMPLITUDE_DB(TORQUE_VIRTUAL_WORKS), component number=1, scalar by component=1, label=Decibel / Magnitude, factor convert=1.00000000:0.00,
+    3. formula=PHASE(TORQUE_VIRTUAL_WORKS), component number=1, scalar by component=1, label=Phase / Phase, factor convert=1.00000000:0.00,
+    4. formula=FREQUENCY, component number=1, scalar by component=1, label=Frequency / Frequency, factor convert=1.00000000:0.00,
+

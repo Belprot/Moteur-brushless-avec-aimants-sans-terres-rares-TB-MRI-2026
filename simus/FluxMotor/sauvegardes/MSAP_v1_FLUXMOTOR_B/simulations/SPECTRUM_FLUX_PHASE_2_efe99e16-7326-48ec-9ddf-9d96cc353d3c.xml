@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curve>
+  <Version>2025.0.0</Version>
+  <uuid>d085d8c4-15ff-4cd7-88eb-1eb57f55631b</uuid>
+  <date>15/06/26 18:51:55</date>
+  <axes>
+    <axis>
+      <ioName>AXIS_HARMONIC</ioName>
+      <values>0.0;1.0;2.0;3.0;4.0;5.0;6.0;7.0;8.0;9.0;10.0;11.0;12.0;13.0;14.0;15.0</values>
+    </axis>
+  </axes>
+  <curveElements>
+    <curveElement>
+      <ioName>ELEMENT_FLUX_PHASE_2_FFT_MAGNITUDE</ioName>
+      <type>CurveElement</type>
+      <values>-6.0419655E-7;0.108291176;1.41702768E-18;9.77112678E-4;1.38795771E-18;1.42209523E-4;8.6049757E-19;6.25564828E-6;1.37141932E-18;1.1203537E-5;6.72723607E-19;2.17930625E-5;5.74910907E-19;1.94662355E-5;1.14582623E-18;1.18092209E-4</values>
+    </curveElement>
+    <curveElement>
+      <ioName>ELEMENT_FFT_PHASE</ioName>
+      <type>CurveElement</type>
+      <values>0.0;-2.09484201;2.5068301;0.0204244673;0.562617536;-1.0142922;1.91822671;-2.3753995;2.8198421;-0.0505571992;-1.51287941;2.07233605;-0.222780627;0.324762831;1.87176105;2.14910594</values>
+    </curveElement>
+    <curveElement>
+      <ioName>ELEMENT_FFT_FREQUENCY_ANGULAR</ioName>
+      <type>CurveElement</type>
+      <values>0.0;0.7957747160960965;1.591549432192193;2.3873241482882896;3.183098864384386;3.9788735747509043;4.774648290847002;5.5704230069430976;6.366197717309616;7.16197243913529;7.957747160960964;8.75352188278664;9.549296604612312;10.345071326437989;11.140845990967883;11.936620712793559</values>
+    </curveElement>
+  </curveElements>
+</curve>

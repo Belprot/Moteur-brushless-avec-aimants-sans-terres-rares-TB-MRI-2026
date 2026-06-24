@@ -1,0 +1,49 @@
+
+16/06/26 08:39:58
+
+Scenario: SCENARIO_1                                                            
+    ANGPOS_ROTOR = 45.122                                                       
+    IPK_PILOT = 7.99718928868506                                                
+    CTRL_ANGLE_PILOT =  [0;90]                                                  
+Formula:                                                                        
+    TORQUE_PARK                                                                 
+Abscissa:                                                                       
+    CTRL_ANGLE_PILOT                                                            
+
+CURVE_ELECTROMAG_TORQUE_PARK_VS_CONTROL_ANGLE
+
+Column labels
+  Column 1 = CTRL_ANGLE_PILOT
+  Column 2 = TORQUE_PARK
+
+Values
+            Column 1            Column 2
+      0.00000000E+00      6.47027856E+00
+      2.25000000E+01      6.02383869E+00
+      4.50000000E+01      4.62978100E+00
+      6.75000000E+01      2.50983107E+00
+      9.00000000E+01     -3.20463139E-03
+
+Mean values:
+                          4.09924693E+00
+
+Rectified mean values:
+                          4.10004809E+00
+
+Rms values:
+                          4.60849797E+00
+
+Integral values:
+                          3.68932224E+02
+
+Minimal values:
+                         -3.20463139E-03
+
+Maximal values:
+                          6.47027856E+00
+
+Additional information:
+    curve type = evolutive
+    item number = 1
+    1. formula=TORQUE_PARK, component number=1, scalar by component=1, label=C1, factor convert=1.00000000:0.00,
+

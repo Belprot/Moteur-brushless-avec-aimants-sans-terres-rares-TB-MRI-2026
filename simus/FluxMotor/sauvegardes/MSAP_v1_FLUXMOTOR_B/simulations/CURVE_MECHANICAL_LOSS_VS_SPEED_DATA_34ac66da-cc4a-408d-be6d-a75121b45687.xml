@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curve>
+  <Version>2025.0.0</Version>
+  <uuid>997d87f1-523c-4609-808d-b354a4135ebf</uuid>
+  <date />
+  <axes>
+    <axis>
+      <ioName>AXIS_SPEED</ioName>
+      <values>1.0E-6;69.81317007977319;139.62634015954637;209.43951023931956;279.25268031909275;349.0658503988659;418.8790204786391;488.69219055841234;558.5053606381855;628.3185307179587</values>
+    </axis>
+  </axes>
+  <curveElements>
+    <curveElement>
+      <ioName>ELEMENT_LOSS_MECHANICAL_DATA</ioName>
+      <type>CurveElement</type>
+      <values>0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0</values>
+    </curveElement>
+  </curveElements>
+</curve>

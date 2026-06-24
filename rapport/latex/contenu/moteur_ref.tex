@@ -479,7 +479,7 @@ Les résultats montrent néanmoins que, selon la position du rotor, des zones lo
 
 
 \paragraph{Induction magnétique normale dans l'entrefer}
-L’induction magnétique normale est obtenue en réalisant un parcours de 720 points circulaire dans l’entrefer. Le résultat est illustré sur la figure \ref{fig:normalfluxdensityvscurvillenghtgap}. La forme de ce champ n’est pas strictement sinusoïdale, car elle dépend directement de la géométrie du moteur (encoches, aimants et variation de perméance dans l’entrefer). 
+L’induction magnétique normale est obtenue en réalisant un parcours de 720 points circulaire dans l’entrefer. Le résultat est illustré sur la figure \ref{fig:normalfluxdensityvscurvillenghtgap}. La forme de ce champ n’est pas strictement sinusoïdale, car elle dépend directement de la géométrie du moteur (encoches, aimants et variation de perméance dans l’entrefer). \\
 
 \begin{figure}[!htbp]
 	\centering
@@ -488,7 +488,7 @@ L’induction magnétique normale est obtenue en réalisant un parcours de 720 p
 	\label{fig:normalfluxdensityvscurvillenghtgap}
 \end{figure}
 
-Afin d’obtenir des grandeurs représentatives, il est nécessaire de réaliser une analyse spectrale de ce signal afin d’extraire la composante fondamentale de l’induction magnétique (figure \ref{fig:spectremagneticfluxdensityentrefer}).
+Afin d’obtenir des grandeurs représentatives, il est nécessaire de réaliser une analyse spectrale de ce signal afin d’extraire la composante fondamentale de l’induction magnétique (figure \ref{fig:spectremagneticfluxdensityentrefer}). \\
 
 \begin{figure}[!htbp]
 	\centering
@@ -595,7 +595,7 @@ où :\\[2mm]
 	$\mathrm{PPCM}(Z,p)$ & plus petit commun multiple de $Z$ et $p$ & [-]\\[5mm]
 \end{tabular}
 
-Ainsi avec l'équation \ref{eq:tau_rel}, pour \(Z=12\) et \(p=5\), on obtient \(\tau_{rel} = 6^\circ\). La simulation est donc réalisée sur l’intervalle \([-3^\circ, +3^\circ]\), de manière à couvrir une période complète.
+Ainsi avec l'équation \ref{eq:tau_rel}, pour \(Z=12\) et \(p=5\), on obtient \(\tau_{rel} = 6^\circ\). La simulation est donc réalisée sur l’intervalle \([-3^\circ, +3^\circ]\), de manière à couvrir une période complète.\\
 
 \begin{figure}[H]
 	\centering
@@ -616,7 +616,7 @@ Enfin, le couple de détente présente une valeur de crête d’environ \(T_{\ma
 
 Dans cette simulation, la machine n'est pas alimentée électriquement et les enroulements sont laissés à vide. Le rotor est entraîné à vitesse constante par un système mécanique externe. Le mouvement des aimants permanents par rapport aux enroulements du stator induit alors une tension (tension induite de mouvement). Cette simulation permet ainsi d'obtenir la constante de tension induite $K_u$.
 
-La figure \ref{fig:tensioninduiteref} illustre le schéma du circuit utilisé dans la simulation Flux2D. Les résistances y sont fixées à une valeur très élevée ($10^{6}\ \Omega$) afin de représenter un circuit ouvert. Les résistances des bobines correspondent aux valeurs calculées dans le chapitre consacré au bobinage \ref{sec:Bobinage}.
+La figure \ref{fig:tensioninduiteref} illustre le schéma du circuit utilisé dans la simulation Flux2D. Les résistances y sont fixées à une valeur très élevée ($10^{6}\ \Omega$) afin de représenter un circuit ouvert. Les résistances des bobines correspondent aux valeurs calculées dans le chapitre consacré au bobinage \ref{sec:Bobinage}.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -626,7 +626,7 @@ La figure \ref{fig:tensioninduiteref} illustre le schéma du circuit utilisé da
 \end{figure}
 
 \paragraph{Tension induite de mouvement}
-Le graphe de la figure \ref{fig:tensioninduiteref} illustre les trois tensions induites dans les enroulements statoriques. Les formes d’onde présentent un léger aplatissement au niveau de leurs extrema, ce qui suggère la présence d’harmoniques dans le signal.
+Le graphe de la figure \ref{fig:tensioninduiteref} illustre les trois tensions induites dans les enroulements statoriques. Les formes d’onde présentent un léger aplatissement au niveau de leurs extrema, ce qui suggère la présence d’harmoniques dans le signal.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -651,7 +651,7 @@ En effectuant une analyse spectrale d'une des trois phases, le résultat fourni 
 	^1\hat{U}_{im}=33.98~\text{V} \hspace{1cm} ^1U_{im}=24.03~V_{\mathrm{RMS}}
 \]
 
-La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre d'amplitude en pourcentage du fondamental des harmoniques du signal. Le fondamental a été supprimé afin d'améliorer la visibilité. L'harmonique la plus importante est la 5ème qui s'élève à 1.12 \%. Le tableau \ref{tab:harmoniquesrel} résume les valeurs du fondamental et les cinq harmoniques notables.
+La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre d'amplitude en pourcentage du fondamental des harmoniques du signal. Le fondamental a été supprimé afin d'améliorer la visibilité. L'harmonique la plus importante est la 5ème qui s'élève à 1.12 \%. Le tableau \ref{tab:harmoniquesrel} résume les valeurs du fondamental et les cinq harmoniques notables.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -675,7 +675,6 @@ La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre 
 	\label{tab:harmoniquesrel}
 \end{table}
 
-\clearpage
 
 
 
@@ -684,7 +683,7 @@ La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre 
 
 Dans la simulation transitoire en génératrice suivante, la machine n'est pas alimentée électriquement et les enroulements sont court-circuités. Le rotor est entraîné à vitesse constante par un système mécanique externe, ce qui induit des courants dans les phases en raison du mouvement relatif entre les aimants permanents et les conducteurs du stator. La vitesse de rotation n'est plus de 600 rpm mais 60 rpm afin d'obtenir un courant de court-circuit pas trop élevé afin d'éviter la saturation.
 
-La figure \ref{fig:schemageneratricecc} illustre le schéma du circuit utilisé dans la simulation. Les résistances y sont fixées à une valeur très faible ($10^{-3}\ \Omega$) afin de représenter un court-circuit. Les résistances des bobines correspondent aux valeurs calculées dans le chapitre consacré au bobinage \ref{sec:Bobinage}.
+La figure \ref{fig:schemageneratricecc} illustre le schéma du circuit utilisé dans la simulation. Les résistances y sont fixées à une valeur très faible ($10^{-3}\ \Omega$) afin de représenter un court-circuit. Les résistances des bobines correspondent aux valeurs calculées dans le chapitre consacré au bobinage \ref{sec:Bobinage}.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -702,7 +701,7 @@ Le résultat de la simulation, présenté à la figure \ref{fig:currentvstimecc}
 \hat{I}_{cc}=7.56~\text{A} \hspace{1cm} I_{cc}=5.35~\text{A$_{RMS}$}
 \]
 
-Cette valeur est très proche du courant de référence de la machine. Les effets de saturation magnétique restent ainsi limités, ce qui permet d'identifier les paramètres électriques dans des conditions de fonctionnement représentatives du régime nominal.
+Cette valeur est très proche du courant de référence de la machine. Les effets de saturation magnétique restent ainsi limités, ce qui permet d'identifier les paramètres électriques dans des conditions de fonctionnement représentatives du régime nominal.\\
 
 \begin{figure}[H]
 	\centering
@@ -757,7 +756,7 @@ L'inductance synchrone est finalement obtenue à partir de la relation:
 
 Cette section présente la simulation du moteur alimenté par un système triphasé de courants sinusoïdaux. Le rotor est libre de tourner sous l’action du couple électromagnétique. Le modèle prend en compte le couplage entre les courants statoriques et le champ magnétique créé par les aimants permanents. Cette simulation permet d'obtenir la constante de couple $K_T$ ainsi que la constante du moteur $K_m$.
  
-La figure \ref{fig:schemamoteur} illustre le schéma du moteur simulé. Les deux sources de courant sont configurées de sorte à générer un système triphasé équilibré, avec un décalage de phase de $2\pi/3$, afin d’alimenter les enroulements du moteur. Le troisième courant est déterminé automatiquement par le logiciel Flux2D.
+La figure \ref{fig:schemamoteur} illustre le schéma du moteur simulé. Les deux sources de courant sont configurées de sorte à générer un système triphasé équilibré, avec un décalage de phase de $2\pi/3$, afin d’alimenter les enroulements du moteur. Le troisième courant est déterminé automatiquement par le logiciel Flux2D.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -783,7 +782,7 @@ où \(U_{im}\) représente l’amplitude de la tension induite, \(\Omega\) la vi
 
 \paragraph{Couple en fonction du courant}\label{sec:transitoire_ref}
 
-Le graphique illustré sur la figure \ref{fig:torquevstimefordiffcurrents} montre l'allure du couple pour différentes valeur de courant statorique. Le courant $I_{ref}$ est de 5.65 A. Le tableau \ref{tab:torque_ripple} présente l’évolution du couple en fonction des différentes valeurs du courant statorique.
+Le graphique illustré sur la figure \ref{fig:torquevstimefordiffcurrents} montre l'allure du couple pour différentes valeur de courant statorique. Le courant $I_{ref}$ est de 5.65 A. Le tableau \ref{tab:torque_ripple} présente l’évolution du couple en fonction des différentes valeurs du courant statorique.\\
 
 \begin{figure}[H]
 	\centering
@@ -817,7 +816,7 @@ Selon les résultats précédents, la constante de couple peut être exprimée:
 K_T = 1.14~\text{Nm/A}
 \]
 
-La figure \ref{fig:torquevscurrent} montre la caractéristique du couple électromagnétique moyen en fonction du courant. La saturation apparait à partir d'un courant de $2 \cdot I_{ref}$.
+La figure \ref{fig:torquevscurrent} montre la caractéristique du couple électromagnétique moyen en fonction du courant. La saturation apparait à partir d'un courant de $2 \cdot I_{ref}$.\\
 
 
 \begin{figure}[H]
@@ -884,7 +883,7 @@ La figure~\ref{fig:inductionaimants} présente la distribution de l’induction 
 
 L’analyse consiste à vérifier que le point de fonctionnement des aimants reste suffisamment éloigné de la zone de coude de la caractéristique de désaimantation \(B(H)\), associée à l’apparition de phénomènes irréversibles de démagnétisation. La figure~\ref{fig:N35Hcontrolzoom} permet de comparer ce point de fonctionnement à la courbe du matériau à température élevée.
 
-À l’issue de cette analyse, le grade minimal d’aimant NdFeB garantissant l’absence de risque de démagnétisation dans les conditions étudiées est le grade N35H. Les grades compatibles en fonction de la température maximale d’utilisation sont synthétisés dans le tableau~\ref{tab:classeaimants}.
+À l’issue de cette analyse, le grade minimal d’aimant NdFeB garantissant l’absence de risque de démagnétisation dans les conditions étudiées est le grade N35H. Les grades compatibles en fonction de la température maximale d’utilisation sont synthétisés dans le tableau~\ref{tab:classeaimants}.\\
 
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
@@ -1329,26 +1328,26 @@ La tension induite de mouvement obtenue via la simulation FluxMotor est égale �
 	K_{u,\mathrm{phase,eff}} = K_{u,\mathrm{ligne,pic}} \cdot \frac{1}{\sqrt{2}\sqrt{3}}
 \end{equation}
 
-On obtient ainsi :
+Ainsi :
 \[
 K_{u,\mathrm{RMS,phase}} = 383.7 \ \text{mV/rad/s}
 \]
 
 Cette valeur est très proche de celle obtenue avec Flux2D, ce qui confirme la cohérence des modèles. L’erreur relative est de 0.3~\%.
 
-% ---------------------------------------------------------------------------
-\subsubsection{Simulation FluxMotor en moteur}
-Alimentation 48 V
-
-
+\newpage
 
 
 % ---------------------------------------------------------------------------
-\paragraph{Defluxage}
+\paragraph{Défluxage}
 
-Comme dans la partie \ref{par:gradeAimant}, le grade des aimants doit être pris en compte lors du défluxage afin d’éviter une démagnétisation irréversible. Le tableau \ref{tab:Bmin_defluxage} illustre les différentes valeurs d’induction magnétique minimales dans les aimants lorsque le défluxage est appliqué. La phase d'analyse est particulièrement difficile en raison des différents critères d'évaluation. Dans le tableau \ref{tab:Bmin_defluxage}, les valeurs sont vraiment celles lorsque le flux 
+Comme dans la partie \ref{par:gradeAimant}, le grade des aimants doit être pris en compte lors du défluxage afin d’éviter une démagnétisation irréversible. Les tableaux \ref{tab:Bmin_defluxagemethode1} et \ref{tab:Bmin_defluxagemethode2} illustrent les différentes valeurs d’induction magnétique minimale retenues dans les aimants lorsque le défluxage est appliqué.
 
-\begin{table}[!htbp]
+Deux méthodes différentes ont été mises en œuvre afin d’obtenir une double validation des résultats. La première est réalisée de manière graphique, en analysant les dégradés de couleur de l’induction magnétique dans les aimants. La seconde consiste à ajouter un capteur d’induction au centre de l’aimant afin d’obtenir la valeur minimale du module de l’induction sur une période complète. 
+
+Le champ de défluxage n’étant pas suffisamment intense pour inverser l’aimantation, le module d’induction peut être exploité comme indicateur pertinent.
+
+\begin{table}[H]
 	\centering
 	\renewcommand{\arraystretch}{1.3}
 	\begin{tabular}{|>{\centering\arraybackslash}m{2cm}
@@ -1371,12 +1370,43 @@ Comme dans la partie \ref{par:gradeAimant}, le grade des aimants doit être pris
 		\hline
 	\end{tabular}
 	\caption{Induction magnétique minimale en [T] dans les aimants $B_{\mathrm{min}}$ en fonction de la vitesse de rotation et de la densité de courant en défluxage}
-	\label{tab:Bmin_defluxage}
+	\label{tab:Bmin_defluxagemethode1}
 \end{table}
 
-De ce fait, lorsque le moteur doit fonctionner jusqu’à une vitesse de 2000 tr/min avec une densité de courant de \(J = 25\,\mathrm{A/mm^2}\) en défluxage, le grade des aimants requis diffère de celui déterminé précédemment. Les contraintes supplémentaires imposées par le défluxage conduisent ainsi à la sélection des classes d’aimants présentées dans le tableau \ref{tab:classeaimantsdeflux}, qui constitue une mise à jour du tableau \ref{tab:classeaimants}.
 
-\begin{table}[!htbp]
+\begin{table}[H]
+	\centering
+	\renewcommand{\arraystretch}{1.3}
+	\begin{tabular}{|>{\centering\arraybackslash}m{2cm}
+			|>{\centering\arraybackslash}m{1.5cm}
+			|>{\centering\arraybackslash}m{1.5cm}
+			|>{\centering\arraybackslash}m{1.5cm}
+			|>{\centering\arraybackslash}m{1.5cm}
+			|>{\centering\arraybackslash}m{1.5cm}|}
+		\hline
+		\multirow{2}{*}{\centering $N$ [rpm]} &
+		\multicolumn{5}{c|}{$J$ [A/mm$^2$]} \\
+		\cline{2-6}
+		& 5 & 10 & 15 & 20 & 25 \\
+		\hline
+		700 & -- & 0.492 & 0.403 & 0.263 & 0.145 \\
+		\hline
+		1000 & -- & 0.495 & 0.406 & 0.262 & 0.145 \\
+		\hline
+		1500 & -- & -- & 0.406 & 0.261 & 0.144 \\
+		\hline
+		2000 & -- & -- & 0.407 & 0.261 & 0.144 \\
+		\hline
+	\end{tabular}
+	\caption{Induction magnétique minimale en [T] dans les aimants $B_{\mathrm{min}}$ en fonction de la vitesse de rotation et de la densité de courant en défluxage}
+	\label{tab:Bmin_defluxagemethode2}
+\end{table}
+
+Lorsque le moteur est soumis à une densité de courant de \(J = 25\,\mathrm{A/mm^2}\) en régime de défluxage, le grade requis pour les aimants diffère de celui déterminé précédemment. Les contraintes électromagnétiques supplémentaires induites par ce fonctionnement conduisent à une réévaluation du choix des matériaux. 
+
+Les classes d’aimants retenues dans ce contexte sont présentées dans le tableau \ref{tab:classeaimantsdeflux}, qui constitue une mise à jour du tableau \ref{tab:classeaimants}.\\
+
+\begin{table}[H]
 	\centering
 	\begin{tabular}{| l | l | l | l | l | l | l | l |}
 		\hline
@@ -1391,6 +1421,30 @@ De ce fait, lorsque le moteur doit fonctionner jusqu’à une vitesse de 2000 tr
 \newpage
 
 
+
+
+\begin{minipage}[t]{0.3\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_0A_600rpm}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant nul et 600 rpm}
+	\label{fig:inductionaimants0a600rpm}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.3\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_5_65A_600rpm}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{ref} = 5.65$ A et 600 rpm}
+	\label{fig:inductionaimants565a600rpm}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.3\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_28_25A_2000rpm}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{\max} = 28.25$ A et 2000 rpm}
+	\label{fig:inductionaimants2825a2000rpm}
+\end{minipage}
+
+\newpage
 
 % ---------------------------------------------------------------------------
 \paragraph{Points de fonctionnement}
@@ -1436,11 +1490,7 @@ Enfin, la figure \ref{fig:caractjdjqworkpointj5amm2} montre les points de foncti
 	\label{fig:caractjdjqworkpointj5amm2}
 \end{minipage}
 
-Le graphe de la figure \ref{fig:caractjdjqj5amm2} illustre le plan $J_d$--$J_q$ du moteur avec la commande MTPV décrite précédemment. Les points de fonctionnement ont plus d'interet à être lu sur ce graphe car illustrent en tout point le fonctionnement du moteur. 
-
-
-
-
+Le graphe de la figure \ref{fig:caractjdjqj5amm2} illustre le plan $J_d$--$J_q$ du moteur avec la commande MTPV décrite précédemment. Les points de fonctionnement ont plus d'interet à être lu sur ce graphe car illustrent en tout point le fonctionnement du moteur. \\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1463,13 +1513,11 @@ Le graphe de la figure \ref{fig:caractjdjqj5amm2} illustre le plan $J_d$--$J_q$ 
 % ---------------------------------------------------------------------------
 \paragraph{Performances du moteur}
 
-Les figures \ref{fig:torquevsspeedcurrentj5amm2} à \ref{fig:torquevsspeedmecpowerj25amm2} présentent les cartes de fonctionnement du moteur dans le plan couple-vitesse, permettant d’analyser ses performances sur l’ensemble de la plage de fonctionnement.
+Les figures \ref{fig:torquevsspeedcurrentj5amm2} à \ref{fig:torquevsspeedvoltagej25amm2} présentent les principales cartes de performances du moteur dans le plan couple-vitesse pour des densités de courant maximales de \(5\,\mathrm{A/mm^2}\) et \(25\,\mathrm{A/mm^2}\). Ces cartes permettent d'évaluer le comportement du moteur sur l'ensemble de sa plage de fonctionnement et de mettre en évidence les différentes zones de commande.
 
-Chaque figure est déclinée en deux cas : une première carte correspondant à une densité de courant maximale de 5 A/mm$^2$, et une seconde carte correspondant à une densité de courant maximale de 25 A/mm$^2$. Cette comparaison permet d’évaluer l’influence de la limite de courant sur les performances de la machine.
+Les distributions du courant total ainsi que de ses composantes \(J_d\) et \(J_q\) renseignent sur la stratégie de pilotage adoptée selon le point de fonctionnement. Les cartes de rendement permettent d'identifier les zones de fonctionnement les plus efficientes, tandis que les cartes de tension mettent en évidence les limitations imposées par l'alimentation. Enfin, l'évolution de l'angle \(\gamma\) illustre la transition entre les régimes à couple maximal et les zones de défluxage nécessaires pour étendre la plage de vitesse du moteur.
 
-Les cartes de courant (figures \ref{fig:torquevsspeedcurrentj5amm2} et \ref{fig:torquevsspeedcurrentj25amm2}) montrent la répartition du courant statorique sur l’ensemble de la zone de fonctionnement. Les cartes de rendement (figures \ref{fig:torquevsspeedefficiencyj5amm2} et \ref{fig:torquevsspeedefficiencyj25amm2}) mettent en évidence les zones de fonctionnement les plus efficaces.
-
-Les cartes de puissance électrique (figures \ref{fig:torquevsspeedelecpowerj5amm2} et \ref{fig:torquevsspeedelecpowerj25amm2}) représentent la puissance absorbée par le moteur, tandis que les cartes de puissance mécanique (figures \ref{fig:torquevsspeedmecpowerj5amm2} et \ref{fig:torquevsspeedmecpowerj25amm2}) indiquent la puissance délivrée à l’arbre.\\
+L'analyse conjointe de ces différentes grandeurs permet ainsi de caractériser les performances globales de la machine et d'évaluer l'influence de la densité de courant maximale sur ses capacités en couple, en vitesse et en rendement.
 
 
 \begin{minipage}[t]{0.49\textwidth}
@@ -1484,6 +1532,34 @@ Les cartes de puissance électrique (figures \ref{fig:torquevsspeedelecpowerj5am
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_current_J=25A_mm2}
 	\captionof{figure}{Carte de courant dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
 	\label{fig:torquevsspeedcurrentj25amm2}
+\end{minipage}
+
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_current_Jd_J=5A_mm2}
+	\captionof{figure}{Carte de courant $J_d$ dans le plan couple-vitesse pour une densité de courant de 5 A/mm$^2$}
+	\label{fig:torquevsspeedcurrentjdj5amm2}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_current_Jd_J=25A_mm2}
+	\captionof{figure}{Carte de courant $J_d$ dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
+	\label{fig:torquevsspeedcurrentjdj25amm2}
+\end{minipage}
+
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_current_Jq_J=5A_mm2}
+	\captionof{figure}{Carte de courant $J_q$ dans le plan couple-vitesse pour une densité de courant de 5 A/mm$^2$}
+	\label{fig:torquevsspeedcurrentjqj5amm2}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_current_Jq_J=25A_mm2}
+	\captionof{figure}{Carte de courant $J_q$ dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
+	\label{fig:torquevsspeedcurrentjqj25amm2}
 \end{minipage}
 
 \begin{minipage}[t]{0.49\textwidth}
@@ -1528,7 +1604,7 @@ Les cartes de puissance électrique (figures \ref{fig:torquevsspeedelecpowerj5am
 	\label{fig:torquevsspeedvoltagej25amm2}
 \end{minipage}
 
-Jq et Jd a mettre vers le courant
+
 
 \newpage
 
@@ -1580,11 +1656,17 @@ Les principaux paramètres électromécaniques du moteur sont regroupés dans la
 	\caption{Fiche technique du moteur}
 	\label{tab:parametres_moteur}
 \end{table}
+\newpage
+
+
+% ---------------------------------------------------------------------------
+\section{Variante moteur sans Dy}
+épaisseur des aimants plus importante afin de faire remonter le point de fonctionnement et ainsi ne pas avoir besoin de Dy.
 
 
 
-
-
+% ---------------------------------------------------------------------------
+\section{Variante moteur avec ferrites}
 
 
 

@@ -1,0 +1,17 @@
+[JLC] Executing: 'D:/WS/FluxMotor/Release/2025/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'D:/WS/FluxMotor/Release/2025/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: FR-FMQA03W11$
+[JLC] [upgrade] Data writing date: Thu Oct 31 12:17:30 CET 2024
+[JLC] [upgrade] Data reading date: Thu Oct 31 12:17:30 CET 2024
+[JLC] Running: 'D:/WS/FluxMotor/Release/2025/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'D:/WS/FluxMotor/Release/2025/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'D:/WS/FluxMotor/Release/2025/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'D:/WS/FluxMotor/Release/2025/Resources/Libraries/ims_Ring/Parts/ims_Ring_02A/ims_Ring_02A.part' read
+[JLC] Added to database: [ AM, C, CM, CS1, CS1_center, C_C0, C_C0_F, C_C1, C_C1_F, C_func, C_imp, C_k, FACE1, FACE2, FPN1, FPN2, FPN3, ID, ID_imp, IR, KDR, LINE1, LINE2, LINE3, LINE4, LINE5, LINE6, LINE7, LINE8, LINE9, LOOP1, LOOP3, MAGNET, MAGNETIC_CIRCUIT, MAGNETS, MagnetLoc, NF2, OD, OD_imp, OR, P1, P3, P4, P5, P6, P7, PN, PS1, PS2, PS3, PS4, PSC, R1, SL, TM, TM_C0, TM_C0_F, TM_func, TM_imp, TM_k, VE, VP, W1, W2, X1, X3, X4, X5, X6, X7, XY1, Y1, Y3, Y4, Y5, Y6, Y7, YOKE, YokeLoc, _B_M330_35A, _B_SmCo_1040_1800, cart, cart_center, magnetRot, magnetSym, partImport, partInnerMagnet, polar, polar_center, sym_cart, sym_cart_center, sym_polar, sym_polar_center, u1, ua, ul, uv ]
+
+[JLC] 2024-10-31 12:17:31 [1u] Add partImport
+
+[JLC] 2024-10-31 12:17:31 [2u] Replace WritingTime

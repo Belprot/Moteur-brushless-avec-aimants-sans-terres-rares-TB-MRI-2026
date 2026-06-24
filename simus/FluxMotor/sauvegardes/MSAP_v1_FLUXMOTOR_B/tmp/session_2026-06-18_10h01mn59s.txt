@@ -1,0 +1,2800 @@
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: ricch
+[JLC] [upgrade] Data writing date: Tue Jun 16 19:46:42 CEST 2026
+[JLC] [upgrade] Data reading date: Thu Jun 18 10:02:03 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Users/ricch/FluxMotor/FluxMotor2025/UserCatalog/User_SM_PM_IR_3Ph/Motors/MSAP_v1_FLUXMOTOR_B/MSAP_v1_FLUXMOTOR_B.motor' read
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_D, Id_norm, Id_norm_form, Iq_norm, Iq_norm_form, phiD ]
+
+[JLC] 2026-06-18 14:36:21 [1u] Add phiD
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_Q, phiQ ]
+
+[JLC] 2026-06-18 14:36:21 [2u] Add phiQ
+[JLC] Added to database: [ ELEMENT_TORQUE_ELECTROMAG_PARK, electromagTorque ]
+
+[JLC] 2026-06-18 14:36:21 [3u] Add electromagTorque
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-06-18 14:36:21 [4u] Add ELEMENT_STATOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-06-18 14:36:21 [5u] Add ELEMENT_STATOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-06-18 14:36:21 [6u] Add ELEMENT_STATOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-06-18 14:36:21 [7u] Add ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-06-18 14:36:21 [8u] Add ELEMENT_ROTOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add ELEMENT_ROTOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ If, vf ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add vf
+[JLC] Added to database: [ Id, Iq, i ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add i
+[JLC] Added to database: [ rms_phase_current ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add rms_phase_current
+[JLC] Added to database: [ rms_line_current ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add rms_line_current
+[JLC] Added to database: [ revSpeed, rms_line_voltage, rms_phase_voltage, speed_norm, v ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add rms_line_voltage
+
+[JLC] 2026-06-18 14:36:21 [9u] Add rms_phase_voltage
+
+[JLC] 2026-06-18 14:36:21 [9u] Add v
+[JLC] Added to database: [ mechLossRefSpeed ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add mechLossRefSpeed
+[JLC] Added to database: [ mechLossAtRefSpeed ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add mechLossAtRefSpeed
+[JLC] Added to database: [ mechLossExponent ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add mechLossExponent
+[JLC] Added to database: [ addLoss, mechLoss, rotorIronLoss, statorIronLoss, usefulTorque, usefulTorqueUnbounded ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add usefulTorque
+[JLC] Added to database: [ jouleLoss, rotorJouleLoss, statorJouleLoss, totalLoss ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add totalLoss
+[JLC] Added to database: [ absorbedPower, effiency, electromagPower, usefulPower ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add effiency
+[JLC] Added to database: [ psi ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add psi
+[JLC] Added to database: [ imSj, power_factor, reSj, vd, vq ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add power_factor
+[JLC] Added to database: [ stator_electrical_power ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add stator_electrical_power
+[JLC] Added to database: [ excitation_power ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add excitation_power
+
+[JLC] 2026-06-18 14:36:21 [9u] Add usefulPower
+[JLC] Added to database: [ usefulPowerUnbounded ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add usefulPowerUnbounded
+[JLC] Added to database: [ Id_norm_output, Id_param ]
+
+[JLC] 2026-06-18 14:36:21 [9u] Add Id_norm_output
+
+[JLC] 2026-06-18 14:36:21 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:21 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:21 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:21 [9u] Replace revSpeed
+
+[JLC] 2026-06-18 14:36:21 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace revSpeed
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace revSpeed
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:22 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:23 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:24 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:26 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:27 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:28 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:29 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:30 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:32 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:33 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:34 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:35 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:36 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:37 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:38 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:40 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:41 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:42 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:43 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:44 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:45 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:46 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:47 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:48 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:49 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:50 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:51 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:52 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:53 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:54 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:55 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:56 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:57 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:58 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:36:59 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace speed_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Id_norm
+
+[JLC] 2026-06-18 14:37:00 [9u] Replace Iq_norm
+
+[JLC] 2026-06-18 14:44:33 [1u] Replace [  ]

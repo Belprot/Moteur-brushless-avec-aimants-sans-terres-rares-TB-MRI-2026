@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curve>
+  <Version>2025.0.0</Version>
+  <uuid>ec99c263-2c51-42a1-b664-edb572210805</uuid>
+  <date />
+  <axes>
+    <axis>
+      <ioName>AXIS_HARMONIC</ioName>
+      <values>1.0;3.0;5.0;7.0;9.0;11.0;13.0;15.0</values>
+    </axis>
+  </axes>
+  <curveElements>
+    <curveElement>
+      <ioName>ELEMENT_FLUX_DENSITY_AIRGAP_FFT_MAGNITUDE</ioName>
+      <type>CurveElement</type>
+      <values>1.01971625;0.236085364;0.0737579564;0.0185390748;0.00238339454;0.0086880224;0.0105606134;0.0111857304</values>
+    </curveElement>
+    <curveElement>
+      <ioName>ELEMENT_FFT_PHASE</ioName>
+      <type>CurveElement</type>
+      <values>2.87552746;-0.78287166;1.84200018;-1.79317492;-2.93128902;-0.0319649881;2.4601859;-1.29526571</values>
+    </curveElement>
+    <curveElement>
+      <ioName>ELEMENT_FFT_FREQUENCY_ANGULAR</ioName>
+      <type>CurveElement</type>
+      <values>0.7957747160960965;2.3873241482882896;3.9788735747509043;5.5704230069430976;7.16197243913529;8.75352188278664;10.345071326437989;11.936620712793559</values>
+    </curveElement>
+  </curveElements>
+</curve>

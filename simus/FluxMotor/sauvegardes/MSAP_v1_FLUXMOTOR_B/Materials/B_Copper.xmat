@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<B_Copper>
+  <Type>CONDUCTOR</Type>
+  <BaseType>BASIC</BaseType>
+  <version>2025.0.0</version>
+  <marketingVersion>2025</marketingVersion>
+  <Name>Copper</Name>
+  <Author>FluxMotor</Author>
+  <Date>2024/10/31 11:28:59</Date>
+  <Comments />
+  <Manufacturer>FluxMotor</Manufacturer>
+  <magneticBehavior />
+  <electrokineticBehavior>
+    <electrokineticReferenceTemperature>293.15</electrokineticReferenceTemperature>
+    <electrokineticResistivityAtReferenceTemperature>1.724E-8</electrokineticResistivityAtReferenceTemperature>
+    <electrokineticResistivityCoefficient>0.00393</electrokineticResistivityCoefficient>
+  </electrokineticBehavior>
+  <mechanicalBehavior>
+    <mechanicalMassDensity>8890.0</mechanicalMassDensity>
+  </mechanicalBehavior>
+  <economicBehavior>
+    <economicPrice>0.0</economicPrice>
+  </economicBehavior>
+  <thermicBehavior>
+    <thermicReferenceTemperature>293.15</thermicReferenceTemperature>
+    <thermicConductivityAtTref>385.0</thermicConductivityAtTref>
+    <thermicSpecificHeatAtTref>383.0</thermicSpecificHeatAtTref>
+  </thermicBehavior>
+  <evaluationBehavior />
+</B_Copper>

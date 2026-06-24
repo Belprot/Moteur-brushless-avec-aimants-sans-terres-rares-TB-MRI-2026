@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curve>
+  <Version>2025.0.0</Version>
+  <uuid>9e801da2-758b-4628-ab8d-a1c74674610a</uuid>
+  <date />
+  <axes>
+    <axis>
+      <ioName>AXIS_CURRENT_Q_PHASE_RMS</ioName>
+      <values>0.0;2.513274122871834;5.026548245743668;7.539822368615502;10.053096491487336;12.56637061435917;15.079644737231003;17.592918860102838;20.106192982974672;22.619467105846507</values>
+    </axis>
+  </axes>
+  <curveElements>
+    <curveElement>
+      <ioName>COMMON_ELEMENT_FLUX_PHASE_0</ioName>
+      <type>CurveElementConstant</type>
+      <constantValue>293.15</constantValue>
+      <constantQuantity>Temperature</constantQuantity>
+      <values>0.1082688913358274;0.1082018103706717;0.1079703562334763;0.1074530286724214;0.1063306332341924;0.1042582611829753;0.1015814929981869;0.0986789810620691;0.09556565169842116;0.09221370750375031</values>
+    </curveElement>
+  </curveElements>
+</curve>

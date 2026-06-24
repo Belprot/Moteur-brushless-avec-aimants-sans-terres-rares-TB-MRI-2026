@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<U_M400_50A>
+  <Type>LAMINATION</Type>
+  <BaseType>USER</BaseType>
+  <version>2025.0.0</version>
+  <marketingVersion>2025</marketingVersion>
+  <Name>M400_50A</Name>
+  <Author>FluxMotor</Author>
+  <Date>2024/10/31 11:28:59</Date>
+  <Comments />
+  <Manufacturer>FluxMotor</Manufacturer>
+  <magneticBehavior>
+    <magneticHysteresisLossCoefficient>181.0</magneticHysteresisLossCoefficient>
+    <magneticHysteresisLossInductionExponent>2.0</magneticHysteresisLossInductionExponent>
+    <magneticHysteresisLossFrequencyExponent>1.0</magneticHysteresisLossFrequencyExponent>
+    <magneticClassicalLossCoefficient>1.44</magneticClassicalLossCoefficient>
+    <magneticClassicalLossExponent>2.0</magneticClassicalLossExponent>
+    <magneticExcessLossCoefficient>1.0E-8</magneticExcessLossCoefficient>
+    <magneticExcessLossExponent>1.5</magneticExcessLossExponent>
+    <magneticCurvatureCoefficient>4.018</magneticCurvatureCoefficient>
+    <magneticSaturationInduction>2.03</magneticSaturationInduction>
+    <magneticOriginRelativePermeability>16460.0</magneticOriginRelativePermeability>
+    <magneticLinearBehavior>false</magneticLinearBehavior>
+  </magneticBehavior>
+  <electrokineticBehavior />
+  <mechanicalBehavior>
+    <mechanicalMassDensity>7650.0</mechanicalMassDensity>
+    <mechanicalSheetThickness>6.5E-4</mechanicalSheetThickness>
+    <mechanicalStackingFactor>0.97</mechanicalStackingFactor>
+    <mechanicalYoungModulus>1.86E11</mechanicalYoungModulus>
+    <mechanicalPoissonRatio>0.29</mechanicalPoissonRatio>
+  </mechanicalBehavior>
+  <economicBehavior>
+    <economicPrice>0.0</economicPrice>
+  </economicBehavior>
+  <thermicBehavior>
+    <thermicReferenceTemperature>293.15</thermicReferenceTemperature>
+    <thermicConductivityLaminationDirectionAtTref>25.0</thermicConductivityLaminationDirectionAtTref>
+    <thermicConductivityLaminationInsulationAtTref>0.2</thermicConductivityLaminationInsulationAtTref>
+    <thermicSpecificHeatAtTref>460.0</thermicSpecificHeatAtTref>
+  </thermicBehavior>
+  <evaluationBehavior>
+    <evaluationFrequency>50.0</evaluationFrequency>
+  </evaluationBehavior>
+</U_M400_50A>
