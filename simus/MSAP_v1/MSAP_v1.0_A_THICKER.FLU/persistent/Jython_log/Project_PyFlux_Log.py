@@ -130,3 +130,22 @@ VariationParameter['CURRENT'].referenceValue=5.65
 
 DeleteAllResults(deletePostprocessingResults='yes')
 
+#! Thu Jun 25 11:22:20 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER.FLU')
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
+Material['ST52_ROTOR_IRON'].volumicMass='7850'
+
+
+Material['N35H_MAGNET'].volumicMass='7600'
+
+
+Material['COPPER'].volumicMass='8960'
+
+
+saveProject()
+
+result = checkPhysic()
+
+saveProject()
+

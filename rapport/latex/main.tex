@@ -36,6 +36,7 @@
 \usepackage{caption}
 \usepackage{subcaption}
 \usepackage{tcolorbox}
+\usepackage[table]{xcolor}
 
 % --- UTILITIES ---
 \usepackage{xcolor}
@@ -46,7 +47,7 @@
 \usepackage{lipsum} % Just for dummy text in this template (can be removed)
 \usepackage{wrapfig}
 \usepackage{subcaption}
-
+\usepackage{pdfpages}
 
 \makeatletter
 \def\tagform@#1{\maketag@@@{\ignorespaces#1\unskip\@@italiccorr}}
@@ -195,9 +196,14 @@
 \clearpage
 \input{contenu/moteur_ref}
 \clearpage
+\input{contenu/variantes_mot.tex}
+\clearpage
 \printglossary
 \clearpage
-
+\input{contenu/conclusion}
+\clearpage
+\input{contenu/annexes}
+\clearpage
     
 
 

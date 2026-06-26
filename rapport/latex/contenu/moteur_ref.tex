@@ -773,6 +773,7 @@ Pour un moteur synchrone à aimants permanents sans défluxage, le couple élect
 
 \begin{equation}
 	T_{em} = 3 \cdot \frac{U_{im}}{\Omega} \cdot I \cdot \cos \gamma
+	\label{eq:gamma_couple}
 \end{equation}
 
 où \(U_{im}\) représente l’amplitude de la tension induite, \(\Omega\) la vitesse angulaire mécanique, \(I\) le courant statorique et \(\gamma\) l’angle entre la tension induite de mouvement et le courant. Une position initiale de \(-3^\circ\) est choisie afin d’assurer un fonctionnement à couple maximal, correspondant à \(\gamma = 0\).
@@ -1404,42 +1405,49 @@ Le champ de défluxage n’étant pas suffisamment intense pour inverser l’aim
 
 Lorsque le moteur est soumis à une densité de courant de \(J = 25\,\mathrm{A/mm^2}\) en régime de défluxage, le grade requis pour les aimants diffère de celui déterminé précédemment. Les contraintes électromagnétiques supplémentaires induites par ce fonctionnement conduisent à une réévaluation du choix des matériaux. 
 
-Les classes d’aimants retenues dans ce contexte sont présentées dans le tableau \ref{tab:classeaimantsdeflux}, qui constitue une mise à jour du tableau \ref{tab:classeaimants}.\\
+Les classes d’aimants retenues dans ce contexte sont présentées dans le tableau \ref{tab:classeaimantsdeflux}, qui constitue une mise à jour du tableau \ref{tab:classeaimants}. Dans ce cas, seule la classe d’aimant définie à \(60^\circ\mathrm{C}\) est modifiée, nécessitant une teneur plus élevée en dysprosium afin de garantir la tenue magnétique aux conditions de défluxage.\\
 
 \begin{table}[H]
 	\centering
-	\begin{tabular}{| l | l | l | l | l | l | l | l |}
+	
+	\begin{tabular}{| l | l | >{\color{red}}l | l | l | l | l | l |}
 		\hline
 		Temp. de fonctionnement & 20°C & 60°C & 80°C & 100°C & 120°C & 150°C & 180°C \\
 		\hline
-		Classe d'aimant NdFeB & N35 & N35H & N35SH & N35SH & N35UH & N35EH & N35AH  \\[2mm]
+		Sans défluxage & N35 & N35M & N35SH & N35SH & N35UH & N35EH & N35AH \\
+		\hline
+		Avec défluxage & N35 & N35H & N35SH & N35SH & N35UH & N35EH & N35AH \\
 		\hline
 	\end{tabular}
-	\caption{Classes d’aimants NdFeB compatibles selon la température maximale de fonctionnement avec défluxage}
-	\label{tab:classeaimantsdeflux}
+	\caption{Classes d’aimants NdFeB compatibles selon la température maximale de fonctionnement avec défluxage} \label{tab:classeaimantsdeflux}
 \end{table}
 \newpage
 
 
 
+Les figures \ref{fig:inductionaimants0a600rpm}, \ref{fig:inductionaimants565a600rpm} et \ref{fig:inductionaimants2825a2000rpm} présentent la répartition de l'induction magnétique dans les aimants pour trois conditions de fonctionnement distinctes. La première correspond à un fonctionnement en génératrice à vide, la deuxième au point de fonctionnement avec le courant de référence, et la troisième à une situation de surcharge caractérisée par le courant maximal \(I_{\max}\).
 
-\begin{minipage}[t]{0.3\textwidth}
+Une augmentation progressive des variations d'induction au sein des aimants est observée lorsque le courant statorique augmente. Le cas le plus contraignant correspond logiquement à la condition de courant maximal, pour laquelle les phénomènes de défluxage sont les plus marqués.
+
+Il convient toutefois de noter que la valeur minimale de \(37.298\,\mathrm{mT}\) observée dans cette dernière configuration est localisée sur une zone très restreinte de l'aimant. Cette valeur ponctuelle n'est donc pas représentative de l'état magnétique global du matériau et n'est pas retenue dans l'analyse de la démagnétisation présentée précédemment.\\
+
+\begin{minipage}[t]{0.32\textwidth}
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_0A_600rpm}
+	\boxed{\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_0A_600rpm}}
 	\captionof{figure}{Induction magnétique dans les aimants avec courant nul et 600 rpm}
 	\label{fig:inductionaimants0a600rpm}
 \end{minipage}
 \hfill
-\begin{minipage}[t]{0.3\textwidth}
+\begin{minipage}[t]{0.32\textwidth}
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_5_65A_600rpm}
+	\boxed{\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_5_65A_600rpm}}
 	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{ref} = 5.65$ A et 600 rpm}
 	\label{fig:inductionaimants565a600rpm}
 \end{minipage}
 \hfill
-\begin{minipage}[t]{0.3\textwidth}
+\begin{minipage}[t]{0.32\textwidth}
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_28_25A_2000rpm}
+	\boxed{\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_28_25A_2000rpm}}
 	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{\max} = 28.25$ A et 2000 rpm}
 	\label{fig:inductionaimants2825a2000rpm}
 \end{minipage}
@@ -1534,6 +1542,8 @@ L'analyse conjointe de ces différentes grandeurs permet ainsi de caractériser 
 	\label{fig:torquevsspeedcurrentj25amm2}
 \end{minipage}
 
+La figure \ref{fig:torquevsspeedcurrentjdj5amm2} montre bien que le courant $J_d$ est pratiquement nul jusqu'à 400 tr/min, puis augmente négativement lors du défluxage.\\
+
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_current_Jd_J=5A_mm2}
@@ -1547,6 +1557,8 @@ L'analyse conjointe de ces différentes grandeurs permet ainsi de caractériser 
 	\captionof{figure}{Carte de courant $J_d$ dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
 	\label{fig:torquevsspeedcurrentjdj25amm2}
 \end{minipage}
+
+L'évolution du courant \(I_q\) suit un comportement différent, illustré sur les figures \ref{fig:torquevsspeedcurrentjqj5amm2} et \ref{fig:torquevsspeedcurrentjqj25amm2}. Lorsque le couple demandé augmente, le courant \(I_q\) croît également afin de fournir le couple électromagnétique requis. Une fois la zone de défluxage atteinte, \(I_q\) diminue progressivement, la réduction du flux magnétique s'accompagnant d'une diminution du couple disponible.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1562,6 +1574,8 @@ L'analyse conjointe de ces différentes grandeurs permet ainsi de caractériser 
 	\label{fig:torquevsspeedcurrentjqj25amm2}
 \end{minipage}
 
+Les deux cartes de rendement (figures \ref{fig:torquevsspeedefficiencyj5amm2} et \ref{fig:torquevsspeedefficiencyj25amm2}) mettent en évidence les différentes zones de fonctionnement du moteur ainsi que leur niveau d'efficacité énergétique. La zone la plus favorable se situe autour d'une vitesse de \(450\) tr/min et d'un couple de \(3\) Nm, pour lesquels un rendement maximal d'environ \(88\,\%\) peut être atteint.
+
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_efficiency_J=5A_mm2}
@@ -1575,6 +1589,10 @@ L'analyse conjointe de ces différentes grandeurs permet ainsi de caractériser 
 	\captionof{figure}{Carte du rendement dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
 	\label{fig:torquevsspeedefficiencyj25amm2}
 \end{minipage}
+
+L'angle \(\gamma\), intervenant dans l'équation \ref{eq:gamma_couple}, est représenté sur les figures \ref{fig:torquevsspeedphasej5amm2} et \ref{fig:torquevsspeedphasej25amm2}. Sa valeur reste proche de zéro dans la zone de fonctionnement sans défluxage, puis augmente progressivement jusqu'à atteindre environ \(88^\circ\) lorsque le défluxage devient important.
+
+L'évolution de cet angle présente de fortes similitudes avec celle du courant \(I_d\). En effet, la stratégie de défluxage repose sur l'injection d'un courant \(I_d\) négatif, qui modifie l'orientation du courant statorique par rapport à la tension induite. L'augmentation de \(\gamma\) traduit ainsi l'intensification du défluxage et permet d'étendre la plage de vitesse de fonctionnement du moteur au-delà de la vitesse de base.
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1590,6 +1608,8 @@ L'analyse conjointe de ces différentes grandeurs permet ainsi de caractériser 
 	\label{fig:torquevsspeedphasej25amm2}
 \end{minipage}
 
+Les figures \ref{fig:torquevsspeedvoltagej5amm2} et \ref{fig:torquevsspeedvoltagej25amm2} présentent la carte de la tension dans le plan couple-vitesse. Une augmentation progressive de la tension est observée avec la vitesse de rotation, traduisant la croissance de la tension induite de mouvement dans les enroulements. Cette évolution se manifeste par un gradient principalement horizontal sur la carte.\\
+
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_voltage_J=5A_mm2}
@@ -1604,6 +1624,37 @@ L'analyse conjointe de ces différentes grandeurs permet ainsi de caractériser 
 	\label{fig:torquevsspeedvoltagej25amm2}
 \end{minipage}
 
+Les pertes Joule illustrées sur les figures \ref{fig:torquevsspeedjouleslossesj5amm2} et \ref{fig:torquevsspeedjouleslossesj25amm2} montrent une augmentation avec le couple demandé. En effet, le couple étant directement lié au courant \(J_q\), les pertes cuivre évoluent selon une loi quadratique du courant $P_{\mathrm{Joules}} = R\cdot I^2$. \\
+
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_joules_losses_J=5A_mm2}
+	\captionof{figure}{Carte des pertes Joules dans le plan couple-vitesse pour une densité de courant de 5 A/mm$^2$}
+	\label{fig:torquevsspeedjouleslossesj5amm2}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_joules_losses_J=25A_mm2}
+	\captionof{figure}{Carte des pertes Joules dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
+	\label{fig:torquevsspeedjouleslossesj25amm2}
+\end{minipage}
+
+Les pertes fer illustrées sur les figures \ref{fig:torquevsspeedstatironlossesj5amm2} et \ref{fig:torquevsspeedstatironlossesj25amm2} augmentent avec la vitesse de rotation du moteur. Elles sont principalement liées aux phénomènes d’hystérésis et de courants de Foucault, qui dépendent de la fréquence électrique. Ainsi, lorsque la vitesse augmente, la fréquence électrique s’élève également selon la relation \(f = p \cdot n\), ce qui entraîne une hausse des pertes dans les tôles magnétiques du stator.\\
+
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_stat_iron_losses_J=5A_mm2}
+	\captionof{figure}{Carte des pertes fer dans le plan couple-vitesse pour une densité de courant de 5 A/mm$^2$}
+	\label{fig:torquevsspeedstatironlossesj5amm2}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_stat_iron_losses_J=25A_mm2}
+	\captionof{figure}{Carte des pertes fer dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
+	\label{fig:torquevsspeedstatironlossesj25amm2}
+\end{minipage}
 
 
 \newpage
@@ -1615,58 +1666,96 @@ L'analyse conjointe de ces différentes grandeurs permet ainsi de caractériser 
 % ---------------------------------------------------------------------------
 \subsection{Fiche technique du moteur}
 
-Les principaux paramètres électromécaniques du moteur sont regroupés dans la fiche technique présentée au tableau \ref{tab:parametres_moteur}.
+Les principaux paramètres électromécaniques du moteur sont regroupés dans la fiche technique présentée au tableau \ref{tab:parametres_moteur} suivi des graphes du couple en fonction de la vitesse avec et sans défluxage sur les figures \ref{fig:torquevsspeedsansdefluxfichetech} et \ref{fig:torquevsspeedavecdefluxfichetech}.
 
-\begin{table}[htbp]
+\begin{table}[H]
 	\centering
-	\renewcommand{\arraystretch}{1.2}
+
 	\begin{tabular}{|l|l|c|c|}
 		\hline
-		\textbf{Symbole} & \textbf{Grandeur} & \textbf{Unités} & \textbf{Valeur} \\
+		\multicolumn{4}{|c|}{\textbf{Paramètres physiques}} \\
 		\hline
-		
-		$T_p$ & Couple pic avec $J=25$ A/mm$^2$ & Nm & 25.52 \\
-		$T_{ref}$ & Couple nominal avec $J=5$ A/mm$^2$ & Nm & 6.41 \\
+		\textbf{Symbole} & \textbf{Grandeur} & \textbf{Unité} & \textbf{Valeur} \\
+		\hline
+		$\phi_{st,ext}$ & Diamètre externe du stator & mm & 125 \\
+		$\phi_{st,int}$ & Diamètre interne du stator & mm & 73 \\
+		$\phi_{rot,ext}$ & Diamètre externe du rotor & mm & 71 \\
+		$\phi_{rot,int}$ & Diamètre interne du rotor & mm & 53 \\
+		$L_{act}$ & Longueur active du paquet de tôles & mm & 40 \\
+		$p$ & Nombre de paires de pôles & -- & 5 \\
+		$m$ & Nombre de phases & -- & 3 \\
+		$m_{tot}$ & Masse totale & kg & 2.536 \\
+		$m_{sta}$ & Masse stator & kg & 2.027 \\
+		$m_{rot}$ & Masse rotor & kg & 0.509 \\
+		$m_{aim}$ & Masse des aimants & kg & 0.168 \\
+		$J$ & Moment d'inertie du rotor & g·m$^2$ & $0.495$ \\
 		$T_r$ & Couple de détente pic & mNm & 8 \\
 		\hline
 		
+		\multicolumn{4}{|c|}{\textbf{Performances en régime permanent}} \\
+		\hline
+		$I_{ref}$ & Courant de référence & A & 5.65 \\
+		$\Omega_b$ & Vitesse de base & rpm & 412 \\
+		$\Omega_{\max}$ & Vitesse maximale & rpm & 720 \\
+		$P_b$ & Puissance à $\Omega_b$ & W & 271 \\
+		$P_{\Omega_{\max}}$ & Puissance à $\Omega_{\max}$ & W & 47 \\
+		$T_b$ & Couple à $\Omega_b$ & Nm & 6.29 \\
+		$T_{\Omega_{\max}}$ & Couple à $\Omega_{\max}$ & Nm & 0.62 \\
+		\hline
+		
+		\multicolumn{4}{|c|}{\textbf{Performances en régime intermittent}} \\
+		\hline
+		$I_{\max}$ & Courant max & A & 28.25 \\
+		$\Omega_b$ & Vitesse de base & rpm & 175 \\
+		$\Omega_{\max}$ & Vitesse maximale & rpm & 2000 \\
+		$P_b$ & Puissance à $\Omega_b$ & W & 470 \\
+		$P_{\Omega_{\max}}$ & Puissance à $\Omega_{\max}$ & W & 560 \\
+		$T_b$ & Couple à $\Omega_b$ & Nm & 25.65 \\
+		$T_{\Omega_{\max}}$ & Couple à $\Omega_{\max}$ & Nm & 2.69 \\
+		\hline
+		
+		\multicolumn{4}{|c|}{\textbf{Constantes du moteur}} \\
+		\hline
 		$K_T$ & Constante de couple à 20°C & Nm/A & 1.104 \\
 		$K_u$ & Constante de tension induite à 20°C & mV/(rad/s) & 382.6 \\
-		$K_m$ & Constante du moteur à 20°C & Nm/pW & 1.01 \\
+		$K_m$ & Constante du moteur à 20°C & Nm/$\sqrt{\mathrm{W}}$ & 1.01 \\
 		\hline
 		
-		$R_{ph,20^\circ C}$ & Résistance électrique de phase à 20°C & $\Omega$ & 0.425 \\
-		$R_{ph,130^\circ C}$ & Résistance électrique de phase à 130°C & $\Omega$ & 0.442 \\
-		
-		$L_d$ & Inductance électrique de phase & mH & 4.58 \\
-		$t_e$ & Constante de temps électrique & ms & 1.08 \\
+		\multicolumn{4}{|c|}{\textbf{Paramètres électriques}} \\
 		\hline
-		
-		$I_p$ & Courant pic avec $J=25$ A/mm$^2$ & A & 28.25 \\
-		$I_{ref}$ & Courant de référence avec $J=5$ A/mm$^2$ & A & 5.65 \\
+		$U_{DC}$ & Tension nominale du bus DC & V & 48 \\
+		$R_{ph,20^\circ C}$ & Résistance de phase à 20°C & $\Omega$ & 0.425 \\
+		%$R_{ph,130^\circ C}$ & Résistance de phase à 130°C & $\Omega$ & 0.442 \\
+		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ & mH & ??? \\
+		%$t_e$ & Constante de temps électrique & ms & 1.08 \\
 		\hline
-		
-		$p$ & Nombre de paires de pôles & -- & 5 \\
-		$m_{act}$ & Masse de la partie active du moteur & kg &  \\
-		$m_{tot}$ & Masse totale du moteur (flasques + axe) & kg &  \\
-		$J$ & Moment d’inertie du rotor & kg·m$^2$ &  \\
-		\hline
-		
 	\end{tabular}
-	\caption{Fiche technique du moteur}
-	\label{tab:parametres_moteur}
+	\caption{Fiche technique du moteur de référence} \label{tab:parametres_moteur}
 \end{table}
 \newpage
 
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_sans_deflux_fiche_tech}
+	\captionof{figure}{Couple en fonction de la vitesse sans défluxage}
+	\label{fig:torquevsspeedsansdefluxfichetech}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_avec_deflux_fiche_tech}
+	\captionof{figure}{Couple en fonction de la vitesse avec défluxage}
+	\label{fig:torquevsspeedavecdefluxfichetech}
+\end{minipage}
 
-% ---------------------------------------------------------------------------
-\section{Variante moteur sans Dy}
-épaisseur des aimants plus importante afin de faire remonter le point de fonctionnement et ainsi ne pas avoir besoin de Dy.
+\newpage
 
 
 
-% ---------------------------------------------------------------------------
-\section{Variante moteur avec ferrites}
+
+
+
+
 
 
 

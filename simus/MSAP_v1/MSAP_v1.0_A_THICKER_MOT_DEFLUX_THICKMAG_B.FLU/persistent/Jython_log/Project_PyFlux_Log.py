@@ -69,3 +69,32 @@ endMacroTransaction()
 
 saveProject()
 
+#! Wed Jun 24 17:17:21 CEST 2026 loadProject('C:/Users/meven.ricchier/Desktop/Nouveau dossier/MSAP_v1.0_A_THICKER_MOT_DEFLUX_THICKMAG_B.FLU')
+
+meshFaces()
+
+SensorPonctual[ALL].delete()
+saveProject()
+
+Scenario['TORQUE_VS_TIME'].solve(projectName='C:/Users/meven.ricchier/Desktop/Nouveau dossier/MSAP_v1.0_A_THICKER_MOT_DEFLUX_THICKMAG_B.FLU')
+
+saveProject()
+
+#! Thu Jun 25 09:33:58 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/MSAP_v1/MSAP_v1.0_A_THICKER_MOT_DEFLUX_THICKMAG_B.FLU')
+
+EvolutiveCurve2D(name='EvolutiveCurve2D_1',
+                 evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
+                                                                             currentValue=28.25),
+                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
+                                                                             currentValue=600.0),
+                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
+                                                                                 limitMin=0.0,
+                                                                                 limitMax=0.02)]),
+                 formula=['U(PH1)',
+                          'U(PH2)',
+                          'U(PH3)'])
+
+Curve2d['EVOLUTIVECURVE2D_1'].visible=0
+
+saveProject()
+
