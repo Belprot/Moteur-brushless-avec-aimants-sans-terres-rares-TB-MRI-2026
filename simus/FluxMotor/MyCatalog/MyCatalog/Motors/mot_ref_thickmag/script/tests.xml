@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tests>
+  <version>2025.0.0</version>
+  <SCRIPT>
+    <uuid>5751f5af-d92e-4eb8-820e-c1e684572e92</uuid>
+    <class>com.altair.fluxmotor.motorcommon.script.test.ScriptTest</class>
+    <exportInputsUuid>
+      <SCRIPT_EXPORT_SCRIPT_NAME>d6c51cc0-83cd-4929-930b-4f25ce0a70b8</SCRIPT_EXPORT_SCRIPT_NAME>
+      <SCRIPT_EXPORT_MOTOR_NAME>7cb35471-bd0c-4a88-9c10-d4a822d32ca0</SCRIPT_EXPORT_MOTOR_NAME>
+      <SCRIPT_EXPORT_CATALOG_NAME>15a53aca-4f00-4320-8a6d-89bb02d6a8c9</SCRIPT_EXPORT_CATALOG_NAME>
+      <SCRIPT_EXPORT_DESTINATION_FOLDER>48eb0b54-7a71-4a48-b91f-1304da9d53db</SCRIPT_EXPORT_DESTINATION_FOLDER>
+    </exportInputsUuid>
+  </SCRIPT>
+</tests>

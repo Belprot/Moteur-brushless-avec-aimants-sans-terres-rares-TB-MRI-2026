@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<B_Nomex_130>
+  <Type>INSULATOR</Type>
+  <BaseType>BASIC</BaseType>
+  <version>2025.0.0</version>
+  <marketingVersion>2025</marketingVersion>
+  <Name>Nomex_130</Name>
+  <Author>FluxMotor</Author>
+  <Date>2024/10/31 11:28:59</Date>
+  <Comments>Nominal thickness 0.13 mm</Comments>
+  <Manufacturer>FluxMotor</Manufacturer>
+  <magneticBehavior />
+  <electrokineticBehavior />
+  <mechanicalBehavior>
+    <mechanicalMassDensity>870.0</mechanicalMassDensity>
+  </mechanicalBehavior>
+  <economicBehavior>
+    <economicPrice>0.0</economicPrice>
+  </economicBehavior>
+  <thermicBehavior>
+    <thermicReferenceTemperature>293.15</thermicReferenceTemperature>
+    <thermicConductivityAtTref>0.21</thermicConductivityAtTref>
+    <thermicSpecificHeatAtTref>1250.0</thermicSpecificHeatAtTref>
+  </thermicBehavior>
+  <evaluationBehavior />
+</B_Nomex_130>

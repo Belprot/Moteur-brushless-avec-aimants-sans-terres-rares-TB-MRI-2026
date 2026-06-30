@@ -1,0 +1,708 @@
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: ricch
+[JLC] [upgrade] Data writing date: Tue Jun 02 11:23:45 CEST 2026
+[JLC] [upgrade] Data reading date: Tue Jun 09 08:58:54 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Users/ricch/FluxMotor/FluxMotor2025/UserCatalog/User_SM_PM_IR_3Ph/Motors/MSAP_v1_FLUXMOTOR/MSAP_v1_FLUXMOTOR.motor' read
+[JLC] Added to database: [ XY1, _AG_AIRGAP, _AG_FPN4, _AG_INNER, _AG_LINE1, _AG_Length, _AG_NF, _AG_OD_C1, _AG_OD_C1_F, _AG_OUTER, _AG_P1, _AG_P1C2, _AG_P2, _AG_P3, _AG_P4, _AG_P5, _AG_P6, _AG_V, _AG_X0, _AG_X1, _AG_X2, _AG_X3, _AG_X4, _AG_X5, _AG_X6, _AG_Y0, _AG_Y1, _AG_Y2, _AG_Y3, _AG_Y4, _AG_Y5, _AG_Y6, _AG_airgapRot, _AG_innerAirgapLoc, _AG_outerAirgapLoc, _AG_partAirgap, _AG_u1, _AG_ua, _AG_ul, _AG_uv, _B_Air, _B_Copper, _B_M330_35A, _B_NdFeB_1110_2500, _H_FPN1, _H_NF, _H_housingRot, _H_partHousing, _H_u1, _H_ua, _H_ul, _H_uv, _IM_AM, _IM_C, _IM_CART, _IM_CM, _IM_CS1, _IM_CS1_center, _IM_C_C0, _IM_C_C0_F, _IM_C_C1, _IM_C_C1_F, _IM_C_func, _IM_C_imp, _IM_C_k, _IM_FACE1, _IM_FACE2, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_IR, _IM_KDR, _IM_LINE1, _IM_LINE2, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_PN, _IM_POLAR, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_R1, _IM_RT1_C, _IM_SL, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_VE, _IM_VP, _IM_W1, _IM_W2, _IM_X1, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_XY1_C, _IM_Y1, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _L_EX, _L_FACE1, _L_FPN6, _L_LINE1, _L_LINE2, _L_LINE3, _L_LINE4, _L_LOOP1, _L_LaminationRegion, _L_NF3, _L_P1, _L_P2, _L_P3, _L_P4, _L_PC, _L_V, _L_X1, _L_X2, _L_X3, _L_X4, _L_X5, _L_Y1, _L_Y2, _L_Y4, _L_Y5, _L_arrowPoint1, _L_arrowPoint2, _L_laminationRot, _L_partLamination, _L_u1, _L_ua, _L_ul, _L_uv, _L_yokeLoc, _Motor, _OS_AS, _OS_ASa, _OS_ASb, _OS_CART, _OS_CONDUCTOR, _OS_CoilConductor1Loc, _OS_CoilConductor2Loc, _OS_FACE1, _OS_FACE2, _OS_FACE3, _OS_FACE4, _OS_FACE5, _OS_FPN1, _OS_FPN2, _OS_FPN3, _OS_H1, _OS_HO, _OS_HO_C0, _OS_HO_C0_F, _OS_HO_func, _OS_HO_imp, _OS_HO_k, _OS_HS, _OS_HS_C0, _OS_HS_C0_F, _OS_HS_func, _OS_HS_imp, _OS_HS_k, _OS_HTC, _OS_ID, _OS_ID_imp, _OS_IR, _OS_K, _OS_K1, _OS_K2, _OS_K3, _OS_KDR, _OS_LINE1, _OS_LINE10, _OS_LINE11, _OS_LINE12, _OS_LINE13, _OS_LINE14, _OS_LINE15, _OS_LINE16, _OS_LINE17, _OS_LINE2, _OS_LINE3, _OS_LINE4, _OS_LINE5, _OS_LINE6, _OS_LINE7, _OS_LINE8, _OS_LINE9, _OS_LOOP2, _OS_LOOP3, _OS_LOOP4, _OS_LOOP5, _OS_LOOP6, _OS_MAGNETIC_CIRCUIT, _OS_NF3, _OS_OD, _OS_OD_imp, _OS_OD_k, _OS_OD_virt, _OS_OR, _OS_P1, _OS_P2, _OS_P3, _OS_P4, _OS_P4C5, _OS_P5, _OS_P6, _OS_P7, _OS_P8, _OS_P9, _OS_PI1, _OS_PI2, _OS_PI3, _OS_POLAR, _OS_PS1, _OS_PS2, _OS_PS3, _OS_PS4, _OS_PSC, _OS_R, _OS_RT1_C, _OS_R_C0, _OS_R_C0_F, _OS_R_func, _OS_R_imp, _OS_SL, _OS_SN, _OS_Slot_sym, _OS_TOOTH, _OS_TOOTH_FOOT, _OS_Teta, _OS_Teta1, _OS_ToothFootLoc, _OS_ToothLoc, _OS_V, _OS_V1, _OS_VE, _OS_V_func, _OS_V_imp, _OS_V_k, _OS_WC, _OS_WO, _OS_WO_C0, _OS_WO_C0_F, _OS_WO_C1, _OS_WO_C1_F, _OS_WO_func, _OS_WO_imp, _OS_WO_k, _OS_WS, _OS_WS1, _OS_WS2, _OS_WT, _OS_WT1, _OS_WT2, _OS_WT3, _OS_WT_C0, _OS_WT_C0_F, _OS_WT_func, _OS_WT_imp, _OS_WT_k, _OS_X1, _OS_X2, _OS_X3, _OS_X3a, _OS_X3b, _OS_X4, _OS_X4C5, _OS_X5, _OS_X6, _OS_X7, _OS_XI1, _OS_XI2, _OS_XI3, _OS_XY1_C, _OS_Y1, _OS_Y2, _OS_Y3, _OS_Y3a, _OS_Y4, _OS_Y4C5, _OS_Y5, _OS_Y6, _OS_Y7, _OS_YI1, _OS_YI2, _OS_YI3, _OS_YOKE, _OS_YokeLoc, _OS_partOuterSlot, _OS_signe, _OS_slotRot, _OS_sym_cart, _OS_sym_cart_center, _OS_sym_polar, _OS_sym_polar_center, _OS_u1, _OS_ua, _OS_ul, _OS_uv, _S_FACE1, _S_FPN1, _S_FluidRegion, _S_LINE1, _S_LINE2, _S_LINE3, _S_LOOP1, _S_NF, _S_PL1, _S_PS1, _S_PS2, _S_PSC, _S_V, _S_X1, _S_X2, _S_X3, _S_Y1, _S_Y3, _S_partShaft, _S_shaftRot, _S_u1, _S_ua, _S_ul, _S_uv, _VS, _airgapManager, _housingCoolingCircuit, _housingFin, _housingManager, _laminationManager, _magnetManager, _magnetSkew, _shaftBearing, _shaftManager, _slotManager, _slotSkew ]
+
+[JLC] 2026-06-09 09:05:29 [1u] Add _Motor
+
+[JLC] 2026-06-09 09:05:29 [2u] Replace [ _IM_SL, _OS_SL ]
+
+[JLC] 2026-06-09 09:05:29 [3u] Replace _slotSkew
+
+[JLC] 2026-06-09 09:05:29 [4u] Replace _magnetSkew
+
+[JLC] 2026-06-09 09:05:29 [1u] Replace FDA1
+
+[JLC] 2026-06-09 09:06:39 [2u] Replace _EndWindingSetting
+
+[JLC] 2026-06-09 09:06:48 [3u] Replace _EndWindingSetting
+
+[JLC] 2026-06-09 09:07:45 [4u] Replace _EndWindingSetting
+
+[JLC] 2026-06-09 09:08:43 [5u] Replace _EndWindingSetting
+
+[JLC] 2026-06-09 09:09:02 [6u] Replace _VS
+
+[JLC] 2026-06-09 09:09:02 [7u] Replace _L_EX
+[JLC] Added to database: [ XY1, _B_M330_35A, _L_EX, _L_FACE1, _L_FPN6, _L_LINE1, _L_LINE2, _L_LINE3, _L_LINE4, _L_LOOP1, _L_LaminationRegion, _L_NF3, _L_P1, _L_P2, _L_P3, _L_P4, _L_PC, _L_V, _L_X1, _L_X2, _L_X3, _L_X4, _L_X5, _L_Y1, _L_Y2, _L_Y4, _L_Y5, _L_arrowPoint1, _L_arrowPoint2, _L_laminationRot, _L_partLamination, _L_u1, _L_ua, _L_ul, _L_uv, _L_yokeLoc, _OS_CART, _OS_OD, _OS_POLAR, _OS_RT1_C, _OS_SL, _OS_SN, _OS_XY1_C, _VS ]
+
+[JLC] 2026-06-09 09:09:02 [1u] Add _L_partLamination
+
+[JLC] 2026-06-09 09:09:02 [2u] Replace [ _L_EX ]
+
+[JLC] 2026-06-09 09:09:02 [8u] Replace [ _L_EX ]
+[JLC] Added to database: [ _L_Cart, _L_Cart_center, _L_EN, _L_FACE1, _L_FPN1, _L_ID, _L_LINE1, _L_LINE2, _L_LINE3, _L_LINE4, _L_LOOP1, _L_LT, _L_LaminationRegion, _L_NF, _L_P1, _L_P2, _L_P3, _L_P4, _L_PC, _L_Polar, _L_Polar_center, _L_SL, _L_V, _L_X1, _L_X2, _L_X3, _L_X4, _L_X5, _L_XY1, _L_Y1, _L_Y2, _L_Y4, _L_Y5, _L__B_M330_35A, _L_arrowPoint1, _L_arrowPoint2, _L_laminationRot, _L_partLamination, _L_u1, _L_ua, _L_ul, _L_uv, _L_yokeLoc ]
+
+[JLC] 2026-06-09 09:09:02 [1u] Add _L_partLamination
+
+[JLC] 2026-06-09 09:09:02 [2u] Replace [ _L_EN, _L_ID, _L_LT ]
+
+[JLC] 2026-06-09 09:09:02 [3u] Replace [ _L_XY1, _L_Cart, _L_Polar ]
+
+[JLC] 2026-06-09 09:09:02 [4u] Replace _L_SL
+
+[JLC] 2026-06-09 09:09:02 [5u] Replace [ _L_LaminationRegion ]
+[JLC] Added to database: [ XY1, _B_M330_35A, _L_EX, _L_FACE1, _L_FPN1, _L_LINE1, _L_LINE2, _L_LINE3, _L_LINE4, _L_LOOP1, _L_LaminationRegion, _L_NF, _L_P1, _L_P2, _L_P3, _L_P4, _L_PC, _L_V, _L_X1, _L_X2, _L_X3, _L_X4, _L_X5, _L_Y1, _L_Y2, _L_Y4, _L_Y5, _L_arrowPoint1, _L_arrowPoint2, _L_laminationRot, _L_partLamination, _L_u1, _L_ua, _L_ul, _L_uv, _L_yokeLoc, _OS_CART, _OS_OD, _OS_POLAR, _OS_RT1_C, _OS_SL, _OS_SN, _OS_XY1_C, _VS ]
+
+[JLC] 2026-06-09 09:09:02 [1u] Add _L_partLamination
+
+[JLC] 2026-06-09 09:09:02 [2u] Replace [  ]
+
+[JLC] 2026-06-09 09:09:02 [3u] Replace [  ]
+
+[JLC] 2026-06-09 09:09:02 [6u] Replace [  ]
+
+[JLC] 2026-06-09 09:09:02 [7u] Replace [  ]
+
+[JLC] 2026-06-09 09:09:03 [9u] Replace _L_partLamination
+
+[JLC] 2026-06-09 09:09:04 [9u] Replace _VS
+
+[JLC] 2026-06-09 09:09:04 [9u] Replace _L_EX
+[JLC] Added to database: [ _L_Cart, _L_Cart_center, _L_EN, _L_FACE1, _L_FPN1, _L_ID, _L_LINE1, _L_LINE2, _L_LINE3, _L_LINE4, _L_LOOP1, _L_LT, _L_LaminationRegion, _L_NF, _L_P1, _L_P2, _L_P3, _L_P4, _L_PC, _L_Polar, _L_Polar_center, _L_SL, _L_V, _L_X1, _L_X2, _L_X3, _L_X4, _L_X5, _L_XY1, _L_Y1, _L_Y2, _L_Y4, _L_Y5, _L__B_M330_35A, _L_arrowPoint1, _L_arrowPoint2, _L_laminationRot, _L_partLamination, _L_u1, _L_ua, _L_ul, _L_uv, _L_yokeLoc ]
+
+[JLC] 2026-06-09 09:09:04 [1u] Add _L_partLamination
+
+[JLC] 2026-06-09 09:09:04 [2u] Replace [ _L_EN, _L_ID, _L_LT ]
+
+[JLC] 2026-06-09 09:09:04 [3u] Replace [ _L_XY1, _L_Cart, _L_Polar ]
+
+[JLC] 2026-06-09 09:09:04 [4u] Replace _L_SL
+
+[JLC] 2026-06-09 09:09:04 [5u] Replace [ _L_LaminationRegion ]
+[JLC] Added to database: [ XY1, _B_M330_35A, _L_EX, _L_FACE1, _L_FPN1, _L_LINE1, _L_LINE2, _L_LINE3, _L_LINE4, _L_LOOP1, _L_LaminationRegion, _L_NF, _L_P1, _L_P2, _L_P3, _L_P4, _L_PC, _L_V, _L_X1, _L_X2, _L_X3, _L_X4, _L_X5, _L_Y1, _L_Y2, _L_Y4, _L_Y5, _L_arrowPoint1, _L_arrowPoint2, _L_laminationRot, _L_partLamination, _L_u1, _L_ua, _L_ul, _L_uv, _L_yokeLoc, _OS_CART, _OS_OD, _OS_POLAR, _OS_RT1_C, _OS_SL, _OS_SN, _OS_XY1_C, _VS ]
+
+[JLC] 2026-06-09 09:09:04 [1u] Add _L_partLamination
+
+[JLC] 2026-06-09 09:09:04 [2u] Replace [  ]
+
+[JLC] 2026-06-09 09:09:04 [3u] Replace [  ]
+
+[JLC] 2026-06-09 09:09:04 [6u] Replace [  ]
+
+[JLC] 2026-06-09 09:09:04 [7u] Replace [  ]
+
+[JLC] 2026-06-09 09:09:04 [9u] Replace _L_partLamination
+
+[JLC] 2026-06-09 09:19:06 [9u] Replace [ _IM_YOKE, _IM_MAGNET ]
+
+[JLC] 2026-06-09 09:19:06 [9u] Replace [ _OS_YOKE, _OS_TOOTH, _OS_TOOTH_FOOT, _L_LaminationRegion ]
+
+[JLC] 2026-06-09 09:25:26 [9u] Replace [ _IM_YOKE ]
+[JLC] Added to database: [ XY1, _AG_AIRGAP, _AG_FPN4, _AG_INNER, _AG_LINE1, _AG_Length, _AG_NF, _AG_OD_C1, _AG_OD_C1_F, _AG_OUTER, _AG_P1, _AG_P1C2, _AG_P2, _AG_P3, _AG_P4, _AG_P5, _AG_P6, _AG_V, _AG_X0, _AG_X1, _AG_X2, _AG_X3, _AG_X4, _AG_X5, _AG_X6, _AG_Y0, _AG_Y1, _AG_Y2, _AG_Y3, _AG_Y4, _AG_Y5, _AG_Y6, _AG_airgapRot, _AG_innerAirgapLoc, _AG_outerAirgapLoc, _AG_partAirgap, _AG_u1, _AG_ua, _AG_ul, _AG_uv, _B_Air, _B_Copper, _H_FPN1, _H_NF, _H_housingRot, _H_partHousing, _H_u1, _H_ua, _H_ul, _H_uv, _IM_AM, _IM_C, _IM_CART, _IM_CM, _IM_CS1, _IM_CS1_center, _IM_C_C0, _IM_C_C0_F, _IM_C_C1, _IM_C_C1_F, _IM_C_func, _IM_C_imp, _IM_C_k, _IM_FACE1, _IM_FACE2, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_IR, _IM_KDR, _IM_LINE1, _IM_LINE2, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_PN, _IM_POLAR, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_R1, _IM_RT1_C, _IM_SL, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_VE, _IM_VP, _IM_W1, _IM_W2, _IM_X1, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_XY1_C, _IM_Y1, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _L_EX, _L_FACE1, _L_FPN1, _L_LINE1, _L_LINE2, _L_LINE3, _L_LINE4, _L_LOOP1, _L_LaminationRegion, _L_NF, _L_P1, _L_P2, _L_P3, _L_P4, _L_PC, _L_V, _L_X1, _L_X2, _L_X3, _L_X4, _L_X5, _L_Y1, _L_Y2, _L_Y4, _L_Y5, _L_arrowPoint1, _L_arrowPoint2, _L_laminationRot, _L_partLamination, _L_u1, _L_ua, _L_ul, _L_uv, _L_yokeLoc, _Motor, _OS_AS, _OS_ASa, _OS_ASb, _OS_CART, _OS_CONDUCTOR, _OS_CoilConductor1Loc, _OS_CoilConductor2Loc, _OS_FACE1, _OS_FACE2, _OS_FACE3, _OS_FACE4, _OS_FACE5, _OS_FPN1, _OS_FPN2, _OS_FPN3, _OS_H1, _OS_HO, _OS_HO_C0, _OS_HO_C0_F, _OS_HO_func, _OS_HO_imp, _OS_HO_k, _OS_HS, _OS_HS_C0, _OS_HS_C0_F, _OS_HS_func, _OS_HS_imp, _OS_HS_k, _OS_HTC, _OS_ID, _OS_ID_imp, _OS_IR, _OS_K, _OS_K1, _OS_K2, _OS_K3, _OS_KDR, _OS_LINE1, _OS_LINE10, _OS_LINE11, _OS_LINE12, _OS_LINE13, _OS_LINE14, _OS_LINE15, _OS_LINE16, _OS_LINE17, _OS_LINE2, _OS_LINE3, _OS_LINE4, _OS_LINE5, _OS_LINE6, _OS_LINE7, _OS_LINE8, _OS_LINE9, _OS_LOOP2, _OS_LOOP3, _OS_LOOP4, _OS_LOOP5, _OS_LOOP6, _OS_MAGNETIC_CIRCUIT, _OS_NF3, _OS_OD, _OS_OD_imp, _OS_OD_k, _OS_OD_virt, _OS_OR, _OS_P1, _OS_P2, _OS_P3, _OS_P4, _OS_P4C5, _OS_P5, _OS_P6, _OS_P7, _OS_P8, _OS_P9, _OS_PI1, _OS_PI2, _OS_PI3, _OS_POLAR, _OS_PS1, _OS_PS2, _OS_PS3, _OS_PS4, _OS_PSC, _OS_R, _OS_RT1_C, _OS_R_C0, _OS_R_C0_F, _OS_R_func, _OS_R_imp, _OS_SL, _OS_SN, _OS_Slot_sym, _OS_TOOTH, _OS_TOOTH_FOOT, _OS_Teta, _OS_Teta1, _OS_ToothFootLoc, _OS_ToothLoc, _OS_V, _OS_V1, _OS_VE, _OS_V_func, _OS_V_imp, _OS_V_k, _OS_WC, _OS_WO, _OS_WO_C0, _OS_WO_C0_F, _OS_WO_C1, _OS_WO_C1_F, _OS_WO_func, _OS_WO_imp, _OS_WO_k, _OS_WS, _OS_WS1, _OS_WS2, _OS_WT, _OS_WT1, _OS_WT2, _OS_WT3, _OS_WT_C0, _OS_WT_C0_F, _OS_WT_func, _OS_WT_imp, _OS_WT_k, _OS_X1, _OS_X2, _OS_X3, _OS_X3a, _OS_X3b, _OS_X4, _OS_X4C5, _OS_X5, _OS_X6, _OS_X7, _OS_XI1, _OS_XI2, _OS_XI3, _OS_XY1_C, _OS_Y1, _OS_Y2, _OS_Y3, _OS_Y3a, _OS_Y4, _OS_Y4C5, _OS_Y5, _OS_Y6, _OS_Y7, _OS_YI1, _OS_YI2, _OS_YI3, _OS_YOKE, _OS_YokeLoc, _OS_partOuterSlot, _OS_signe, _OS_slotRot, _OS_sym_cart, _OS_sym_cart_center, _OS_sym_polar, _OS_sym_polar_center, _OS_u1, _OS_ua, _OS_ul, _OS_uv, _S_FACE1, _S_FPN1, _S_FluidRegion, _S_LINE1, _S_LINE2, _S_LINE3, _S_LOOP1, _S_NF, _S_PL1, _S_PS1, _S_PS2, _S_PSC, _S_V, _S_X1, _S_X2, _S_X3, _S_Y1, _S_Y3, _S_partShaft, _S_shaftRot, _S_u1, _S_ua, _S_ul, _S_uv, _U_M400_50A, _U_NdFeB_N35, _U_ST52_IRON, _VS, _airgapManager, _housingCoolingCircuit, _housingFin, _housingManager, _laminationManager, _magnetManager, _magnetSkew, _shaftBearing, _shaftManager, _slotManager, _slotSkew ]
+
+[JLC] 2026-06-09 09:25:57 [1u] Add _Motor
+
+[JLC] 2026-06-09 09:25:57 [2u] Replace [ _IM_SL, _OS_SL ]
+
+[JLC] 2026-06-09 09:25:57 [3u] Replace _slotSkew
+
+[JLC] 2026-06-09 09:25:57 [4u] Replace _magnetSkew
+
+[JLC] 2026-06-09 09:25:57 [9u] Replace FDA1
+
+[JLC] 2026-06-09 09:27:42 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:27:45 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:27:48 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:27:59 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:28:04 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:28:09 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:28:17 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:28:33 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:29:01 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:29:05 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:29:07 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:29:17 [9u] Replace _IM_MAGNET
+
+[JLC] 2026-06-09 09:29:35 [9u] Replace [ _U_M400_50A, _U_NdFeB_N35, _U_ST52_IRON ]
+
+[JLC] 2026-06-09 09:29:36 [9u] Replace WritingTime
+
+[JLC] 2026-06-09 09:29:44 [9u] Replace [  ]
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_D, Id_norm, Id_norm_form, Iq_norm, Iq_norm_form, phiD ]
+
+[JLC] 2026-06-09 09:30:31 [1u] Add phiD
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_Q, phiQ ]
+
+[JLC] 2026-06-09 09:30:31 [2u] Add phiQ
+[JLC] Added to database: [ ELEMENT_TORQUE_ELECTROMAG_PARK, electromagTorque ]
+
+[JLC] 2026-06-09 09:30:31 [3u] Add electromagTorque
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-06-09 09:30:31 [4u] Add ELEMENT_STATOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-06-09 09:30:31 [5u] Add ELEMENT_STATOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-06-09 09:30:31 [6u] Add ELEMENT_STATOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-06-09 09:30:31 [7u] Add ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-06-09 09:30:31 [8u] Add ELEMENT_ROTOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add ELEMENT_ROTOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ If, vf ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add vf
+[JLC] Added to database: [ Id, Iq, i ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add i
+[JLC] Added to database: [ rms_phase_current ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add rms_phase_current
+[JLC] Added to database: [ rms_line_current ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add rms_line_current
+[JLC] Added to database: [ revSpeed, rms_line_voltage, rms_phase_voltage, speed_norm, v ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add rms_line_voltage
+
+[JLC] 2026-06-09 09:30:31 [9u] Add rms_phase_voltage
+
+[JLC] 2026-06-09 09:30:31 [9u] Add v
+[JLC] Added to database: [ mechLossRefSpeed ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add mechLossRefSpeed
+[JLC] Added to database: [ mechLossAtRefSpeed ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add mechLossAtRefSpeed
+[JLC] Added to database: [ mechLossExponent ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add mechLossExponent
+[JLC] Added to database: [ addLoss, mechLoss, rotorIronLoss, statorIronLoss, usefulTorque, usefulTorqueUnbounded ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add usefulTorque
+[JLC] Added to database: [ jouleLoss, rotorJouleLoss, statorJouleLoss, totalLoss ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add totalLoss
+[JLC] Added to database: [ absorbedPower, effiency, electromagPower, usefulPower ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add effiency
+[JLC] Added to database: [ psi ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add psi
+[JLC] Added to database: [ imSj, power_factor, reSj, vd, vq ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add power_factor
+[JLC] Added to database: [ stator_electrical_power ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add stator_electrical_power
+[JLC] Added to database: [ excitation_power ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add excitation_power
+
+[JLC] 2026-06-09 09:30:31 [9u] Add usefulPower
+[JLC] Added to database: [ usefulPowerUnbounded ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add usefulPowerUnbounded
+[JLC] Added to database: [ Id_norm_output, Id_param ]
+
+[JLC] 2026-06-09 09:30:31 [9u] Add Id_norm_output
+
+[JLC] 2026-06-09 09:30:31 [9u] Replace Id_norm
+
+[JLC] 2026-06-09 09:30:31 [9u] Replace Iq_norm
+
+[JLC] 2026-06-09 09:30:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 09:30:31 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 09:30:34 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 09:30:37 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 09:30:37 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 09:30:41 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 09:31:00 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 09:31:00 [9u] Replace Id_norm
+
+[JLC] 2026-06-09 09:31:00 [9u] Replace Iq_norm
+
+[JLC] 2026-06-09 11:13:36 [9u] Replace [  ]
+[JLC] Added to database: [ XY1, _AG_AIRGAP, _AG_FPN4, _AG_INNER, _AG_LINE1, _AG_Length, _AG_NF, _AG_OD_C1, _AG_OD_C1_F, _AG_OUTER, _AG_P1, _AG_P1C2, _AG_P2, _AG_P3, _AG_P4, _AG_P5, _AG_P6, _AG_V, _AG_X0, _AG_X1, _AG_X2, _AG_X3, _AG_X4, _AG_X5, _AG_X6, _AG_Y0, _AG_Y1, _AG_Y2, _AG_Y3, _AG_Y4, _AG_Y5, _AG_Y6, _AG_airgapRot, _AG_innerAirgapLoc, _AG_outerAirgapLoc, _AG_partAirgap, _AG_u1, _AG_ua, _AG_ul, _AG_uv, _B_Air, _B_Copper, _H_FPN1, _H_NF, _H_housingRot, _H_partHousing, _H_u1, _H_ua, _H_ul, _H_uv, _IM_AM, _IM_C, _IM_CART, _IM_CM, _IM_CS1, _IM_CS1_center, _IM_C_C0, _IM_C_C0_F, _IM_C_C1, _IM_C_C1_F, _IM_C_func, _IM_C_imp, _IM_C_k, _IM_FACE1, _IM_FACE2, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_IR, _IM_KDR, _IM_LINE1, _IM_LINE2, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_PN, _IM_POLAR, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_R1, _IM_RT1_C, _IM_SL, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_VE, _IM_VP, _IM_W1, _IM_W2, _IM_X1, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_XY1_C, _IM_Y1, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _L_EX, _L_FACE1, _L_FPN1, _L_LINE1, _L_LINE2, _L_LINE3, _L_LINE4, _L_LOOP1, _L_LaminationRegion, _L_NF, _L_P1, _L_P2, _L_P3, _L_P4, _L_PC, _L_V, _L_X1, _L_X2, _L_X3, _L_X4, _L_X5, _L_Y1, _L_Y2, _L_Y4, _L_Y5, _L_arrowPoint1, _L_arrowPoint2, _L_laminationRot, _L_partLamination, _L_u1, _L_ua, _L_ul, _L_uv, _L_yokeLoc, _Motor, _OS_AS, _OS_ASa, _OS_ASb, _OS_CART, _OS_CONDUCTOR, _OS_CoilConductor1Loc, _OS_CoilConductor2Loc, _OS_FACE1, _OS_FACE2, _OS_FACE3, _OS_FACE4, _OS_FACE5, _OS_FPN1, _OS_FPN2, _OS_FPN3, _OS_H1, _OS_HO, _OS_HO_C0, _OS_HO_C0_F, _OS_HO_func, _OS_HO_imp, _OS_HO_k, _OS_HS, _OS_HS_C0, _OS_HS_C0_F, _OS_HS_func, _OS_HS_imp, _OS_HS_k, _OS_HTC, _OS_ID, _OS_ID_imp, _OS_IR, _OS_K, _OS_K1, _OS_K2, _OS_K3, _OS_KDR, _OS_LINE1, _OS_LINE10, _OS_LINE11, _OS_LINE12, _OS_LINE13, _OS_LINE14, _OS_LINE15, _OS_LINE16, _OS_LINE17, _OS_LINE2, _OS_LINE3, _OS_LINE4, _OS_LINE5, _OS_LINE6, _OS_LINE7, _OS_LINE8, _OS_LINE9, _OS_LOOP2, _OS_LOOP3, _OS_LOOP4, _OS_LOOP5, _OS_LOOP6, _OS_MAGNETIC_CIRCUIT, _OS_NF3, _OS_OD, _OS_OD_imp, _OS_OD_k, _OS_OD_virt, _OS_OR, _OS_P1, _OS_P2, _OS_P3, _OS_P4, _OS_P4C5, _OS_P5, _OS_P6, _OS_P7, _OS_P8, _OS_P9, _OS_PI1, _OS_PI2, _OS_PI3, _OS_POLAR, _OS_PS1, _OS_PS2, _OS_PS3, _OS_PS4, _OS_PSC, _OS_R, _OS_RT1_C, _OS_R_C0, _OS_R_C0_F, _OS_R_func, _OS_R_imp, _OS_SL, _OS_SN, _OS_Slot_sym, _OS_TOOTH, _OS_TOOTH_FOOT, _OS_Teta, _OS_Teta1, _OS_ToothFootLoc, _OS_ToothLoc, _OS_V, _OS_V1, _OS_VE, _OS_V_func, _OS_V_imp, _OS_V_k, _OS_WC, _OS_WO, _OS_WO_C0, _OS_WO_C0_F, _OS_WO_C1, _OS_WO_C1_F, _OS_WO_func, _OS_WO_imp, _OS_WO_k, _OS_WS, _OS_WS1, _OS_WS2, _OS_WT, _OS_WT1, _OS_WT2, _OS_WT3, _OS_WT_C0, _OS_WT_C0_F, _OS_WT_func, _OS_WT_imp, _OS_WT_k, _OS_X1, _OS_X2, _OS_X3, _OS_X3a, _OS_X3b, _OS_X4, _OS_X4C5, _OS_X5, _OS_X6, _OS_X7, _OS_XI1, _OS_XI2, _OS_XI3, _OS_XY1_C, _OS_Y1, _OS_Y2, _OS_Y3, _OS_Y3a, _OS_Y4, _OS_Y4C5, _OS_Y5, _OS_Y6, _OS_Y7, _OS_YI1, _OS_YI2, _OS_YI3, _OS_YOKE, _OS_YokeLoc, _OS_partOuterSlot, _OS_signe, _OS_slotRot, _OS_sym_cart, _OS_sym_cart_center, _OS_sym_polar, _OS_sym_polar_center, _OS_u1, _OS_ua, _OS_ul, _OS_uv, _S_FACE1, _S_FPN1, _S_FluidRegion, _S_LINE1, _S_LINE2, _S_LINE3, _S_LOOP1, _S_NF, _S_PL1, _S_PS1, _S_PS2, _S_PSC, _S_V, _S_X1, _S_X2, _S_X3, _S_Y1, _S_Y3, _S_partShaft, _S_shaftRot, _S_u1, _S_ua, _S_ul, _S_uv, _U_M400_50A, _U_NdFeB_N35, _U_ST52_IRON, _VS, _airgapManager, _housingCoolingCircuit, _housingFin, _housingManager, _laminationManager, _magnetManager, _magnetSkew, _shaftBearing, _shaftManager, _slotManager, _slotSkew ]
+
+[JLC] 2026-06-09 11:17:07 [1u] Add _Motor
+
+[JLC] 2026-06-09 11:17:07 [2u] Replace [ _IM_SL, _OS_SL ]
+
+[JLC] 2026-06-09 11:17:07 [3u] Replace _slotSkew
+
+[JLC] 2026-06-09 11:17:07 [4u] Replace _magnetSkew
+
+[JLC] 2026-06-09 11:17:07 [9u] Replace FDA1
+
+[JLC] 2026-06-09 11:17:10 [9u] Replace [  ]
+
+[JLC] 2026-06-09 11:17:10 [9u] Replace WritingTime
+
+[JLC] 2026-06-09 11:23:31 [9u] Replace [  ]
+
+[JLC] 2026-06-09 11:26:24 [9u] Replace [  ]
+
+[JLC] 2026-06-09 11:28:12 [9u] Replace [  ]
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_D, Id_norm, Id_norm_form, Iq_norm, Iq_norm_form, phiD ]
+
+[JLC] 2026-06-09 11:29:08 [1u] Add phiD
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_Q, phiQ ]
+
+[JLC] 2026-06-09 11:29:08 [2u] Add phiQ
+[JLC] Added to database: [ ELEMENT_TORQUE_ELECTROMAG_PARK, electromagTorque ]
+
+[JLC] 2026-06-09 11:29:08 [3u] Add electromagTorque
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-06-09 11:29:08 [4u] Add ELEMENT_STATOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-06-09 11:29:08 [5u] Add ELEMENT_STATOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-06-09 11:29:08 [6u] Add ELEMENT_STATOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-06-09 11:29:08 [7u] Add ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-06-09 11:29:08 [8u] Add ELEMENT_ROTOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add ELEMENT_ROTOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ If, vf ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add vf
+[JLC] Added to database: [ Id, Iq, i ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add i
+[JLC] Added to database: [ rms_phase_current ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add rms_phase_current
+[JLC] Added to database: [ rms_line_current ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add rms_line_current
+[JLC] Added to database: [ revSpeed, rms_line_voltage, rms_phase_voltage, speed_norm, v ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add rms_line_voltage
+
+[JLC] 2026-06-09 11:29:08 [9u] Add rms_phase_voltage
+
+[JLC] 2026-06-09 11:29:08 [9u] Add v
+[JLC] Added to database: [ mechLossRefSpeed ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add mechLossRefSpeed
+[JLC] Added to database: [ mechLossAtRefSpeed ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add mechLossAtRefSpeed
+[JLC] Added to database: [ mechLossExponent ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add mechLossExponent
+[JLC] Added to database: [ addLoss, mechLoss, rotorIronLoss, statorIronLoss, usefulTorque, usefulTorqueUnbounded ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add usefulTorque
+[JLC] Added to database: [ jouleLoss, rotorJouleLoss, statorJouleLoss, totalLoss ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add totalLoss
+[JLC] Added to database: [ absorbedPower, effiency, electromagPower, usefulPower ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add effiency
+[JLC] Added to database: [ psi ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add psi
+[JLC] Added to database: [ imSj, power_factor, reSj, vd, vq ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add power_factor
+[JLC] Added to database: [ stator_electrical_power ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add stator_electrical_power
+[JLC] Added to database: [ excitation_power ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add excitation_power
+
+[JLC] 2026-06-09 11:29:08 [9u] Add usefulPower
+[JLC] Added to database: [ usefulPowerUnbounded ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add usefulPowerUnbounded
+[JLC] Added to database: [ Id_norm_output, Id_param ]
+
+[JLC] 2026-06-09 11:29:08 [9u] Add Id_norm_output
+
+[JLC] 2026-06-09 11:29:08 [9u] Replace Id_norm
+
+[JLC] 2026-06-09 11:29:08 [9u] Replace Iq_norm
+
+[JLC] 2026-06-09 11:29:08 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 11:29:08 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:29:11 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:29:14 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 11:29:14 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:29:18 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:29:38 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 11:29:38 [9u] Replace Id_norm
+
+[JLC] 2026-06-09 11:29:38 [9u] Replace Iq_norm
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_D, Id_norm, Id_norm_form, Iq_norm, Iq_norm_form, phiD ]
+
+[JLC] 2026-06-09 11:45:25 [1u] Add phiD
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_Q, phiQ ]
+
+[JLC] 2026-06-09 11:45:25 [2u] Add phiQ
+[JLC] Added to database: [ ELEMENT_TORQUE_ELECTROMAG_PARK, electromagTorque ]
+
+[JLC] 2026-06-09 11:45:25 [3u] Add electromagTorque
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-06-09 11:45:25 [4u] Add ELEMENT_STATOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-06-09 11:45:25 [5u] Add ELEMENT_STATOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-06-09 11:45:25 [6u] Add ELEMENT_STATOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-06-09 11:45:25 [7u] Add ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-06-09 11:45:25 [8u] Add ELEMENT_ROTOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add ELEMENT_ROTOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ If, vf ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add vf
+[JLC] Added to database: [ Id, Iq, i ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add i
+[JLC] Added to database: [ rms_phase_current ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add rms_phase_current
+[JLC] Added to database: [ rms_line_current ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add rms_line_current
+[JLC] Added to database: [ revSpeed, rms_line_voltage, rms_phase_voltage, speed_norm, v ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add rms_line_voltage
+
+[JLC] 2026-06-09 11:45:25 [9u] Add rms_phase_voltage
+
+[JLC] 2026-06-09 11:45:25 [9u] Add v
+[JLC] Added to database: [ mechLossRefSpeed ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add mechLossRefSpeed
+[JLC] Added to database: [ mechLossAtRefSpeed ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add mechLossAtRefSpeed
+[JLC] Added to database: [ mechLossExponent ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add mechLossExponent
+[JLC] Added to database: [ addLoss, mechLoss, rotorIronLoss, statorIronLoss, usefulTorque, usefulTorqueUnbounded ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add usefulTorque
+[JLC] Added to database: [ jouleLoss, rotorJouleLoss, statorJouleLoss, totalLoss ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add totalLoss
+[JLC] Added to database: [ absorbedPower, effiency, electromagPower, usefulPower ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add effiency
+[JLC] Added to database: [ psi ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add psi
+[JLC] Added to database: [ imSj, power_factor, reSj, vd, vq ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add power_factor
+[JLC] Added to database: [ stator_electrical_power ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add stator_electrical_power
+[JLC] Added to database: [ excitation_power ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add excitation_power
+
+[JLC] 2026-06-09 11:45:25 [9u] Add usefulPower
+[JLC] Added to database: [ usefulPowerUnbounded ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add usefulPowerUnbounded
+[JLC] Added to database: [ Id_norm_output, Id_param ]
+
+[JLC] 2026-06-09 11:45:25 [9u] Add Id_norm_output
+
+[JLC] 2026-06-09 11:45:25 [9u] Replace Id_norm
+
+[JLC] 2026-06-09 11:45:25 [9u] Replace Iq_norm
+
+[JLC] 2026-06-09 11:45:25 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 11:45:25 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:45:28 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:45:31 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 11:45:31 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:45:35 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:45:55 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 11:45:55 [9u] Replace Id_norm
+
+[JLC] 2026-06-09 11:45:55 [9u] Replace Iq_norm
+[JLC] Added to database: [ XY1, _AG_AIRGAP, _AG_FPN4, _AG_INNER, _AG_LINE1, _AG_Length, _AG_NF, _AG_OD_C1, _AG_OD_C1_F, _AG_OUTER, _AG_P1, _AG_P1C2, _AG_P2, _AG_P3, _AG_P4, _AG_P5, _AG_P6, _AG_V, _AG_X0, _AG_X1, _AG_X2, _AG_X3, _AG_X4, _AG_X5, _AG_X6, _AG_Y0, _AG_Y1, _AG_Y2, _AG_Y3, _AG_Y4, _AG_Y5, _AG_Y6, _AG_airgapRot, _AG_innerAirgapLoc, _AG_outerAirgapLoc, _AG_partAirgap, _AG_u1, _AG_ua, _AG_ul, _AG_uv, _B_Air, _B_Copper, _H_FPN1, _H_NF, _H_housingRot, _H_partHousing, _H_u1, _H_ua, _H_ul, _H_uv, _IM_AM, _IM_C, _IM_CART, _IM_CM, _IM_CS1, _IM_CS1_center, _IM_C_C0, _IM_C_C0_F, _IM_C_C1, _IM_C_C1_F, _IM_C_func, _IM_C_imp, _IM_C_k, _IM_FACE1, _IM_FACE2, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_IR, _IM_KDR, _IM_LINE1, _IM_LINE2, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_PN, _IM_POLAR, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_R1, _IM_RT1_C, _IM_SL, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_VE, _IM_VP, _IM_W1, _IM_W2, _IM_X1, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_XY1_C, _IM_Y1, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _L_EX, _L_FACE1, _L_FPN1, _L_LINE1, _L_LINE2, _L_LINE3, _L_LINE4, _L_LOOP1, _L_LaminationRegion, _L_NF, _L_P1, _L_P2, _L_P3, _L_P4, _L_PC, _L_V, _L_X1, _L_X2, _L_X3, _L_X4, _L_X5, _L_Y1, _L_Y2, _L_Y4, _L_Y5, _L_arrowPoint1, _L_arrowPoint2, _L_laminationRot, _L_partLamination, _L_u1, _L_ua, _L_ul, _L_uv, _L_yokeLoc, _Motor, _OS_AS, _OS_ASa, _OS_ASb, _OS_CART, _OS_CONDUCTOR, _OS_CoilConductor1Loc, _OS_CoilConductor2Loc, _OS_FACE1, _OS_FACE2, _OS_FACE3, _OS_FACE4, _OS_FACE5, _OS_FPN1, _OS_FPN2, _OS_FPN3, _OS_H1, _OS_HO, _OS_HO_C0, _OS_HO_C0_F, _OS_HO_func, _OS_HO_imp, _OS_HO_k, _OS_HS, _OS_HS_C0, _OS_HS_C0_F, _OS_HS_func, _OS_HS_imp, _OS_HS_k, _OS_HTC, _OS_ID, _OS_ID_imp, _OS_IR, _OS_K, _OS_K1, _OS_K2, _OS_K3, _OS_KDR, _OS_LINE1, _OS_LINE10, _OS_LINE11, _OS_LINE12, _OS_LINE13, _OS_LINE14, _OS_LINE15, _OS_LINE16, _OS_LINE17, _OS_LINE2, _OS_LINE3, _OS_LINE4, _OS_LINE5, _OS_LINE6, _OS_LINE7, _OS_LINE8, _OS_LINE9, _OS_LOOP2, _OS_LOOP3, _OS_LOOP4, _OS_LOOP5, _OS_LOOP6, _OS_MAGNETIC_CIRCUIT, _OS_NF3, _OS_OD, _OS_OD_imp, _OS_OD_k, _OS_OD_virt, _OS_OR, _OS_P1, _OS_P2, _OS_P3, _OS_P4, _OS_P4C5, _OS_P5, _OS_P6, _OS_P7, _OS_P8, _OS_P9, _OS_PI1, _OS_PI2, _OS_PI3, _OS_POLAR, _OS_PS1, _OS_PS2, _OS_PS3, _OS_PS4, _OS_PSC, _OS_R, _OS_RT1_C, _OS_R_C0, _OS_R_C0_F, _OS_R_func, _OS_R_imp, _OS_SL, _OS_SN, _OS_Slot_sym, _OS_TOOTH, _OS_TOOTH_FOOT, _OS_Teta, _OS_Teta1, _OS_ToothFootLoc, _OS_ToothLoc, _OS_V, _OS_V1, _OS_VE, _OS_V_func, _OS_V_imp, _OS_V_k, _OS_WC, _OS_WO, _OS_WO_C0, _OS_WO_C0_F, _OS_WO_C1, _OS_WO_C1_F, _OS_WO_func, _OS_WO_imp, _OS_WO_k, _OS_WS, _OS_WS1, _OS_WS2, _OS_WT, _OS_WT1, _OS_WT2, _OS_WT3, _OS_WT_C0, _OS_WT_C0_F, _OS_WT_func, _OS_WT_imp, _OS_WT_k, _OS_X1, _OS_X2, _OS_X3, _OS_X3a, _OS_X3b, _OS_X4, _OS_X4C5, _OS_X5, _OS_X6, _OS_X7, _OS_XI1, _OS_XI2, _OS_XI3, _OS_XY1_C, _OS_Y1, _OS_Y2, _OS_Y3, _OS_Y3a, _OS_Y4, _OS_Y4C5, _OS_Y5, _OS_Y6, _OS_Y7, _OS_YI1, _OS_YI2, _OS_YI3, _OS_YOKE, _OS_YokeLoc, _OS_partOuterSlot, _OS_signe, _OS_slotRot, _OS_sym_cart, _OS_sym_cart_center, _OS_sym_polar, _OS_sym_polar_center, _OS_u1, _OS_ua, _OS_ul, _OS_uv, _S_FACE1, _S_FPN1, _S_FluidRegion, _S_LINE1, _S_LINE2, _S_LINE3, _S_LOOP1, _S_NF, _S_PL1, _S_PS1, _S_PS2, _S_PSC, _S_V, _S_X1, _S_X2, _S_X3, _S_Y1, _S_Y3, _S_partShaft, _S_shaftRot, _S_u1, _S_ua, _S_ul, _S_uv, _U_M400_50A, _U_NdFeB_N35, _U_ST52_IRON, _VS, _airgapManager, _housingCoolingCircuit, _housingFin, _housingManager, _laminationManager, _magnetManager, _magnetSkew, _shaftBearing, _shaftManager, _slotManager, _slotSkew ]
+
+[JLC] 2026-06-09 11:54:21 [1u] Add _Motor
+[JLC] Added to database: [ _IM_OD, _IM_OD_imp ]
+
+[JLC] 2026-06-09 11:54:21 [1u] Add _IM_OD_imp
+[JLC] Added to database: [ _IM_ID, _IM_ID_imp, _IM_KDR ]
+
+[JLC] 2026-06-09 11:54:21 [2u] Add _IM_ID_imp
+[JLC] Added to database: [ _IM_TM_imp, _IM_TM_k ]
+
+[JLC] 2026-06-09 11:54:21 [3u] Add _IM_TM_imp
+[JLC] Added to database: [ _IM_C_imp, _IM_C_k, _IM_uv ]
+
+[JLC] 2026-06-09 11:54:21 [4u] Add _IM_C_imp
+[JLC] Added to database: [ _IM_TM, _IM_TM_func ]
+
+[JLC] 2026-06-09 11:54:21 [5u] Add _IM_TM
+[JLC] Added to database: [ _IM_C, _IM_C_func ]
+
+[JLC] 2026-06-09 11:54:21 [6u] Add _IM_C
+
+[JLC] 2026-06-09 11:54:21 [7u] Replace [ _IM_PN, _IM_ID, _IM_OD ]
+
+[JLC] 2026-06-09 11:54:21 [8u] Replace [ _IM_TM, _IM_C ]
+
+[JLC] 2026-06-09 11:54:21 [2u] Replace [ _IM_PN, _IM_ID, _IM_OD, _IM_OD_imp, _IM_ID_imp, _IM_TM_imp, _IM_C_imp, _IM_TM, _IM_C ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_CART, _IM_ID, _IM_PN, _IM_POLAR, _IM_RT1_C, _IM_SL, _IM_XY1_C, _S_FACE1, _S_FPN1, _S_FluidRegion, _S_LINE1, _S_LINE2, _S_LINE3, _S_LOOP1, _S_NF, _S_PL1, _S_PS1, _S_PS2, _S_PSC, _S_V, _S_X1, _S_X2, _S_X3, _S_Y1, _S_Y3, _S_partShaft, _S_shaftRot, _S_u1, _S_ua, _S_ul, _S_uv, _VS ]
+
+[JLC] 2026-06-09 11:54:21 [1u] Add _S_partShaft
+
+[JLC] 2026-06-09 11:54:21 [2u] Replace [  ]
+
+[JLC] 2026-06-09 11:54:21 [3u] Replace [  ]
+
+[JLC] 2026-06-09 11:54:21 [3u] Replace [  ]
+
+[JLC] 2026-06-09 11:54:21 [4u] Replace [  ]
+
+[JLC] 2026-06-09 11:54:21 [5u] Replace [  ]
+
+[JLC] 2026-06-09 11:54:21 [6u] Replace [ _IM_TM, _IM_C ]
+
+[JLC] 2026-06-09 11:54:21 [7u] Replace _slotSkew
+
+[JLC] 2026-06-09 11:54:21 [8u] Replace _magnetSkew
+
+[JLC] 2026-06-09 11:54:21 [9u] Replace FDA1
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_D, Id_norm, Id_norm_form, Iq_norm, Iq_norm_form, phiD ]
+
+[JLC] 2026-06-09 11:55:19 [1u] Add phiD
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_Q, phiQ ]
+
+[JLC] 2026-06-09 11:55:19 [2u] Add phiQ
+[JLC] Added to database: [ ELEMENT_TORQUE_ELECTROMAG_PARK, electromagTorque ]
+
+[JLC] 2026-06-09 11:55:19 [3u] Add electromagTorque
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-06-09 11:55:19 [4u] Add ELEMENT_STATOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-06-09 11:55:19 [5u] Add ELEMENT_STATOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-06-09 11:55:19 [6u] Add ELEMENT_STATOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-06-09 11:55:19 [7u] Add ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-06-09 11:55:19 [8u] Add ELEMENT_ROTOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add ELEMENT_ROTOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ If, vf ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add vf
+[JLC] Added to database: [ Id, Iq, i ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add i
+[JLC] Added to database: [ rms_phase_current ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add rms_phase_current
+[JLC] Added to database: [ rms_line_current ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add rms_line_current
+[JLC] Added to database: [ revSpeed, rms_line_voltage, rms_phase_voltage, speed_norm, v ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add rms_line_voltage
+
+[JLC] 2026-06-09 11:55:19 [9u] Add rms_phase_voltage
+
+[JLC] 2026-06-09 11:55:19 [9u] Add v
+[JLC] Added to database: [ mechLossRefSpeed ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add mechLossRefSpeed
+[JLC] Added to database: [ mechLossAtRefSpeed ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add mechLossAtRefSpeed
+[JLC] Added to database: [ mechLossExponent ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add mechLossExponent
+[JLC] Added to database: [ addLoss, mechLoss, rotorIronLoss, statorIronLoss, usefulTorque, usefulTorqueUnbounded ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add usefulTorque
+[JLC] Added to database: [ jouleLoss, rotorJouleLoss, statorJouleLoss, totalLoss ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add totalLoss
+[JLC] Added to database: [ absorbedPower, effiency, electromagPower, usefulPower ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add effiency
+[JLC] Added to database: [ psi ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add psi
+[JLC] Added to database: [ imSj, power_factor, reSj, vd, vq ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add power_factor
+[JLC] Added to database: [ stator_electrical_power ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add stator_electrical_power
+[JLC] Added to database: [ excitation_power ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add excitation_power
+
+[JLC] 2026-06-09 11:55:19 [9u] Add usefulPower
+[JLC] Added to database: [ usefulPowerUnbounded ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add usefulPowerUnbounded
+[JLC] Added to database: [ Id_norm_output, Id_param ]
+
+[JLC] 2026-06-09 11:55:19 [9u] Add Id_norm_output
+
+[JLC] 2026-06-09 11:55:19 [9u] Replace Id_norm
+
+[JLC] 2026-06-09 11:55:19 [9u] Replace Iq_norm
+
+[JLC] 2026-06-09 11:55:19 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 11:55:19 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:55:23 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:55:27 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 11:55:27 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:55:33 [9u] Replace revSpeed
+
+[JLC] 2026-06-09 11:56:00 [9u] Replace speed_norm
+
+[JLC] 2026-06-09 11:56:00 [9u] Replace Id_norm
+
+[JLC] 2026-06-09 11:56:00 [9u] Replace Iq_norm
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: FR-FMQA03W11$
+[JLC] [upgrade] Data writing date: Thu Oct 31 11:44:01 CET 2024
+[JLC] [upgrade] Data reading date: Tue Jun 09 12:01:30 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/Libraries/imi_Spoke/Parts/imi_Spoke_01A/imi_Spoke_01A.part' read
+[JLC] Added to database: [ _IM_C1, _IM_CS1, _IM_CS1_center, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_FPN4, _IM_H1, _IM_HO, _IM_HO_C0, _IM_HO_C0_F, _IM_HO_func, _IM_HO_imp, _IM_HO_k, _IM_ID, _IM_ID_imp, _IM_IR, _IM_K1, _IM_K2, _IM_K3, _IM_KDR, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP2, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P5C3, _IM_P6, _IM_P7, _IM_P8, _IM_PN, _IM_POLE_CORE, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleCoreLoc, _IM_PoleShoeLoc, _IM_R, _IM_R3, _IM_R_C0, _IM_R_C0_F, _IM_R_C1, _IM_R_C1_F, _IM_R_func, _IM_R_imp, _IM_R_k, _IM_SL, _IM_T2, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_V3, _IM_VE, _IM_VP, _IM_W1, _IM_W2, _IM_WM, _IM_WM_C0, _IM_WM_C0_F, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WO, _IM_WO_C0, _IM_WO_C0_F, _IM_WO_func, _IM_WO_imp, _IM_WO_k, _IM_X1, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X5C3, _IM_X6, _IM_X7, _IM_XY1, _IM_Y1, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y5C3, _IM_Y6, _IM_Y7, _IM_YOKE, _IM_YokeLoc, _IM__B_M330_35A, _IM__B_SmCo_1040_1800, _IM_cart, _IM_cart_center, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_polar, _IM_polar_center, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv ]
+
+[JLC] 2026-06-09 12:01:31 [1u] Add _IM_partInnerMagnet
+[JLC] Added to database: [ _IM_OD, _IM_OD_imp ]
+
+[JLC] 2026-06-09 12:01:31 [1u] Add _IM_OD_imp
+[JLC] Added to database: [ _IM_ID, _IM_ID_imp, _IM_KDR ]
+
+[JLC] 2026-06-09 12:01:31 [2u] Add _IM_ID_imp
+[JLC] Added to database: [ _IM_PN, _IM_WM_imp, _IM_WM_k, _IM_uv ]
+
+[JLC] 2026-06-09 12:01:31 [3u] Add _IM_WM_imp
+[JLC] Added to database: [ _IM_TM_imp, _IM_TM_k ]
+
+[JLC] 2026-06-09 12:01:31 [4u] Add _IM_TM_imp
+[JLC] Added to database: [ _IM_HO_imp, _IM_HO_k ]
+
+[JLC] 2026-06-09 12:01:31 [5u] Add _IM_HO_imp
+[JLC] Added to database: [ _IM_WO_imp, _IM_WO_k ]
+
+[JLC] 2026-06-09 12:01:31 [6u] Add _IM_WO_imp
+[JLC] Added to database: [ _IM_R_imp, _IM_R_k ]
+
+[JLC] 2026-06-09 12:01:31 [7u] Add _IM_R_imp
+[JLC] Added to database: [ _IM_WM, _IM_WM_func ]
+
+[JLC] 2026-06-09 12:01:31 [8u] Add _IM_WM
+[JLC] Added to database: [ _IM_TM, _IM_TM_func ]
+
+[JLC] 2026-06-09 12:01:31 [9u] Add _IM_TM
+[JLC] Added to database: [ _IM_HO, _IM_HO_func ]
+
+[JLC] 2026-06-09 12:01:31 [9u] Add _IM_HO
+[JLC] Added to database: [ _IM_WO, _IM_WO_func ]
+
+[JLC] 2026-06-09 12:01:31 [9u] Add _IM_WO
+[JLC] Added to database: [ _IM_R, _IM_R_func ]
+
+[JLC] 2026-06-09 12:01:31 [9u] Add _IM_R
+
+[JLC] 2026-06-09 12:01:31 [9u] Replace [ _IM_PN, _IM_ID, _IM_OD ]
+
+[JLC] 2026-06-09 12:01:31 [9u] Replace [ _IM_WM, _IM_TM, _IM_HO, _IM_WO, _IM_R ]
+
+[JLC] 2026-06-09 12:01:31 [2u] Replace [ _IM_PN, _IM_ID, _IM_OD, _IM_OD_imp, _IM_ID_imp, _IM_WM_imp, _IM_TM_imp, _IM_HO_imp, _IM_WO_imp, _IM_R_imp, _IM_WM, _IM_TM, _IM_HO, _IM_WO, _IM_R ]
+
+[JLC] 2026-06-09 12:01:31 [3u] Replace [ _IM_XY1, _IM_cart, _IM_polar ]
+
+[JLC] 2026-06-09 12:01:31 [4u] Replace _IM_SL
+
+[JLC] 2026-06-09 12:01:31 [5u] Replace [ _IM_MAGNET, _IM_YOKE, _IM_POLE_SHOE, _IM_POLE_CORE ]
+[JLC] Added to database: [ XY1, _IM_C1, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_FPN4, _IM_H1, _IM_HO, _IM_HO_C0, _IM_HO_C0_F, _IM_HO_func, _IM_HO_imp, _IM_HO_k, _IM_ID, _IM_ID_imp, _IM_IR, _IM_K1, _IM_K2, _IM_K3, _IM_KDR, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP2, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P5C3, _IM_P6, _IM_P7, _IM_P8, _IM_PN, _IM_POLAR, _IM_POLE_CORE, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleCoreLoc, _IM_PoleShoeLoc, _IM_R, _IM_R3, _IM_RT1_C, _IM_R_C0, _IM_R_C0_F, _IM_R_C1, _IM_R_C1_F, _IM_R_func, _IM_R_imp, _IM_R_k, _IM_SL, _IM_T2, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_V3, _IM_VE, _IM_VP, _IM_W1, _IM_W2, _IM_WM, _IM_WM_C0, _IM_WM_C0_F, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WO, _IM_WO_C0, _IM_WO_C0_F, _IM_WO_func, _IM_WO_imp, _IM_WO_k, _IM_X1, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X5C3, _IM_X6, _IM_X7, _IM_XY1_C, _IM_Y1, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y5C3, _IM_Y6, _IM_Y7, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_NdFeB_N35, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-06-09 12:01:31 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-06-09 12:01:31 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-06-09 12:01:31 [9u] Replace [ _IM_partInnerMagnet ]

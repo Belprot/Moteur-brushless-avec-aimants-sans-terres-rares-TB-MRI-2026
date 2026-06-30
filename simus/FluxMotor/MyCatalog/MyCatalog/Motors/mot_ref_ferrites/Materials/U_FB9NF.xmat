@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<U_FB9NF>
+  <Type>MAGNET</Type>
+  <BaseType>USER</BaseType>
+  <version>2025.0.0</version>
+  <marketingVersion>2025</marketingVersion>
+  <Name>FB9NF</Name>
+  <Author>ricch</Author>
+  <Date>Jun 26 2026, 15:43</Date>
+  <Comments />
+  <Manufacturer />
+  <magneticBehavior>
+    <magneticRemanenceTemperatureCoefficient>-0.001</magneticRemanenceTemperatureCoefficient>
+    <magneticReferenceTemperature>293.15</magneticReferenceTemperature>
+    <magneticRelativePermeability>1.3571</magneticRelativePermeability>
+    <magneticIntrinsicCoercivityTemperatureCoefficient>-0.005</magneticIntrinsicCoercivityTemperatureCoefficient>
+    <magneticRemanence>0.44</magneticRemanence>
+    <magneticIntrinsicCoercivity>268000.0</magneticIntrinsicCoercivity>
+    <magneticMaximumOperatingTemperature>423.15</magneticMaximumOperatingTemperature>
+    <magneticCurieTemperature>623.15</magneticCurieTemperature>
+  </magneticBehavior>
+  <electrokineticBehavior>
+    <electrokineticReferenceTemperature>293.15</electrokineticReferenceTemperature>
+    <electrokineticResistivityAtReferenceTemperature>1.6E-6</electrokineticResistivityAtReferenceTemperature>
+    <electrokineticResistivityCoefficient>0.0</electrokineticResistivityCoefficient>
+  </electrokineticBehavior>
+  <mechanicalBehavior>
+    <mechanicalMassDensity>7500.0</mechanicalMassDensity>
+  </mechanicalBehavior>
+  <economicBehavior>
+    <economicPrice>0.0</economicPrice>
+  </economicBehavior>
+  <thermicBehavior>
+    <thermicReferenceTemperature>293.15</thermicReferenceTemperature>
+    <thermicConductivityAtTref>6.5</thermicConductivityAtTref>
+    <thermicSpecificHeatAtTref>120.0</thermicSpecificHeatAtTref>
+  </thermicBehavior>
+  <evaluationBehavior>
+    <evaluationTemperature>293.15</evaluationTemperature>
+    <evaluationLoadLinePermeanceCoef>1.0</evaluationLoadLinePermeanceCoef>
+  </evaluationBehavior>
+</U_FB9NF>

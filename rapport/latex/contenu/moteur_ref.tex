@@ -1318,7 +1318,7 @@ Les détails des calculs ne sont pas précisés ici, car ils n’apportent pas d
 
 
 % ---------------------------------------------------------------------------
-\subsubsection{Simulation FluxMotor en génératrice à vide}
+\subsubsection{Simulation FluxMotor}
 
 % ---------------------------------------------------------------------------
 \paragraph{Tension induite de mouvement}
@@ -1329,14 +1329,7 @@ La tension induite de mouvement obtenue via la simulation FluxMotor est égale �
 	K_{u,\mathrm{phase,eff}} = K_{u,\mathrm{ligne,pic}} \cdot \frac{1}{\sqrt{2}\sqrt{3}}
 \end{equation}
 
-Ainsi :
-\[
-K_{u,\mathrm{RMS,phase}} = 383.7 \ \text{mV/rad/s}
-\]
-
-Cette valeur est très proche de celle obtenue avec Flux2D, ce qui confirme la cohérence des modèles. L’erreur relative est de 0.3~\%.
-
-\newpage
+Ainsi, \(K_{u,\mathrm{RMS,phase}} = 383.7\ \mathrm{mV/(rad/s)}\). Cette valeur est très proche de celle obtenue avec Flux2D, ce qui confirme la cohérence entre les deux modèles. L'erreur relative n'est que de \(0.3\,\%\). Les constantes de couple \(K_T\) et du moteur \(K_m\) présentent également des valeurs très proches de celles déterminées sous Flux2D, validant ainsi la concordance des résultats obtenus avec les deux outils de simulation.
 
 
 % ---------------------------------------------------------------------------
@@ -1421,8 +1414,6 @@ Les classes d’aimants retenues dans ce contexte sont présentées dans le tabl
 	\end{tabular}
 	\caption{Classes d’aimants NdFeB compatibles selon la température maximale de fonctionnement avec défluxage} \label{tab:classeaimantsdeflux}
 \end{table}
-\newpage
-
 
 
 Les figures \ref{fig:inductionaimants0a600rpm}, \ref{fig:inductionaimants565a600rpm} et \ref{fig:inductionaimants2825a2000rpm} présentent la répartition de l'induction magnétique dans les aimants pour trois conditions de fonctionnement distinctes. La première correspond à un fonctionnement en génératrice à vide, la deuxième au point de fonctionnement avec le courant de référence, et la troisième à une situation de surcharge caractérisée par le courant maximal \(I_{\max}\).
@@ -1464,7 +1455,7 @@ Les éléments présentés dans la figure \ref{fig:caractjdjqj5amm2}, située pl
 
 La figure \ref{fig:caractjdjqisotorqj5amm2} illustre les isovaleurs du couple électromagnétique. Dans ce cas, ces lignes sont quasi horizontales, ce qui reflète une machine à faible saillance, avec $L_d \approx L_q$.
 
-La figure \ref{fig:caractjdjqisotorqj5amm2} présente les isovaleurs du courant, sous forme de cercles centrés à l’origine. Le rayon maximal correspond au courant statorique maximal, soit 5.65 A dans ce cas.\\
+La figure \ref{fig:caractjdjqisocurrj5amm2} présente les isovaleurs du courant, sous forme de cercles centrés à l’origine. Le rayon maximal correspond au courant statorique maximal, soit 5.65 A dans ce cas.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1498,7 +1489,7 @@ Enfin, la figure \ref{fig:caractjdjqworkpointj5amm2} montre les points de foncti
 	\label{fig:caractjdjqworkpointj5amm2}
 \end{minipage}
 
-Le graphe de la figure \ref{fig:caractjdjqj5amm2} illustre le plan $J_d$--$J_q$ du moteur avec la commande MTPV décrite précédemment. Les points de fonctionnement ont plus d'interet à être lu sur ce graphe car illustrent en tout point le fonctionnement du moteur. \\
+Les graphes des figures \ref{fig:caractjdjqj5amm2} et \ref{fig:caractjdjqj25amm2} illustrent le plan $J_d$--$J_q$ du moteur avec la commande MTPV décrite précédemment pour une densité de courant de 5 A/mm$^2$ et 25 A/mm$^2$. Les points de fonctionnement ont plus d'intérêt à être lu sur ce graphe car illustrent en tout point le fonctionnement du moteur. \\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1525,7 +1516,7 @@ Les figures \ref{fig:torquevsspeedcurrentj5amm2} à \ref{fig:torquevsspeedvoltag
 
 Les distributions du courant total ainsi que de ses composantes \(J_d\) et \(J_q\) renseignent sur la stratégie de pilotage adoptée selon le point de fonctionnement. Les cartes de rendement permettent d'identifier les zones de fonctionnement les plus efficientes, tandis que les cartes de tension mettent en évidence les limitations imposées par l'alimentation. Enfin, l'évolution de l'angle \(\gamma\) illustre la transition entre les régimes à couple maximal et les zones de défluxage nécessaires pour étendre la plage de vitesse du moteur.
 
-L'analyse conjointe de ces différentes grandeurs permet ainsi de caractériser les performances globales de la machine et d'évaluer l'influence de la densité de courant maximale sur ses capacités en couple, en vitesse et en rendement.
+L'analyse conjointe de ces différentes grandeurs permet ainsi de caractériser les performances globales de la machine et d'évaluer l'influence de la densité de courant maximale sur ses capacités en couple, en vitesse et en rendement.\\
 
 
 \begin{minipage}[t]{0.49\textwidth}
@@ -1674,8 +1665,8 @@ Les principaux paramètres électromécaniques du moteur sont regroupés dans la
 	\begin{tabular}{|l|l|c|c|}
 		\hline
 		\multicolumn{4}{|c|}{\textbf{Paramètres physiques}} \\
-		\hline
-		\textbf{Symbole} & \textbf{Grandeur} & \textbf{Unité} & \textbf{Valeur} \\
+		%\hline
+		%\textbf{Symbole} & \textbf{Grandeur} & \textbf{Unité} & \textbf{Valeur} \\
 		\hline
 		$\phi_{st,ext}$ & Diamètre externe du stator & mm & 125 \\
 		$\phi_{st,int}$ & Diamètre interne du stator & mm & 73 \\
@@ -1694,24 +1685,26 @@ Les principaux paramètres électromécaniques du moteur sont regroupés dans la
 		
 		\multicolumn{4}{|c|}{\textbf{Performances en régime permanent}} \\
 		\hline
-		$I_{ref}$ & Courant de référence & A & 5.65 \\
+		$I_{ref}$ & Courant de référence ($J = 5A/mm^2$) & A & 5.65 \\
 		$\Omega_b$ & Vitesse de base & rpm & 412 \\
 		$\Omega_{\max}$ & Vitesse maximale & rpm & 720 \\
 		$P_b$ & Puissance à $\Omega_b$ & W & 271 \\
 		$P_{\Omega_{\max}}$ & Puissance à $\Omega_{\max}$ & W & 47 \\
 		$T_b$ & Couple à $\Omega_b$ & Nm & 6.29 \\
 		$T_{\Omega_{\max}}$ & Couple à $\Omega_{\max}$ & Nm & 0.62 \\
+		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ à $\Omega_b$ & mH & 4.45/4.75 \\
 		\hline
 		
-		\multicolumn{4}{|c|}{\textbf{Performances en régime intermittent}} \\
+		\multicolumn{4}{|c|}{\textbf{Performances en régime transitoire court}} \\
 		\hline
-		$I_{\max}$ & Courant max & A & 28.25 \\
+		$I_{\max}$ & Courant max ($J = 25A/mm^2$)& A & 28.25 \\
 		$\Omega_b$ & Vitesse de base & rpm & 175 \\
 		$\Omega_{\max}$ & Vitesse maximale & rpm & 2000 \\
 		$P_b$ & Puissance à $\Omega_b$ & W & 470 \\
 		$P_{\Omega_{\max}}$ & Puissance à $\Omega_{\max}$ & W & 560 \\
 		$T_b$ & Couple à $\Omega_b$ & Nm & 25.65 \\
 		$T_{\Omega_{\max}}$ & Couple à $\Omega_{\max}$ & Nm & 2.69 \\
+		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ à $\Omega_b$ & mH & 3.44/3.56 \\
 		\hline
 		
 		\multicolumn{4}{|c|}{\textbf{Constantes du moteur}} \\
@@ -1726,7 +1719,6 @@ Les principaux paramètres électromécaniques du moteur sont regroupés dans la
 		$U_{DC}$ & Tension nominale du bus DC & V & 48 \\
 		$R_{ph,20^\circ C}$ & Résistance de phase à 20°C & $\Omega$ & 0.425 \\
 		%$R_{ph,130^\circ C}$ & Résistance de phase à 130°C & $\Omega$ & 0.442 \\
-		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ & mH & ??? \\
 		%$t_e$ & Constante de temps électrique & ms & 1.08 \\
 		\hline
 	\end{tabular}

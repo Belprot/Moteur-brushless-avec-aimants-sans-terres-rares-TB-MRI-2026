@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog readOnly="false" family="Synchronous" type="Permanent magnet" model="Inner rotor" phase="3Phase">
+  <version>2025.0.0</version>
+  <marketingVersion>2025</marketingVersion>
+  <mainData>
+    <_MANAGER_COMMENT>
+      <type>FmIoMonostring</type>
+      <uuid>1c4db0f7-8a55-426e-a959-c4a70b4aff65</uuid>
+      <parentKey />
+      <ioName>MANAGER_COMMENT</ioName>
+      <string>MyCatalog</string>
+    </_MANAGER_COMMENT>
+    <_MANAGER_AUTHOR>
+      <type>FmIoMonostring</type>
+      <uuid>15dd1e9b-4234-4e7a-9d80-8290baea6341</uuid>
+      <parentKey />
+      <ioName>MANAGER_AUTHOR</ioName>
+      <string>Default</string>
+    </_MANAGER_AUTHOR>
+    <_MANAGER_CREATION_DATE>
+      <type>FmIoDate</type>
+      <uuid>0a101c61-9958-42c0-8d42-9e0c00cbe16e</uuid>
+      <parentKey />
+      <ioName>MANAGER_CREATION_DATE</ioName>
+      <date>1778317870844</date>
+    </_MANAGER_CREATION_DATE>
+    <_MANAGER_MODIFICATION_DATE>
+      <type>FmIoDate</type>
+      <uuid>6179fc80-ceb8-4ad2-b65a-88791cc20880</uuid>
+      <parentKey />
+      <ioName>MANAGER_MODIFICATION_DATE</ioName>
+      <date>1782812382964</date>
+    </_MANAGER_MODIFICATION_DATE>
+    <_MANAGER_REMINDER>
+      <type>FmIoMonostring</type>
+      <uuid>4c21535e-a360-4e00-882f-dae6e890c796</uuid>
+      <parentKey />
+      <ioName>MANAGER_REMINDER</ioName>
+      <string />
+    </_MANAGER_REMINDER>
+  </mainData>
+</catalog>

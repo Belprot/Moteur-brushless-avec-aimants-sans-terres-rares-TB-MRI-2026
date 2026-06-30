@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curve>
+  <Version>2025.0.0</Version>
+  <uuid>21a25974-d700-41f6-8b1d-f3f83719c880</uuid>
+  <date />
+  <axes>
+    <axis>
+      <ioName>AXIS_HARMONIC</ioName>
+      <values>1.0;3.0;5.0;7.0;9.0;11.0;13.0;15.0</values>
+    </axis>
+  </axes>
+  <curveElements>
+    <curveElement>
+      <ioName>ELEMENT_BACK_EMF_LINE_FFT_MAGNITUDE</ioName>
+      <type>CurveElement</type>
+      <values>0.0163205128;1.44841105E-6;1.01180418E-4;6.36937029E-6;6.90410086E-7;2.5678879E-5;6.24226016E-6;1.90303222E-5</values>
+    </curveElement>
+    <curveElement>
+      <ioName>ELEMENT_FFT_PHASE</ioName>
+      <type>CurveElement</type>
+      <values>2.09393078;2.66820131;-2.01938122;1.67908299;-1.86738016;1.24232735;-1.41643538;-2.06421031</values>
+    </curveElement>
+    <curveElement>
+      <ioName>ELEMENT_FFT_FREQUENCY</ioName>
+      <type>CurveElement</type>
+      <values>0.0138888889;0.0416666667;0.0694444444;0.0972222222;0.125;0.152777778;0.180555556;0.208333333</values>
+    </curveElement>
+  </curveElements>
+</curve>

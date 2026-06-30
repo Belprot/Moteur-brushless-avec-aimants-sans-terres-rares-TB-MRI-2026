@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tests>
+  <version>2025.0.0</version>
+  <REPORT>
+    <uuid>e06a17cf-6f78-4b3d-8bd6-2f6a222700fd</uuid>
+    <class>com.altair.fluxmotor.motorcommon.report.test.ReportTest</class>
+    <exportInputsUuid>
+      <REPORT_EXPORT_EXPORT_FORMAT>058c3baf-de45-4887-805b-88b8c14f35f4</REPORT_EXPORT_EXPORT_FORMAT>
+      <REPORT_EXPORT_REPORT_NAME>8e9218b4-6efc-41c5-83b4-2769dfaa69f8</REPORT_EXPORT_REPORT_NAME>
+      <REPORT_EXPORT_STORAGE_FOLDER>6cb304e3-e3fb-4d75-826d-290756dc8670</REPORT_EXPORT_STORAGE_FOLDER>
+      <REPORT_EXPORT_ATTACHED_TO_MOTOR>a8aef68b-b52f-412c-8990-6cc662c5ba6c</REPORT_EXPORT_ATTACHED_TO_MOTOR>
+    </exportInputsUuid>
+    <designNodeInputsUuid>
+      <REPORT_NODE>5f69d7fd-70d8-445e-99a8-e502a8141e76</REPORT_NODE>
+      <REPORT_NODE>a3fb6ada-fa40-477d-b259-a8142ff8cb5a</REPORT_NODE>
+      <REPORT_NODE>34021d65-c7ff-45da-a7d1-fba206f917c0</REPORT_NODE>
+      <REPORT_NODE>520962fa-6211-4e04-b236-73a92156644d</REPORT_NODE>
+      <REPORT_NODE>4c63d6c9-4899-4076-acbb-9e34879ee4d2</REPORT_NODE>
+    </designNodeInputsUuid>
+    <testNodeInputsUuid>
+      <REPORT_NODE>90993708-3738-4422-ab5d-95b9995f15b2</REPORT_NODE>
+      <REPORT_NODE>547a78ee-e681-4a97-8002-707aeaa52ed4</REPORT_NODE>
+      <REPORT_NODE>4d34ac85-73f0-4741-a823-01c4fe9653aa</REPORT_NODE>
+      <REPORT_NODE>6572b0c5-2737-4569-93f8-23979cc3f855</REPORT_NODE>
+      <REPORT_NODE>72e9462c-27a1-4df5-82c7-7d68f60602a0</REPORT_NODE>
+    </testNodeInputsUuid>
+    <materialNodeInputsUuid>
+      <REPORT_NODE>0ddac501-5d94-44ad-9e1c-1fa62e36a00d</REPORT_NODE>
+      <REPORT_NODE>fd08f25a-282a-4f66-8a9d-ab39e5fc79a2</REPORT_NODE>
+      <REPORT_NODE>e27cc739-70f7-4b3d-ab2a-e8fe6c9c171d</REPORT_NODE>
+      <REPORT_NODE>80f17041-5dff-444b-8325-15cb6988deae</REPORT_NODE>
+      <REPORT_NODE>eef3021a-7f3a-4d1f-b0e1-8940bbc352ff</REPORT_NODE>
+      <REPORT_NODE>08f828c3-2d4c-4151-8426-9d82415a9058</REPORT_NODE>
+    </materialNodeInputsUuid>
+    <archiveNodeInputsUuid />
+  </REPORT>
+</tests>
