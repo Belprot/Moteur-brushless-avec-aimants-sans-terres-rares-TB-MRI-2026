@@ -1416,29 +1416,29 @@ Les classes d’aimants retenues dans ce contexte sont présentées dans le tabl
 \end{table}
 
 
-Les figures \ref{fig:inductionaimants0a600rpm}, \ref{fig:inductionaimants565a600rpm} et \ref{fig:inductionaimants2825a2000rpm} présentent la répartition de l'induction magnétique dans les aimants pour trois conditions de fonctionnement distinctes. La première correspond à un fonctionnement en génératrice à vide, la deuxième au point de fonctionnement avec le courant de référence, et la troisième à une situation de surcharge caractérisée par le courant maximal \(I_{\max}\).
+Les figures \ref{fig:inductionaimants0a600rpm}, \ref{fig:inductionaimants565a600rpm} et \ref{fig:inductionaimants2825a2000rpm} présentent la répartition de l'induction magnétique dans les aimants pour trois conditions de fonctionnement distinctes. La première correspond à un fonctionnement en génératrice à vide à une vitesse fixée à 600 tr/min, la deuxième au point de fonctionnement avec le courant de référence et toujours 600 tr/min, et la troisième à une situation de surcharge caractérisée par le courant maximal \(I_{\max}\) avec défluxage.
 
-Une augmentation progressive des variations d'induction au sein des aimants est observée lorsque le courant statorique augmente. Le cas le plus contraignant correspond logiquement à la condition de courant maximal, pour laquelle les phénomènes de défluxage sont les plus marqués.
+Une augmentation progressive des variations d'induction au sein des aimants est observée lorsque le courant statorique augmente. Le cas le plus contraignant correspond logiquement à la condition de courant maximal avec défluxage.
 
-Il convient toutefois de noter que la valeur minimale de \(37.298\,\mathrm{mT}\) observée dans cette dernière configuration est localisée sur une zone très restreinte de l'aimant. Cette valeur ponctuelle n'est donc pas représentative de l'état magnétique global du matériau et n'est pas retenue dans l'analyse de la démagnétisation présentée précédemment.\\
+Il convient toutefois de noter que la valeur minimale de \(37.298\,\mathrm{mT}\), observée sur l'échelle de la figure \ref{fig:inductionaimants2825a2000rpm}, correspond à une zone très localisée de l'aimant. Cette valeur ponctuelle résulte d'un pic local et ne reflète donc pas l'état magnétique global de l'aimant. Pour l'évaluation du risque de démagnétisation irréversible, l'analyse est ainsi basée sur l'évolution de l'induction moyenne dans les aimants, représentative de leur point de fonctionnement global.\\
 
 \begin{minipage}[t]{0.32\textwidth}
 	\centering
-	\boxed{\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_0A_600rpm}}
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants_0A_600rpm}}
 	\captionof{figure}{Induction magnétique dans les aimants avec courant nul et 600 rpm}
 	\label{fig:inductionaimants0a600rpm}
 \end{minipage}
 \hfill
 \begin{minipage}[t]{0.32\textwidth}
 	\centering
-	\boxed{\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_5_65A_600rpm}}
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants_5_65A_600rpm}}
 	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{ref} = 5.65$ A et 600 rpm}
 	\label{fig:inductionaimants565a600rpm}
 \end{minipage}
 \hfill
 \begin{minipage}[t]{0.32\textwidth}
 	\centering
-	\boxed{\includegraphics[width=1\linewidth]{../../simus/pics/induction_aimants_28_25A_2000rpm}}
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants_28_25A_2000rpm}}
 	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{\max} = 28.25$ A et 2000 rpm}
 	\label{fig:inductionaimants2825a2000rpm}
 \end{minipage}

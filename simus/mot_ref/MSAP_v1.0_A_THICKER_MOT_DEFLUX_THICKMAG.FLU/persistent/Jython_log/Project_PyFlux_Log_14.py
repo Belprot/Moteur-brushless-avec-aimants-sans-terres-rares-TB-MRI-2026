@@ -874,15 +874,3 @@ Scenario['TEST_DEFLUX_2000RPM_16_95A'].solve(projectName='MSAP_v1.0_A_THICKER_MO
 
 saveProject()
 
-EvolutiveCurve2D(name='SENSOR_MAGNET_OK_18',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
-                                                                             currentValue=16.95),
-                                                           SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
-                                                                             currentValue=-19.4),
-                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
-                                                                             currentValue=2000.0),
-                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.006)]),
-                 formula=['SENSOR_MAGNET_OK'])
-
