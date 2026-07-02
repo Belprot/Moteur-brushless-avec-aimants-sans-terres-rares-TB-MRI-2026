@@ -1,0 +1,832 @@
+# -*- coding: UTF-8 -*-
+# BEGIN_OF_ENCODED_SECTION
+
+# Archive produced by jlc.util.reflect.JythonFormatter (Thu Oct 31 11:38:52 CET 2024)
+
+import jlc
+execfile(jlc.config.JlcSystemProperties.getJlcResources('imports.py'))
+
+JLC_DATA_VERSION= JlcVersion('Motor', 'MOTOR_V2025-00-00', '', [
+   JlcVersion('Got', 'GOT_V2004-06-04', '', [], 'GOT_V2024-09-04')], 'MOTOR_V2025-00-00')
+JLC_DATA_WRITER='FR-FMQA03W11$'
+JLC_DATA_WRITING='Thu Oct 31 11:38:52 CET 2024'
+execfile(jlc.config.JlcSystemProperties.getJlcResources('upgrades.py'))
+
+ 
+label="metre"
+symbol="m"
+quantity="Length"
+category="Space"
+equations="ArcLength=PerRad(theta)*R, SectorArea=0.5*PerRad(theta)*R**2, Torque=PerRad(R)*F, I=m*PerRad(R)**2, v=R*PerRad(omega), ..."
+baseUnit963=BaseUnit(label, symbol, quantity, category, equations)
+ 
+baseUnit969=BaseUnit("unitless", "1", "Dimensionless quantity", "Others", "")
+ 
+WO_k=FmParameterIoCustomized("WO_k", "PART_PARAMETER_UNITLESS_OUTPUT", "WO_k", "Width of slot opening  - For formula adjustment", "WO_k", 1, baseUnit969)
+ 
+name="HO_k"
+ioName="PART_PARAMETER_UNITLESS_OUTPUT"
+label="HO_k"
+tooltip="Height of slot opening  - For formula adjustment"
+scriptLabel="HO_k"
+value=0.10476190476190476
+measureUnit=baseUnit969
+HO_k=FmParameterIoCustomized(name, ioName, label, tooltip, scriptLabel, value, measureUnit)
+ 
+HS_k=FmParameterIoCustomized("HS_k", "PART_PARAMETER_UNITLESS_OUTPUT", "HS_k", "Slot height  - For formula adjustment", "HS_k", 0.6, baseUnit969)
+ 
+OD_k=FmParameterIoCustomized("OD_k", "PART_PARAMETER_UNITLESS_OUTPUT", "OD_k", "Ratio to define virtual outer diameter limit", "OD_k", 0.7, baseUnit969)
+ 
+usualUnit987=UsualUnit("millimetre", "mm", baseUnit963, 0.001, 0)
+ 
+ID=FmParameterIoCustomizedDefaultFunction("ID", "PART_INNER_DIAMETER", "ID", "Inner diameter", "ID", 0.05, baseUnit963, Unit(usualUnit987, 50))
+ 
+KDR=FmParameterIoCustomized("KDR", "PART_PARAMETER_UNITLESS_OUTPUT", "KDR", "Ratio DR/ID", "KDR", 1, baseUnit969)
+ 
+OD=FmParameterIoCustomizedDefaultFunction("OD", "PART_OUTER_DIAMETER", "OD", "Outer diameter", "OD", 0.1, baseUnit963, Unit(usualUnit987, 100))
+ 
+name="OD_imp"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="OD_imp"
+tooltip="User Outer diameter - Import process in Motor factory"
+scriptLabel="OD_imp"
+expression=(ID+Min([ (KDR*ID), (OD+(-ID)) ]))
+OD_imp=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+ID_imp=FmFormulaIoCustomized("ID_imp", "PART_PARAMETER_LENGTH_OUTPUT", "ID_imp", "User Inner diameter - Import process in Motor factory", "ID_imp", ID)
+ 
+OD_virt=FmFormulaIoCustomized("OD_virt", "PART_PARAMETER_LENGTH_OUTPUT", "OD_virt", "Virtual outer diameter limit", "OD_virt", ((OD_k*(OD_imp+(-ID_imp)))+ID_imp))
+ 
+name="HS_imp"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="HS_imp"
+tooltip="Slot height - Import process in Motor factory"
+scriptLabel="HS_imp"
+expression=((HS_k*(OD_virt+(-ID_imp)))/Const(2, baseUnit969))
+HS_imp=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+HO_imp=FmFormulaIoCustomized("HO_imp", "PART_PARAMETER_LENGTH_OUTPUT", "HO_imp", "Height of slot opening - Import process in Motor factory", "HO_imp", (HO_k*HS_imp))
+ 
+label="radian"
+symbol="rad"
+quantity="Plane angle"
+category="Space"
+equations="ArcLength=PerRad(theta)*R, SectorArea=0.5*PerRad(theta)*R**2, dW=Torque*dtheta=PerRad(R)*F*dtheta=R*F*PerRad(dtheta), ..."
+baseUnit1011=BaseUnit(label, symbol, quantity, category, equations)
+ 
+uv=FmParameterIoCustomized("uv", "PART_PARAMETER_ANGLE", "uv", "uv", "uv", 0.017453292519943295, baseUnit1011)
+ 
+SN=FmParameterIntegerIoCustomizedDefaultValue("SN", "PART_NO_SLOTS", "SN", "Slot number", "SN", 12, 12)
+ 
+Teta=FmFormulaIoCustomized("Teta", "PART_PARAMETER_ANGLE_OUTPUT", "Teta", "Part's angular pitch", "Teta", ((Const(180, baseUnit969)*uv)/SN))
+ 
+name="WO_imp"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="WO_imp"
+tooltip="Width of slot opening - Import process in Motor factory"
+scriptLabel="WO_imp"
+expression=Min([ (WO_k*HO_imp), (((ID/Const(2, baseUnit969))*Sind(Teta))/Const(6, baseUnit969)) ])
+WO_imp=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+WO_func=FmFormulaIoCustomized("WO_func", "PART_PARAMETER_LENGTH_OUTPUT", "WO_func", "Width of slot opening", "WO_func", WO_imp)
+ 
+WO=FmParameterIoCustomizedDefaultFunction("WO", "PART_PARAMETER_LENGTH_INPUT", "WO", "Width of slot opening", "WO", 0.0010784126879271698, baseUnit963, WO_func)
+ 
+name="Teta1"
+ioName="PART_PARAMETER_ANGLE_OUTPUT"
+label="Teta1"
+tooltip="Intermediary parameter - Angle considering HS & OD_virt"
+scriptLabel="Teta1"
+expression=Acosd(((ID+(Const(2, baseUnit969)*HS_imp))/OD_virt))
+Teta1=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+signe=FmFormulaIoCustomized("signe", "PART_PARAMETER_UNITLESS_OUTPUT", "signe", "Signe", "signe", (Abs((Teta+(-Teta1)))/(Teta+(-Teta1))))
+ 
+WT_k=FmParameterIoCustomized("WT_k", "PART_PARAMETER_UNITLESS_OUTPUT", "WT_k", "Tooth width - For formula adjustment", "WT_k", 0.35, baseUnit969)
+ 
+name="WT1"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="WT1"
+tooltip="Tooth width 1 -Relatively small tooth width"
+scriptLabel="WT1"
+expression=((-signe)*WT_k*(ID_imp+HS_imp)*Tand(Teta))
+WT1=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+WT2=FmFormulaIoCustomized("WT2", "PART_PARAMETER_LENGTH_OUTPUT", "WT2", "Tooth width 2 - Relatively big tooth width", "WT2", (Sind((Teta+(-Teta1)))*OD_virt))
+ 
+name="WT3"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="WT3"
+tooltip="Tooth width 3 - to assert : WO_max less than HS"
+scriptLabel="WT3"
+expression=(ID_imp*Sind((Teta+(-Asind((HS_imp/ID_imp))))))
+WT3=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+WT_imp=FmFormulaIoCustomized("WT_imp", "PART_PARAMETER_LENGTH_OUTPUT", "WT_imp", "Tooth width - Import process in Motor factory", "WT_imp", Max([ WT1, WT2, WT3 ]))
+ 
+WT_func=FmFormulaIoCustomized("WT_func", "PART_PARAMETER_LENGTH_OUTPUT", "WT_func", "Tooth width", "WT_func", WT_imp)
+ 
+WT=FmParameterIoCustomizedDefaultFunction("WT", "PART_PARAMETER_LENGTH_INPUT", "WT", "Tooth width", "WT", 0.005673824149729023, baseUnit963, WT_func)
+ 
+IR=FmFormulaIoCustomized("IR", "PART_PARAMETER_LENGTH_OUTPUT", "IR", "Inner radius", "IR", (ID/Const(2, baseUnit969)))
+ 
+X1=FmFormulaIoCustomized("X1", "PART_PARAMETER_LENGTH_OUTPUT", "X1", "y-coordinate of P1", "X1", (IR*Cosd(Asind(((WO/Const(2, baseUnit969))/IR)))))
+ 
+HO_func=FmFormulaIoCustomized("HO_func", "PART_PARAMETER_LENGTH_OUTPUT", "HO_func", "Height of slot opening", "HO_func", HO_imp)
+ 
+HO=FmParameterIoCustomizedDefaultFunction("HO", "PART_PARAMETER_LENGTH_INPUT", "HO", "Height of slot opening", "HO", 0.0010999999999999996, baseUnit963, HO_func)
+ 
+X2=FmFormulaIoCustomized("X2", "PART_PARAMETER_LENGTH_OUTPUT", "X2", "y-coordinate of P2", "X2", (X1+HO))
+ 
+Y2=FmFormulaIoCustomized("Y2", "PART_PARAMETER_LENGTH_OUTPUT", "Y2", "x-coordinate of P2", "Y2", (WO/Const(2, baseUnit969)))
+ 
+VE=FmFormulaIoCustomized("VE", "PART_PARAMETER_ANGLE_OUTPUT", "VE", "Half angle of sector", "VE", ((Const(180, baseUnit969)*uv)/SN))
+ 
+name="Y3a"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="Y3a"
+tooltip="x-coordinate of P3 (intermediary parameter)"
+scriptLabel="Y3a"
+expression=(Sqrt(((X2**2)+(Y2**2)))*Sind((VE+(-Atan2d(Y2, X2)))))
+Y3a=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+V_k=FmParameterIoCustomized("V_k", "PART_PARAMETER_UNITLESS_OUTPUT", "V_k", "Undercut angle of stator tooth tip  - For formula adjustment", "V_k", 20, baseUnit969)
+ 
+name="V_imp"
+ioName="PART_PARAMETER_ANGLE_OUTPUT"
+label="V_imp"
+tooltip="Undercut angle of stator tooth tip - Import process in Motor factory"
+scriptLabel="V_imp"
+expression=Min([ Atan2d((HS_imp/Const(4, baseUnit969)), (((ID/Const(2, baseUnit969))*Sind(Teta))/Const(2, baseUnit969))), (V_k*uv) ])
+V_imp=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+V_func=FmFormulaIoCustomized("V_func", "PART_PARAMETER_ANGLE_OUTPUT", "V_func", "Undercut angle of stator tooth tip", "V_func", V_imp)
+ 
+V=FmParameterIoCustomizedDefaultFunction("V", "PART_PARAMETER_ANGLE_INPUT", "V", "Undercut angle of stator tooth tip", "V", 0.3490658503988659, baseUnit1011, V_func)
+ 
+name="X3a"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="X3a"
+tooltip="y-coordinate of P3 (intermediary parameter)"
+scriptLabel="X3a"
+expression=(Sqrt(((X2**2)+(Y2**2)))*Cosd((VE+(-Atan2d(Y2, X2)))))
+X3a=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+name="X3b"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="X3b"
+tooltip="y-coordinate of P3 (intermediary parameter)"
+scriptLabel="X3b"
+expression=((((WT/Const(2, baseUnit969))+(-Y3a))/(-Tand(((Const(90, baseUnit969)*uv)+(-VE)+(-V)))))+X3a)
+X3b=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+name="Y3"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="Y3"
+tooltip="x-coordinate of P3"
+scriptLabel="Y3"
+expression=(Sqrt(((X3b**2)+((WT/Const(2, baseUnit969))**2)))*Sind((VE+(-Atan2d((WT/Const(2, baseUnit969)), X3b)))))
+Y3=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+name="X3"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="X3"
+tooltip="y-coordinate of P3"
+scriptLabel="X3"
+expression=(Sqrt(((X3b**2)+((WT/Const(2, baseUnit969))**2)))*Cosd((VE+(-Atan2d((WT/Const(2, baseUnit969)), X3b)))))
+X3=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+HS_func=FmFormulaIoCustomized("HS_func", "PART_PARAMETER_LENGTH_OUTPUT", "HS_func", "Slot height", "HS_func", HS_imp)
+ 
+HS=FmParameterIoCustomizedDefaultFunction("HS", "PART_PARAMETER_LENGTH_INPUT", "HS", "Slot height", "HS", 0.010499999999999997, baseUnit963, HS_func)
+ 
+name="R_imp"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="R_imp"
+tooltip="Slot bottom radius - Import process in Motor factory"
+scriptLabel="R_imp"
+expression=((ID_imp/Const(2, baseUnit969))+HS_imp)
+R_imp=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+R_func=FmFormulaIoCustomized("R_func", "PART_PARAMETER_LENGTH_OUTPUT", "R_func", "Slot bottom radius", "R_func", R_imp)
+ 
+R=FmParameterIoCustomizedDefaultFunction("R", "PART_PARAMETER_LENGTH_INPUT", "R", "Slot bottom radius", "R", 0.0355, baseUnit963, R_func)
+ 
+X4C5=FmFormulaIoCustomized("X4C5", "PART_PARAMETER_LENGTH_OUTPUT", "X4C5", "y-coordinate of P4C5", "X4C5", (X1+HS+(-R)))
+ 
+name="K2"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="K2"
+tooltip="Second order equation 2nd coefficient (X4)"
+scriptLabel="K2"
+expression=(Const(-2, baseUnit969)*(X4C5+(((Tand(VE)*WT)/Const(2, baseUnit969))/Cosd(VE))))
+K2=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+K1=FmFormulaIoCustomized("K1", "PART_PARAMETER_UNITLESS_OUTPUT", "K1", "Second order equation 1st coefficient (X4)", "K1", (Const(1, baseUnit969)+(Tand(VE)**2)))
+ 
+name="K3"
+ioName="PART_PARAMETER_AREA_OUTPUT"
+label="K3"
+tooltip="Second order equation 3rd coefficient (X4)"
+scriptLabel="K3"
+expression=((X4C5**2)+(-(R**2))+(((WT/Const(2, baseUnit969))/Cosd(VE))**2))
+K3=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+name="X4"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="X4"
+tooltip="y-coordinate of P4"
+scriptLabel="X4"
+expression=((((-K2)+Sqrt(((K2**2)+(-(Const(4, baseUnit969)*K1*K3)))))/Const(2, baseUnit969))/K1)
+X4=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+Y4=FmFormulaIoCustomized("Y4", "PART_PARAMETER_LENGTH_OUTPUT", "Y4", "x-coordinate of P4", "Y4", ((Tand(VE)*X4)+(-((WT/Const(2, baseUnit969))/Cosd(VE)))))
+ 
+name="ASa"
+ioName="PART_PARAMETER_AREA_OUTPUT"
+label="ASa"
+tooltip="Elementary area (trapezes)"
+scriptLabel="ASa"
+expression=((((WO/Const(2, baseUnit969))+Y3)*(X3+(-X2)))+((Y3+Y4)*(X4+(-X3))))
+ASa=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+X5=FmFormulaIoCustomized("X5", "PART_PARAMETER_LENGTH_OUTPUT", "X5", "y-coordinate of P5", "X5", (X1+HS))
+ 
+V1=FmFormulaIoCustomized("V1", "PART_PARAMETER_ANGLE_OUTPUT", "V1", "Angle between 5 et 4 centered on PT4C5", "V1", Acosd(((X4+(-(X5+(-R))))/R)))
+ 
+name="ASb"
+ioName="PART_PARAMETER_AREA_OUTPUT"
+label="ASb"
+tooltip="Elementary area (arc)"
+scriptLabel="ASb"
+expression=((((((R**2)*V1)/uv)*Pi([  ]))/Const(180, baseUnit969))+(-(((R**2)*Sind((Const(2, baseUnit969)*V1)))/Const(2, baseUnit969))))
+ASb=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+AS=FmFormulaIoCustomized("AS", "PART_PARAMETER_AREA_OUTPUT", "AS", "Slot area", "AS", (ASa+ASb))
+ 
+XY1=FmCoordinateSystemAbsolute("XY1", "XY1", "Absolute coordinate system")
+ 
+fmConstantInternal1247=FmConstantInternal(0, baseUnit963, "Length")
+ 
+cart_center=FmPointNonexistant("cart_center", None, XY1, fmConstantInternal1247, fmConstantInternal1247)
+ 
+fmConstantInternal1248=FmConstantInternal(0, baseUnit1011, "Angle")
+ 
+cart=FmCoordinateSystemRelativeCartesian("cart", "cart", "Outer slot - Reference cartesian coordinate system", cart_center, fmConstantInternal1248)
+ 
+sym_cart_center=FmPointNonexistant("sym_cart_center", None, cart, fmConstantInternal1247, fmConstantInternal1247)
+ 
+fmConstantInternal1250=FmConstantInternal(3.141592653589793, baseUnit1011, "Angle")
+ 
+sym_cart=FmCoordinateSystemRelativeCartesian("sym_cart", "sym_cart", "Outer slot - Symmetric cartesian coordinate system", sym_cart_center, (fmConstantInternal1250/SN))
+ 
+P2=FmPointGeometric("P2", "P2", sym_cart, X2, Y2, True)
+ 
+P3=FmPointGeometric("P3", "P3", sym_cart, X3, Y3, True)
+ 
+LINE8=FmLineGeometricSegment("LINE8", "LINE8", P2, P3, True)
+ 
+sqrt1263=Sqrt((((Const(2, baseUnit969)*Y3)**2)+(-(Const(4, baseUnit969)*Tand(VE)*(((Y3+Y2)*(X3+(-X2)))+(-(AS/Const(2, baseUnit969))))))))
+ 
+K=FmFormulaIoCustomized("K", "PART_PARAMETER_LENGTH_OUTPUT", "K", "Coefficient for computing WC & HTC", "K", sqrt1263)
+ 
+name="HTC"
+ioName="PART_PARAMETER_LENGTH_OUTPUT"
+label="HTC"
+tooltip="Height of the upper layer"
+scriptLabel="HTC"
+expression=((((Const(-2, baseUnit969)*Y3)+K)/Const(2, baseUnit969))/Tand(VE))
+HTC=FmFormulaIoCustomized(name, ioName, label, tooltip, scriptLabel, expression)
+ 
+XI2=FmFormulaIoCustomized("XI2", "PART_PARAMETER_LENGTH_OUTPUT", "XI2", "y-coordinate of Pi2", "XI2", (X3+HTC))
+ 
+WC=FmFormulaIoCustomized("WC", "PART_PARAMETER_LENGTH_OUTPUT", "WC", "Width of one layer (Mean value)", "WC", (Const(2, baseUnit969)*(Y3+(HTC*Tand(VE)))))
+ 
+YI2=FmFormulaIoCustomized("YI2", "PART_PARAMETER_LENGTH_OUTPUT", "YI2", "x-coordinate of Pi2", "YI2", (WC/Const(2, baseUnit969)))
+ 
+PI2=FmPointGeometric("PI2", "PI2", sym_cart, XI2, YI2, True)
+ 
+LINE9=FmLineGeometricSegment("LINE9", "LINE9", P3, PI2, True)
+ 
+XI3=FmFormulaIoCustomized("XI3", "PART_PARAMETER_LENGTH_OUTPUT", "XI3", "y-coordinate of Pi3", "XI3", (X3+HTC))
+ 
+ul=FmParameterIoCustomized("ul", "PART_PARAMETER_LENGTH", "ul", "ul", "ul", 0.001, baseUnit963)
+ 
+YI3=FmFormulaIoCustomized("YI3", "PART_PARAMETER_LENGTH_OUTPUT", "YI3", "x-coordinate of Pi3", "YI3", (Const(0, baseUnit969)*ul))
+ 
+PI3=FmPointGeometric("PI3", "PI3", sym_cart, XI3, YI3, True)
+ 
+LINE15=FmLineGeometricSegment("LINE15", "LINE15", PI2, PI3, True)
+ 
+XI1=FmFormulaIoCustomized("XI1", "PART_PARAMETER_LENGTH_OUTPUT", "XI1", "y-coordinate of Pi1", "XI1", X2)
+ 
+YI1=FmFormulaIoCustomized("YI1", "PART_PARAMETER_LENGTH_OUTPUT", "YI1", "x-coordinate of Pi1", "YI1", (Const(0, baseUnit969)*ul))
+ 
+PI1=FmPointGeometric("PI1", "PI1", sym_cart, XI1, YI1, True)
+ 
+LINE13=FmLineGeometricSegment("LINE13", "LINE13", PI3, PI1, True)
+ 
+LINE14=FmLineGeometricSegment("LINE14", "LINE14", PI1, P2, True)
+ 
+LOOP5=FmLoop("LOOP5", [ LINE8, LINE9, LINE15, LINE13, LINE14 ])
+ 
+polar_center=FmPointNonexistant("polar_center", None, XY1, fmConstantInternal1247, fmConstantInternal1247)
+ 
+polar=FmCoordinateSystemRelativePolar("polar", "polar", "Outer slot - Reference polar coordinate system", polar_center, fmConstantInternal1248)
+ 
+sym_polar_center=FmPointNonexistant("sym_polar_center", None, polar, fmConstantInternal1247, fmConstantInternal1248)
+ 
+sym_polar=FmCoordinateSystemRelativePolar("sym_polar", "sym_polar", "Outer slot - Symmetric polar coordinate system", sym_polar_center, (fmConstantInternal1250/SN))
+ 
+name="CoilConductor1Loc"
+label="CoilConductor1"
+coordinateSystem=sym_polar
+firstCoordinateFunction=Sqrt(((((XI3+X3)/Const(2, baseUnit969))**2)+((((YI2+Y3)/Const(2, baseUnit969))/Const(2, baseUnit969))**2)))
+secondCoordinateFunction=(Atan2d(Y3, X3)/Const(2, baseUnit969))
+faceNature=6
+CoilConductor1Loc=FmPointNonexistantFaceLocation(name, label, coordinateSystem, firstCoordinateFunction, secondCoordinateFunction, faceNature)
+ 
+FACE4=FmFace("FACE4", LOOP5, [  ], CoilConductor1Loc)
+ 
+P4=FmPointGeometric("P4", "P4", sym_cart, X4, Y4, True)
+ 
+LINE10=FmLineGeometricSegment("LINE10", "LINE10", PI2, P4, True)
+ 
+Y5=FmFormulaIoCustomized("Y5", "PART_PARAMETER_LENGTH_OUTPUT", "Y5", "x-coordinate of P5", "Y5", (Const(0, baseUnit969)*ul))
+ 
+P5=FmPointGeometric("P5", "P5", sym_cart, X5, Y5, True)
+ 
+Y4C5=FmFormulaIoCustomized("Y4C5", "PART_PARAMETER_LENGTH_OUTPUT", "Y4C5", "x-coordinate of P4C5", "Y4C5", (Const(0, baseUnit969)*ul))
+ 
+P4C5=FmPointNonexistant("P4C5", "P4C5", sym_cart, X4C5, Y4C5)
+ 
+LINE11=FmLineGeometricArc("LINE11", "LINE11", P5, P4, P4C5, True)
+ 
+LINE12=FmLineGeometricSegment("LINE12", "LINE12", P5, PI3, True)
+ 
+LOOP6=FmLoop("LOOP6", [ LINE10, LINE11, LINE12, LINE15 ])
+ 
+name="CoilConductor2Loc"
+label="CoilConductor2"
+coordinateSystem=sym_polar
+firstCoordinateFunction=Sqrt(((((XI3+X5)/Const(2, baseUnit969))**2)+((((YI2+Y4)/Const(2, baseUnit969))/Const(2, baseUnit969))**2)))
+secondCoordinateFunction=(Atan2d(YI2, XI2)/Const(2, baseUnit969))
+faceNature=6
+CoilConductor2Loc=FmPointNonexistantFaceLocation(name, label, coordinateSystem, firstCoordinateFunction, secondCoordinateFunction, faceNature)
+ 
+FACE5=FmFace("FACE5", LOOP6, [  ], CoilConductor2Loc)
+ 
+baseUnit1361=BaseUnit("kelvin", "K", "Temperature", "Heat", "")
+ 
+baseUnit1364=BaseUnit("kilogram", "kg", "Mass", "Mass and energy", "")
+ 
+baseUnit1365=BaseUnit("second", "s", "Duration", "Time", "")
+ 
+baseUnit1366=BaseUnit("ampere", "A", "Electric current", "Electrokinetics", "")
+ 
+label="ohm metre"
+symbol="Ohm*m"
+unitDimensions="kg*m3/s3/A2"
+quantity="Electrical resistivity"
+category="Electrokinetics"
+equations=""
+baseUnits=[ baseUnit1364, baseUnit963, baseUnit1365, baseUnit1366 ]
+derivedUnit1363=DerivedUnit(label, symbol, unitDimensions, quantity, category, equations, baseUnits)
+ 
+ioName="BEHAVIOR_ELECTRIC_TEMPERATURE_COEFFICIENT"
+value=0.00393
+measureUnit=DerivedUnit("per kelvin", "1/K", "1/K", "Temperature Coefficient", "Mass and energy", "", [ baseUnit1361 ])
+fmConstantIo1367=FmConstantIo(ioName, value, measureUnit)
+ 
+referenceTemperature=FmConstantIo("BEHAVIOR_ELECTRIC_REFERENCE_TEMPERATURE", 293.15, baseUnit1361)
+resistivityAtReferenceTemperature=FmConstantIo("BEHAVIOR_ELECTRIC_ISOTROPIC_RESISTIVITY", 1.724E-8, derivedUnit1363)
+temperatureCoefficient=fmConstantIo1367
+fmBehaviorElectrokineticLinearHomogeneousIsotropic1359=FmBehaviorElectrokineticLinearHomogeneousIsotropic(referenceTemperature, resistivityAtReferenceTemperature, temperatureCoefficient)
+ 
+derivedUnit1371=DerivedUnit("kilogram per cubic metre", "kg/m3", "kg/m3", "Mass density", "Mass and energy", "", [ baseUnit1364, baseUnit963 ])
+ 
+derivedUnit1374=DerivedUnit("dollar per kilogram", "USD/kg", "USD/kg", "Price", "Finance", "", [ baseUnit1364, BaseUnit("dollar", "USD", "Currency", "Finance", "") ])
+ 
+derivedUnit1379=DerivedUnit("Joule per Kelvin per kilogram", "J/K/kg", "m2/s2/K", "Specific heat", "Heat", "", [ baseUnit963, baseUnit1365, baseUnit1361 ])
+ 
+label="Watt per Kelvin per metre"
+symbol="W/m/K"
+unitDimensions="kg*m/s3/K"
+quantity="Thermal conductivity"
+category="Heat"
+equations=""
+baseUnits=[ baseUnit1364, baseUnit963, baseUnit1365, baseUnit1361 ]
+derivedUnit1381=DerivedUnit(label, symbol, unitDimensions, quantity, category, equations, baseUnits)
+ 
+referenceTemperature=FmConstantIo("BEHAVIOR_THERMIC_SOLID_REFERENCE_TEMPERATURE", 293.15, baseUnit1361)
+specificHeatTref=FmConstantIo("BEHAVIOR_THERMIC_SOLID_SPECIFIC_HEAT_TREF", 383, derivedUnit1379)
+conductivityTref=FmConstantIo("BEHAVIOR_THERMIC_SOLID_CONDUCTIVITY_TREF", 385, derivedUnit1381)
+fmBehaviorThermicSolidIsotropic1376=FmBehaviorThermicSolidIsotropic(referenceTemperature, specificHeatTref, conductivityTref)
+ 
+name="_B_Copper"
+inMotorDir=False
+label="Copper"
+version="2025.0.0"
+marketingVersion="2025"
+author="FluxMotor"
+date="2024/10/31 11:28:59"
+comments=""
+manufacturer="FluxMotor"
+magneticBehavior=FmBehaviorMagneticNon()
+electrokineticBehavior=fmBehaviorElectrokineticLinearHomogeneousIsotropic1359
+mechanicalBehavior=FmBehaviorMechanicalRigid(FmConstantIo("BEHAVIOR_MECHANICAL_MASS_DENSITY", 8890, derivedUnit1371))
+economicBehavior=FmBehaviorEconomicLinear(FmConstantIo("BEHAVIOR_ECONOMIC_PRICE", 0, derivedUnit1374))
+thermicBehavior=fmBehaviorThermicSolidIsotropic1376
+_B_Copper=FmMaterialConductorBasic(name, inMotorDir, label, version, marketingVersion, author, date, comments, manufacturer, magneticBehavior, electrokineticBehavior, mechanicalBehavior, economicBehavior, thermicBehavior)
+ 
+CONDUCTOR=FmRegionSlotConductorTwoFace("CONDUCTOR", FACE4, FACE5, _B_Copper)
+ 
+Y1=FmFormulaIoCustomized("Y1", "PART_PARAMETER_LENGTH_OUTPUT", "Y1", "x-coordinate of P1", "Y1", (WO/Const(2, baseUnit969)))
+ 
+P1=FmPointGeometric("P1", "P1", sym_cart, X1, Y1, True)
+ 
+LINE7=FmLineGeometricSegment("LINE7", "LINE7", P1, P2, True)
+ 
+PS1=FmPointGeometric("PS1", "PS1", sym_polar, IR, VE, True)
+ 
+PSC=FmPointGeometric("PSC", "PSC", sym_polar, (Const(0, baseUnit969)*ul), (Const(0, baseUnit969)*uv), False)
+ 
+LINE1=FmLineGeometricArc("LINE1", "LINE1", P1, PS1, PSC, True)
+ 
+X7=FmFormulaIoCustomized("X7", "PART_PARAMETER_LENGTH_OUTPUT", "X7", "y-coordinate of P7", "X7", (Sqrt(((X3**2)+(Y3**2)))*Cosd(VE)))
+ 
+Y7=FmFormulaIoCustomized("Y7", "PART_PARAMETER_LENGTH_OUTPUT", "Y7", "x-coordinate of P7", "Y7", (Sqrt(((X3**2)+(Y3**2)))*Sind(VE)))
+ 
+P7=FmPointGeometric("P7", "P7", sym_cart, X7, Y7, True)
+ 
+LINE3=FmLineGeometricSegment("LINE3", "LINE3", P7, PS1, False)
+ 
+LINE17=FmLineGeometricArc("LINE17", "LINE17", P3, P7, PSC, True)
+ 
+LOOP2=FmLoop("LOOP2", [ LINE7, LINE1, LINE3, LINE17, LINE8 ])
+ 
+name="ToothFootLoc"
+label="ToothFoot"
+coordinateSystem=sym_polar
+firstCoordinateFunction=Sqrt(((((X1+X3)/Const(2, baseUnit969))**2)+(((Y1+Y3)/Const(2, baseUnit969))**2)))
+secondCoordinateFunction=Atan2d((Y7+Y3), (X7+X3))
+faceNature=8
+ToothFootLoc=FmPointNonexistantFaceLocation(name, label, coordinateSystem, firstCoordinateFunction, secondCoordinateFunction, faceNature)
+ 
+FACE1=FmFace("FACE1", LOOP2, [  ], ToothFootLoc)
+ 
+OR=FmFormulaIoCustomized("OR", "PART_PARAMETER_LENGTH_OUTPUT", "OR", "Outer radius", "OR", (OD/Const(2, baseUnit969)))
+ 
+PS3=FmPointGeometric("PS3", "PS3", sym_polar, OR, (Const(0, baseUnit969)*uv), False)
+ 
+LINE6=FmLineGeometricSegment("LINE6", "LINE6", PS3, P5, False)
+ 
+PS2=FmPointGeometric("PS2", "PS2", sym_polar, OR, VE, False)
+ 
+LINE5=FmLineGeometricArc("LINE5", "LINE5", PS3, PS2, PSC, False)
+ 
+X6=FmFormulaIoCustomized("X6", "PART_PARAMETER_LENGTH_OUTPUT", "X6", "y-coordinate of P6", "X6", (Sqrt(((X4**2)+(Y4**2)))*Cosd(VE)))
+ 
+Y6=FmFormulaIoCustomized("Y6", "PART_PARAMETER_LENGTH_OUTPUT", "Y6", "x-coordinate of P6", "Y6", (Sqrt(((X4**2)+(Y4**2)))*Sind(VE)))
+ 
+P6=FmPointGeometric("P6", "P6", sym_cart, X6, Y6, True)
+ 
+LINE2=FmLineGeometricSegment("LINE2", "LINE2", PS2, P6, False)
+ 
+LINE16=FmLineGeometricArc("LINE16", "LINE16", P4, P6, PSC, True)
+ 
+LOOP3=FmLoop("LOOP3", [ LINE6, LINE5, LINE2, LINE16, LINE11 ])
+ 
+YokeLoc=FmPointNonexistantFaceLocation("YokeLoc", "Yoke", sym_polar, ((X5+OR)/Const(2, baseUnit969)), (Atan2d(Y4, X4)/Const(2, baseUnit969)), 0)
+ 
+FACE2=FmFace("FACE2", LOOP3, [  ], YokeLoc)
+ 
+LINE4=FmLineGeometricSegment("LINE4", "LINE4", P7, P6, False)
+ 
+LOOP4=FmLoop("LOOP4", [ LINE4, LINE16, LINE10, LINE9, LINE17 ])
+ 
+ToothLoc=FmPointNonexistantFaceLocation("ToothLoc", "Tooth", sym_polar, ((Sqrt(((X4**2)+(Y4**2)))+Sqrt(((X7**2)+(Y7**2))))/Const(2, baseUnit969)), Atan2d((Y7+Y4), (X7+X4)), 7)
+ 
+FACE3=FmFace("FACE3", LOOP4, [  ], ToothLoc)
+ 
+FPN1=FmPointNonexistant("FPN1", "partRotPiv", polar, FmConstantInternal(0, baseUnit963, "Length"), FmConstantInternal(0, baseUnit1011, "Angle"))
+ 
+FPN2=FmPointNonexistant("FPN2", "slotSymP1", sym_polar, FmConstantInternal(0, baseUnit963, "Length"), FmConstantInternal(0, baseUnit1011, "Angle"))
+ 
+FPN3=FmPointNonexistant("FPN3", "slotSymP2", sym_polar, FmConstantInternal(0.1, baseUnit963, "Length"), FmConstantInternal(0, baseUnit1011, "Angle"))
+ 
+H1=FmFormulaIoCustomized("H1", "PART_PARAMETER_LENGTH_OUTPUT", "H1", "Intermediary height of the slot", "H1", (X3+(-X2)))
+ 
+HO_C0_F=Formula("HO_C0_F", (HO+(-HS)), baseUnit963, None, [  ], False, None, False, 0)
+ 
+HO_C0=FmContraintInferior("HO_C0", HO, HS, True, "HO < HS", CeilingConstraint(HO_C0_F, -1.0E-12, 1, 1))
+ 
+div1498=((OD+(-ID))/Const(2, baseUnit969))
+ 
+HS_C0_F=Formula("HS_C0_F", (HS+(-div1498)), baseUnit963, None, [  ], False, None, False, 0)
+ 
+HS_C0=FmContraintInferior("HS_C0", HS, div1498, True, "HS < (OD-ID)/2", CeilingConstraint(HS_C0_F, -1.0E-12, 1, 1))
+ 
+id1506=PropertiesMap("JLC_PROJECT_PROPERTIES", [ "WritingTime" ], [ "1730371132746" ])
+ 
+derivedUnit1512=DerivedUnit("tesla", "T", "kg/s2/A", "Magnetic flux density", "Magnetism", "", [ baseUnit1364, baseUnit1365, baseUnit1366 ])
+ 
+saturationInduction=FmConstantIo("BEHAVIOR_MAGNETIC_POLARIZATION_AT_SATURATION", 1.85, derivedUnit1512)
+originRelativePermeability=FmConstantIo("BEHAVIOR_MAGNETIC_INITIAL_RELATIVE_PERMEABILITY", 10000, baseUnit969)
+curvatureCoefficient=FmConstantIo("BEHAVIOR_MAGNETIC_KNEE_COEFFICIENT", 1.4, baseUnit969)
+fmBehaviorMagneticFerroNonLinearHomogeneousIsotropic1510=FmBehaviorMagneticFerroNonLinearHomogeneousIsotropic(saturationInduction, originRelativePermeability, curvatureCoefficient)
+ 
+derivedUnit1520=DerivedUnit("pascal", "Pa", "kg/m/s2", "Pressure density", "Mechanics", "", [ baseUnit1364, baseUnit963, baseUnit1365 ])
+ 
+massDensity=FmConstantIo("BEHAVIOR_MECHANICAL_MASS_DENSITY", 7650, derivedUnit1371)
+stackingFactor=FmConstantIo("BEHAVIOR_MECHANICAL_STACKING_FACTOR", 0.95, baseUnit969)
+sheetThickness=FmConstantIo("BEHAVIOR_MECHANICAL_SHEET_THICKESS", 3.5E-4, baseUnit963)
+youngModulus=FmConstantIo("BEHAVIOR_MECHANICAL_YOUNG_MODULUS", 186000000000, derivedUnit1520)
+poissonRatio=FmConstantIo("BEHAVIOR_MECHANICAL_POISSON_RATIO", 0.29, baseUnit969)
+fmBehaviorMechanicalLaminationRigid1515=FmBehaviorMechanicalLaminationRigid(massDensity, stackingFactor, sheetThickness, youngModulus, poissonRatio)
+ 
+mechanicalBehavior=fmBehaviorMechanicalLaminationRigid1515
+referenceTemperature=FmConstantIo("BEHAVIOR_THERMIC_SOLID_REFERENCE_TEMPERATURE", 293.15, baseUnit1361)
+specificHeatTref=FmConstantIo("BEHAVIOR_THERMIC_SOLID_SPECIFIC_HEAT_TREF", 460, derivedUnit1379)
+conductivityDirectionTref=FmConstantIo("BEHAVIOR_THERMIC_LAMINATION_CONDUCTIVITY_LAMINATION_DIRECTION_TREF", 25, derivedUnit1381)
+conductivityInsulationTref=FmConstantIo("BEHAVIOR_THERMIC_LAMINATION_CONDUCTIVITY_LAMINATION_INSULATION_TREF", 0.2, derivedUnit1381)
+fmBehaviorThermicSolidLaminated1524=FmBehaviorThermicSolidLaminated(mechanicalBehavior, referenceTemperature, specificHeatTref, conductivityDirectionTref, conductivityInsulationTref)
+ 
+mechanicalBehavior=fmBehaviorMechanicalLaminationRigid1515
+hysteresisLossCoefficient=FmConstantIo("BEHAVIOR_IRON_LOSS_HYSTERESIS_COEFFICIENT", 179, baseUnit969)
+hysteresisLossInductionExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_HYSTERESIS_B_EXPONENT", 1.6, baseUnit969)
+hysteresisLossFrequencyExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_HYSTERESIS_F_EXPONENT", 1, baseUnit969)
+classicalLossCoefficient=FmConstantIo("BEHAVIOR_IRON_LOSS_CLASSICAL_COEFFICIENT_SINEWAVE", 0.5495, baseUnit969)
+classicalLossExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_CLASSICAL_EXPONENT", 2, baseUnit969)
+excessLossCoefficient=FmConstantIo("BEHAVIOR_IRON_LOSS_EXCESS_COEFFICIENT_SINEWAVE", 1.0E-8, baseUnit969)
+excessLossExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_EXCESS_EXPONENT", 1.5, baseUnit969)
+fmBehaviorIronLossBertotti1529=FmBehaviorIronLossBertotti(mechanicalBehavior, hysteresisLossCoefficient, hysteresisLossInductionExponent, hysteresisLossFrequencyExponent, classicalLossCoefficient, classicalLossExponent, excessLossCoefficient, excessLossExponent)
+ 
+derivedUnit1539=DerivedUnit("hertz", "Hz", "1/s", "Frequency", "Time", "", [ baseUnit1365 ])
+ 
+name="_B_M330_35A"
+inMotorDir=False
+label="M330_35A"
+version="2025.0.0"
+marketingVersion="2025"
+author="FluxMotor"
+date="2024/10/31 11:28:59"
+comments=""
+manufacturer="FluxMotor"
+magneticBehavior=fmBehaviorMagneticFerroNonLinearHomogeneousIsotropic1510
+mechanicalBehavior=fmBehaviorMechanicalLaminationRigid1515
+economicBehavior=FmBehaviorEconomicLinear(FmConstantIo("BEHAVIOR_ECONOMIC_PRICE", 0, derivedUnit1374))
+thermicBehavior=fmBehaviorThermicSolidLaminated1524
+ironLossBehavior=fmBehaviorIronLossBertotti1529
+frequencyEvaluation=FmBehaviorEvaluationLamination(FmConstantIo("BEHAVIOR_OPERATING_CONDITION_FREQUENCY", 50, derivedUnit1539))
+_B_M330_35A=FmMaterialPackLaminationBasic(name, inMotorDir, label, version, marketingVersion, author, date, comments, manufacturer, magneticBehavior, mechanicalBehavior, economicBehavior, thermicBehavior, ironLossBehavior, frequencyEvaluation)
+ 
+YOKE=FmRegionSlotYoke("YOKE", [ FACE2 ], _B_M330_35A)
+ 
+saturationInduction=FmConstantIo("BEHAVIOR_MAGNETIC_POLARIZATION_AT_SATURATION", 1.85, derivedUnit1512)
+originRelativePermeability=FmConstantIo("BEHAVIOR_MAGNETIC_INITIAL_RELATIVE_PERMEABILITY", 10000, baseUnit969)
+curvatureCoefficient=FmConstantIo("BEHAVIOR_MAGNETIC_KNEE_COEFFICIENT", 1.4, baseUnit969)
+fmBehaviorMagneticFerroNonLinearHomogeneousIsotropic1542=FmBehaviorMagneticFerroNonLinearHomogeneousIsotropic(saturationInduction, originRelativePermeability, curvatureCoefficient)
+ 
+massDensity=FmConstantIo("BEHAVIOR_MECHANICAL_MASS_DENSITY", 7650, derivedUnit1371)
+stackingFactor=FmConstantIo("BEHAVIOR_MECHANICAL_STACKING_FACTOR", 0.95, baseUnit969)
+sheetThickness=FmConstantIo("BEHAVIOR_MECHANICAL_SHEET_THICKESS", 3.5E-4, baseUnit963)
+youngModulus=FmConstantIo("BEHAVIOR_MECHANICAL_YOUNG_MODULUS", 186000000000, derivedUnit1520)
+poissonRatio=FmConstantIo("BEHAVIOR_MECHANICAL_POISSON_RATIO", 0.29, baseUnit969)
+fmBehaviorMechanicalLaminationRigid1546=FmBehaviorMechanicalLaminationRigid(massDensity, stackingFactor, sheetThickness, youngModulus, poissonRatio)
+ 
+mechanicalBehavior=fmBehaviorMechanicalLaminationRigid1546
+referenceTemperature=FmConstantIo("BEHAVIOR_THERMIC_SOLID_REFERENCE_TEMPERATURE", 293.15, baseUnit1361)
+specificHeatTref=FmConstantIo("BEHAVIOR_THERMIC_SOLID_SPECIFIC_HEAT_TREF", 460, derivedUnit1379)
+conductivityDirectionTref=FmConstantIo("BEHAVIOR_THERMIC_LAMINATION_CONDUCTIVITY_LAMINATION_DIRECTION_TREF", 25, derivedUnit1381)
+conductivityInsulationTref=FmConstantIo("BEHAVIOR_THERMIC_LAMINATION_CONDUCTIVITY_LAMINATION_INSULATION_TREF", 0.2, derivedUnit1381)
+fmBehaviorThermicSolidLaminated1554=FmBehaviorThermicSolidLaminated(mechanicalBehavior, referenceTemperature, specificHeatTref, conductivityDirectionTref, conductivityInsulationTref)
+ 
+mechanicalBehavior=fmBehaviorMechanicalLaminationRigid1546
+hysteresisLossCoefficient=FmConstantIo("BEHAVIOR_IRON_LOSS_HYSTERESIS_COEFFICIENT", 179, baseUnit969)
+hysteresisLossInductionExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_HYSTERESIS_B_EXPONENT", 1.6, baseUnit969)
+hysteresisLossFrequencyExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_HYSTERESIS_F_EXPONENT", 1, baseUnit969)
+classicalLossCoefficient=FmConstantIo("BEHAVIOR_IRON_LOSS_CLASSICAL_COEFFICIENT_SINEWAVE", 0.5495, baseUnit969)
+classicalLossExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_CLASSICAL_EXPONENT", 2, baseUnit969)
+excessLossCoefficient=FmConstantIo("BEHAVIOR_IRON_LOSS_EXCESS_COEFFICIENT_SINEWAVE", 1.0E-8, baseUnit969)
+excessLossExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_EXCESS_EXPONENT", 1.5, baseUnit969)
+fmBehaviorIronLossBertotti1559=FmBehaviorIronLossBertotti(mechanicalBehavior, hysteresisLossCoefficient, hysteresisLossInductionExponent, hysteresisLossFrequencyExponent, classicalLossCoefficient, classicalLossExponent, excessLossCoefficient, excessLossExponent)
+ 
+name="_B_M330_35A"
+inMotorDir=False
+label="M330_35A"
+version="2025.0.0"
+marketingVersion="2025"
+author="FluxMotor"
+date="2024/10/31 11:28:59"
+comments=""
+manufacturer="FluxMotor"
+magneticBehavior=fmBehaviorMagneticFerroNonLinearHomogeneousIsotropic1542
+mechanicalBehavior=fmBehaviorMechanicalLaminationRigid1546
+economicBehavior=FmBehaviorEconomicLinear(FmConstantIo("BEHAVIOR_ECONOMIC_PRICE", 0, derivedUnit1374))
+thermicBehavior=fmBehaviorThermicSolidLaminated1554
+ironLossBehavior=fmBehaviorIronLossBertotti1559
+frequencyEvaluation=FmBehaviorEvaluationLamination(FmConstantIo("BEHAVIOR_OPERATING_CONDITION_FREQUENCY", 50, derivedUnit1539))
+_B_M330_35A_1542=FmMaterialPackLaminationBasic(name, inMotorDir, label, version, marketingVersion, author, date, comments, manufacturer, magneticBehavior, mechanicalBehavior, economicBehavior, thermicBehavior, ironLossBehavior, frequencyEvaluation)
+ 
+TOOTH=FmRegionSlotTooth("TOOTH", [ FACE3 ], _B_M330_35A_1542)
+ 
+saturationInduction=FmConstantIo("BEHAVIOR_MAGNETIC_POLARIZATION_AT_SATURATION", 1.85, derivedUnit1512)
+originRelativePermeability=FmConstantIo("BEHAVIOR_MAGNETIC_INITIAL_RELATIVE_PERMEABILITY", 10000, baseUnit969)
+curvatureCoefficient=FmConstantIo("BEHAVIOR_MAGNETIC_KNEE_COEFFICIENT", 1.4, baseUnit969)
+fmBehaviorMagneticFerroNonLinearHomogeneousIsotropic1571=FmBehaviorMagneticFerroNonLinearHomogeneousIsotropic(saturationInduction, originRelativePermeability, curvatureCoefficient)
+ 
+massDensity=FmConstantIo("BEHAVIOR_MECHANICAL_MASS_DENSITY", 7650, derivedUnit1371)
+stackingFactor=FmConstantIo("BEHAVIOR_MECHANICAL_STACKING_FACTOR", 0.95, baseUnit969)
+sheetThickness=FmConstantIo("BEHAVIOR_MECHANICAL_SHEET_THICKESS", 3.5E-4, baseUnit963)
+youngModulus=FmConstantIo("BEHAVIOR_MECHANICAL_YOUNG_MODULUS", 186000000000, derivedUnit1520)
+poissonRatio=FmConstantIo("BEHAVIOR_MECHANICAL_POISSON_RATIO", 0.29, baseUnit969)
+fmBehaviorMechanicalLaminationRigid1575=FmBehaviorMechanicalLaminationRigid(massDensity, stackingFactor, sheetThickness, youngModulus, poissonRatio)
+ 
+mechanicalBehavior=fmBehaviorMechanicalLaminationRigid1575
+referenceTemperature=FmConstantIo("BEHAVIOR_THERMIC_SOLID_REFERENCE_TEMPERATURE", 293.15, baseUnit1361)
+specificHeatTref=FmConstantIo("BEHAVIOR_THERMIC_SOLID_SPECIFIC_HEAT_TREF", 460, derivedUnit1379)
+conductivityDirectionTref=FmConstantIo("BEHAVIOR_THERMIC_LAMINATION_CONDUCTIVITY_LAMINATION_DIRECTION_TREF", 25, derivedUnit1381)
+conductivityInsulationTref=FmConstantIo("BEHAVIOR_THERMIC_LAMINATION_CONDUCTIVITY_LAMINATION_INSULATION_TREF", 0.2, derivedUnit1381)
+fmBehaviorThermicSolidLaminated1583=FmBehaviorThermicSolidLaminated(mechanicalBehavior, referenceTemperature, specificHeatTref, conductivityDirectionTref, conductivityInsulationTref)
+ 
+mechanicalBehavior=fmBehaviorMechanicalLaminationRigid1575
+hysteresisLossCoefficient=FmConstantIo("BEHAVIOR_IRON_LOSS_HYSTERESIS_COEFFICIENT", 179, baseUnit969)
+hysteresisLossInductionExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_HYSTERESIS_B_EXPONENT", 1.6, baseUnit969)
+hysteresisLossFrequencyExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_HYSTERESIS_F_EXPONENT", 1, baseUnit969)
+classicalLossCoefficient=FmConstantIo("BEHAVIOR_IRON_LOSS_CLASSICAL_COEFFICIENT_SINEWAVE", 0.5495, baseUnit969)
+classicalLossExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_CLASSICAL_EXPONENT", 2, baseUnit969)
+excessLossCoefficient=FmConstantIo("BEHAVIOR_IRON_LOSS_EXCESS_COEFFICIENT_SINEWAVE", 1.0E-8, baseUnit969)
+excessLossExponent=FmConstantIo("BEHAVIOR_IRON_LOSS_EXCESS_EXPONENT", 1.5, baseUnit969)
+fmBehaviorIronLossBertotti1588=FmBehaviorIronLossBertotti(mechanicalBehavior, hysteresisLossCoefficient, hysteresisLossInductionExponent, hysteresisLossFrequencyExponent, classicalLossCoefficient, classicalLossExponent, excessLossCoefficient, excessLossExponent)
+ 
+name="_B_M330_35A"
+inMotorDir=False
+label="M330_35A"
+version="2025.0.0"
+marketingVersion="2025"
+author="FluxMotor"
+date="2024/10/31 11:28:59"
+comments=""
+manufacturer="FluxMotor"
+magneticBehavior=fmBehaviorMagneticFerroNonLinearHomogeneousIsotropic1571
+mechanicalBehavior=fmBehaviorMechanicalLaminationRigid1575
+economicBehavior=FmBehaviorEconomicLinear(FmConstantIo("BEHAVIOR_ECONOMIC_PRICE", 0, derivedUnit1374))
+thermicBehavior=fmBehaviorThermicSolidLaminated1583
+ironLossBehavior=fmBehaviorIronLossBertotti1588
+frequencyEvaluation=FmBehaviorEvaluationLamination(FmConstantIo("BEHAVIOR_OPERATING_CONDITION_FREQUENCY", 50, derivedUnit1539))
+_B_M330_35A_1571=FmMaterialPackLaminationBasic(name, inMotorDir, label, version, marketingVersion, author, date, comments, manufacturer, magneticBehavior, mechanicalBehavior, economicBehavior, thermicBehavior, ironLossBehavior, frequencyEvaluation)
+ 
+TOOTH_FOOT=FmRegionSlotToothFoot("TOOTH_FOOT", [ FACE1 ], _B_M330_35A_1571)
+ 
+MAGNETIC_CIRCUIT=FmRegionGroupSlotMagneticCircuit("MAGNETIC_CIRCUIT", YOKE, TOOTH, TOOTH_FOOT)
+ 
+NF3=FmFormulaInternal("NF3", (FmConstantInternal(6.283185307179586, baseUnit1011, "Angle")/SN), "Angle")
+ 
+P8=FmPointNonexistant("P8", "P8", sym_cart, X5, Y1)
+ 
+P9=FmPointNonexistant("P9", "P9", sym_cart, X2, Y3)
+ 
+PS4=FmPointGeometric("PS4", "PS4", sym_polar, IR, (Const(0, baseUnit969)*uv), False)
+ 
+div1607=(((Sind(((Const(180, baseUnit969)*uv)/SN))*((ID/Const(2, baseUnit969))+HS))+(-(WT/Const(2, baseUnit969))))/(Sind(((Const(180, baseUnit969)*uv)/SN))+Const(1, baseUnit969)))
+ 
+R_C0_F=Formula("R_C0_F", (R+(-div1607)), baseUnit963, None, [  ], False, None, False, 0)
+ 
+R_C0=FmContraintSuperior("R_C0", R, div1607, False, "R >= (Sind((180*uv)/SN)*(ID/2+HS)-WT/2)/(Sind((180*uv)/SN)+1)", FloorConstraint(R_C0_F, -1.0E-12, 1, 1))
+ 
+R_k=FmParameterIoCustomized("R_k", "PART_PARAMETER_UNITLESS_OUTPUT", "R_k", "Slot bottom radius -For formula adjustment", "R_k", 1, baseUnit969)
+ 
+SL=FmParameterIoCustomized("SL", "PART_PARAMETER_LENGTH", "Length", "Length", "SL", 0.05, baseUnit963)
+ 
+Slot_sym=FmTransformationSymmetry("Slot_sym", "Outer slot - Symmetry", FPN2, FPN3)
+ 
+sum1634=((ID*Tand(((Const(180, baseUnit969)*uv)/SN)))+(-(WT/Cosd(((Const(180, baseUnit969)*uv)/SN)))))
+ 
+WO_C0_F=Formula("WO_C0_F", (WO+(-sum1634)), baseUnit963, None, [  ], False, None, False, 0)
+ 
+WO_C0=FmContraintInferior("WO_C0", WO, sum1634, True, "WO < ID*Tand((180*uv)/SN)-WT/Cosd((180*uv)/SN)", CeilingConstraint(WO_C0_F, -1.0E-12, 1, 1))
+ 
+prod1651=(ID*Sind(Acosd((Const(1, baseUnit969)+(-((Const(2, baseUnit969)*HO)/ID))))))
+ 
+WO_C1_F=Formula("WO_C1_F", (WO+(-prod1651)), baseUnit963, None, [  ], False, None, False, 0)
+ 
+WO_C1=FmContraintInferior("WO_C1", WO, prod1651, True, "WO < ID*Sind(Acosd(1-(2*HO)/ID))", CeilingConstraint(WO_C1_F, -1.0E-12, 1, 1))
+ 
+WS1=FmFormulaIoCustomized("WS1", "PART_PARAMETER_LENGTH_OUTPUT", "WS1", "Slot width (upper part of slot)", "WS1", (Const(2, baseUnit969)*Y3))
+ 
+WS2=FmFormulaIoCustomized("WS2", "PART_PARAMETER_LENGTH_OUTPUT", "WS2", "Slot width (bottom part of slot)", "WS2", (Const(2, baseUnit969)*Y4))
+ 
+WS=FmFormulaIoCustomized("WS", "PART_PARAMETER_LENGTH_OUTPUT", "WS", "Slot width (mean value)", "WS", ((WS1+WS2)/Const(2, baseUnit969)))
+ 
+prod1675=(ID*Sind(((Const(180, baseUnit969)*uv)/SN)))
+ 
+WT_C0_F=Formula("WT_C0_F", (WT+(-prod1675)), baseUnit963, None, [  ], False, None, False, 0)
+ 
+WT_C0=FmContraintInferior("WT_C0", WT, prod1675, True, "WT < ID*Sind((180*uv)/SN)", CeilingConstraint(WT_C0_F, -1.0E-12, 1, 1))
+ 
+ua=FmParameterIoCustomized("ua", "PART_PARAMETER_AREA", "ua", "ua", "ua", 1.0E-6, DerivedUnit("square metre", "m2", "m2", "Area", "Space", "", [ baseUnit963 ]))
+ 
+u1=FmParameterIoCustomized("u1", "PART_PARAMETER_UNITLESS", "u1", "u1", "u1", 1, baseUnit969)
+ 
+fmArrowSegment1688=FmArrowSegment(0, HS, "HS", FmEndArrowSymmetricPoint(P1), FmEndArrowSymmetricPoint(P8), None, True)
+ 
+fmArrowSegment1691=FmArrowSegment(0, WT, "WT", FmEndArrowSymmetricRotatedPoint(PI2), FmEndArrowPoint(PI2), None, True)
+ 
+fmArrowSegment1694=FmArrowSegment(1, HO, "HO", FmEndArrowPoint(P1), FmEndArrowPoint(P2), None, True)
+ 
+fmArrowSegment1697=FmArrowSegment(1, WO, "WO", FmEndArrowSymmetricPoint(P1), FmEndArrowPoint(P1), None, True)
+ 
+fmArrowSegment1700=FmArrowSegment(2, R, "R", FmEndArrowPoint(P4C5), FmEndArrowSymmetricPoint(P4), None, True)
+ 
+type2=0
+namedFunction=V
+parameterLabel="V"
+firstEnd=FmEndArrowSymmetricPoint(P9)
+secondEnd=FmEndArrowSymmetricPoint(P3)
+pointCenter=FmEndArrowSymmetricPoint(P2)
+expression=((Y3+(-Y2))*Const(1.2, baseUnit969))
+anchorPoint=None
+input2=True
+fmArrowArc1703=FmArrowArc(type2, namedFunction, parameterLabel, firstEnd, secondEnd, pointCenter, expression, anchorPoint, input2)
+ 
+fmArrowSegment1711=FmArrowSegment(0, WS1, "WS1", FmEndArrowPoint(P3), FmEndArrowSymmetricPoint(P3), None, False)
+ 
+fmArrowSegment1714=FmArrowSegment(0, WS2, "WS2", FmEndArrowPoint(P4), FmEndArrowSymmetricPoint(P4), None, False)
+ 
+fmArrowSegment1717=FmArrowSegment(1, H1, "H1", FmEndArrowPoint(P9), FmEndArrowPoint(P3), None, False)
+ 
+slotRot=FmTransformationRotation("slotRot", "Outer slot - Propagation", FPN1, NF3)
+ 
+name="partOuterSlot"
+inMotorDir=False
+partInfo=FmPartInfo("os_PllTooth_04A", "os_PllTooth", True, False)
+absoluteCoordinateSystem=XY1
+cartesianCoordinateSystem=cart
+polarCoordinateSystem=polar
+symmetricCartesianCoordinateSystem=sym_cart
+symmetricPolarCoordinateSystem=sym_polar
+innerDiameter=ID
+outerDiameter=OD
+entityNumber=SN
+unitParameters=[ ul, ua, uv, u1 ]
+virtualSectorFormulas=[ OD_imp, ID_imp, Teta, OD_virt, HS_imp, Teta1, signe, WT1, WT2, WT3, WT_imp, HO_imp, WO_imp, V_imp, R_imp ]
+userParameters=[ HS, WT, HO, WO, R, V ]
+innerFormulas=[ OR, IR, VE, X1, Y1, X2, Y2, X3a, Y3a, X3b, X3, Y3, X5, Y5, X4C5, Y4C5, K1, K2, K3, X4, Y4, X6, Y6, X7, Y7, ASa, V1, ASb, AS, K, HTC, WC, XI1, YI1, XI2, YI2, XI3, YI3 ]
+outputFormulas=[ WS1, WS2, WS, H1 ]
+constraints=[ HS_C0, WT_C0, HO_C0, WO_C0, WO_C1, R_C0 ]
+sectorPoints=[ PSC, PS1, PS2, PS3, PS4 ]
+conductorRegion=CONDUCTOR
+magnetCircuit=MAGNETIC_CIRCUIT
+fluidAreaRegion=None
+insulatorWedgeRegion=None
+holeRegion=None
+slitRegion=None
+ferroWedgeRegion=None
+coolingHoleRegionGroup=None
+mechanicalDeviceRegionGroup=None
+parasiticGapRegionGroup=None
+length=SL
+dimensionArrows=[ fmArrowSegment1688, fmArrowSegment1691, fmArrowSegment1694, fmArrowSegment1697, fmArrowSegment1700, fmArrowArc1703, fmArrowSegment1711, fmArrowSegment1714, fmArrowSegment1717 ]
+rotation=slotRot
+symmetry=Slot_sym
+partOuterSlot=FmPartSlotOuterClassicalHalf(name, inMotorDir, partInfo, absoluteCoordinateSystem, cartesianCoordinateSystem, polarCoordinateSystem, symmetricCartesianCoordinateSystem, symmetricPolarCoordinateSystem, innerDiameter, outerDiameter, entityNumber, unitParameters, virtualSectorFormulas, userParameters, innerFormulas, outputFormulas, constraints, sectorPoints, conductorRegion, magnetCircuit, fluidAreaRegion, insulatorWedgeRegion, holeRegion, slitRegion, ferroWedgeRegion, coolingHoleRegionGroup, mechanicalDeviceRegionGroup, parasiticGapRegionGroup, length, dimensionArrows, rotation, symmetry)
+ 
+name="partImport"
+symmetric=True
+toothed=False
+units=[ "mm", "mm2", "deg", "1" ]
+unitParameters=[ ul, ua, uv, u1 ]
+structuralParameters=[ ID, OD ]
+entityNumber=SN
+coordinateSystems=[ XY1, cart, polar, sym_cart, sym_polar ]
+scaleFactors=[ HS_k, WT_k, HO_k, WO_k, R_k, V_k, OD_k, KDR ]
+adjustmentFormulas=[ OD_imp, ID_imp, Teta, OD_virt, HS_imp, Teta1, signe, WT1, WT2, WT3, WT_imp, HO_imp, WO_imp, V_imp, R_imp ]
+userParameters=[ HS, WT, HO, WO, R, V ]
+constraints=[ HS_C0, WT_C0, HO_C0, WO_C0, WO_C1, R_C0 ]
+internalFormulas=[ OR, IR, VE, X1, Y1, X2, Y2, X3a, Y3a, X3b, X3, Y3, X5, Y5, X4C5, Y4C5, K1, K2, K3, X4, Y4, X6, Y6, X7, Y7, ASa, V1, ASb, AS, K, HTC, WC, XI1, YI1, XI2, YI2, XI3, YI3 ]
+outputFormulas=[ WS1, WS2, WS, H1 ]
+sectorPoints=[ PSC, PS1, PS2, PS3, PS4 ]
+points=[ P1, P2, P3, P4, P5, P4C5, P6, P7, PI1, PI2, PI3, P8, P9 ]
+lines=[ LINE1, LINE2, LINE3, LINE4, LINE5, LINE6, LINE7, LINE8, LINE9, LINE10, LINE11, LINE12, LINE13, LINE14, LINE15, LINE16, LINE17 ]
+faceLocations=[ YokeLoc, ToothLoc, ToothFootLoc, CoilConductor1Loc, CoilConductor2Loc ]
+parasiticAirgaps=[  ]
+dimensions=[ fmArrowSegment1688, fmArrowSegment1691, fmArrowSegment1694, fmArrowSegment1697, fmArrowSegment1700, fmArrowArc1703, fmArrowSegment1711, fmArrowSegment1714, fmArrowSegment1717 ]
+faces=[ FACE2, FACE3, FACE1, FACE4, FACE5 ]
+part=partOuterSlot
+partImport=FmPartPrototypeOuterSlot(name, symmetric, toothed, units, unitParameters, structuralParameters, entityNumber, coordinateSystems, scaleFactors, adjustmentFormulas, userParameters, constraints, internalFormulas, outputFormulas, sectorPoints, points, lines, faceLocations, parasiticAirgaps, dimensions, faces, part)
+ 
+version=FmMotorVersion("Motor", "MOTOR_V2025-00-00", "", [ GotVersion("Got", "GOT_V2004-06-04", "", [  ]) ])
+namedObjects=[ AS, ASa, ASb, CONDUCTOR, CoilConductor1Loc, CoilConductor2Loc, FACE1, FACE2, FACE3, FACE4, FACE5, FPN1, FPN2, FPN3, H1, HO, HO_C0, HO_C0_F, HO_func, HO_imp, HO_k, HS, HS_C0, HS_C0_F, HS_func, HS_imp, HS_k, HTC, ID, ID_imp, IR, id1506, K, K1, K2, K3, KDR, LINE1, LINE10, LINE11, LINE12, LINE13, LINE14, LINE15, LINE16, LINE17, LINE2, LINE3, LINE4, LINE5, LINE6, LINE7, LINE8, LINE9, LOOP2, LOOP3, LOOP4, LOOP5, LOOP6, MAGNETIC_CIRCUIT, NF3, OD, OD_imp, OD_k, OD_virt, OR, P1, P2, P3, P4, P4C5, P5, P6, P7, P8, P9, PI1, PI2, PI3, PS1, PS2, PS3, PS4, PSC, R, R_C0, R_C0_F, R_func, R_imp, R_k, SL, SN, Slot_sym, TOOTH, TOOTH_FOOT, Teta, Teta1, ToothFootLoc, ToothLoc, V, V1, VE, V_func, V_imp, V_k, WC, WO, WO_C0, WO_C0_F, WO_C1, WO_C1_F, WO_func, WO_imp, WO_k, WS, WS1, WS2, WT, WT1, WT2, WT3, WT_C0, WT_C0_F, WT_func, WT_imp, WT_k, X1, X2, X3, X3a, X3b, X4, X4C5, X5, X6, X7, XI1, XI2, XI3, XY1, Y1, Y2, Y3, Y3a, Y4, Y4C5, Y5, Y6, Y7, YI1, YI2, YI3, YOKE, YokeLoc, _B_Copper, _B_M330_35A_1542, cart, cart_center, partImport, partOuterSlot, polar, polar_center, signe, slotRot, sym_cart, sym_cart_center, sym_polar, sym_polar_center, u1, ua, ul, uv ]
+updatingTimes=[ 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132749L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L ]
+notificationTimes=[ 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132749L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L, 1730371132746L ]
+creationTime=1730371132389L
+modificationTime=1730371132749L
+namedObjectBase952=NamedObjectBase(version, namedObjects, updatingTimes, notificationTimes, creationTime, modificationTime)
+ 
+JLC_LOAD0=namedObjectBase952
+ 
+
+# END_OF_ENCODED_SECTION
+
+ 

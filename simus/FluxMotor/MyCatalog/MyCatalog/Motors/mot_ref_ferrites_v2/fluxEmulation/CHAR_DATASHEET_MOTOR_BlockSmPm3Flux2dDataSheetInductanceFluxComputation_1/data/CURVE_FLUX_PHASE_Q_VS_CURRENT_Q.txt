@@ -1,0 +1,46 @@
+
+02/07/26 15:32:54
+
+Scenario: SCENARIO_2                                                            
+    ANGPOS_ROTOR = 45.124                                                       
+    ID_PILOT = -.741242182729E-04                                               
+    IQ_PILOT =  [7.91721739545469;8.07716118122839]                             
+Formula:                                                                        
+    PHI_Q                                                                       
+Abscissa:                                                                       
+    IQ_PILOT                                                                    
+
+CURVE_FLUX_PHASE_Q_VS_CURRENT_Q
+
+Column labels
+  Column 1 = IQ_PILOT
+  Column 2 = PHI_Q
+
+Values
+            Column 1            Column 2
+      7.91721740E+00      1.09317897E-01
+      8.07716118E+00      1.11513304E-01
+
+Mean values:
+                          1.10415601E-01
+
+Rectified mean values:
+                          1.10415601E-01
+
+Rms values:
+                          1.10421057E-01
+
+Integral values:
+                          1.76602892E-02
+
+Minimal values:
+                          1.09317897E-01
+
+Maximal values:
+                          1.11513304E-01
+
+Additional information:
+    curve type = evolutive
+    item number = 1
+    1. formula=PHI_Q, component number=1, scalar by component=1, label=C1, factor convert=1.00000000:0.00,
+

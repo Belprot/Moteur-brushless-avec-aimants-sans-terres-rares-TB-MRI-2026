@@ -1,0 +1,52 @@
+
+02/07/26 15:30:41
+
+Formula: B_AIRGAP
+Parameter on the abscissa: HARMONIC_NUMBER                                      
+Fundamental: 0.013888888888889 Hz                                               
+Calculated harmonics: 15                                                        
+Creation information                                                            
+   Associated curve: CURVE_FLUX_DENSITY_AIRGAP_VS_POSITION                      
+   Period: Half period                                                          
+   Symmetry: Normal                                                             
+   User's harmonics: 15                                                         
+   DC component: Yes                                                            
+   Reference value: Set with respect to the first harmonic                      
+   Amplitude of the harmonic: 100                                               
+
+SPECTRUM_FLUX_DENSITY_AIRGAP
+
+Column labels
+  Column 1 = HARMONIC_NUMBER
+  Column 2 = AMPLITUDE(B_AIRGAP)
+  Column 3 = Decibel / Magnitude \\ AMPLITUDE_DB(B_AIRGAP) : dB
+  Column 4 = Phase / Phase \\ PHASE(B_AIRGAP) : rad
+  Column 5 = Frequency / Frequency \\ FREQUENCY : Hz
+
+Values
+            Column 1            Column 2            Column 3            Column 4            Column 5
+      0.00000000E+00      2.25836013E-07      0.00000000E+00      0.00000000E+00      0.00000000E+00
+      1.00000000E+00      3.62843749E-01      1.00000000E+02      2.87583683E+00      1.38888889E-02
+      2.00000000E+00      1.16571931E-17     -6.49312565E+01      1.06395422E+00      2.77777778E-02
+      3.00000000E+00      8.17759346E-02      9.35290587E+01     -7.81429059E-01      4.16666667E-02
+      4.00000000E+00      6.41070206E-18     -6.75281405E+01     -1.17809725E+00      5.55555556E-02
+      5.00000000E+00      2.62951430E-02      8.86015589E+01      1.84638981E+00      6.94444444E-02
+      6.00000000E+00      3.20721715E-18     -7.05359128E+01      1.92938068E+00      8.33333333E-02
+      7.00000000E+00      6.89806739E-03      8.27900779E+01     -1.77835333E+00      9.72222222E-02
+      8.00000000E+00      4.90653893E-18     -6.86894440E+01     -7.85398163E-01      1.11111111E-01
+      9.00000000E+00      5.76305838E-04      7.20093337E+01      2.68928832E+00      1.25000000E-01
+      1.00000000E+01      4.23300711E-18     -6.93307065E+01     -2.67523334E+00      1.38888889E-01
+      1.10000000E+01      2.65473799E-03      7.86430202E+01     -1.00936875E-01      1.52777778E-01
+      1.20000000E+01      2.65539974E-18     -7.13558974E+01      2.74889357E+00      1.66666667E-01
+      1.30000000E+01      3.41411801E-03      7.97355888E+01      2.42334473E+00      1.80555556E-01
+      1.40000000E+01      5.33837539E-18     -6.83231054E+01      1.71214868E+00      1.94444444E-01
+      1.50000000E+01      3.69883642E-03      8.00834548E+01     -1.31100264E+00      2.08333333E-01
+
+Additional information:
+    curve type = evolutive
+    item number = 4
+    1. formula=AMPLITUDE(B_AIRGAP), component number=1, scalar by component=1, label=C1, factor convert=1.00000000:0.00,
+    2. formula=AMPLITUDE_DB(B_AIRGAP), component number=1, scalar by component=1, label=Decibel / Magnitude, factor convert=1.00000000:0.00,
+    3. formula=PHASE(B_AIRGAP), component number=1, scalar by component=1, label=Phase / Phase, factor convert=1.00000000:0.00,
+    4. formula=FREQUENCY, component number=1, scalar by component=1, label=Frequency / Frequency, factor convert=1.00000000:0.00,
+

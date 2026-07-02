@@ -1,13 +1,24 @@
 % ---------------------------------------------------------------------------
-\section{Variante sans dysprosium}
+\section{Variantes moteur}
+
+Ce chapitre présente les différentes variantes du moteur de référence étudiées afin d'évaluer des solutions permettant de réduire, voire de supprimer, l'utilisation de terres rares. Chaque variante repose sur une approche différente, telle que l'augmentation du volume des aimants, le remplacement du grade des aimants ou l'adoption d'une nouvelle topologie rotorique.
+
+Pour chacune des variantes, les performances électromagnétiques sont analysées et comparées à celles du moteur de référence. Une attention particulière est portée au couple, à la constante de tension induite de mouvement, à la constante de couple, aux capacités de défluxage ainsi qu'à la résistance à la démagnétisation. Cette comparaison permet de mettre en évidence les avantages, les limites et les compromis associés à chaque solution.
+
+
+% ---------------------------------------------------------------------------
+\subsection{Variante sans dysprosium}
 
 Cette variante a pour objectif d'évaluer la possibilité de supprimer le dysprosium des aimants NdFeB en compensant la diminution de la coercivité par une augmentation du volume des aimants. L'hypothèse retenue est une température maximale de fonctionnement des aimants de \(80^\circ\)C. Dans le cas du moteur de référence, cette température impose l'utilisation d'aimants de classe N35SH afin de garantir une marge suffisante vis-à-vis de la démagnétisation irréversible.
 
-L'épaisseur des aimants est ainsi augmentée de 3~mm à 4.5~mm. Cette modification accroît le volume magnétique disponible et permet de déplacer le point de fonctionnement des aimants vers une zone plus éloignée du coude de la courbe de désaimantation. La marge de sécurité vis-à-vis de la démagnétisation est ainsi améliorée, ce qui permet d'envisager l'utilisation d'aimants de classe N35, ne contenant pas de dysprosium.
+L'épaisseur des aimants est ainsi augmentée de 3~mm à 4.5~mm de sorte à réspecter la condition citée. Cette modification accroît le volume magnétique disponible et permet de déplacer le point de fonctionnement des aimants vers une zone plus éloignée du coude de la courbe de désaimantation. La marge de sécurité vis-à-vis de la démagnétisation est ainsi améliorée, ce qui permet l'utilisation d'aimants de classe N35, ne contenant pas de dysprosium.
+
+% ---------------------------------------------------------------------------
+\subsubsection{Caractéristique couple--vitesse}
 
 Les figures \ref{fig:torquevsspeedsansdefluxRefSansDy} et \ref{fig:torquevsspeedavecdefluxRefSansDy} présentent les caractéristiques couple--vitesse obtenues avec les stratégies de commande MTPA et MTPV, pour des densités de courant de 5~A/mm$^2$ et 25~A/mm$^2$.
 
-Comme attendu, l'augmentation du volume des aimants se traduit par une augmentation du flux magnétique, conduisant à un accroissement du couple maximal. Celui-ci passe de 25.65~Nm pour le moteur de référence à 28.93~Nm, soit une augmentation d'environ 12.8~\%.
+L'augmentation du volume des aimants se traduit par une augmentation du flux magnétique, conduisant à un accroissement du couple maximal. Celui-ci passe de 25.65~Nm pour le moteur de référence à 28.93~Nm, soit une augmentation d'environ 12.8~\%.
 
 En contrepartie, cette augmentation du flux rend le défluxage plus exigeant. Un courant \(I_d\) plus important est nécessaire pour compenser le flux créé par les aimants, ce qui réduit légèrement la plage de fonctionnement avant l'entrée en défluxage. Ainsi, la vitesse de base passe de 412~tr/min pour le moteur de référence à 392~tr/min, soit une diminution inférieure à 5~\%.\\
 
@@ -23,7 +34,8 @@ En contrepartie, cette augmentation du flux rend le défluxage plus exigeant. Un
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_thickmag/torque_vs_speed_avec_deflux}
 	\captionof{figure}{Couple en fonction de la vitesse avec défluxage}
 	\label{fig:torquevsspeedavecdefluxRefSansDy}
-\end{minipage}
+\end{minipage}\\
+
 
 %\begin{figure}[H]
 %	\centering
@@ -32,7 +44,10 @@ En contrepartie, cette augmentation du flux rend le défluxage plus exigeant. Un
 %	\label{fig:couplefcttimethickmag}
 %\end{figure}
 
-La figure \ref{fig:couplefctcourantthickmag} présente l'évolution du couple en fonction du courant pour le moteur de référence et la variante à aimants épaissis. Les constantes de couple \(K_T\) des deux moteurs y sont également représentées sous la forme de droites. Comme attendu, l'augmentation du volume des aimants entraîne une augmentation du flux magnétique, ce qui se traduit par une constante de couple légèrement plus élevée. Celle-ci atteint \(K_T = 1.22\)~Nm/A, contre \(1.14\)~Nm/A pour le moteur de référence, soit une augmentation relative d'environ \(7\,\%\).
+% ---------------------------------------------------------------------------
+\subsubsection{Constantes du moteur}
+
+La figure \ref{fig:couplefctcourantthickmag} présente l'évolution du couple en fonction du courant pour le moteur de référence et la variante à aimants épaissis. Les constantes de couple \(K_T\) des deux moteurs y sont également représentées sous la forme de droites. L'augmentation du volume des aimants entraîne un accroissement du flux magnétique, ce qui se traduit par une constante de couple légèrement plus élevée. Celle-ci atteint \(K_T = 1.22\)~Nm/A, contre \(1.14\)~Nm/A pour le moteur de référence, soit une augmentation relative d'environ \(7\,\%\).
 
 \begin{figure}[H]
 	\centering
@@ -45,82 +60,27 @@ La constante de tension induite atteint quant à elle \(K_u = 405.1\ \mathrm{mV/
 
 La constante moteur est de \(K_m = 1.07\ \mathrm{Nm}/\sqrt{\mathrm{W}}\), contre \(1.01\ \mathrm{Nm}/\sqrt{\mathrm{W}}\) pour le moteur de référence. Cette augmentation traduit une amélioration des performances électromagnétiques de la machine, puisqu'un couple plus élevé est produit pour une même perte Joule.
 
-L'augmentation du flux magnétique généré par les aimants entraîne une saturation légèrement plus marquée des tôles du stator. Celle-ci reste toutefois acceptable, l'induction magnétique demeurant inférieure à 1.7~T dans les dents du stator. La figure \ref{fig:inductionmagnetiquemoteurthickmag} présente la répartition de l'induction magnétique dans les tôles et les aimants lors d'un essai en génératrice à vide à 600~tr/min.\\
+% ---------------------------------------------------------------------------
+\subsubsection{Induction dans le fer}
 
-L'entrefer etant plus grand, puisque les aimants ont une perméabilité proche de l'air et non pas du fer. ....
+L'augmentation du flux magnétique généré par les aimants entraîne une saturation légèrement plus marquée des tôles du stator. Celle-ci reste toutefois acceptable, l'induction magnétique demeurant inférieure à 1.7~T dans les dents du stator. La figure \ref{fig:inductionmagnetiquemoteurthickmag} présente la répartition de l'induction magnétique dans les tôles lors d'un essai en génératrice à vide à 600~tr/min.\\
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_thickmag/Induction_magnetique_moteur_thickMag}
+	\includegraphics[width=0.65\linewidth]{../../simus/pics/mot_ref_thickmag/Induction_magnetique_moteur_thickMag}
 	\caption{Induction magnétique dans le fer}
 	\label{fig:inductionmagnetiquemoteurthickmag}
 \end{figure}
 
-Concernant le défluxage, le cas le plus contraignant correspond à un courant de 28.25~A et une vitesse de 2000~tr/min. Dans ces conditions, l'induction minimale dans les aimants atteint 350~mT. Cette valeur reste insuffisante pour permettre l'utilisation d'aimants de classe N35, mais elle autorise le remplacement des aimants N35SH du moteur de référence par des aimants de classe N35M, contenant une quantité réduite de dysprosium. Les simulations montrent qu'une augmentation supplémentaire de l'épaisseur des aimants à 4.5~mm permettrait en revanche d'atteindre une marge de sécurité suffisante pour utiliser des aimants N35 sans ajout de dysprosium.
 
-Cette variante met en évidence qu'une augmentation modérée de l'épaisseur des aimants améliore les performances électromagnétiques du moteur tout en réduisant les besoins en terres rares lourdes. En contrepartie, le défluxage devient légèrement moins efficace, ce qui se traduit par une diminution de la vitesse de base inférieure à \(5\,\%\). Les résultats montrent ainsi qu'une augmentation de l'épaisseur des aimants constitue une solution pertinente pour limiter, voire supprimer, l'utilisation du dysprosium, au prix d'une légère augmentation du volume des aimants et d'une réduction modérée des performances en défluxage.
+% ---------------------------------------------------------------------------
+\subsubsection{Défluxage}
 
-\newpage 
+L'augmentation de l'épaisseur des aimants accroît le flux magnétique qu'ils sont capables de produire. Elle augmente également la réluctance du circuit magnétique, la perméabilité relative des aimants NdFeB étant proche de celle de l'air. Dans le cas étudié, l'augmentation du flux magnétique prédomine toutefois sur celle de la réluctance, ce qui se traduit par un flux plus élevé dans l'entrefer et, par conséquent, dans la machine. %En contrepartie, le défluxage devient plus exigeant, puisqu'un courant $I_d$ négatif plus important est nécessaire pour compenser le flux supplémentaire produit par les aimants.
 
-\begin{tcolorbox}[colback=white,colframe=black,boxrule=0.6pt,left=0mm,right=0mm,top=0mm,bottom=0mm]
-	\centering\textbf{Variante à aimants de 4.5 mm d'épaisseur}\\
-	
-	\begin{minipage}[t]{0.32\textwidth}
-		\centering
-		\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_thickmag/induction_aimants_0A_600rpm_thickmag}}
-		\captionof{figure}{Induction magnétique dans les aimants avec courant nul et 600 rpm}
-		\label{fig:inductionaimants0a600rpmthickmag}
-	\end{minipage}
-	\hfill
-	\begin{minipage}[t]{0.32\textwidth}
-		\centering
-		\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_thickmag/induction_aimants_28_25A_600rpm_thickmag}}
-		\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{\max} = 28.25$ A et 600 rpm}
-		\label{fig:inductionaimants2825a600rpmthickmag}
-	\end{minipage}
-	\hfill
-	\begin{minipage}[t]{0.32\textwidth}
-		\centering
-		\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_thickmag/induction_aimants_28_25A_2000rpm_deflux_thickmag}}
-		\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{\max} = 28.25$ A et 2000 rpm (défluxage)}
-		\label{fig:inductionaimants2825a2000rpmdefluxthickmag}
-	\end{minipage}
-\end{tcolorbox}
+Les figures \ref{fig:caractjdjqj25amm2_2} et \ref{fig:jd-jqthickmag45mm25amm2} présentent les caractéristiques \(J_d\)-\(J_q\) du moteur de référence et de la variante à aimants épaissis. Le point correspondant au défluxage maximal est déplacé vers des valeurs plus négatives de \(J_d\), traduisant la nécessité d'appliquer un courant de défluxage plus important afin de compenser le flux magnétique plus élevé des aimants.
 
-\begin{tcolorbox}[colback=white,colframe=black,boxrule=0.6pt,left=0mm,right=0mm,top=0mm,bottom=0mm]
-	\centering\textbf{Référence avec aimants de 3 mm d'épaisseur}\\
-	
-	\begin{minipage}[t]{0.32\textwidth}
-		\centering
-		\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref/induction_aimants_0A_600rpm_ref}}
-		\captionof{figure}{Induction magnétique dans les aimants avec courant nul et 600 rpm}
-		\label{fig:inductionaimants0a600rpmref}
-	\end{minipage}
-	\hfill
-	\begin{minipage}[t]{0.32\textwidth}
-		\centering
-		\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref/induction_aimants_28_25A_600rpm_ref}}
-		\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{\max} = 28.25$ A et 600 rpm}
-		\label{fig:inductionaimants2825a600rpmref}
-	\end{minipage}
-	\hfill
-	\begin{minipage}[t]{0.32\textwidth}
-		\centering
-		\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref/induction_aimants_28_25A_2000rpm_deflux_ref}}
-		\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{\max} = 28.25$ A et 2000 rpm (défluxage)}
-		\label{fig:inductionaimants2825a2000rpmdefluxref}
-	\end{minipage}
-\end{tcolorbox}
-
-
-
-
-
-
-
-Les figures \ref{fig:caractjdjqj25amm2_2} et \ref{fig:jd-jqthickmag45mm25amm2} présentent les caractéristiques \(J_d\)-\(J_q\) du moteur de référence et de la variante à aimants épaissis. Il apparaît que le point correspondant au défluxage maximal est déplacé vers des valeurs plus négatives de \(J_d\). Ce déplacement traduit la nécessité d'appliquer un courant de défluxage plus important afin de compenser le flux magnétique plus élevé produit par les aimants.
-
-Pour le moteur de référence, le point de fonctionnement en défluxage maximal est atteint pour un courant \(J_d\) d'environ \(-16\)~A, tandis que la variante à aimants épaissis nécessite un courant proche de \(-20\)~A. Ce résultat confirme que l'augmentation du volume des aimants améliore le flux magnétique disponible, mais réduit en contrepartie l'efficacité du défluxage en augmentant le courant nécessaire pour l'affaiblir.\\
+Pour le moteur de référence, le point de fonctionnement correspondant au défluxage maximal est atteint pour un courant \(J_d\) d'environ \(-16\)~A, tandis que la variante à aimants épaissis nécessite un courant proche de \(-20\)~A. Ce résultat confirme que l'augmentation du volume des aimants améliore les performances électromagnétiques de la machine, mais réduit en contrepartie l'efficacité du défluxage en augmentant le courant nécessaire à l'affaiblissement du flux.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -134,7 +94,81 @@ Pour le moteur de référence, le point de fonctionnement en défluxage maximal 
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_thickmag/Jd-Jq_thickmag4_5mm_25A_mm2}
 	\captionof{figure}{Caractéristique $J_d-J_q$ avec densité de courant de 25 A/mm$^2$ pour moteur à aimants de 4.5 mm d'épaisseur}
 	\label{fig:jd-jqthickmag45mm25amm2}
+\end{minipage}\\
+
+Concernant le défluxage, le cas le plus contraignant correspond à un courant de \(28.25\)~A et une vitesse de \(2000\)~tr/min. Dans ces conditions, l'induction moyenne dans les aimants demeure suffisamment élevée pour limiter le risque de démagnétisation. Les simulations montrent qu'avec des aimants de 4~mm d'épaisseur, il devient possible de remplacer les aimants N35SH du moteur de référence par des aimants de classe N35M, contenant une quantité réduite de dysprosium. Une augmentation supplémentaire de l'épaisseur à \(4.5\)~mm permet en revanche d'obtenir une marge suffisante pour utiliser des aimants de classe N35, sans ajout de dysprosium.
+
+% ---------------------------------------------------------------------------
+\subsubsection{Induction dans les aimants}
+
+Cette variante met ainsi en évidence qu'une augmentation modérée de l'épaisseur des aimants constitue une solution efficace pour réduire, voire supprimer, l'utilisation de dysprosium tout en améliorant les performances électromagnétiques du moteur. En contrepartie, le défluxage devient légèrement moins efficace, ce qui se traduit par une diminution de la vitesse de base inférieure à \(5\,\%\). Ce compromis apparaît néanmoins favorable, les gains obtenus sur les performances et la réduction des terres rares lourdes compensant largement cette légère perte de capacité de défluxage.
+
+Les figures \ref{fig:inductionaimants0a600rpmref} à \ref{fig:inductionaimants2825a2000rpmdefluxthickmag} présentent la répartition de l'induction magnétique dans les aimants pour le moteur de référence et la variante équipée d'aimants de \(4.5\)~mm d'épaisseur. Pour chaque configuration, trois conditions de fonctionnement sont étudiées : un fonctionnement en génératrice à vide à \(600\)~tr/min, un fonctionnement à \(600\)~tr/min avec le courant maximal \(I_{\max}=28.25\)~A sans défluxage, puis un fonctionnement à \(2000\)~tr/min avec le même courant maximal en régime de défluxage.
+
+Ces cartes mettent en évidence l'évolution de l'induction magnétique au sein des aimants en fonction des conditions de fonctionnement. Elles montrent notamment que l'augmentation de l'épaisseur des aimants maintient un niveau d'induction plus élevé dans les situations les plus critiques, ce qui éloigne leur point de fonctionnement de la zone de démagnétisation irréversible et explique la possibilité d'utiliser des grades d'aimants moins riches en dysprosium.\\
+
+Référence avec aimants de 3 mm d'épaisseur:\\
+
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref/induction_aimants_0A_600rpm_ref}}
+	\captionof{figure}{Courant $I$ nul et 600 rpm}
+	\label{fig:inductionaimants0a600rpmref}
 \end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref/induction_aimants_28_25A_600rpm_ref}}
+	\captionof{figure}{Courant $I_{\max} = 28.25$ A et 600 rpm}
+	\label{fig:inductionaimants2825a600rpmref}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref/induction_aimants_28_25A_2000rpm_deflux_ref}}
+	\captionof{figure}{Courant $I_{\max} = 28.25$ A et 2000 rpm (défluxage)}
+	\label{fig:inductionaimants2825a2000rpmdefluxref}
+\end{minipage}\\
+
+Variante à aimants de 4.5 mm d'épaisseur:\\
+
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_thickmag/induction_aimants_0A_600rpm_thickmag}}
+	\captionof{figure}{Courant $I$ nul et 600 rpm}
+	\label{fig:inductionaimants0a600rpmthickmag}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_thickmag/induction_aimants_28_25A_600rpm_thickmag}}
+	\captionof{figure}{Courant $I_{\max} = 28.25$ A et 600 rpm}
+	\label{fig:inductionaimants2825a600rpmthickmag}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_thickmag/induction_aimants_28_25A_2000rpm_deflux_thickmag}}
+	\captionof{figure}{Courant $I_{\max} = 28.25$ A et 2000 rpm (défluxage)}
+	\label{fig:inductionaimants2825a2000rpmdefluxthickmag}
+\end{minipage}\\
+
+Selon les résultats obtenus par simulation, l'utilisation d'aimants de 4.5~mm d'épaisseur permet de concevoir le moteur avec des aimants de classe N35, sans ajout de dysprosium, pour des températures de fonctionnement allant jusqu'à \(80^\circ\)C. Dans le cas de fonctionnement le plus contraignant, l'induction minimale dans les aimants reste voisine de \(400\)~mT, offrant une marge suffisante vis-à-vis de la démagnétisation irréversible. Ces résultats permettent ainsi d'établir le tableau \ref{tab:classeaimantsdefluxSansDy}, qui présente les classes d'aimants compatibles en fonction de la température de fonctionnement.\\
+
+\begin{table}[H]
+	\centering
+	
+	\begin{tabular}{| l | l | l | l | l | l | l | l |}
+		\hline
+		Temp. de fonctionnement & 20°C & 60°C & 80°C & 100°C & 120°C & 150°C & 180°C \\
+		\hline
+		Référence & N35 & N35M & N35SH & N35SH & N35UH & N35EH & N35AH \\
+		\hline
+		Aimants épaissis & N35 & N35 & N35 & N35M & N35H & N35UH & N35EH \\
+		\hline
+	\end{tabular}
+	\caption{Classes d’aimants NdFeB compatibles selon la température maximale de fonctionnement avec défluxage} \label{tab:classeaimantsdefluxSansDy}
+\end{table}
 
 
 \newpage
@@ -142,8 +176,23 @@ Pour le moteur de référence, le point de fonctionnement en défluxage maximal 
 
 
 % ---------------------------------------------------------------------------
-\section{Variante avec ferrites}
-Cette variante de moteur repose sur une géométrie exactement identique à celle du moteur de référence mais les aimants en NdFeB ont été remplacés par de la ferrite FB9NF de TDK. Les caractéristiques sont présentées dans le tableau ...
+\subsection{Variante du moteur de référence avec ferrites}
+
+Cette première variante repose sur une géométrie identique à celle du moteur de référence. Les aimants en NdFeB sont uniquement remplacés par des aimants en ferrite FB6N de TDK. L'induction rémanente passe ainsi de \(B_r = 1.17\)~T pour les aimants NdFeB à \(B_r = 0.44\)~T pour les aimants en ferrite. Le matériau FB6N a été sélectionné parmi les différentes ferrites présentées dans le tableau de la figure \ref{fig:ferritestdk} du chapitre \ref{sec:ferrites} consacré à l'état de l'art. La figure \ref{fig:courbebhfb6n} présente la courbe de démagnétisation \(B\)-\(H\) de ce matériau. Celle-ci met en évidence une induction rémanente plus faible que celle des aimants NdFeB, tandis que sa coercivité reste du même ordre de grandeur.\\
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{../../simus/pics/mot_ref_ferrites/CourbeBH_FB6N}
+	\caption{Courbe $B-H$ des aimants FB6N (source: \href{https://product.tdk.com}{https://product.tdk.com})}
+	\label{fig:courbebhfb6n}
+\end{figure}
+
+\newpage
+
+% ---------------------------------------------------------------------------
+\subsubsection{Caractéristique couple--vitesse}
+
+Les caractéristiques couple--vitesse présentées sur les figures \ref{fig:torquevsspeedsansdefluxRefFerrites} et \ref{fig:torquevsspeedavecdefluxRefFerrites} mettent en évidence la dégradation importante des performances lorsque les aimants NdFeB sont remplacés par des aimants en ferrite. Le couple de référence passe ainsi de 6.29~Nm pour le moteur de référence à 2.15~Nm, soit une diminution d'environ 66~\%. Cette baisse s'explique directement par la plus faible induction rémanente des ferrites, qui génèrent un flux magnétique nettement inférieur dans l'entrefer et, par conséquent, un couple électromagnétique plus faible.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -157,13 +206,33 @@ Cette variante de moteur repose sur une géométrie exactement identique à cell
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_ferrites/torque_vs_speed_avec_deflux}
 	\captionof{figure}{Couple en fonction de la vitesse avec défluxage}
 	\label{fig:torquevsspeedavecdefluxRefFerrites}
-\end{minipage}
+\end{minipage}\\
+
+En contrepartie, la vitesse de base augmente sensiblement. Elle passe de 412~tr/min pour le moteur de référence à 853~tr/min pour cette variante. Cette augmentation est directement liée à la diminution du flux magnétique des aimants, qui réduit la constante de tension induite de mouvement \(K_u\). À tension d'alimentation identique, le moteur peut ainsi atteindre des vitesses plus élevées avant que le défluxage ne devienne nécessaire. La vitesse maximale en commande MTPA atteint ainsi 1315~tr/min, contre une valeur nettement plus faible pour le moteur de référence.
+
+
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Constantes du moteur}
+
+Les constantes caractéristiques du moteur sont fortement impactées par le remplacement des aimants NdFeB par des aimants en ferrite. La constante de tension induite de mouvement diminue à \(K_u = 136.9\)~mV/(rad/s), soit une réduction de 64~\%. Cette diminution est directement liée à la baisse du flux magnétique créé par les aimants, conséquence de leur plus faible induction rémanente.
+
+La constante de couple est également fortement réduite et atteint \(K_T = 286\)~mNm/A, soit une diminution de 74~\%. Le moteur produit ainsi un couple nettement plus faible pour un même courant statorique.
+
+Enfin, la constante du moteur s'établit à \(K_m = 253\)~mNm/\(\sqrt{\mathrm{W}}\), ce qui représente une diminution de 75~\% par rapport au moteur de référence. Cette baisse traduit une dégradation importante des performances électromagnétiques globales de la machine, puisqu'un courant plus élevé est désormais nécessaire pour produire un même niveau de couple.
+
+%La constante de tension induite $K_u$ s'élève à 136.9 mV/rad/s soit une diminution de 64~\%.
+%La constante de couple $K_T$ vaut 286 mNm/A soit une diminution de 74~\% également.
+%La constante du moteur $K_m$ vaut 253 mNm/$\sqrt{\text{W}}$ soit une diminution de 75~\%.
+
+
 \newpage
 
 
 
 % ---------------------------------------------------------------------------
-\section{Variante avec grand volume de ferrites}
+\subsection{Variante avec grand volume de ferrites}
 Cette variante repose sur une géométrie similaire à celle de référence, mais les aimants ont un volume conséquent, un angle d'ouverture de 32.5° comme précédemment mais une épaisseur de 10 mm.\\
 
 \begin{minipage}[t]{0.49\textwidth}
@@ -185,7 +254,7 @@ Cette variante repose sur une géométrie similaire à celle de référence, mai
 
 
 % ---------------------------------------------------------------------------
-\section{Variante spoke avec ferrites}
+\subsection{Variante spoke avec ferrites}
 
 
 \begin{minipage}[t]{0.49\textwidth}

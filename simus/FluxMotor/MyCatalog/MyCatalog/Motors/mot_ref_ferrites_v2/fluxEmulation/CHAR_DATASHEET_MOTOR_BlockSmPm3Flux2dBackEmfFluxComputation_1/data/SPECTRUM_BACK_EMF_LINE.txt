@@ -1,0 +1,52 @@
+
+02/07/26 15:30:41
+
+Formula: MAG_FLUX_PH1-MAG_FLUX_PH2
+Parameter on the abscissa: HARMONIC_NUMBER                                      
+Fundamental: 0.013888888888889 Hz                                               
+Calculated harmonics: 15                                                        
+Creation information                                                            
+   Associated curve: CURVE_BACK_EMF_LINE_VS_TIME
+   Period: Half period                                                          
+   Symmetry: Normal                                                             
+   User's harmonics: 15                                                         
+   DC component: Yes                                                            
+   Reference value: Set with respect to the first harmonic                      
+   Amplitude of the harmonic: 100                                               
+
+SPECTRUM_BACK_EMF_LINE
+
+Column labels
+  Column 1 = HARMONIC_NUMBER
+  Column 2 = AMPLITUDE(MAG_FLUX_PH1-MAG_FLUX_PH2)
+  Column 3 = Decibel / Magnitude \\ AMPLITUDE_DB(MAG_FLUX_PH1-MAG_FLUX_PH2) : dB
+  Column 4 = Phase / Phase \\ PHASE(MAG_FLUX_PH1-MAG_FLUX_PH2) : rad
+  Column 5 = Frequency / Frequency \\ FREQUENCY : Hz
+
+Values
+            Column 1            Column 2            Column 3            Column 4            Column 5
+      0.00000000E+00      0.00000000E+00      0.00000000E+00      0.00000000E+00      0.00000000E+00
+      1.00000000E+00      1.60840379E-02      1.00000000E+02      2.09399391E+00      1.38888889E-02
+      2.00000000E+00      0.00000000E+00      1.17936049E+02      0.00000000E+00      2.77777778E-02
+      3.00000000E+00      1.31502247E-06      5.91253809E+01      2.69184562E+00      4.16666667E-02
+      4.00000000E+00      0.00000000E+00      1.17936049E+02      0.00000000E+00      5.55555556E-02
+      5.00000000E+00      8.20704546E-05      7.70779175E+01     -2.00025797E+00      6.94444444E-02
+      6.00000000E+00      0.00000000E+00      1.17936049E+02      0.00000000E+00      8.33333333E-02
+      7.00000000E+00      2.75542723E-06      6.23379386E+01      1.51188732E-01      9.72222222E-02
+      8.00000000E+00      0.00000000E+00      1.17936049E+02      0.00000000E+00      1.11111111E-01
+      9.00000000E+00      5.01410834E-07      5.49379863E+01     -2.03350258E+00      1.25000000E-01
+      1.00000000E+01      0.00000000E+00      1.17936049E+02      0.00000000E+00      1.38888889E-01
+      1.10000000E+01      2.46492211E-05      7.18540811E+01      1.22931016E+00      1.52777778E-01
+      1.20000000E+01      0.00000000E+00      1.17936049E+02      0.00000000E+00      1.66666667E-01
+      1.30000000E+01      6.52243858E-06      6.60801491E+01     -1.37715471E+00      1.80555556E-01
+      1.40000000E+01      0.00000000E+00      1.17936049E+02      0.00000000E+00      1.94444444E-01
+      1.50000000E+01      1.89073235E-05      7.07023497E+01     -2.06902027E+00      2.08333333E-01
+
+Additional information:
+    curve type = evolutive
+    item number = 4
+    1. formula=AMPLITUDE(MAG_FLUX_PH1-MAG_FLUX_PH2), component number=1, scalar by component=1, label=C1, factor convert=1.00000000:0.00,
+    2. formula=AMPLITUDE_DB(MAG_FLUX_PH1-MAG_FLUX_PH2), component number=1, scalar by component=1, label=Decibel / Magnitude, factor convert=1.00000000:0.00,
+    3. formula=PHASE(MAG_FLUX_PH1-MAG_FLUX_PH2), component number=1, scalar by component=1, label=Phase / Phase, factor convert=1.00000000:0.00,
+    4. formula=FREQUENCY, component number=1, scalar by component=1, label=Frequency / Frequency, factor convert=1.00000000:0.00,
+
