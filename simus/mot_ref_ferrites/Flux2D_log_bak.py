@@ -1,6 +1,304 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/MSAP_v1.0_A_THICKER_GEN_OC_FERRITES.FLU')
+loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/mot_ref_ferrites_thickmag_9mm_v1.FLU')
 
-closeProject()
+selectCurrentStep(activeScenario=Scenario['826RPM_5_65A_OMEGABASE'],
+                  parameterValue=['CURRENT=5.65',
+                                  'POS_INI=-4.0',
+                                  'SPEED=826.0',
+                                  'TIME=0.0'])
 
-exit()
+selectCurrentStep(activeScenario=Scenario['600RPM_0A_OMEGABASE'],
+                  parameterValue=['CURRENT=0.0',
+                                  'POS_INI=-4.0',
+                                  'SPEED=600.0',
+                                  'TIME=0.0'])
+
+saveProject()
+
+selectCurrentStep(activeScenario=Scenario['826RPM_5_65A_OMEGABASE'],
+                  parameterValue=['CURRENT=5.65',
+                                  'POS_INI=-4.0',
+                                  'SPEED=826.0',
+                                  'TIME=0.0'])
+
+selectCurrentStep(activeScenario=Scenario['DEFLUX_2000RPM_28_25A'],
+                  parameterValue=['CURRENT=28.25',
+                                  'POS_INI=-19.5',
+                                  'SPEED=2000.0',
+                                  'TIME=0.0'])
+
+displayArrows()
+
+displayIsolines()
+
+displayArrows()
+
+displayIsovalues()
+
+displayIsolines()
+
+displayIsovalues()
+
+displayIsolines()
+
+displayIsovalues()
+
+displayIsolines()
+
+displayIsovalues()
+
+displayIsolines()
+
+displayIsovalues()
+
+displayIsovalues()
+
+displayIsolines()
+
+displayArrows()
+
+displayArrows()
+
+displayIsovalues()
+
+displayArrows()
+
+displayIsovalues()
+
+displayArrows()
+
+displayIsovalues()
+
+displayArrows()
+
+displayIsovalues()
+
+displayIsovalues()
+
+displayArrows()
+
+displayIsolines()
+
+lastInstance = IsolineSpatialGroup(name='ISOLIN_1',
+                    formula='An',
+                    forceVisibility='yes',
+                    smoothValues='yes',
+                    group=[Groupspatial['MAG']])
+
+displayIsolines()
+
+displayArrows()
+
+lastInstance = ArrowSpatialGroup(name='ARROWS_1',
+                  forceVisibility='yes',
+                  group=[Groupspatial['MAG']],
+                  formula='B')
+
+lastInstance = ArrowSpatialGroup(name='ARROWS_2',
+                  forceVisibility='yes',
+                  group=[Groupspatial['1_DOMAIN']],
+                  formula='B')
+
+displayIsovalues()
+
+selectCurrentStep(activeScenario=Scenario['826RPM_5_65A_OMEGABASE'],
+                  parameterValue=['CURRENT=5.65',
+                                  'POS_INI=-4.0',
+                                  'SPEED=826.0',
+                                  'TIME=0.0'])
+
+selectCurrentStep(activeScenario=Scenario['826RPM_5_65A_OMEGABASE'],
+                  parameterValue=['CURRENT=5.65',
+                                  'POS_INI=-4.0',
+                                  'SPEED=826.0',
+                                  'TIME=0.0020338983'])
+
+saveProject()
+
+selectCurrentStep(activeScenario=Scenario['DEFLUX_2000RPM_28_25A'],
+                  parameterValue=['CURRENT=28.25',
+                                  'POS_INI=-19.5',
+                                  'SPEED=2000.0',
+                                  'TIME=0.0'])
+
+displayIsovalues()
+
+displayIsovalues()
+
+displayIsovalues()
+
+selectCurrentStep(activeScenario=Scenario['DEFLUX_2000RPM_28_25A'],
+                  parameterValue=['CURRENT=28.25',
+                                  'POS_INI=-19.5',
+                                  'SPEED=2000.0',
+                                  'TIME=0.00156'])
+
+displayIsovalues()
+
+displayIsovalues()
+
+displayIsovalues()
+
+selectCurrentStep(activeScenario=Scenario['DEFLUX_2000RPM_28_25A'],
+                  parameterValue=['CURRENT=28.25',
+                                  'POS_INI=-19.5',
+                                  'SPEED=2000.0',
+                                  'TIME=0.0'])
+
+selectCurrentStep(activeScenario=Scenario['DEFLUX_2000RPM_28_25A'],
+                  parameterValue=['CURRENT=28.25',
+                                  'POS_INI=-19.5',
+                                  'SPEED=2000.0',
+                                  'TIME=0.00588'])
+
+selectCurrentStep(activeScenario=Scenario['DEFLUX_2000RPM_28_25A'],
+                  parameterValue=['CURRENT=28.25',
+                                  'POS_INI=-19.5',
+                                  'SPEED=2000.0',
+                                  'TIME=1.2E-4'])
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_2',
+                     formula='B',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['MAG']])
+
+saveProject()
+
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\mot_ref_ferrites_thickmag\demag_induction_inverse.png',width=1000,height=350)
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\mot_ref_ferrites_thickmag\demag_induction_inverse.png',width=1500,height=450)
+lastInstance = ArrowSpatialGroup(name='ARROWS_3',
+                  forceVisibility='yes',
+                  group=[Groupspatial['1_DOMAIN']],
+                  formula='B*X')
+
+displayArrows()
+
+displayArrows()
+
+displayArrows()
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_3',
+                     formula='B*X',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['MAG']])
+
+displayArrows()
+
+lastInstance = ArrowSpatialGroup(name='ARROWS_4',
+                  forceVisibility='yes',
+                  group=[Groupspatial['1_DOMAIN']],
+                  formula='B')
+
+saveProject()
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_4',
+                     formula='B*Y',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['MAG']])
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_5',
+                     formula='B*Y',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['1_DOMAIN']])
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_6',
+                     formula='B*X',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['1_DOMAIN']])
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_7',
+                     formula='B',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['1_DOMAIN']])
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_8',
+                     formula='Comp(2,B)',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['1_DOMAIN']])
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_9',
+                     formula='Comp(2,B)',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['MAG']])
+
+displayArrows()
+
+lastInstance = ArrowSpatialGroup(name='ARROWS_5',
+                  forceVisibility='yes',
+                  group=[Groupspatial['MAG']],
+                  formula='Comp(2,B)')
+
+lastInstance = ArrowSpatialGroup(name='ARROWS_6',
+                  forceVisibility='yes',
+                  group=[Groupspatial['MAG']],
+                  formula='Comp(1,B)')
+
+lastInstance = ArrowSpatialGroup(name='ARROWS_7',
+                  forceVisibility='yes',
+                  group=[Groupspatial['MAG']],
+                  formula='Comp(2,B)')
+
+displayArrows()
+
+lastInstance = ArrowSpatialGroup(name='ARROWS_8',
+                  forceVisibility='yes',
+                  group=[Groupspatial['MAG']],
+                  formula='Comp(3,B)')
+
+displayArrows()
+
+lastInstance = ArrowSpatialGroup(name='ARROWS_9',
+                  forceVisibility='yes',
+                  group=[Groupspatial['MAG']],
+                  formula='B')
+
+ArrowSpatialGroup['1_ARROWS_DOMAIN','2_ARROWS_NO_VACUUM','3_ARROWS_VACUUM','4_ARROWS_NO_INFINITE','ARROWS_1','ARROWS_2','ARROWS_3','ARROWS_4','ARROWS_5','ARROWS_6','ARROWS_7','ARROWS_8'].delete()
+IsovalueSpatialGroup['1_ISOVAL_DOMAIN','2_ISOVAL_NO_VACUUM','3_ISOVAL_VACUUM','4_ISOVAL_NO_INFINITE','ISOVAL_1','ISOVAL_2','ISOVAL_3','ISOVAL_4','ISOVAL_5','ISOVAL_6','ISOVAL_7','ISOVAL_8'].delete()
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_1',
+                     formula='Comp(2,B)',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['MAG']])
+
+displayIsolines()
+
+displayIsolines()
+
+displayBrMagnetIsovaluesOnMagnet()
+
+displayBrMagnetArrowsOnMagnet()
+
+displayArrowsOnMagnet()
+
+deleteGraphics()
+
+displayArrows()
+
+displayArrows()
+
+displayArrows()
+
+displayArrows()
+
+lastInstance = ArrowSpatialGroup(name='ARROWS_1',
+                  forceVisibility='yes',
+                  group=[Groupspatial['MAG']],
+                  formula='Comp(3,B)')
+
+displayArrows()
+
+displayIsovalues()
+
+lastInstance = ArrowSpatialGroup(name='ARROWS_2',
+                  forceVisibility='yes',
+                  group=[Groupspatial['MAG']],
+                  formula='B')
+

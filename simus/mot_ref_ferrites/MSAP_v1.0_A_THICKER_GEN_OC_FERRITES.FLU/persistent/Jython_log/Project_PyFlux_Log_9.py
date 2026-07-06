@@ -168,3 +168,92 @@ Scenario['BALAYAGE_ANGLE_INIT'].pilots['SPEED_RPM']=MonoValue(parameter=Variatio
                                                               value=1000.0)
 endMacroTransaction()
 
+#! Sat Jul 04 17:09:08 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/MSAP_v1.0_A_THICKER_GEN_OC_FERRITES.FLU')
+
+result = Scenario['600RPM_28_25A'].clone(name='850RPM_28_25A_OMEGAbase')
+
+startMacroTransaction()
+Scenario['850RPM_28_25A_OMEGABASE'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
+                                                               intervals=[IntervalStepNumber(minValue=0.0,
+                                                                                             maxValue=0.014068,
+                                                                                             stepNumber=51)])
+Scenario['850RPM_28_25A_OMEGABASE'].pilots['POS_INIT']=MonoValue(parameter=VariationParameter['POS_INIT'],
+                                                                 value=-4.0)
+Scenario['850RPM_28_25A_OMEGABASE'].name='853RPM_28_25A_OMEGABASE'
+endMacroTransaction()
+
+startMacroTransaction()
+Scenario['853RPM_28_25A_OMEGABASE'].pilots['SPEED_RPM']=MonoValue(parameter=VariationParameter['SPEED_RPM'],
+                                                                  value=853.0)
+endMacroTransaction()
+
+Scenario['853RPM_28_25A_OMEGABASE'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/MSAP_v1.0_A_THICKER_GEN_OC_FERRITES.FLU')
+
+saveProject()
+
+#! Sat Jul 04 18:03:18 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/MSAP_v1.0_A_THICKER_GEN_OC_FERRITES.FLU')
+
+selectCurrentStep(activeScenario=Scenario['600RPM_5_65A'],
+                  parameterValue=['CURRENT=5.65',
+                                  'POS_INIT=-4.0',
+                                  'SPEED_RPM=600.0',
+                                  'TIME=0.0'])
+
+selectCurrentStep(activeScenario=Scenario['600RPM_5_65A'],
+                  parameterValue=['CURRENT=5.65',
+                                  'POS_INIT=-4.0',
+                                  'SPEED_RPM=600.0',
+                                  'TIME=8.0E-4'])
+
+Scenario['600RPM_28_25A'].delete()
+Scenario['600RPM_5_65A'].delete()
+DeleteAllResults(deletePostprocessingResults='yes')
+
+startMacroTransaction()
+Scenario['853RPM_28_25A_OMEGABASE'].pilots['CURRENT']=MonoValue(parameter=VariationParameter['CURRENT'],
+                                                                value=0.0)
+Scenario['853RPM_28_25A_OMEGABASE'].name='853RPM_OMEGABASE_OC'
+endMacroTransaction()
+
+startMacroTransaction()
+Scenario['BALAYAGE_ANGLE_INIT'].pilots['CURRENT']=MonoValue(parameter=VariationParameter['CURRENT'],
+                                                            value=0.0)
+endMacroTransaction()
+
+Scenario['TENSION_INDUITE_600RPM'].delete()
+startMacroTransaction()
+Scenario['853RPM_OMEGABASE_OC'].pilots['CURRENT']=MonoValue(parameter=VariationParameter['CURRENT'],
+                                                            value=0.0)
+Scenario['853RPM_OMEGABASE_OC'].name='853RPM_OMEGABASE_OC : tension induite et flux aimants'
+endMacroTransaction()
+
+startMacroTransaction()
+Scenario['853RPM_OMEGABASE_OC'].pilots['CURRENT']=MonoValue(parameter=VariationParameter['CURRENT'],
+                                                            value=0.0)
+endMacroTransaction()
+
+Scenario['853RPM_OMEGABASE_OC'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/MSAP_v1.0_A_THICKER_GEN_OC_FERRITES.FLU')
+
+lastInstance = GroupRegionFace(name='Mag',
+                regionface=[RegionFace['MAGNET_10'],
+                            RegionFace['MAGNET_1'],
+                            RegionFace['MAGNET_2'],
+                            RegionFace['MAGNET_3'],
+                            RegionFace['MAGNET_4'],
+                            RegionFace['MAGNET_5'],
+                            RegionFace['MAGNET_6'],
+                            RegionFace['MAGNET_8'],
+                            RegionFace['MAGNET_9'],
+                            RegionFace['MAGNET_7']])
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_1',
+                     formula='B',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['MAG']])
+
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\mot_ref_ferrites\induction_aimants_0A_853RPM.png',width=1000,height=1000)
+saveProject()
+
+saveProject()
+

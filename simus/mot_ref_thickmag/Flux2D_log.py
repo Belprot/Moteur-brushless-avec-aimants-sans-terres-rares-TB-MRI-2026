@@ -3,24 +3,6 @@ loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref_thickmag/MSAP_v1.0_A_THICKE
 
 displayIsovalues()
 
-displayIsovalues()
-
-displayIsovalues()
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-deleteMesh()
-
-meshDomain()
-
-deleteMesh()
-
-meshLines()
-
-deleteMesh()
-
-Point[ALL].setVisible()
-
 closeProject()
 
 exit()

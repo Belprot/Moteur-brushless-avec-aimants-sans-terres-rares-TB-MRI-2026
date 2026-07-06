@@ -176,13 +176,15 @@ Selon les résultats obtenus par simulation, l'utilisation d'aimants de 4.5~mm d
 
 
 % ---------------------------------------------------------------------------
-\subsection{Variante du moteur de référence avec ferrites}
+\subsection{Variante du moteur de référence avec ferrites}\label{sec:var_ref_ferrites}
 
-Cette première variante repose sur une géométrie identique à celle du moteur de référence. Les aimants en NdFeB sont uniquement remplacés par des aimants en ferrite FB6N de TDK. L'induction rémanente passe ainsi de \(B_r = 1.17\)~T pour les aimants NdFeB à \(B_r = 0.44\)~T pour les aimants en ferrite. Le matériau FB6N a été sélectionné parmi les différentes ferrites présentées dans le tableau de la figure \ref{fig:ferritestdk} du chapitre \ref{sec:ferrites} consacré à l'état de l'art. La figure \ref{fig:courbebhfb6n} présente la courbe de démagnétisation \(B\)-\(H\) de ce matériau. Celle-ci met en évidence une induction rémanente plus faible que celle des aimants NdFeB, tandis que sa coercivité reste du même ordre de grandeur.\\
+Cette première variante repose sur une géométrie strictement identique à celle du moteur de référence. Les aimants en NdFeB sont uniquement remplacés par des aimants en ferrite FB6N de TDK, ce qui fait passer l'induction rémanente de \(B_r = 1.17\)~T à \(B_r = 0.44\)~T à 20°C, soit une diminution de 62~\%. Le matériau FB6N, exempt de terres rares, a été sélectionné parmi les ferrites présentées dans le tableau de la figure \ref{fig:ferritestdk} du chapitre \ref{sec:ferrites} consacré à l'état de l'art. Il s'agit de l'une des ferrites dures offrant les meilleures performances actuellement disponibles. La figure \ref{fig:courbebhfb6n} présente la courbe de démagnétisation \(B\)-\(H\) de ce matériau, mettant en évidence une induction rémanente nettement inférieure à celle des aimants NdFeB, tandis que son champ coercitif reste relativement élevé.
+
+L'objectif de cette variante est d'évaluer l'influence du remplacement des aimants NdFeB par des aimants en ferrite, sans modifier la géométrie de la machine. Cette approche permet d'isoler l'effet du matériau magnétique sur les performances électromagnétiques et de quantifier la dégradation des performances engendrée par cette simple substitution. Elle vise également à vérifier que le moteur peut fonctionner sans risque de démagnétisation irréversible. En effet, contrairement aux aimants à base de terres rares, les ferrites présentent une évolution de leurs propriétés magnétiques différente avec la température, leur champ coercitif augmente lorsque la température s'élève, ce qui les rend moins sensibles à la démagnétisation à haute température, mais plus vulnérables à basse température.\\
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.7\linewidth]{../../simus/pics/mot_ref_ferrites/CourbeBH_FB6N}
+	\includegraphics[width=0.8\linewidth]{../../simus/pics/mot_ref_ferrites/CourbeBH_FB6N}
 	\caption{Courbe $B-H$ des aimants FB6N (source: \href{https://product.tdk.com}{https://product.tdk.com})}
 	\label{fig:courbebhfb6n}
 \end{figure}
@@ -192,7 +194,7 @@ Cette première variante repose sur une géométrie identique à celle du moteur
 % ---------------------------------------------------------------------------
 \subsubsection{Caractéristique couple--vitesse}
 
-Les caractéristiques couple--vitesse présentées sur les figures \ref{fig:torquevsspeedsansdefluxRefFerrites} et \ref{fig:torquevsspeedavecdefluxRefFerrites} mettent en évidence la dégradation importante des performances lorsque les aimants NdFeB sont remplacés par des aimants en ferrite. Le couple de référence passe ainsi de 6.29~Nm pour le moteur de référence à 2.15~Nm, soit une diminution d'environ 66~\%. Cette baisse s'explique directement par la plus faible induction rémanente des ferrites, qui génèrent un flux magnétique nettement inférieur dans l'entrefer et, par conséquent, un couple électromagnétique plus faible.\\
+Les caractéristiques couple--vitesse présentées sur les figures \ref{fig:torquevsspeedsansdefluxRefFerrites} et \ref{fig:torquevsspeedavecdefluxRefFerrites} mettent en évidence la dégradation importante des performances lorsque les aimants NdFeB sont remplacés par des aimants en ferrite. Les données du moteur de référence sont de couleur rouge et celles de la variante sont en bleu. Le couple de référence passe ainsi de 6.29~Nm pour le moteur de référence à 2.15~Nm, soit une diminution d'environ 66~\%. Cette baisse s'explique directement par la plus faible induction rémanente des ferrites, qui génèrent un flux magnétique nettement inférieur dans l'entrefer et, par conséquent, un couple électromagnétique plus faible.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -208,7 +210,7 @@ Les caractéristiques couple--vitesse présentées sur les figures \ref{fig:torq
 	\label{fig:torquevsspeedavecdefluxRefFerrites}
 \end{minipage}\\
 
-En contrepartie, la vitesse de base augmente sensiblement. Elle passe de 412~tr/min pour le moteur de référence à 853~tr/min pour cette variante. Cette augmentation est directement liée à la diminution du flux magnétique des aimants, qui réduit la constante de tension induite de mouvement \(K_u\). À tension d'alimentation identique, le moteur peut ainsi atteindre des vitesses plus élevées avant que le défluxage ne devienne nécessaire. La vitesse maximale en commande MTPA atteint ainsi 1315~tr/min, contre une valeur nettement plus faible pour le moteur de référence.
+En contrepartie, la vitesse de base augmente, elle passe de 412~tr/min pour le moteur de référence à 853~tr/min pour cette variante. Cette augmentation est directement liée à la diminution du flux magnétique des aimants, qui réduit la constante de tension induite de mouvement \(K_u\). À tension d'alimentation identique, le moteur peut ainsi atteindre des vitesses plus élevées avant que le défluxage ne devienne nécessaire. La vitesse maximale en commande MTPA atteint ainsi 1315~tr/min, contre une valeur nettement plus faible pour le moteur de référence.
 
 
 
@@ -222,26 +224,80 @@ La constante de couple est également fortement réduite et atteint \(K_T = 286\
 
 Enfin, la constante du moteur s'établit à \(K_m = 253\)~mNm/\(\sqrt{\mathrm{W}}\), ce qui représente une diminution de 75~\% par rapport au moteur de référence. Cette baisse traduit une dégradation importante des performances électromagnétiques globales de la machine, puisqu'un courant plus élevé est désormais nécessaire pour produire un même niveau de couple.
 
-%La constante de tension induite $K_u$ s'élève à 136.9 mV/rad/s soit une diminution de 64~\%.
-%La constante de couple $K_T$ vaut 286 mNm/A soit une diminution de 74~\% également.
-%La constante du moteur $K_m$ vaut 253 mNm/$\sqrt{\text{W}}$ soit une diminution de 75~\%.
+% ---------------------------------------------------------------------------
+\subsubsection{Démagnétisation}
 
+Trois conditions de fonctionnement sont étudiées afin d'évaluer le risque de démagnétisation des aimants en ferrite FB6N. Le premier essai est réalisé à \(600\)~tr/min sans courant statorique (génératrice à vide). Le deuxième est effectué à la vitesse de base \(\Omega_b = 853\)~tr/min avec le courant de référence \(I_{\mathrm{ref}} = 5.65\)~A, sans défluxage. Enfin, le troisième correspond au cas le plus contraignant, avec un fonctionnement en défluxage à la vitesse maximale \(\Omega_{\max} = 2000\)~tr/min sous le courant maximal \(I_{\max}=28.25\)~A.
 
-\newpage
+Dans le premier cas, illustré à la figure \ref{fig:inductionaimants0a853rpm}, l'induction minimale dans les aimants est d'environ \(170\)~mT. Cette valeur, bien que relativement faible pour un fonctionnement sans courant, demeure supérieure au coude de la courbe de démagnétisation à \(20^\circ\mathrm{C}\). Aucun risque significatif de démagnétisation irréversible n'est donc identifié dans cette condition.
+
+Lorsque le moteur est alimenté avec le courant de référence, comme illustré à la figure \ref{fig:inductionaimants565a853rpm}, l'induction minimale atteint environ \(120\)~mT. Cette valeur est déjà inférieur au coude de la courbe de démagnétisation du matériau FB6N, situé aux alentours de \(150\)~mT à \(20^\circ\mathrm{C}\). Le point de fonctionnement se situe donc à la limite inférieur de la zone réversible, ce qui indique une démagnétisation irréversible localisée.
+
+Enfin, le cas le plus sévère correspond au fonctionnement en défluxage à courant maximal, présenté à la figure \ref{fig:inductionaimants2825a2000rpmdeflux}. Dans cette condition, l'induction minimale dans les aimants chute à environ \(20\)~mT. Cette valeur est nettement inférieure au coude de la courbe de démagnétisation, ce qui montre que certaines zones des aimants quittent la zone de fonctionnement réversible. Le risque de démagnétisation irréversible devient donc élevé, en particulier sous courant maximal et en régime de défluxage.\\
+
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_ferrites/induction_aimants_0A_600RPM}}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant nul et 600 rpm}
+	\label{fig:inductionaimants0a853rpm}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_ferrites/induction_aimants_5_65A_853RPM}}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{ref} = 5.65$ A et 853 rpm}
+	\label{fig:inductionaimants565a853rpm}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_ferrites/induction_aimants_28_25A_2000RPM_deflux}}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{\max} = 28.25$ A et 2000 rpm}
+	\label{fig:inductionaimants2825a2000rpmdeflux}
+\end{minipage}
+
+% ---------------------------------------------------------------------------
+\subsubsection{Conclusion}
+
+Cette première variante montre qu'un simple remplacement des aimants NdFeB par des aimants en ferrite, sans modification de la géométrie de la machine, ne constitue pas une solution viable. La diminution importante de l'induction rémanente des aimants entraîne une réduction d'environ 66~\% du couple, ainsi qu'une forte dégradation des constantes électromagnétiques du moteur.
+
+Par ailleurs, l'étude de la démagnétisation met en évidence que les points de fonctionnement atteignent des zones situées au-delà du coude de la courbe de démagnétisation du matériau FB6N lors des pics de courant. Cette configuration présente donc un risque élevé de démagnétisation irréversible.
 
 
 
 % ---------------------------------------------------------------------------
 \subsection{Variante avec grand volume de ferrites}
-Cette variante repose sur une géométrie similaire à celle de référence, mais les aimants ont un volume conséquent, un angle d'ouverture de 32.5° comme précédemment mais une épaisseur de 10 mm.\\
 
-\begin{figure}
+La variante présentée dans la section \ref{sec:var_ref_ferrites} n'étant pas viable, une nouvelle approche est étudiée en conservant la même géométrie du moteur tout en augmentant le volume des aimants en ferrite. Cette variante est illustrée à la figure \ref{fig:vuemoteurrefferritesthickmag}. L'épaisseur des aimants est portée à 9~mm afin d'augmenter le flux magnétique produit et, par conséquent, les performances électromagnétiques de la machine tout en faisant monter le point de fonctionnement.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.4\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/vue_moteur}
+	\caption{Vue d'ensemble du moteur}
+	\label{fig:vuemoteurrefferritesthickmag}
+\end{figure}
+
+Cette épaisseur résulte d'une étude paramétrique au cours de laquelle des aimants d'épaisseur comprise entre 5 et 12~mm ont été simulés en mode MTPA avec le courant de référence $I_{ref}=5.65$ A. Les résultats obtenus sont présentés à la figure \ref{fig:choixepaimants}, l'épaisseur de 9 mm étant mise en évidence. Le critère de sélection retenu correspond au point à partir duquel l'augmentation du couple devient relativement faible au regard de l'augmentation du volume des aimants. Une épaisseur de 9~mm constitue ainsi un compromis pertinent entre les performances obtenues et la quantité de matériau magnétique utilisée.\\
+
+\begin{figure}[H]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/ChoixEpAimants}
-	\caption{}
+	\caption{Caractéristique couple-vitesse pour différentes épaisseur d'aimants}
 	\label{fig:choixepaimants}
 \end{figure}
 
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Caractéristique couple--vitesse}
+
+Les figures \ref{fig:torquevsspeedsansdefluxgrosvol} et \ref{fig:torquevsspeedavecdefluxgrosvol} présentent les caractéristiques couple--vitesse obtenues avec et sans défluxage. Le moteur de référence est représenté en rouge, tandis que la variante à aimants ferrites de 10~mm d'épaisseur est représentée en bleu. La variante précédente, équipée d'aimants ferrites de 3~mm d'épaisseur, est également ajoutée en vert afin de mettre en évidence l'influence de l'augmentation du volume d'aimants.
+
+À courant de référence, le couple atteint \(2.65\)~Nm, contre \(2.46\)~Nm pour la variante à aimants ferrites de 3~mm, soit une augmentation relative de \(7.7\,\%\). Cette amélioration reste faible au regard de l'augmentation importante du volume d'aimants. En effet, l'épaisseur des aimants est ici multipliée par trois, mais le couple ne progresse que faiblement. Par rapport au moteur de référence à aimants NdFeB, le couple reste inférieur de \(57.8\,\%\).
+
+Ce résultat met en évidence les limites d'une simple augmentation du volume d'aimants ferrites en surface. Bien que l'épaisseur supplémentaire permette d'augmenter légèrement le flux magnétique, une part importante de ce flux ne contribue pas efficacement au couple utile. Cette limitation peut s'expliquer par l'augmentation de la réluctance associée à l'épaisseur des aimants, par les fuites magnétiques et par une exploitation moins favorable du circuit magnétique.\\ %Ainsi, l'augmentation du volume d'aimants conduit rapidement à des gains décroissants.
+
+%La comparaison des caractéristiques couple--vitesse montre donc que cette solution améliore légèrement les performances par rapport à la variante ferrite initiale, mais reste très éloignée du moteur de référence. Elle ne constitue donc pas une solution suffisante pour compenser la faible induction rémanente des ferrites dans une topologie à aimants montés en surface.
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -255,11 +311,81 @@ Cette variante repose sur une géométrie similaire à celle de référence, mai
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/torque_vs_speed_avec_deflux}
 	\captionof{figure}{Couple en fonction de la vitesse avec défluxage}
 	\label{fig:torquevsspeedavecdefluxgrosvol}
+\end{minipage}\\
+
+% ---------------------------------------------------------------------------
+\subsubsection{Constantes du moteur}
+
+Les constantes caractéristiques du moteur sont fortement impactées par le remplacement des aimants NdFeB par des aimants en ferrite. La constante de tension induite de mouvement diminue à \(K_u = xxx9\)~mV/(rad/s), soit une réduction de xx~\%. Cette diminution est directement liée à la baisse du flux magnétique créé par les aimants, conséquence de leur plus faible induction rémanente.
+
+La constante de couple est également fortement réduite et atteint \(K_T = xxx\)~mNm/A, soit une diminution de xx~\%. Le moteur produit ainsi un couple nettement plus faible pour un même courant statorique.
+
+Enfin, la constante du moteur s'établit à \(K_m = xxx\)~mNm/\(\sqrt{\mathrm{W}}\), ce qui représente une diminution de xx~\% par rapport au moteur de référence. Cette baisse traduit une dégradation importante des performances électromagnétiques globales de la machine, puisqu'un courant plus élevé est désormais nécessaire pour produire un même niveau de couple.
+
+% ---------------------------------------------------------------------------
+\subsubsection{Démagnétisation}
+
+Concernant le démagnétisation des aimants lors du fonctionnement du moteur, les trois cas étudiés sont affichés sur les figures \ref{fig:inductionaimants9mm600rpm0a}, \ref{fig:inductionaimants9mm826rpm565a} et \ref{fig:inductionaimants9mmdeflux2000rpm2825a}. 
+
+Dans le premier cas, en génératrice à vide et 600 tr/min, l'induction interne au aimant diminue jusqu'à une valeur de 220 mT, ce qui indique par rapport au cas de 3 mm une amélioration dans ce sens, l'induction magnétique était de 170 mT soit une augmentation de 29.4~\%.
+
+Dans le second  cas ou le moteur est alimenté au courant de référence, l'induction descend jusqu'à 200 mT de manière ponctuelle. Valeur toujours au dessus du coude de la courbe 20°C de la ferrites FB6N.
+
+Dans le dernier cas, en défluxage, l'induction diminue à un tel point que le champ s'inverse dans certaines zones. Donc la valeur minimale est inférieur à 0 T.
+
+
+
+Concernant la tenue à la démagnétisation des aimants, trois conditions de fonctionnement sont analysées. Les répartitions d'induction correspondantes sont présentées aux figures \ref{fig:inductionaimants9mm600rpm0a}, \ref{fig:inductionaimants9mm826rpm565a} et \ref{fig:inductionaimants9mmdeflux2000rpm2825a}.
+
+Dans le premier cas, correspondant à un fonctionnement en génératrice à vide à 600~tr/min, l'induction minimale dans les aimants atteint environ \(220\)~mT. Cette valeur montre une amélioration par rapport à la variante équipée d'aimants de 3~mm d'épaisseur, pour laquelle l'induction minimale était d'environ \(170\)~mT. L'augmentation relative est ainsi de \(29.4\,\%\), ce qui indique que l'accroissement de l'épaisseur des aimants permet de déplacer leur point de fonctionnement vers une zone plus favorable.
+
+Dans le second cas, lorsque le moteur est alimenté avec le courant de référence, l'induction minimale descend ponctuellement jusqu'à environ \(200\)~mT. Cette valeur reste supérieure au coude de la courbe de démagnétisation du matériau FB6N à \(20^\circ\mathrm{C}\). Le fonctionnement à courant de référence ne présente donc pas de risque significatif de démagnétisation irréversible, même si certaines zones des aimants restent plus sollicitées.
+
+En revanche, le dernier cas, correspondant au fonctionnement en défluxage à courant maximal, met en évidence une situation critique. L'induction dans certaines zones des aimants devient inférieure à \(0\)~T, ce qui signifie que le champ local s'inverse par rapport à la direction d'aimantation, illustration sur la figure \ref{fig:demaginductioninverse}. Ces zones quittent donc largement la zone de fonctionnement réversible du matériau. Malgré l'augmentation importante de l'épaisseur des aimants, cette variante reste ainsi exposée à un risque élevé de démagnétisation irréversible en régime de défluxage sévère.\\
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/demag_induction_inverse}
+	\caption{Vecteurs d'induction magnétique dans un des aimants}
+	\label{fig:demaginductioninverse}
+\end{figure}
+
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/induction_aimants_9mm_600rpm_0A}}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant nul et 600 rpm}
+	\label{fig:inductionaimants9mm600rpm0a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/induction_aimants_9mm_826rpm_5_65A}}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{ref} = 5.65$ A et 826 rpm}
+	\label{fig:inductionaimants9mm826rpm565a}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/induction_aimants_9mm_deflux_2000rpm_28_25A}}
+	\captionof{figure}{Induction magnétique dans les aimants en défluxage avec courant $I_{\max} = 28.25$ A et 2000 rpm}
+	\label{fig:inductionaimants9mmdeflux2000rpm2825a}
 \end{minipage}
 
+
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Conclusion}
+
+Cette variante montre que l'augmentation de l'épaisseur des aimants en ferrite montés en surface permet d'améliorer le point de fonctionnement des aimants dans les cas faiblement sollicités. En fonctionnement à vide, l'induction minimale passe ainsi d'environ \(170\)~mT pour la variante à aimants de 3~mm à \(220\)~mT pour cette variante, ce qui traduit une meilleure marge vis-à-vis du coude de la courbe de démagnétisation. De même, au courant de référence, l'induction minimale reste supérieure au coude de la courbe \(B\)-\(H\) du matériau FB6N à \(20^\circ\mathrm{C}\), ce qui indique que le fonctionnement nominal ne présente pas de risque immédiat de démagnétisation irréversible.
+
+Cependant, cette amélioration reste insuffisante dans les conditions les plus sévères. En régime de défluxage à courant maximal, l'induction devient localement négative dans certaines zones des aimants. Ce résultat confirme que l'augmentation du volume des aimants ne permet pas, à elle seule, de garantir la tenue à la démagnétisation dans une topologie à aimants montés en surface. L'article \cite{Petrov2017} montre qu'un moteur à aimants permanants en ferrites en surface peut être viable mais uniquement si la conception est adaptée: grand diamètre d’entrefer, grand nombre de pôles, épaisseur des aimants importante et application où le volume n’est pas trop contraignant.
+
+Cette limitation est cohérente avec les observations rapportées dans la littérature. Dans les machines synchrones à aimants en surface, la réaction magnétique d'induit peut appliquer une force magnétomotrice démagnétisante importante sur les aimants, en particulier lorsque le courant statorique est élevé ou lorsque la machine fonctionne en défluxage. L'article \cite{Jeong2022} montre notamment que cette sollicitation est particulièrement critique au bord de fuite des aimants, où la démagnétisation est la plus susceptible d'apparaître sous l'effet combiné du courant et du déplacement du point de fonctionnement sur la courbe \(B\)-\(H\). Ils montrent également qu'en régime de défluxage, la présence d'un courant \(I_d\) négatif renforce la composante démagnétisante appliquée aux aimants montés en surface.
+
+Ainsi, malgré l'amélioration observée à vide et au courant de référence, cette variante ne peut pas être considérée comme viable pour remplacer directement les aimants NdFeB dans les mêmes conditions de fonctionnement. Le problème principal ne provient donc pas uniquement d'un manque de volume d'aimant, mais aussi de l'exposition directe des aimants ferrites en surface à la réaction d'induit. Une topologie rotorique différente, telle qu'une structure à aimants enterrés ou à concentration de flux, apparaît donc nécessaire afin de mieux protéger les aimants et d'exploiter plus efficacement les ferrites.
+
 \newpage
-
-
 
 % ---------------------------------------------------------------------------
 \subsection{Variante spoke avec ferrites}
