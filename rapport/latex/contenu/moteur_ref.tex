@@ -871,29 +871,31 @@ Cette valeur est ensuite comparée à celle obtenue avec de la caractéristique 
 
 
 
-\paragraph{Choix du grade d’aimant NdFeB}\label{par:gradeAimant}
+\paragraph{Induction dans les aimants sans défluxage}\label{par:gradeAimant}
 
-Le choix du grade des aimants est réalisé en considérant une situation de surcharge sévère, sans stratégie de défluxage. Le dimensionnement est basé sur l’obtention du couple pic en régime transitoire, notamment lors du démarrage, défini par :
+L'analyse de l'induction dans les aimants permet de déterminer le grade minimal nécessaire en fonction des conditions de fonctionnement du moteur. L'objectif est de garantir une marge suffisante vis-à-vis de la démagnétisation irréversible sur l'ensemble de la plage d'utilisation de la machine.
+
+Dans un premier temps, le choix du grade des aimants est réalisé en considérant une situation de surcharge sévère, sans stratégie de défluxage. Ce cas correspond à l'obtention du couple pic en régime transitoire, notamment lors du démarrage, pour un courant défini par :
 \[
-I = 5\, I_{\mathrm{ref}}.
+I = 5\cdot I_{\mathrm{ref}}.
 \]
 
-Cette condition représente un scénario extrême permettant d’évaluer la tenue des aimants face à une réaction d’induit importante susceptible d’entraîner une réduction locale du champ dans les aimants.
+Cette condition représente un scénario particulièrement contraignant, car le courant statorique élevé engendre une forte réaction d'induit. Celle-ci peut s'opposer localement à l'aimantation des aimants et provoquer une diminution de l'induction dans certaines zones.
 
-La figure~\ref{fig:inductionaimants} présente la distribution de l’induction magnétique dans les aimants pour ce régime de fonctionnement à 600 tr/min. Une valeur minimale de l’ordre de $B_{min} \approx 0.2~\text{T}$ est observée dans certaines zones localisées.
+La figure~\ref{fig:inductionaimants} présente la répartition de l'induction magnétique dans les aimants pour ce régime de fonctionnement à 600~tr/min. Une induction minimale de l'ordre de \(B_{\min} \approx 0.2~\mathrm{T}\) est observée dans certaines zones localisées des aimants.
 
-L’analyse consiste à vérifier que le point de fonctionnement des aimants reste suffisamment éloigné de la zone de coude de la caractéristique de désaimantation \(B(H)\), associée à l’apparition de phénomènes irréversibles de démagnétisation. La figure~\ref{fig:N35Hcontrolzoom} permet de comparer ce point de fonctionnement à la courbe du matériau à température élevée.
+L'analyse consiste alors à vérifier que ce point de fonctionnement reste suffisamment éloigné du coude de la courbe de désaimantation \(B(H)\), associé à l'apparition d'une démagnétisation irréversible. La figure~\ref{fig:N35Hcontrolzoom} permet de comparer l'induction minimale obtenue par simulation avec la courbe de désaimantation du matériau à température élevée.
 
-À l’issue de cette analyse, le grade minimal d’aimant NdFeB garantissant l’absence de risque de démagnétisation dans les conditions étudiées est le grade N35H. Les grades compatibles en fonction de la température maximale d’utilisation sont synthétisés dans le tableau~\ref{tab:classeaimants}.\\
+À l'issue de cette analyse, le grade N35H est retenu comme grade minimal permettant de garantir une marge suffisante vis-à-vis de la démagnétisation dans les conditions étudiées. Les grades compatibles en fonction de la température maximale d'utilisation sont synthétisés dans le tableau~\ref{tab:classeaimants}.
 
-\begin{minipage}[t]{0.5\textwidth}
+\begin{minipage}[t]{0.49\textwidth}
 	\centering
 	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants_}}
-	\captionof{figure}{Champ d'induction dans les aimants à $I = 5 \cdot I_{ref}$ et $\gamma = 0$}
+	\captionof{figure}{Champ d'induction dans les aimants à $I = 5 \cdot I_{ref} = 28.25$ A}
 	\label{fig:inductionaimants}
 \end{minipage}
 \hfill
-\begin{minipage}[t]{0.5\textwidth}
+\begin{minipage}[t]{0.49\textwidth}
 	\centering
 	\boxed{\includegraphics[width=0.95\linewidth]{../../documentation_produite/N35H_control_zoom_}}
 	\captionof{figure}{Caractéristique \(B(H)\) du N35H (source: \href{https://www.arnoldmagnetics.com}{https://www.arnoldmagnetics.com})}
@@ -1311,35 +1313,67 @@ La figure \ref{fig:defluxmtpamtpvcouplevitesse} montre la caractéristique coupl
 Les détails des calculs ne sont pas précisés ici, car ils n’apportent pas d’informations supplémentaires pertinentes à la lecture des résultats de simulation. Ils servent uniquement à comprendre les logiques utilisées par le logiciel de commande, dans ce cas-ci FluxMotor.
 
 
-
-
-
-\newpage
-
-
 % ---------------------------------------------------------------------------
 \subsubsection{Simulation FluxMotor}
 
 % ---------------------------------------------------------------------------
 \paragraph{Tension induite de mouvement}
 
-La tension induite de mouvement obtenue via la simulation FluxMotor est égale à $K_u = 0.9398$ V/rad/s, exprimée en tension de ligne et en valeur crête. Afin de comparer cette valeur avec celle obtenue sous Flux2D, il est nécessaire de la convertir en tension de phase et en valeur efficace (RMS).
+La tension induite de mouvement obtenue via la simulation FluxMotor est égale à $K_u = 939.8$ mV/rad/s, exprimée en tension de ligne et en valeur crête. Afin de comparer cette valeur avec celle obtenue sous Flux2D, il est nécessaire de la convertir en tension de phase et en valeur efficace (RMS).
 
 \begin{equation}
 	K_{u,\mathrm{phase,eff}} = K_{u,\mathrm{ligne,pic}} \cdot \frac{1}{\sqrt{2}\sqrt{3}}
 \end{equation}
 
-Ainsi, \(K_{u,\mathrm{RMS,phase}} = 383.7\ \mathrm{mV/(rad/s)}\). Cette valeur est très proche de celle obtenue avec Flux2D, ce qui confirme la cohérence entre les deux modèles. L'erreur relative n'est que de \(0.3\,\%\). Les constantes de couple \(K_T\) et du moteur \(K_m\) présentent également des valeurs très proches de celles déterminées sous Flux2D, validant ainsi la concordance des résultats obtenus avec les deux outils de simulation.
+Ainsi, \(K_{u,\mathrm{RMS,phase}} = 383.7\ \mathrm{mV/rad/s}\). Cette valeur est très proche de celle obtenue avec Flux2D, ce qui confirme la cohérence entre les deux modèles. L'erreur relative n'est que de \(0.3\,\%\). Les constantes de couple \(K_T\) et du moteur \(K_m\) présentent également des valeurs très proches de celles déterminées sous Flux2D, validant ainsi la concordance des résultats obtenus avec les deux outils de simulation.
+
+\newpage
 
 
 % ---------------------------------------------------------------------------
-\paragraph{Défluxage}
+\paragraph{Induction dans les aimants avec défluxage}
 
-Comme dans la partie \ref{par:gradeAimant}, le grade des aimants doit être pris en compte lors du défluxage afin d’éviter une démagnétisation irréversible. Les tableaux \ref{tab:Bmin_defluxagemethode1} et \ref{tab:Bmin_defluxagemethode2} illustrent les différentes valeurs d’induction magnétique minimale retenues dans les aimants lorsque le défluxage est appliqué.
+Comme dans la section \ref{par:gradeAimant}, le grade des aimants doit également être pris en compte lors du fonctionnement en défluxage afin d'éviter tout risque de démagnétisation irréversible. Les tableaux \ref{tab:Bmin_defluxagemethode1} et \ref{tab:Bmin_defluxagemethode2} présentent les valeurs minimales d'induction magnétique retenues dans les aimants lorsque la stratégie de défluxage est appliquée.
 
-Deux méthodes différentes ont été mises en œuvre afin d’obtenir une double validation des résultats. La première est réalisée de manière graphique, en analysant les dégradés de couleur de l’induction magnétique dans les aimants. La seconde consiste à ajouter un capteur d’induction au centre de l’aimant afin d’obtenir la valeur minimale du module de l’induction sur une période complète. 
+Deux méthodes complémentaires ont été mises en œuvre afin de consolider l'analyse. La première méthode repose sur une analyse graphique des cartes d'induction magnétique dans les aimants. Elle permet d'obtenir une vue d'ensemble de la répartition de l'induction dans le moteur et d'identifier les zones les plus sollicitées lors du défluxage.
 
-Le champ de défluxage n’étant pas suffisamment intense pour inverser l’aimantation, le module d’induction peut être exploité comme indicateur pertinent.
+Cette méthode présente toutefois une limite importante. En effet, le dégradé de couleur représente le module de l'induction magnétique, et non sa composante suivant la direction d'aimantation de l'aimant. Or, pour l'étude de la démagnétisation, c'est principalement cette composante qui doit être considérée. Un contrôle de l'orientation des vecteurs d'induction est donc nécessaire afin de vérifier qu'aucune inversion locale du champ n'apparaît dans les aimants.
+
+Cette analyse vectorielle permet de mettre en évidence les zones les plus critiques, notamment lorsque le défluxage est important. Dans ces conditions, la réaction d'induit peut modifier fortement l'orientation locale du champ magnétique, voire l'opposer à la direction d'aimantation dans certaines zones.\\
+
+La seconde méthode consiste à extraire l'induction magnétique le long de trois tracés définis dans l'aimant, comme illustré à la figure \ref{fig:tracemesureinduction}. L'induction est extraite selon la normale au chemin, ce qui permet de considérer uniquement la composante colinéaire à la direction d'aimantation de l'aimant. Cette approche présente l'avantage de conserver le signe de l'induction et permet ainsi d'identifier clairement les zones où le champ magnétique s'oppose à l'aimantation.
+
+Les trois tracés sont positionnés respectivement sur la partie extérieure, au centre et sur la partie intérieure de l'aimant. Cette méthode permet donc de représenter, sous forme de courbes, l'évolution de l'induction dans l'épaisseur de l'aimant et de comparer les niveaux atteints selon la position considérée.
+
+Il convient toutefois de préciser que la direction d'aimantation n'est pas strictement radiale. Cette approximation a cependant une influence limitée sur les résultats. À l'extrémité de l'aimant, l'écart maximal lié à cette hypothèse est estimé à environ \(4\,\%\), selon :
+\[
+\left(1-\cos(16.25^\circ)\right)\cdot 100 \approx 4\,\%.
+\]
+Cette erreur reste suffisamment faible pour que la méthode soit considérée comme pertinente dans le cadre de l'analyse de la démagnétisation.\\
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/trace_mesure_induction}
+	\caption{Illustration des trois tracés de mesure d'induction}
+	\label{fig:tracemesureinduction}
+\end{figure}
+
+\newpage
+
+La figure \ref{fig:analysemethode22825a2000rpm} présente les valeurs d'induction extraites aux différents points de mesure positionnés sur les aimants. Ces points parcourent l'ensemble de la zone analysée et permettent de suivre l'évolution locale de l'induction lors d'un fonctionnement en défluxage avec un courant maximal de \(28.25\)~A.
+
+La zone rouge représente le domaine d'induction à ne pas atteindre pour un aimant de grade N35, 150 mT. Un passage dans cette zone indique que certaines régions de l'aimant se rapprochent de la limite de fonctionnement réversible, ce qui laisse présager un risque de démagnétisation irréversible.
+
+La valeur la plus faible sortie de ce graphe correspond à -160 mT.\\
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref/analysemethode2_28_25A_2000rpm}
+	\caption{Induction magnétique dans les aimants en fonction de la position de mesure}
+	\label{fig:analysemethode22825a2000rpm}
+\end{figure}
+
+Les résultats obtenus avec la première méthode d'analyse sont présentés dans le tableau \ref{tab:Bmin_defluxagemethode1}, tandis que ceux issus de la seconde méthode sont regroupés dans le tableau \ref{tab:Bmin_defluxagemethode2}.
 
 \begin{table}[H]
 	\centering
@@ -1363,10 +1397,12 @@ Le champ de défluxage n’étant pas suffisamment intense pour inverser l’aim
 		2000 & -- & -- & 0.38 & 0.23 & 0.12 \\
 		\hline
 	\end{tabular}
-	\caption{Induction magnétique minimale en [T] dans les aimants $B_{\mathrm{min}}$ en fonction de la vitesse de rotation et de la densité de courant en défluxage}
+	\caption{Induction magnétique minimale en [T] dans les aimants $B_{\mathrm{min}}$ salon méthode d'analyse n1}
 	\label{tab:Bmin_defluxagemethode1}
 \end{table}
 
+
+Comme les points de fonctionnement en défluxage à 1000, 1500 et 2000 tr/min se superposent, seul le cas à 2000 tr/min à été étudié avec la méthode d'analyse n2.\\
 
 \begin{table}[H]
 	\centering
@@ -1376,27 +1412,26 @@ Le champ de défluxage n’étant pas suffisamment intense pour inverser l’aim
 			|>{\centering\arraybackslash}m{1.5cm}
 			|>{\centering\arraybackslash}m{1.5cm}
 			|>{\centering\arraybackslash}m{1.5cm}
+			|>{\centering\arraybackslash}m{1.5cm}
 			|>{\centering\arraybackslash}m{1.5cm}|}
 		\hline
 		\multirow{2}{*}{\centering $N$ [rpm]} &
-		\multicolumn{5}{c|}{$J$ [A/mm$^2$]} \\
-		\cline{2-6}
-		& 5 & 10 & 15 & 20 & 25 \\
+		\multicolumn{6}{c|}{$J$ [A/mm$^2$]} \\
+		\cline{2-7}
+		& 0 & 5 & 10 & 15 & 20 & 25 \\
 		\hline
-		700 & -- & 0.492 & 0.403 & 0.263 & 0.145 \\
+		412 & -- & 0.508 & -- & -- & -- & -- \\
 		\hline
-		1000 & -- & 0.495 & 0.406 & 0.262 & 0.145 \\
+		600 & 0.555 & -- & -- & -- & -- & -- \\
 		\hline
-		1500 & -- & -- & 0.406 & 0.261 & 0.144 \\
-		\hline
-		2000 & -- & -- & 0.407 & 0.261 & 0.144 \\
+		2000 & -- & -- & -- & 0.385 & 0.256 & 0.160 \\
 		\hline
 	\end{tabular}
-	\caption{Induction magnétique minimale en [T] dans les aimants $B_{\mathrm{min}}$ en fonction de la vitesse de rotation et de la densité de courant en défluxage}
+	\caption{Induction magnétique minimale en [T] dans les aimants $B_{\mathrm{min}}$ salon méthode d'analyse n2}
 	\label{tab:Bmin_defluxagemethode2}
 \end{table}
 
-Lorsque le moteur est soumis à une densité de courant de \(J = 25\,\mathrm{A/mm^2}\) en régime de défluxage, le grade requis pour les aimants diffère de celui déterminé précédemment. Les contraintes électromagnétiques supplémentaires induites par ce fonctionnement conduisent à une réévaluation du choix des matériaux. 
+D'après les analyses effectués, lorsque le moteur est soumis à une densité de courant de \(J = 25\,\mathrm{A/mm^2}\) en régime de défluxage, le grade requis pour les aimants diffère de celui déterminé précédemment dans la section \ref{par:gradeAimant}. En effet, les contraintes électromagnétiques supplémentaires induites par ce fonctionnement conduisent à une réévaluation du choix des matériaux. 
 
 Les classes d’aimants retenues dans ce contexte sont présentées dans le tableau \ref{tab:classeaimantsdeflux}, qui constitue une mise à jour du tableau \ref{tab:classeaimants}. Dans ce cas, seule la classe d’aimant définie à \(60^\circ\mathrm{C}\) est modifiée, nécessitant une teneur plus élevée en dysprosium afin de garantir la tenue magnétique aux conditions de défluxage.\\
 
@@ -1443,7 +1478,7 @@ Il convient toutefois de noter que la valeur minimale de \(37.298\,\mathrm{mT}\)
 	\label{fig:inductionaimants2825a2000rpm}
 \end{minipage}
 
-\newpage
+
 
 % ---------------------------------------------------------------------------
 \paragraph{Points de fonctionnement}
@@ -1740,7 +1775,14 @@ Les principaux paramètres électromécaniques du moteur sont regroupés dans la
 	\label{fig:torquevsspeedavecdefluxfichetech}
 \end{minipage}\\
 
-PEUT ETRE AJOUTER LE MOTEUR EN SCHEMA
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{../../simus/pics/mot_ref/moteur_ref_plan}
+	\caption{Plan du moteur vue de face}
+	\label{fig:moteurrefplan}
+\end{figure}
 
 \newpage
 
