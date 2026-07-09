@@ -5,35 +5,35 @@
   <structuraldata>
     <null_PART_LIBRARY>
       <type>FmIoMonostring</type>
-      <uuid>76ecbc11-e356-41ff-8fb9-045ada8842fa</uuid>
+      <uuid>cc49ec84-0581-4c34-ba55-a05f229dc625</uuid>
       <parentKey />
       <ioName>PART_LIBRARY</ioName>
       <string>ims_Ring</string>
     </null_PART_LIBRARY>
     <null_PART_NAME>
       <type>FmIoMonostring</type>
-      <uuid>c1100e02-02bb-4564-a21d-468308bb4c56</uuid>
+      <uuid>fa2c6332-80a1-4982-9ee6-7647184f6ade</uuid>
       <parentKey />
       <ioName>PART_NAME</ioName>
       <string>ims_Ring_02A</string>
     </null_PART_NAME>
     <null_PART_MAGNET_MATERIAL>
       <type>FmIoMonostring</type>
-      <uuid>c10c67e8-c480-42fa-b90a-4ddacb11da67</uuid>
+      <uuid>acec3ce7-a4ce-4911-b5ae-ab5de794f16b</uuid>
       <parentKey />
       <ioName>PART_MAGNET_MATERIAL</ioName>
       <string>USER.FB6N</string>
     </null_PART_MAGNET_MATERIAL>
     <null_PART_MAGNETIC_CIRCUIT_MATERIAL>
       <type>FmIoMonostring</type>
-      <uuid>59bc12b3-54c1-4f24-a832-d41f4681c016</uuid>
+      <uuid>16b93186-cf40-4308-8621-a368234976c6</uuid>
       <parentKey />
       <ioName>PART_MAGNETIC_CIRCUIT_MATERIAL</ioName>
       <string>USER.ST52_IRON</string>
     </null_PART_MAGNETIC_CIRCUIT_MATERIAL>
     <null_MAGNET_TYPE>
       <type>FmIoEnum</type>
-      <uuid>e3bbf040-c96e-4ff1-bfe4-e8e888a115bc</uuid>
+      <uuid>1e6e4112-9f91-48e0-b588-88c0f59ce223</uuid>
       <parentKey />
       <ioName>MAGNET_TYPE</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -53,14 +53,14 @@
     </null_MAGNET_TYPE>
     <null_PART_CONDUCTOR_MATERIAL>
       <type>FmIoMonostring</type>
-      <uuid>ce73b28a-72bc-47c5-a6f3-26ab926fe70f</uuid>
+      <uuid>6e56b2d2-5f0d-4e12-959f-6ff9b6c2582f</uuid>
       <parentKey />
       <ioName>PART_CONDUCTOR_MATERIAL</ioName>
       <string>REF.Copper</string>
     </null_PART_CONDUCTOR_MATERIAL>
     <null_SLOT_TYPE>
       <type>FmIoEnum</type>
-      <uuid>bb263a4d-06f3-48e0-877c-06e3458c1178</uuid>
+      <uuid>307859f6-e2e7-4335-b987-421e13500ea0</uuid>
       <parentKey />
       <ioName>SLOT_TYPE</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -80,7 +80,7 @@
     </null_SLOT_TYPE>
     <_AG_partAirgap_AIRGAP_LENGTH>
       <type>FmIoMonovalue</type>
-      <uuid>85cb1a1b-220b-4dc3-8d34-c1818f912800</uuid>
+      <uuid>e64755ea-7e30-4b8b-b378-4e5bda1fd4e4</uuid>
       <parentKey>_AG_partAirgap</parentKey>
       <ioName>AIRGAP_LENGTH</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -90,7 +90,7 @@
     </_AG_partAirgap_AIRGAP_LENGTH>
     <null_LAMINATION_TYPE>
       <type>FmIoEnum</type>
-      <uuid>8d2ad076-19b5-4625-a581-1f04c3564a65</uuid>
+      <uuid>be6ddaf2-b62e-4af5-998a-f51f4bcb1462</uuid>
       <parentKey />
       <ioName>LAMINATION_TYPE</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -107,7 +107,7 @@
     </null_LAMINATION_TYPE>
     <null_LAMINATION_SHAPE_TYPE>
       <type>FmIoEnum</type>
-      <uuid>6a58e34c-35fd-4dc4-a60d-5103daf9f0b8</uuid>
+      <uuid>110f1f4b-5d95-42a8-b782-f9decd3f607c</uuid>
       <parentKey />
       <ioName>LAMINATION_SHAPE_TYPE</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -122,7 +122,7 @@
     </null_LAMINATION_SHAPE_TYPE>
     <null_HOUSING_TYPE>
       <type>FmIoEnum</type>
-      <uuid>3bdf61ff-9145-48bf-b723-785bc97c3c7e</uuid>
+      <uuid>f4fc69cb-2253-4f89-b4f0-b407e897015f</uuid>
       <parentKey />
       <ioName>HOUSING_TYPE</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -137,14 +137,14 @@
     </null_HOUSING_TYPE>
     <null_SHAFT_MATERIAL>
       <type>FmIoMonostring</type>
-      <uuid>ca21471a-0e00-4a67-8cee-fe5ff06952bf</uuid>
+      <uuid>53c80755-4643-4b5d-a8c3-87df8dbcccb9</uuid>
       <parentKey />
       <ioName>SHAFT_MATERIAL</ioName>
       <string>-</string>
     </null_SHAFT_MATERIAL>
     <null_SHAFT_TYPE>
       <type>FmIoEnum</type>
-      <uuid>32a5e0b7-adba-4084-b3c8-db369ed3db5a</uuid>
+      <uuid>249166c7-abc6-43c6-b9fa-0a3d1af91c52</uuid>
       <parentKey />
       <ioName>SHAFT_TYPE</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -162,63 +162,63 @@
     </null_SHAFT_TYPE>
     <null_ROTOR_PART_NAME>
       <type>FmIoMonostring</type>
-      <uuid>643e32bb-44f5-4013-afd8-da1f561ff9ae</uuid>
+      <uuid>d035af17-e9ff-408b-ac44-feb55cc2c5f3</uuid>
       <parentKey />
       <ioName>ROTOR_PART_NAME</ioName>
       <string>ims_Ring_02A</string>
     </null_ROTOR_PART_NAME>
     <null_ROTOR_LIBRARY>
       <type>FmIoMonostring</type>
-      <uuid>0b74bf0f-28d7-418d-85cd-fa752a92b175</uuid>
+      <uuid>b573a324-0437-4906-a356-64a972bcd812</uuid>
       <parentKey />
       <ioName>ROTOR_LIBRARY</ioName>
       <string>ims_Ring</string>
     </null_ROTOR_LIBRARY>
     <null_ROTOR_MAGNETIC_CIRCUIT_MATERIAL>
       <type>FmIoMonostring</type>
-      <uuid>63d1dcf0-c7d0-4f8c-ab2d-ee0e43a77564</uuid>
+      <uuid>f8b42f57-8319-4cf3-bedb-365ab0f5e02d</uuid>
       <parentKey />
       <ioName>ROTOR_MAGNETIC_CIRCUIT_MATERIAL</ioName>
       <string>USER.ST52_IRON</string>
     </null_ROTOR_MAGNETIC_CIRCUIT_MATERIAL>
     <null_ROTOR_MAGNET_MATERIAL>
       <type>FmIoMonostring</type>
-      <uuid>8db5c977-fe21-477c-8741-fb5802910c8d</uuid>
+      <uuid>478665f8-7c05-4261-b096-e250fd7a8eef</uuid>
       <parentKey />
       <ioName>ROTOR_MAGNET_MATERIAL</ioName>
       <string>USER.FB6N</string>
     </null_ROTOR_MAGNET_MATERIAL>
     <null_STATOR_PART_NAME>
       <type>FmIoMonostring</type>
-      <uuid>547abe22-daa8-4df7-9fa0-3202f85c2680</uuid>
+      <uuid>23907cdf-fb8f-4a76-a98c-30d021d060aa</uuid>
       <parentKey />
       <ioName>STATOR_PART_NAME</ioName>
       <string>os_PllTooth_04A</string>
     </null_STATOR_PART_NAME>
     <null_STATOR_LIBRARY>
       <type>FmIoMonostring</type>
-      <uuid>f4c0be93-712f-4db6-9499-0f213fc33fec</uuid>
+      <uuid>0a8ad7ae-db56-437f-8e26-615112ae2318</uuid>
       <parentKey />
       <ioName>STATOR_LIBRARY</ioName>
       <string>os_PllTooth</string>
     </null_STATOR_LIBRARY>
     <null_STATOR_MAGNETIC_CIRCUIT_MATERIAL>
       <type>FmIoMonostring</type>
-      <uuid>1e9eeed7-336c-4cf7-9f54-993b0c39400d</uuid>
+      <uuid>8dd529e0-3f5f-4d08-981e-2f30c6ffc220</uuid>
       <parentKey />
       <ioName>STATOR_MAGNETIC_CIRCUIT_MATERIAL</ioName>
       <string>USER.M400_50A</string>
     </null_STATOR_MAGNETIC_CIRCUIT_MATERIAL>
     <null_STATOR_CONDUCTOR_MATERIAL>
       <type>FmIoMonostring</type>
-      <uuid>c3e46590-ddfa-4ff8-bae1-1720ccd5163c</uuid>
+      <uuid>6d309e3f-008a-418e-8948-ee91b2e93b04</uuid>
       <parentKey />
       <ioName>STATOR_CONDUCTOR_MATERIAL</ioName>
       <string>REF.Copper</string>
     </null_STATOR_CONDUCTOR_MATERIAL>
     <null_DESIGN_MOTOR_FAMILY>
       <type>FmIoEnum</type>
-      <uuid>684299c6-1b50-452c-8085-f93e99794d3b</uuid>
+      <uuid>77a2d456-dfbc-42e8-985d-70bbb918bed2</uuid>
       <parentKey />
       <ioName>DESIGN_MOTOR_FAMILY</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -234,7 +234,7 @@
     </null_DESIGN_MOTOR_FAMILY>
     <null_DESIGN_MOTOR_TYPE>
       <type>FmIoEnum</type>
-      <uuid>07e8eab7-f230-459c-8f74-7500bbcbfd12</uuid>
+      <uuid>b0ec295c-838a-453b-a9d7-8760fa79d7a7</uuid>
       <parentKey />
       <ioName>DESIGN_MOTOR_TYPE</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -251,7 +251,7 @@
     </null_DESIGN_MOTOR_TYPE>
     <null_DESIGN_MOTOR_SUBTYPE>
       <type>FmIoEnum</type>
-      <uuid>3dde2635-46cc-45af-b5f0-ee08092e476b</uuid>
+      <uuid>b27171ec-fe5b-4cc1-a452-71ab4043b061</uuid>
       <parentKey />
       <ioName>DESIGN_MOTOR_SUBTYPE</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -266,7 +266,7 @@
     </null_DESIGN_MOTOR_SUBTYPE>
     <_Motor_STATOR_OUTER_DIAMETER>
       <type>FmIoMonovalue</type>
-      <uuid>1d07bf95-127c-4508-90b3-1a925db6fe27</uuid>
+      <uuid>661bedd8-0f4b-47b5-abd9-1c00fbae01b9</uuid>
       <parentKey>_Motor</parentKey>
       <ioName>STATOR_OUTER_DIAMETER</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -276,7 +276,7 @@
     </_Motor_STATOR_OUTER_DIAMETER>
     <_Motor_STATOR_INNER_DIAMETER>
       <type>FmIoMonovalue</type>
-      <uuid>480f2401-dbd5-4d51-a10c-12312c7aa291</uuid>
+      <uuid>13530963-63a6-4feb-84bb-55d352e6a935</uuid>
       <parentKey>_Motor</parentKey>
       <ioName>STATOR_INNER_DIAMETER</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -286,7 +286,7 @@
     </_Motor_STATOR_INNER_DIAMETER>
     <_Motor_STATOR_LENGTH>
       <type>FmIoMonovalue</type>
-      <uuid>0b086155-f7ac-4ce9-b202-380d1a5ff476</uuid>
+      <uuid>c93e6320-1817-4830-bfaa-50efebb6b40f</uuid>
       <parentKey>_Motor</parentKey>
       <ioName>STATOR_LENGTH</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -296,7 +296,7 @@
     </_Motor_STATOR_LENGTH>
     <_Motor_ROTOR_OUTER_DIAMETER>
       <type>FmIoMonovalue</type>
-      <uuid>9286713f-fcad-41fa-891b-2fbc4c151919</uuid>
+      <uuid>bd50cc4c-5606-402d-9cb5-f8b0bfefe90d</uuid>
       <parentKey>_Motor</parentKey>
       <ioName>ROTOR_OUTER_DIAMETER</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -306,7 +306,7 @@
     </_Motor_ROTOR_OUTER_DIAMETER>
     <_Motor_ROTOR_INNER_DIAMETER>
       <type>FmIoMonovalue</type>
-      <uuid>cee983f7-dd9b-421f-b6d6-f6bcaee710c5</uuid>
+      <uuid>6a3aa3a8-d23b-4792-98c2-8919fc6bf1d9</uuid>
       <parentKey>_Motor</parentKey>
       <ioName>ROTOR_INNER_DIAMETER</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -316,7 +316,7 @@
     </_Motor_ROTOR_INNER_DIAMETER>
     <_Motor_ROTOR_LENGTH>
       <type>FmIoMonovalue</type>
-      <uuid>da77b5c4-4244-4223-80c5-8cc7fb5ac8e9</uuid>
+      <uuid>8f977515-19b0-4bc8-86be-4f73e7fa8fcf</uuid>
       <parentKey>_Motor</parentKey>
       <ioName>ROTOR_LENGTH</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -326,7 +326,7 @@
     </_Motor_ROTOR_LENGTH>
     <_Motor_LAMINATION_EXTENSION>
       <type>FmIoMonovalue</type>
-      <uuid>1cafec09-83bd-4975-8f00-95106a5ffaa1</uuid>
+      <uuid>a1829ff7-c37b-454c-adc5-c869e44983ec</uuid>
       <parentKey>_Motor</parentKey>
       <ioName>LAMINATION_EXTENSION</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -336,7 +336,7 @@
     </_Motor_LAMINATION_EXTENSION>
     <_Motor_MOTOR_SLOT_ANGULAR_SHIFT>
       <type>FmIoMonovalue</type>
-      <uuid>5ebd67f3-f337-474b-9adc-0c53f374f6be</uuid>
+      <uuid>b121abdd-1e54-4ca3-bab0-8e8955e6d44e</uuid>
       <parentKey>_Motor</parentKey>
       <ioName>MOTOR_SLOT_ANGULAR_SHIFT</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -346,7 +346,7 @@
     </_Motor_MOTOR_SLOT_ANGULAR_SHIFT>
     <null_SKEW_MODE>
       <type>FmIoEnum</type>
-      <uuid>b6496239-9f50-4b26-87c0-6de631a60552</uuid>
+      <uuid>530c3b91-be1e-4de5-9409-e4a88078b6eb</uuid>
       <parentKey />
       <ioName>SKEW_MODE</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -360,7 +360,7 @@
     </null_SKEW_MODE>
     <_Motor_STATOR_NO_SLOTS>
       <type>FmIoMonovalue</type>
-      <uuid>31b7b7f1-e1c9-4e77-9fc2-92b1396d019b</uuid>
+      <uuid>db7a37ef-1bcf-49c8-8fc8-06a732e1d34c</uuid>
       <parentKey>_Motor</parentKey>
       <ioName>STATOR_NO_SLOTS</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -370,7 +370,7 @@
     </_Motor_STATOR_NO_SLOTS>
     <_Motor_ROTOR_NO_POLES>
       <type>FmIoMonovalue</type>
-      <uuid>5f705ab1-8481-47f1-8b00-6b2ec70379b3</uuid>
+      <uuid>93ab3936-6268-4fb5-9c84-702f2d955f49</uuid>
       <parentKey>_Motor</parentKey>
       <ioName>ROTOR_NO_POLES</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -380,7 +380,7 @@
     </_Motor_ROTOR_NO_POLES>
     <null_WINDING_PHASE_TYPE>
       <type>FmIoEnum</type>
-      <uuid>9c6ba877-1ebc-4694-914e-621c2e28120f</uuid>
+      <uuid>21c7e766-6261-47ce-8cbb-d4727dbc8c9c</uuid>
       <parentKey />
       <ioName>WINDING_PHASE_TYPE</ioName>
       <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -396,14 +396,14 @@
     </null_WINDING_PHASE_TYPE>
     <null_VERSION_DESIGN>
       <type>FmIoMonostring</type>
-      <uuid>dedc1494-f77d-41bc-ae39-290e7c6c78a1</uuid>
+      <uuid>d5faef5c-4115-4d8a-a504-577d5d3649b8</uuid>
       <parentKey />
       <ioName>VERSION_DESIGN</ioName>
       <string>2025.0.0</string>
     </null_VERSION_DESIGN>
     <null_WINDING_NO_PHASES>
       <type>FmIoMonovalue</type>
-      <uuid>767677f1-2a16-41fe-800c-669aa32a1fa3</uuid>
+      <uuid>974b4bae-642e-4932-a6e2-830ff45500b0</uuid>
       <parentKey />
       <ioName>WINDING_NO_PHASES</ioName>
       <ioType>IoDataNumberEnumDesign</ioType>
@@ -660,7 +660,7 @@
       <dataClass>java.lang.Double</dataClass>
       <unit>H</unit>
     </CHAR_DATASHEET_MOTOR_BlockSmPm3Flux2dDataSheetUnsaturatedInductanceResult_TEST_INDUCTANCE_UNSAT_Q_AXIS>
-    <null_TEST_MASS_ROTOR_SHAFT>
+    <_TEST_MASS_ROTOR_SHAFT>
       <type>FmIoMonovalue</type>
       <uuid>1505fb24-4e79-4f97-bd69-2a8207236dec</uuid>
       <parentKey />
@@ -669,8 +669,8 @@
       <data>0.5092148065232585</data>
       <dataClass>java.lang.Double</dataClass>
       <unit>kg</unit>
-    </null_TEST_MASS_ROTOR_SHAFT>
-    <null_TEST_MASS_STATOR_FRAME_WINDING>
+    </_TEST_MASS_ROTOR_SHAFT>
+    <_TEST_MASS_STATOR_FRAME_WINDING>
       <type>FmIoMonovalue</type>
       <uuid>83fc2387-eaf5-436e-b897-81336116508b</uuid>
       <parentKey />
@@ -679,8 +679,8 @@
       <data>2.0269020066857344</data>
       <dataClass>java.lang.Double</dataClass>
       <unit>kg</unit>
-    </null_TEST_MASS_STATOR_FRAME_WINDING>
-    <null_TEST_MASS_TOTAL>
+    </_TEST_MASS_STATOR_FRAME_WINDING>
+    <_TEST_MASS_TOTAL>
       <type>FmIoMonovalue</type>
       <uuid>acd770a5-4e40-435e-a8d2-494c6bad12ac</uuid>
       <parentKey />
@@ -689,8 +689,8 @@
       <data>2.536116813208993</data>
       <dataClass>java.lang.Double</dataClass>
       <unit>kg</unit>
-    </null_TEST_MASS_TOTAL>
-    <null_TEST_INERTIA_MOMENT_ROTOR>
+    </_TEST_MASS_TOTAL>
+    <_TEST_INERTIA_MOMENT_ROTOR>
       <type>FmIoMonovalue</type>
       <uuid>2d2cf935-c027-461d-a7c3-e15d94fc85eb</uuid>
       <parentKey />
@@ -699,6 +699,6 @@
       <data>4.946145296450268E-4</data>
       <dataClass>java.lang.Double</dataClass>
       <unit>kg*m2/rad2</unit>
-    </null_TEST_INERTIA_MOMENT_ROTOR>
+    </_TEST_INERTIA_MOMENT_ROTOR>
   </dataSheet>
 </motor>

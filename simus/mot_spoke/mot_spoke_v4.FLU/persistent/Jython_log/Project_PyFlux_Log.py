@@ -3,70 +3,69 @@
 
 # Your project log file has become too 
 # large and it is unsafe to open in Flux.
-# It has been archived as C:\Users\ricch\Desktop\TB\simus\mot_spoke\mot_spoke_v3.FLU\persistent\Jython_log\Project_PyFlux_Log_15.py.
+# It has been archived as C:\Users\ricch\Desktop\TB\simus\mot_spoke\mot_spoke_v4.FLU\persistent\Jython_log\Project_PyFlux_Log_16.py.
 # If needed, consider opening it in a high 
 # performance dedicated editor.
 
-#! Fri Jul 03 11:38:34 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v3.FLU')
+#! Thu Jul 09 09:49:21 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v4.FLU')
+
+selectCurrentStep(activeScenario=Scenario['PARAM_MAGNET_SIZE_2'],
+                  parameterValue=['MAG_THIC_A=7.0',
+                                  'MAG_THIC_B=3.0',
+                                  'CURRENT=5.65',
+                                  'POS_INI=-24.0',
+                                  'SPEED=600.0',
+                                  'TIME=0.005'])
+
+result = Scenario['PARAM_MAGNET_SIZE_2'].clone(name='PARAM_MAGNET_SIZE_3')
+
+startMacroTransaction()
+Scenario['PARAM_MAGNET_SIZE_3'].pilots['MAG_THIC_A']=MultiValues(parameter=VariationParameter['MAG_THIC_A'],
+                                                                 intervals=[IntervalStepValue(minValue=2.0,
+                                                                                              maxValue=6.0,
+                                                                                              stepValue=0.5)])
+endMacroTransaction()
+
+Scenario['PARAM_MAGNET_SIZE_3'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v4.FLU')
+
+Scenario['PARAM_MAGNET_SIZE_3'].deleteAllResults()
+
+saveProject()
+
+Scenario['PARAM_MAGNET_SIZE_3'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v4.FLU')
+
+Scenario['PARAM_MAGNET_SIZE_3'].deleteAllResults()
+
+selectCurrentStep(activeScenario=Scenario['PARAM_MAGNET_SIZE'],
+                  parameterValue=['MAG_THIC_A=9.0',
+                                  'MAG_THIC_B=4.0',
+                                  'CURRENT=5.65',
+                                  'POS_INI=-24.0',
+                                  'SPEED=600.0',
+                                  'TIME=0.005'])
 
 displayIsovalues()
 
-displayIsolines()
+displayIsovalues()
 
-displayIsolines()
+selectCurrentStep(activeScenario=Scenario['PARAM_MAGNET_SIZE_2'],
+                  parameterValue=['MAG_THIC_A=7.0',
+                                  'MAG_THIC_B=1.0',
+                                  'CURRENT=5.65',
+                                  'POS_INI=-24.0',
+                                  'SPEED=600.0',
+                                  'TIME=0.0'])
 
-saveProjectAs('mot_spoke_v4.FLU')
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-deleteMesh()
-
-ParameterGeom['MAG_THIC_A'].expression='7'
-
-
-ParameterGeom['MAG_THIC_A'].expression='10'
-
-
-ParameterGeom['MAG_THIC_B'].expression='4'
-
-
-saveProject()
-
-meshDomain()
-
-Scenario['600RPM_5_65A'].solve(projectName='mot_spoke_v4.FLU')
-
-VariationParameter['POS_INI'].referenceValue=-24.0
-
-
-saveProject()
-
-saveProject()
-
-saveProject()
+selectCurrentStep(activeScenario=Scenario['600RPM_5_65A'],
+                  parameterValue=['CURRENT=5.65',
+                                  'SPEED=600.0',
+                                  'POS_INI=-24.0',
+                                  'TIME=0.0'])
 
 startMacroTransaction()
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-startMacroTransaction()
-Scenario['600RPM_5_65A'].pilots['POS_INI']=MonoValue(parameter=VariationParameter['POS_INI'],
-                                                     value=-24.0)
+Scenario['PARAM_MAGNET_SIZE_3'].pilots['MAG_THIC_A']=MultiValues(parameter=VariationParameter['MAG_THIC_A'],
+                                                                 intervals=[IntervalStepValue(minValue=4.0,
+                                                                                              maxValue=6.0,
+                                                                                              stepValue=0.5)])
 endMacroTransaction()
-
-#! Fri Jul 03 12:04:49 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v4.FLU')
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
-                                                                             currentValue=5.65),
-                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
-                                                                             currentValue=600.0),
-                                                           SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
-                                                                             currentValue=-24.0),
-                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.01)]),
-                 formula=['TorqueElecMag(ROTOR)'])
-
-saveProject()
 

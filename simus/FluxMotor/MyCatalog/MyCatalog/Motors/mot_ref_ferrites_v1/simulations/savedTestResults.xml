@@ -1244,11 +1244,11 @@
           </resultDataOutput>
         </resultSectionsResults>
         <dependencies>
-          <from name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_RADIAL">
-            <to name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_AXIAL" />
-          </from>
           <from name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_AXIAL">
             <to name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_RADIAL" />
+          </from>
+          <from name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_RADIAL">
+            <to name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_AXIAL" />
           </from>
         </dependencies>
       </resultSections>
@@ -2500,11 +2500,11 @@
           </resultDataOutput>
         </resultSectionsResults>
         <dependencies>
-          <from name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_RADIAL">
-            <to name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_AXIAL" />
-          </from>
           <from name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_AXIAL">
             <to name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_RADIAL" />
+          </from>
+          <from name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_RADIAL">
+            <to name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_AXIAL" />
           </from>
         </dependencies>
       </resultSections>
@@ -3756,11 +3756,11 @@
           </resultDataOutput>
         </resultSectionsResults>
         <dependencies>
-          <from name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_RADIAL">
-            <to name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_AXIAL" />
-          </from>
           <from name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_AXIAL">
             <to name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_RADIAL" />
+          </from>
+          <from name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_RADIAL">
+            <to name="TEST_THERMAL_TRANSIENT_TEMPERATURE_VIEW_AXIAL" />
           </from>
         </dependencies>
       </resultSections>

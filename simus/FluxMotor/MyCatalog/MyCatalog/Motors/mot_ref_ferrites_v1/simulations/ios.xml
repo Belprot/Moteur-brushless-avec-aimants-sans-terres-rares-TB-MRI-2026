@@ -5884,6 +5884,17 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_CS_END_WINDING_TEST_WINDING_RESISTANCE_CS_END_WINDING>
   <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_CS_END_WINDING_TEST_WINDING_RESISTANCE_CS_END_WINDING>
     <type>FmIoMonovalue</type>
+    <uuid>2a5c6354-0c9b-4f76-9269-604e23d69edb</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_CS_END_WINDING</parentKey>
+    <ioName>TEST_WINDING_RESISTANCE_CS_END_WINDING</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <scriptLabel>connectionSideEndWindingResistance</scriptLabel>
+    <data>0.08473692214574134</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>Ohm</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_CS_END_WINDING_TEST_WINDING_RESISTANCE_CS_END_WINDING>
+  <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_CS_END_WINDING_TEST_WINDING_RESISTANCE_CS_END_WINDING>
+    <type>FmIoMonovalue</type>
     <uuid>69cbf474-2047-45a7-9d2d-75b981ba99c5</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_CS_END_WINDING</parentKey>
     <ioName>TEST_WINDING_RESISTANCE_CS_END_WINDING</ioName>
@@ -5893,6 +5904,17 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>Ohm</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_CS_END_WINDING_TEST_WINDING_RESISTANCE_CS_END_WINDING>
+  <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_END_WINDING_TEST_WINDING_RESISTANCE_END_WINDING>
+    <type>FmIoMonovalue</type>
+    <uuid>f7ac583b-5c2f-45e9-8d4b-55fe145cffc7</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_END_WINDING</parentKey>
+    <ioName>TEST_WINDING_RESISTANCE_END_WINDING</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <scriptLabel>endWindingResistance</scriptLabel>
+    <data>0.15678459290579227</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>Ohm</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_END_WINDING_TEST_WINDING_RESISTANCE_END_WINDING>
   <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_END_WINDING_TEST_WINDING_RESISTANCE_END_WINDING>
     <type>FmIoMonovalue</type>
     <uuid>3c54ad7c-0672-450b-bfa5-c013ea5223e6</uuid>
@@ -5937,6 +5959,28 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>Ohm</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_LINE_LINE_TEST_WINDING_RESISTANCE_LINE_LINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_LINE_LINE_TEST_WINDING_RESISTANCE_LINE_LINE>
+    <type>FmIoMonovalue</type>
+    <uuid>ef6ce225-b423-4ba8-9efd-4458dda76e82</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_LINE_LINE</parentKey>
+    <ioName>TEST_WINDING_RESISTANCE_LINE_LINE</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <scriptLabel>lineLineReistance</scriptLabel>
+    <data>0.8435066500280478</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>Ohm</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_LINE_LINE_TEST_WINDING_RESISTANCE_LINE_LINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_OCS_END_WINDING_TEST_WINDING_RESISTANCE_OCS_END_WINDING>
+    <type>FmIoMonovalue</type>
+    <uuid>eff28052-7ce0-40bb-a2c2-270d6a4b3ac8</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_OCS_END_WINDING</parentKey>
+    <ioName>TEST_WINDING_RESISTANCE_OCS_END_WINDING</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <scriptLabel>oppositeConnectionSideEndWindingResistance</scriptLabel>
+    <data>0.07204767076005092</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>Ohm</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_OCS_END_WINDING_TEST_WINDING_RESISTANCE_OCS_END_WINDING>
   <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_OCS_END_WINDING_TEST_WINDING_RESISTANCE_OCS_END_WINDING>
     <type>FmIoMonovalue</type>
     <uuid>141fa479-91f2-43d5-bc31-ac353dee313e</uuid>
@@ -5961,6 +6005,17 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_OCS_END_WINDING_TEST_WINDING_RESISTANCE_OCS_END_WINDING>
   <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_PHASE_TEST_WINDING_RESISTANCE_PHASE>
     <type>FmIoMonovalue</type>
+    <uuid>c81ecc02-c10c-410f-b937-a67cb5a226f5</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_PHASE</parentKey>
+    <ioName>TEST_WINDING_RESISTANCE_PHASE</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <scriptLabel>phaseResistance</scriptLabel>
+    <data>0.4217533250140239</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>Ohm</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_PHASE_TEST_WINDING_RESISTANCE_PHASE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_PHASE_TEST_WINDING_RESISTANCE_PHASE>
+    <type>FmIoMonovalue</type>
     <uuid>72674a83-e1b1-42b6-b0f8-a5ed6d955a53</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_PHASE</parentKey>
     <ioName>TEST_WINDING_RESISTANCE_PHASE</ioName>
@@ -5981,6 +6036,17 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>Ohm</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_PHASE_TEST_WINDING_RESISTANCE_PHASE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_WINDING_STRAIGHT_PART_TEST_WINDING_RESISTANCE_WINDING_STRAIGHT_PART>
+    <type>FmIoMonovalue</type>
+    <uuid>0e2135da-c214-4fa5-8f66-81f4aa4e674e</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_WINDING_STRAIGHT_PART</parentKey>
+    <ioName>TEST_WINDING_RESISTANCE_WINDING_STRAIGHT_PART</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <scriptLabel>windingStraightPartResistance</scriptLabel>
+    <data>0.26496873210823163</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>Ohm</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_WINDING_STRAIGHT_PART_TEST_WINDING_RESISTANCE_WINDING_STRAIGHT_PART>
   <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_RESISTANCE_WINDING_STRAIGHT_PART_TEST_WINDING_RESISTANCE_WINDING_STRAIGHT_PART>
     <type>FmIoMonovalue</type>
     <uuid>1e1a2c42-fb4f-418e-a006-58d6bb09f718</uuid>
@@ -6016,6 +6082,17 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_TEMPERATURE_TEST_WINDING_TEMPERATURE>
   <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_TEMPERATURE_TEST_WINDING_TEMPERATURE>
     <type>FmIoMonovalue</type>
+    <uuid>da1effdb-3921-45b2-8226-1039e0c0cc04</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_TEMPERATURE</parentKey>
+    <ioName>TEST_WINDING_TEMPERATURE</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <scriptLabel>windingTemperature</scriptLabel>
+    <data>293.15</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>K</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_TEMPERATURE_TEST_WINDING_TEMPERATURE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_TEMPERATURE_TEST_WINDING_TEMPERATURE>
+    <type>FmIoMonovalue</type>
     <uuid>4440c646-01d0-49fc-93be-0133c05b66ef</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_TEST_WINDING_TEMPERATURE</parentKey>
     <ioName>TEST_WINDING_TEMPERATURE</ioName>
@@ -6028,6 +6105,21 @@
   <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_WINDING_CONNECTION>
     <type>FmIoEnum</type>
     <uuid>db5f0c7c-66b9-4744-bff4-ad5a3b0be0d4</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm</parentKey>
+    <ioName>WINDING_CONNECTION</ioName>
+    <ioType>IoDataEnumerationEnumDesign</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.winding.WindingPhaseConnecticEnum</enumClass>
+    <enumName>WYE</enumName>
+    <allowedEnums>
+      <enumName>WYE</enumName>
+      <enumName>DELTA</enumName>
+      <enumName>STAR</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_WINDING_CONNECTION>
+  <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_WINDING_CONNECTION>
+    <type>FmIoEnum</type>
+    <uuid>51c6dbaa-6aa7-45bd-9480-b9e62e9bc3fb</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm</parentKey>
     <ioName>WINDING_CONNECTION</ioName>
     <ioType>IoDataEnumerationEnumDesign</ioType>
@@ -6068,6 +6160,17 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_WINDING_FACTOR_RESISTANCE_WINDING_FACTOR_RESISTANCE>
   <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_WINDING_FACTOR_RESISTANCE_WINDING_FACTOR_RESISTANCE>
     <type>FmIoMonovalue</type>
+    <uuid>b779c6a3-a7c0-4b99-aab4-3923576ebb11</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_WINDING_FACTOR_RESISTANCE</parentKey>
+    <ioName>WINDING_FACTOR_RESISTANCE</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <scriptLabel>resistanceFactor</scriptLabel>
+    <data>1.0</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_WINDING_FACTOR_RESISTANCE_WINDING_FACTOR_RESISTANCE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_WINDING_FACTOR_RESISTANCE_WINDING_FACTOR_RESISTANCE>
+    <type>FmIoMonovalue</type>
     <uuid>fd8da820-8573-4418-be07-f6fdc6f9996b</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_WINDING_FACTOR_RESISTANCE</parentKey>
     <ioName>WINDING_FACTOR_RESISTANCE</ioName>
@@ -6079,6 +6182,16 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockPhaseWindingCharacCompSmPm_WINDING_FACTOR_RESISTANCE_WINDING_FACTOR_RESISTANCE>
   <STAT_SINEWAVE_TORQUESPEED_BlockPowerElectronicsVoltageComputation_TEST_VOLTAGE_LINE_RMS>
     <type>FmIoMonovalue</type>
+    <uuid>0319a4f3-8406-4c13-b237-14871e16a591</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPowerElectronicsVoltageComputation</parentKey>
+    <ioName>TEST_VOLTAGE_LINE_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>33.94112549695428</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>V</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockPowerElectronicsVoltageComputation_TEST_VOLTAGE_LINE_RMS>
+  <STAT_SINEWAVE_TORQUESPEED_BlockPowerElectronicsVoltageComputation_TEST_VOLTAGE_LINE_RMS>
+    <type>FmIoMonovalue</type>
     <uuid>098b0ee7-675f-4823-b4e3-1b7bee424d85</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockPowerElectronicsVoltageComputation</parentKey>
     <ioName>TEST_VOLTAGE_LINE_RMS</ioName>
@@ -6087,6 +6200,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>V</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockPowerElectronicsVoltageComputation_TEST_VOLTAGE_LINE_RMS>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3IdIqPreComputation_TEST_CURRENT_DENSITY_RMS>
+    <type>FmIoMonovalue</type>
+    <uuid>ac6b6bb4-b7de-4d8f-b0bb-60f95dd61a17</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3IdIqPreComputation</parentKey>
+    <ioName>TEST_CURRENT_DENSITY_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>4000000.0</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>A/m2</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3IdIqPreComputation_TEST_CURRENT_DENSITY_RMS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3IdIqPreComputation_TEST_CURRENT_DENSITY_RMS>
     <type>FmIoMonovalue</type>
     <uuid>00a328b1-6fd6-4fbf-965c-7d1354e151ab</uuid>
@@ -6147,6 +6270,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>A</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3IdIqPreComputation_TEST_CURRENT_LINE_RMS>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3IdIqPreComputation_TEST_CURRENT_LINE_RMS>
+    <type>FmIoMonovalue</type>
+    <uuid>5329b327-79a8-41f8-9d2b-35fc44d309eb</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3IdIqPreComputation</parentKey>
+    <ioName>TEST_CURRENT_LINE_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>4.523893421169301</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>A</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3IdIqPreComputation_TEST_CURRENT_LINE_RMS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_ELECTROMAG_TORQUES_PARK_VS_CONTROL_ANGLE>
     <type>FmIoCurve1d</type>
     <uuid>cb8b5f5d-4be7-49d0-ab7b-13c2fff2c5c9</uuid>
@@ -6156,6 +6289,12 @@
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_ELECTROMAG_TORQUES_PARK_VS_CONTROL_ANGLE>
     <type>FmIoCurve1d</type>
     <uuid>02aa66ab-36a9-4353-8ea6-fa3a6fc9da58</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>CURVE_ELECTROMAG_TORQUES_PARK_VS_CONTROL_ANGLE</ioName>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_ELECTROMAG_TORQUES_PARK_VS_CONTROL_ANGLE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_ELECTROMAG_TORQUES_PARK_VS_CONTROL_ANGLE>
+    <type>FmIoCurve1d</type>
+    <uuid>1adf08fc-e1b8-4983-af2a-3ccbea8c72f5</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>CURVE_ELECTROMAG_TORQUES_PARK_VS_CONTROL_ANGLE</ioName>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_ELECTROMAG_TORQUES_PARK_VS_CONTROL_ANGLE>
@@ -6179,10 +6318,22 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_OPERATING_POINT_VS_CONTROL_ANGLE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_OPERATING_POINT_VS_CONTROL_ANGLE>
     <type>FmIoCurve1d</type>
+    <uuid>a81f36ee-4767-4b0b-82d6-71441f8ded18</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>CURVE_OPERATING_POINT_VS_CONTROL_ANGLE</ioName>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_OPERATING_POINT_VS_CONTROL_ANGLE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_OPERATING_POINT_VS_CONTROL_ANGLE>
+    <type>FmIoCurve1d</type>
     <uuid>0ecd3ffb-8902-408b-8f46-dd5b6575c443</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>CURVE_OPERATING_POINT_VS_CONTROL_ANGLE</ioName>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_OPERATING_POINT_VS_CONTROL_ANGLE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_OPERATING_POINT_VS_CURRENT_D>
+    <type>FmIoCurve1d</type>
+    <uuid>e6d95926-1fa4-439e-880f-44287778013b</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>CURVE_OPERATING_POINT_VS_CURRENT_D</ioName>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_OPERATING_POINT_VS_CURRENT_D>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_OPERATING_POINT_VS_CURRENT_D>
     <type>FmIoCurve1d</type>
     <uuid>1e89cd2b-7e1e-4bb1-8f30-611e2c77e943</uuid>
@@ -6203,6 +6354,12 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_OPERATING_POINT_VS_CURRENT_D>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_TORQUE_SPEED_CLOSED_ENVELOP>
     <type>FmIoCurve1d</type>
+    <uuid>accff3fc-a4ff-469b-af94-6505084f7cb9</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>CURVE_TORQUE_SPEED_CLOSED_ENVELOP</ioName>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_TORQUE_SPEED_CLOSED_ENVELOP>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_TORQUE_SPEED_CLOSED_ENVELOP>
+    <type>FmIoCurve1d</type>
     <uuid>fa7bc7a4-d04b-4819-95ca-6ffce19b9d2b</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>CURVE_TORQUE_SPEED_CLOSED_ENVELOP</ioName>
@@ -6221,7 +6378,7 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_TORQUE_SPEED_CLOSED_ENVELOP>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_TORQUE_SPEED_ENVELOP>
     <type>FmIoCurve1d</type>
-    <uuid>2baa73d7-4621-468b-857f-6addc5870949</uuid>
+    <uuid>639691e5-3771-47bc-9830-d88efe04f442</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>CURVE_TORQUE_SPEED_ENVELOP</ioName>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_CURVE_TORQUE_SPEED_ENVELOP>
@@ -6243,12 +6400,24 @@
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>MAP_ELECTROMAG_TORQUE_CURRENT_ISOVALUE_VS_CURRENTS</ioName>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_MAP_ELECTROMAG_TORQUE_CURRENT_ISOVALUE_VS_CURRENTS>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_MAP_ELECTROMAG_TORQUE_CURRENT_ISOVALUE_VS_CURRENTS>
+    <type>FmIoCurve2d</type>
+    <uuid>63186454-7b5e-4776-8a5e-e76c6c7f2a9b</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>MAP_ELECTROMAG_TORQUE_CURRENT_ISOVALUE_VS_CURRENTS</ioName>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_MAP_ELECTROMAG_TORQUE_CURRENT_ISOVALUE_VS_CURRENTS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_MAP_TORQUE_SPEED>
     <type>FmIoCurve2d</type>
-    <uuid>9855a35e-baa8-4c96-96c8-af14fc5b2acf</uuid>
+    <uuid>6b82f1f2-df36-41f9-9594-cd44a76cbf75</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>MAP_TORQUE_SPEED</ioName>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_MAP_TORQUE_SPEED>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_MAP_VOLTAGE_VS_CURRENTS>
+    <type>FmIoCurve2d</type>
+    <uuid>cc15193d-451e-43b6-8983-1dc4dd3b3c9d</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>MAP_VOLTAGE_VS_CURRENTS</ioName>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_MAP_VOLTAGE_VS_CURRENTS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_MAP_VOLTAGE_VS_CURRENTS>
     <type>FmIoCurve2d</type>
     <uuid>f639a25d-99b7-4409-beb9-5082ab483978</uuid>
@@ -6297,6 +6466,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>rad</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CONTROL_ANGLE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CONTROL_ANGLE>
+    <type>FmIoMonovalue</type>
+    <uuid>2a3fc110-c37a-48a3-a9d2-e71eaa9afca7</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_CONTROL_ANGLE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>2.1771457946928585E-4</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>rad</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CONTROL_ANGLE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CURRENT_LINE_RMS>
     <type>FmIoMonovalue</type>
     <uuid>a098d63a-476e-4724-90b8-b12d79ae0cf2</uuid>
@@ -6304,6 +6483,16 @@
     <ioName>TEST_BASIC_POINT_CURRENT_LINE_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
     <data>5.654299407356387</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>A</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CURRENT_LINE_RMS>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CURRENT_LINE_RMS>
+    <type>FmIoMonovalue</type>
+    <uuid>a56289ff-baab-4704-926a-130e7e673bed</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_CURRENT_LINE_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>4.523436625179669</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>A</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CURRENT_LINE_RMS>
@@ -6327,6 +6516,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>A</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CURRENT_LINE_RMS>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CURRENT_PHASE_RMS>
+    <type>FmIoMonovalue</type>
+    <uuid>e39769f7-3924-42e2-ab56-7332d1963d19</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_CURRENT_PHASE_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>4.523436625179669</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>A</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CURRENT_PHASE_RMS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_CURRENT_PHASE_RMS>
     <type>FmIoMonovalue</type>
     <uuid>3d228832-6dc8-462a-adcc-48eb752ac6c2</uuid>
@@ -6379,6 +6578,16 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_EFFICIENCY_MACHINE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_EFFICIENCY_MACHINE>
     <type>FmIoMonovalue</type>
+    <uuid>35a52368-2d21-4427-832d-e93ca224f569</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_EFFICIENCY_MACHINE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>0.797129186729889</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_EFFICIENCY_MACHINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_EFFICIENCY_MACHINE>
+    <type>FmIoMonovalue</type>
     <uuid>5521924b-e2d9-4da9-aae5-fbabef609270</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>TEST_BASIC_POINT_EFFICIENCY_MACHINE</ioName>
@@ -6404,6 +6613,16 @@
     <ioName>TEST_BASIC_POINT_FREQUENCY_ELECTRICAL</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
     <data>71.07266033509724</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>Hz</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_FREQUENCY_ELECTRICAL>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_FREQUENCY_ELECTRICAL>
+    <type>FmIoMonovalue</type>
+    <uuid>01f1740c-ae7d-4ea8-8167-f2c1674c4119</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_FREQUENCY_ELECTRICAL</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>79.99856263958495</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>Hz</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_FREQUENCY_ELECTRICAL>
@@ -6447,6 +6666,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_ADD>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_ADD>
+    <type>FmIoMonovalue</type>
+    <uuid>540e1519-cdac-43f2-8e55-5428a5614f67</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_LOSS_ADD</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>0.0</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_ADD>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_IRON>
     <type>FmIoMonovalue</type>
     <uuid>9e57a4a5-fd88-449a-8845-297731c1fc56</uuid>
@@ -6469,6 +6698,16 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_IRON>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_IRON>
     <type>FmIoMonovalue</type>
+    <uuid>3cf21d1b-22b9-4e0a-884b-40f3e124fb4f</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_LOSS_IRON</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>2.2996958222888533</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_IRON>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_IRON>
+    <type>FmIoMonovalue</type>
     <uuid>74eba140-7257-4f03-9c10-223823ef9f08</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>TEST_BASIC_POINT_LOSS_IRON</ioName>
@@ -6477,6 +6716,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_IRON>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_JOULE>
+    <type>FmIoMonovalue</type>
+    <uuid>3171fefe-ced5-4d93-abbb-5433516eb87a</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_LOSS_JOULE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>25.889090284889697</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_JOULE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_JOULE>
     <type>FmIoMonovalue</type>
     <uuid>385964b7-9361-4b79-a84f-7e26f25f52c7</uuid>
@@ -6537,6 +6786,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_MECH>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_MECH>
+    <type>FmIoMonovalue</type>
+    <uuid>7506320b-553d-4f29-99e1-ce01abb981c6</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_LOSS_MECH</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>14.871855236384448</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_MECH>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_TOTAL_MACHINE>
     <type>FmIoMonovalue</type>
     <uuid>945e05e9-c344-4511-9cc9-3cf6c0f2d559</uuid>
@@ -6544,6 +6803,16 @@
     <ioName>TEST_BASIC_POINT_LOSS_TOTAL_MACHINE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
     <data>1015.2611297580254</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_TOTAL_MACHINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_TOTAL_MACHINE>
+    <type>FmIoMonovalue</type>
+    <uuid>d827b669-ff9a-4de9-8573-78113d138a43</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_LOSS_TOTAL_MACHINE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>43.060641343563</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_TOTAL_MACHINE>
@@ -6567,6 +6836,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_LOSS_TOTAL_MACHINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_PHASE_ANGLE>
+    <type>FmIoMonovalue</type>
+    <uuid>81e269ac-882f-4144-97be-c7f01a67da8e</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_PHASE_ANGLE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>0.6464555636510263</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>rad</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_PHASE_ANGLE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_PHASE_ANGLE>
     <type>FmIoMonovalue</type>
     <uuid>860ec19a-2ed8-46e4-8c4d-6e354bf24a42</uuid>
@@ -6627,6 +6906,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_ABSORBED_MACHINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_ABSORBED_MACHINE>
+    <type>FmIoMonovalue</type>
+    <uuid>7e26036d-d561-4b92-8994-587099366a0d</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_POWER_ABSORBED_MACHINE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>212.25646335941977</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_ABSORBED_MACHINE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_APPARENT>
     <type>FmIoMonovalue</type>
     <uuid>ba617779-269b-43d9-b230-8c88af0ff224</uuid>
@@ -6649,6 +6938,16 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_APPARENT>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_APPARENT>
     <type>FmIoMonovalue</type>
+    <uuid>c1bd99ce-9839-4fa5-970e-2f2c2c4f50a6</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_POWER_APPARENT</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>265.9109678482261</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_APPARENT>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_APPARENT>
+    <type>FmIoMonovalue</type>
     <uuid>e2240b04-6292-4c05-be6a-b68daefae15a</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>TEST_BASIC_POINT_POWER_APPARENT</ioName>
@@ -6657,6 +6956,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_APPARENT>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_FACTOR>
+    <type>FmIoMonovalue</type>
+    <uuid>cdb2cbb1-e43d-4b25-8e54-480e7f89395f</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_POWER_FACTOR</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>0.7982238381453765</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_FACTOR>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_FACTOR>
     <type>FmIoMonovalue</type>
     <uuid>256da94c-5ef4-41d5-a192-3d9a745d0d84</uuid>
@@ -6687,6 +6996,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_FACTOR>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_REACTIVE>
+    <type>FmIoMonovalue</type>
+    <uuid>b966e0eb-5c2e-4e79-a254-0d97770fbfbc</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_POWER_REACTIVE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>160.1743810302762</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_REACTIVE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_REACTIVE>
     <type>FmIoMonovalue</type>
     <uuid>1f43c7ed-1b04-458b-8b74-de72e59a7f6e</uuid>
@@ -6729,6 +7048,16 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_USEFUL>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_USEFUL>
     <type>FmIoMonovalue</type>
+    <uuid>e13d35ed-1bcc-4b4e-8143-f38c10e08366</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_POWER_USEFUL</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>169.19582201585675</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_USEFUL>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_USEFUL>
+    <type>FmIoMonovalue</type>
     <uuid>64c54dff-8722-4cc2-994d-9289e7d03ae9</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>TEST_BASIC_POINT_POWER_USEFUL</ioName>
@@ -6747,6 +7076,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_POWER_USEFUL>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_SPEED>
+    <type>FmIoMonovalue</type>
+    <uuid>bbe424e0-f0cc-43f0-ac62-6813d2ed9128</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_SPEED</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>100.52915867450518</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>rad/s</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_SPEED>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_SPEED>
     <type>FmIoMonovalue</type>
     <uuid>1206f367-2189-4ea3-a3fb-4f4b5d356cb8</uuid>
@@ -6807,6 +7146,26 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>N.m</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_TORQUE_USEFUL>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_TORQUE_USEFUL>
+    <type>FmIoMonovalue</type>
+    <uuid>4ac60e88-3ce8-4572-b350-4782c3bc129d</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_TORQUE_USEFUL</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>1.6830522034276794</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>N.m</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_TORQUE_USEFUL>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_VOLTAGE_LINE_RMS>
+    <type>FmIoMonovalue</type>
+    <uuid>bb7ca958-e0b5-4e66-bf28-0aae68dd4f21</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_VOLTAGE_LINE_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>33.93963076945935</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>V</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_VOLTAGE_LINE_RMS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_VOLTAGE_LINE_RMS>
     <type>FmIoMonovalue</type>
     <uuid>fb7fa457-5341-47cb-a4d6-9be6a83e7939</uuid>
@@ -6854,6 +7213,16 @@
     <ioName>TEST_BASIC_POINT_VOLTAGE_PHASE_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
     <data>19.59487450685528</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>V</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_VOLTAGE_PHASE_RMS>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_VOLTAGE_PHASE_RMS>
+    <type>FmIoMonovalue</type>
+    <uuid>1048642f-bac7-4be6-a799-d6a049a9a679</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_BASIC_POINT_VOLTAGE_PHASE_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>19.595054960943862</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>V</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_BASIC_POINT_VOLTAGE_PHASE_RMS>
@@ -6912,6 +7281,56 @@
       </point>
       <point>
         <pointData>5.654866776461627</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>A</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_CURRENT_ISOLINES>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_CURRENT_ISOLINES>
+    <type>FmIoMultivalue</type>
+    <uuid>9870cce2-73bf-4665-bd58-0674cb4f2efe</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_CURRENT_ISOLINES</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>
+      <point>
+        <pointData>0.45238934211693016</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>0.9047786842338603</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>1.3571680263507904</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>1.8095573684677206</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>2.2619467105846507</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>2.7143360527015807</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>3.166725394818511</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>3.6191147369354413</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>4.071504079052372</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>4.523893421169301</pointData>
         <pointClass>java.lang.Double</pointClass>
       </point>
     </data>
@@ -7039,6 +7458,16 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CONTROL_ANGLE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CONTROL_ANGLE>
     <type>FmIoMonovalue</type>
+    <uuid>e44eba4e-0855-4282-a210-f4a9dc8f6774</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_CONTROL_ANGLE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>0.9070984015657064</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>rad</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CONTROL_ANGLE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CONTROL_ANGLE>
+    <type>FmIoMonovalue</type>
     <uuid>24098829-d033-4e56-9f79-c969bea7b119</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>TEST_MAX_POINT_CONTROL_ANGLE</ioName>
@@ -7047,6 +7476,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>rad</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CONTROL_ANGLE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CURRENT_LINE_RMS>
+    <type>FmIoMonovalue</type>
+    <uuid>be26aab0-d717-48bd-a1b7-b7943a0271e0</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_CURRENT_LINE_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>4.524065085999168</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>A</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CURRENT_LINE_RMS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CURRENT_LINE_RMS>
     <type>FmIoMonovalue</type>
     <uuid>c9fd57e1-82ed-4d16-a51c-477a9ef39dfd</uuid>
@@ -7099,6 +7538,16 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CURRENT_PHASE_RMS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CURRENT_PHASE_RMS>
     <type>FmIoMonovalue</type>
+    <uuid>0447586c-06e2-4dcb-9930-18a63e6e83c9</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_CURRENT_PHASE_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>4.524065085999168</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>A</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CURRENT_PHASE_RMS>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_CURRENT_PHASE_RMS>
+    <type>FmIoMonovalue</type>
     <uuid>5f76ef51-4161-4d67-aed1-0839882e09a3</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>TEST_MAX_POINT_CURRENT_PHASE_RMS</ioName>
@@ -7124,6 +7573,16 @@
     <ioName>TEST_MAX_POINT_EFFICIENCY_MACHINE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
     <data>0.7151515285972673</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_EFFICIENCY_MACHINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_EFFICIENCY_MACHINE>
+    <type>FmIoMonovalue</type>
+    <uuid>e294fadc-cf4f-414b-a373-8985f860c658</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_EFFICIENCY_MACHINE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>0.722140676405776</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_EFFICIENCY_MACHINE>
@@ -7167,6 +7626,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>Hz</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_FREQUENCY_ELECTRICAL>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_FREQUENCY_ELECTRICAL>
+    <type>FmIoMonovalue</type>
+    <uuid>f4296644-6f39-4196-b3aa-e1636aa28a98</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_FREQUENCY_ELECTRICAL</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>166.66666666666666</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>Hz</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_FREQUENCY_ELECTRICAL>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_ADD>
     <type>FmIoMonovalue</type>
     <uuid>a68e3ef2-171e-4603-89af-2b3fb4659196</uuid>
@@ -7197,6 +7666,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_ADD>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_ADD>
+    <type>FmIoMonovalue</type>
+    <uuid>10e92004-8836-4766-a0bd-9adebe34c18a</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_LOSS_ADD</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>0.0</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_ADD>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_IRON>
     <type>FmIoMonovalue</type>
     <uuid>b6b273f0-b011-44bd-aca6-c9b71e3090d9</uuid>
@@ -7214,6 +7693,16 @@
     <ioName>TEST_MAX_POINT_LOSS_IRON</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
     <data>2.9294672802472492</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_IRON>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_IRON>
+    <type>FmIoMonovalue</type>
+    <uuid>3f4a1a9a-068f-4b44-baf9-5bc0c8b6af4a</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_LOSS_IRON</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>2.8206219676627797</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_IRON>
@@ -7257,9 +7746,29 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_JOULE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_JOULE>
+    <type>FmIoMonovalue</type>
+    <uuid>2c57e6de-2c07-45a6-9c16-9c0d01f30852</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_LOSS_JOULE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>25.896284553537754</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_JOULE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_MECH>
     <type>FmIoMonovalue</type>
     <uuid>17893885-d9b3-44ff-bc02-f59f56c11aa2</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_LOSS_MECH</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>44.721359549995796</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_MECH>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_MECH>
+    <type>FmIoMonovalue</type>
+    <uuid>28228929-403f-4960-bb2f-ce8c35a9bd8c</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>TEST_MAX_POINT_LOSS_MECH</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -7317,6 +7826,26 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_TOTAL_MACHINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_TOTAL_MACHINE>
+    <type>FmIoMonovalue</type>
+    <uuid>7a163a42-b150-4fff-8efc-a96bffc26e4f</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_LOSS_TOTAL_MACHINE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>73.43826607119632</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_LOSS_TOTAL_MACHINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_PHASE_ANGLE>
+    <type>FmIoMonovalue</type>
+    <uuid>e8542dd1-dc03-496a-ac58-a3baea140720</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_PHASE_ANGLE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>0.11238378183821232</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>rad</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_PHASE_ANGLE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_PHASE_ANGLE>
     <type>FmIoMonovalue</type>
     <uuid>14c4f47e-1427-4d6f-9367-787acb640dda</uuid>
@@ -7349,6 +7878,16 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_PHASE_ANGLE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_ABSORBED_MACHINE>
     <type>FmIoMonovalue</type>
+    <uuid>aa7b0740-ad93-4e28-8152-ef609d7c9234</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_POWER_ABSORBED_MACHINE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>264.3001685933816</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_ABSORBED_MACHINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_ABSORBED_MACHINE>
+    <type>FmIoMonovalue</type>
     <uuid>dc343934-380d-4ed0-866f-83b45077b5f0</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>TEST_MAX_POINT_POWER_ABSORBED_MACHINE</ioName>
@@ -7377,6 +7916,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_ABSORBED_MACHINE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_APPARENT>
+    <type>FmIoMonovalue</type>
+    <uuid>b225458f-092f-4b78-8eb6-af8a58cac99c</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_POWER_APPARENT</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>265.9780026192949</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_APPARENT>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_APPARENT>
     <type>FmIoMonovalue</type>
     <uuid>be2f7754-2fb3-4414-acd5-bc890c05a1e4</uuid>
@@ -7437,6 +7986,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_FACTOR>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_FACTOR>
+    <type>FmIoMonovalue</type>
+    <uuid>1e46182b-6f55-4cc5-9c4c-612da0f50184</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_POWER_FACTOR</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>0.9936915866501611</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_FACTOR>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_REACTIVE>
     <type>FmIoMonovalue</type>
     <uuid>9cda6f9a-dcaa-4b2b-a2f6-bdcc7f0ab153</uuid>
@@ -7467,6 +8026,26 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_REACTIVE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_REACTIVE>
+    <type>FmIoMonovalue</type>
+    <uuid>6474be54-f7a8-4a9f-89ab-354ab4f45da4</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_POWER_REACTIVE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>29.828731126923806</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_REACTIVE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_USEFUL>
+    <type>FmIoMonovalue</type>
+    <uuid>cd159d8d-9fe1-48ec-8599-85e73369177b</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_POWER_USEFUL</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>190.86190252218523</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_USEFUL>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_POWER_USEFUL>
     <type>FmIoMonovalue</type>
     <uuid>efe94bcd-4c03-4296-adf6-9945eefa9c55</uuid>
@@ -7527,6 +8106,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>rad/s</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_SPEED>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_SPEED>
+    <type>FmIoMonovalue</type>
+    <uuid>63cba2dc-ae2d-49cb-96f2-7bf0c5c747ab</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_SPEED</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>209.43951023931953</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>rad/s</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_SPEED>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_TORQUE_USEFUL>
     <type>FmIoMonovalue</type>
     <uuid>a04b8627-203a-4b6a-a165-0898bb889333</uuid>
@@ -7534,6 +8123,16 @@
     <ioName>TEST_MAX_POINT_TORQUE_USEFUL</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
     <data>1.0562496772212344</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>N.m</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_TORQUE_USEFUL>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_TORQUE_USEFUL>
+    <type>FmIoMonovalue</type>
+    <uuid>a870a7c3-38a5-4190-bb35-b170ee4ffd3f</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_TORQUE_USEFUL</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>0.9112984570298781</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>N.m</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_TORQUE_USEFUL>
@@ -7557,6 +8156,16 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>N.m</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_TORQUE_USEFUL>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_VOLTAGE_LINE_RMS>
+    <type>FmIoMonovalue</type>
+    <uuid>92b225f7-fe1c-4482-abed-eb5df14cd385</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_VOLTAGE_LINE_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>33.94347085898603</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>V</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_VOLTAGE_LINE_RMS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_VOLTAGE_LINE_RMS>
     <type>FmIoMonovalue</type>
     <uuid>b3c703fc-387d-43a1-89f9-30f058733591</uuid>
@@ -7604,6 +8213,16 @@
     <ioName>TEST_MAX_POINT_VOLTAGE_PHASE_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
     <data>19.59762075612541</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>V</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_VOLTAGE_PHASE_RMS>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_VOLTAGE_PHASE_RMS>
+    <type>FmIoMonovalue</type>
+    <uuid>558498ee-7451-4651-8a10-6a1c1b495632</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_MAX_POINT_VOLTAGE_PHASE_RMS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>19.597272037665803</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>V</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_MAX_POINT_VOLTAGE_PHASE_RMS>
@@ -7674,6 +8293,68 @@
       </point>
       <point>
         <pointData>27.715221063557024</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>V</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_TORQUE_ID_IQ_CUTTED_VALUES>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_TORQUE_ID_IQ_CUTTED_VALUES>
+    <type>FmIoMultivalue</type>
+    <uuid>4c363513-e49b-4005-87e6-64a4dc6434b8</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_TORQUE_ID_IQ_CUTTED_VALUES</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>
+      <point>
+        <pointData>27.71159248121301</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.714196225723224</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.71432129310678</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.714416019258056</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.714489300351563</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.714546853280815</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.714592550213364</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.71462910708428</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.714658460870776</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.7146820706309</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.71470099516006</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.714716061392622</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>27.714727901182002</pointData>
         <pointClass>java.lang.Double</pointClass>
       </point>
     </data>
@@ -8249,6 +8930,76 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_TORQUE_ISOLINES>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_TORQUE_ISOLINES>
     <type>FmIoMultivalue</type>
+    <uuid>4270e0e7-978e-4eb3-89a5-9e71e90f03c6</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_TORQUE_ISOLINES</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>
+      <point>
+        <pointData>0.12272449777772192</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>0.24639076174475802</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>0.3700570257117941</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>0.49372328967883017</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>0.6173895536458662</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>0.7410558176129024</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>0.8647220815799384</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>0.9883883455469745</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>1.1120546095140107</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>1.2357208734810468</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>1.359387137448083</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>1.483053401415119</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>1.6067196653821552</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>1.730385929349191</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>1.8540521933162273</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>N.m</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_TORQUE_ISOLINES>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_TORQUE_ISOLINES>
+    <type>FmIoMultivalue</type>
     <uuid>7658f4bc-88d0-4e42-ab54-b83b9c759c8f</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>TEST_TORQUE_ISOLINES</ioName>
@@ -8747,6 +9498,68 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_TORQUE_SPEED_ID_IQ_CUTTED_LABEL>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_TORQUE_SPEED_ID_IQ_CUTTED_LABEL>
     <type>FmIoMultivalue</type>
+    <uuid>beefad88-e2c1-4efe-80aa-7e93cf24bebd</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
+    <ioName>TEST_TORQUE_SPEED_ID_IQ_CUTTED_LABEL</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>
+      <point>
+        <pointData>100.52915867450518</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>109.60502130490637</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>118.68088393530758</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>127.75674656570875</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>136.83260919610996</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>145.90847182651117</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>154.98433445691236</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>164.06019708731355</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>173.13605971771474</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>182.21192234811593</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>191.28778497851715</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>200.36364760891834</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+      <point>
+        <pointData>209.43951023931953</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>rad/s</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_TORQUE_SPEED_ID_IQ_CUTTED_LABEL>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation_TEST_TORQUE_SPEED_ID_IQ_CUTTED_LABEL>
+    <type>FmIoMultivalue</type>
     <uuid>60e48f1d-69fd-49bd-a04b-b4bceeb22103</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapComputation</parentKey>
     <ioName>TEST_TORQUE_SPEED_ID_IQ_CUTTED_LABEL</ioName>
@@ -8837,6 +9650,20 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleComputation_TEST_DUTY_CYCLE_DUTY_DESCRIPTION>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleComputation_TEST_DUTY_CYCLE_DUTY_DESCRIPTION>
     <type>FmIoEnum</type>
+    <uuid>51e668d3-044f-43e7-8943-e3156389c1db</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleComputation</parentKey>
+    <ioName>TEST_DUTY_CYCLE_DUTY_DESCRIPTION</ioName>
+    <ioType>IoDataEnumerationEnumTestSm</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.DutyCycleCurveDescriptionEnum</enumClass>
+    <enumName>WITHOUT</enumName>
+    <allowedEnums>
+      <enumName>WITH</enumName>
+      <enumName>WITHOUT</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleComputation_TEST_DUTY_CYCLE_DUTY_DESCRIPTION>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleComputation_TEST_DUTY_CYCLE_DUTY_DESCRIPTION>
+    <type>FmIoEnum</type>
     <uuid>79d75ae1-4084-43b7-84f7-7cc69adcfc0f</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleComputation</parentKey>
     <ioName>TEST_DUTY_CYCLE_DUTY_DESCRIPTION</ioName>
@@ -8849,6 +9676,12 @@
     </allowedEnums>
     <valueDisplayCustomized>false</valueDisplayCustomized>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleComputation_TEST_DUTY_CYCLE_DUTY_DESCRIPTION>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_CURVE_TORQUE_SPEED_ENVELOP>
+    <type>FmIoCurve1d</type>
+    <uuid>80c19523-deee-46bd-94ab-419b24b4fbf8</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
+    <ioName>CURVE_TORQUE_SPEED_ENVELOP</ioName>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_CURVE_TORQUE_SPEED_ENVELOP>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_CURVE_TORQUE_SPEED_ENVELOP>
     <type>FmIoCurve1d</type>
     <uuid>88f3005b-01d9-4a5b-b268-463b63f371af</uuid>
@@ -8881,6 +9714,12 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_MAP_TORQUE_SPEED>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_MAP_TORQUE_SPEED>
     <type>FmIoCurve2d</type>
+    <uuid>0018f284-bfdb-456e-a9e2-df75dc0051f2</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
+    <ioName>MAP_TORQUE_SPEED</ioName>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_MAP_TORQUE_SPEED>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_MAP_TORQUE_SPEED>
+    <type>FmIoCurve2d</type>
     <uuid>7ddb2111-7dbe-4f7b-8b56-92271580b5a1</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>MAP_TORQUE_SPEED</ioName>
@@ -8888,6 +9727,16 @@
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_SETTING_POWER_MAXIMUM_EFFICIENCY>
     <type>FmIoMonovalue</type>
     <uuid>b271d7b7-b813-4387-9af3-1cf4a2e4bc8c</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
+    <ioName>SETTING_POWER_MAXIMUM_EFFICIENCY</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <data>NaN</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_SETTING_POWER_MAXIMUM_EFFICIENCY>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_SETTING_POWER_MAXIMUM_EFFICIENCY>
+    <type>FmIoMonovalue</type>
+    <uuid>dcc759dc-507b-478f-b9d8-c88d7a2c560d</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>SETTING_POWER_MAXIMUM_EFFICIENCY</ioName>
     <ioType>IoDataNumberEnumDesign</ioType>
@@ -8945,19 +9794,29 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_SETTING_POWER_RATED_POWER>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_SETTING_POWER_RATED_POWER>
+    <type>FmIoMonovalue</type>
+    <uuid>7d98912c-cfe0-409e-a564-dc96065cf03a</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
+    <ioName>SETTING_POWER_RATED_POWER</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <data>NaN</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>W</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_SETTING_POWER_RATED_POWER>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_EFFICIENCY_MACHINE>
     <type>FmIoMonovalue</type>
-    <uuid>a11bc7f0-0e33-4818-a796-7d19cf7c837b</uuid>
+    <uuid>31e3457b-e29a-4fb2-b8fa-5833f2064c77</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_BASIC_POINT_EFFICIENCY_MACHINE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>0.17465661040593886</data>
+    <data>0.797129186729889</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_EFFICIENCY_MACHINE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_LOSS_POWER_ELECTRONICS>
     <type>FmIoMonovalue</type>
-    <uuid>9af97eed-a311-429e-bc1c-eb9ce9428bbb</uuid>
+    <uuid>650700c7-b141-4796-8d18-dd5f1bfc839f</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_BASIC_POINT_LOSS_POWER_ELECTRONICS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -8967,27 +9826,42 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_LOSS_POWER_ELECTRONICS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_LOSS_SYSTEM>
     <type>FmIoMonovalue</type>
-    <uuid>b99d195a-7382-4e3b-b7c8-6e413bece8ef</uuid>
+    <uuid>b314de6e-637c-4ea8-81de-e3d9c201c795</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_BASIC_POINT_LOSS_SYSTEM</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>1015.2611297580254</data>
+    <data>43.060641343563</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_LOSS_SYSTEM>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_LOSS_TOTAL_MACHINE>
     <type>FmIoMonovalue</type>
-    <uuid>cdb53228-23a9-4dfb-9e42-0babb5b776d0</uuid>
+    <uuid>e3ae1517-864d-4518-9cb1-309dacc66e6d</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_BASIC_POINT_LOSS_TOTAL_MACHINE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>1015.2611297580254</data>
+    <data>43.060641343563</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_LOSS_TOTAL_MACHINE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_OPERATING_MODE>
     <type>FmIoEnum</type>
     <uuid>808a93fd-9ae6-435e-a088-ce2837bb4a33</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
+    <ioName>TEST_BASIC_POINT_OPERATING_MODE</ioName>
+    <ioType>IoDataEnumerationEnumTestSm</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.OperatingModeEnum</enumClass>
+    <enumName>MOTOR</enumName>
+    <allowedEnums>
+      <enumName>MOTOR</enumName>
+      <enumName>BRAKE</enumName>
+      <enumName>GENERATOR</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_OPERATING_MODE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_OPERATING_MODE>
+    <type>FmIoEnum</type>
+    <uuid>a558c1b1-db52-4c72-8dfb-bddee1e95bf8</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_BASIC_POINT_OPERATING_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestSm</ioType>
@@ -9032,27 +9906,27 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_OPERATING_MODE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_POWER_ABSORBED_MACHINE>
     <type>FmIoMonovalue</type>
-    <uuid>2f44fa10-dcc9-460d-a1b8-d61a8dbb9482</uuid>
+    <uuid>6090248e-d890-479c-832d-48c47fb431f7</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_BASIC_POINT_POWER_ABSORBED_MACHINE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>1230.1075437914076</data>
+    <data>212.25646335941977</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_POWER_ABSORBED_MACHINE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_POWER_ABSORBED_SYSTEM>
     <type>FmIoMonovalue</type>
-    <uuid>0a64b18f-85e3-4867-8a76-2ca826bb30c4</uuid>
+    <uuid>99e24407-9f49-40d3-8cbb-98f449c0c777</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_BASIC_POINT_POWER_ABSORBED_SYSTEM</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>1230.1075437914076</data>
+    <data>212.25646335941977</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_POWER_ABSORBED_SYSTEM>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_POWER_ELECTRONICS_EFFCIENCY_POWER_ELECTRONICS>
     <type>FmIoMonovalue</type>
-    <uuid>a20730fc-ea27-4ec2-96fd-da82e9266542</uuid>
+    <uuid>e4a8a2ce-5992-459a-a56c-3e6344efd262</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_BASIC_POINT_POWER_ELECTRONICS_EFFCIENCY_POWER_ELECTRONICS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -9062,27 +9936,27 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_POWER_ELECTRONICS_EFFCIENCY_POWER_ELECTRONICS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_POWER_ELECTRONICS_EFFCIENCY_SYSTEM>
     <type>FmIoMonovalue</type>
-    <uuid>75a92408-272b-42ac-9ed9-59cd6b5971bc</uuid>
+    <uuid>73269682-88ad-49a6-a19d-50f092b1364d</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_BASIC_POINT_POWER_ELECTRONICS_EFFCIENCY_SYSTEM</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>0.17465661040593886</data>
+    <data>0.797129186729889</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_BASIC_POINT_POWER_ELECTRONICS_EFFCIENCY_SYSTEM>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_EFFICIENCY_MACHINE>
     <type>FmIoMonovalue</type>
-    <uuid>0ba815fe-1f18-4291-a960-0c79295ac374</uuid>
+    <uuid>f93fee73-669f-45ea-a555-deb4b8aeefd1</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_MAX_POINT_EFFICIENCY_MACHINE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>0.7021955584189034</data>
+    <data>0.722140676405776</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_EFFICIENCY_MACHINE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_LOSS_POWER_ELECTRONICS>
     <type>FmIoMonovalue</type>
-    <uuid>1f8a6d33-fb25-4bbe-80be-a04dc50e0d39</uuid>
+    <uuid>511acd37-bd1a-433c-95a5-0c80121cbc84</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_MAX_POINT_LOSS_POWER_ELECTRONICS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -9092,21 +9966,21 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_LOSS_POWER_ELECTRONICS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_LOSS_SYSTEM>
     <type>FmIoMonovalue</type>
-    <uuid>60ca8d50-6ddf-4f88-bbb6-b5f7612ea4bd</uuid>
+    <uuid>9c302538-2978-49ad-b8b8-af4da781fee3</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_MAX_POINT_LOSS_SYSTEM</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>95.38730332554083</data>
+    <data>73.43826607119632</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_LOSS_SYSTEM>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_LOSS_TOTAL_MACHINE>
     <type>FmIoMonovalue</type>
-    <uuid>e3038dd9-2e27-4aa3-ac24-c54643c51953</uuid>
+    <uuid>67eae3f6-4f22-4eeb-aff8-d011e3e5dbe7</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_MAX_POINT_LOSS_TOTAL_MACHINE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>95.38730332554083</data>
+    <data>73.43826607119632</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_LOSS_TOTAL_MACHINE>
@@ -9155,29 +10029,44 @@
     </allowedEnums>
     <valueDisplayCustomized>false</valueDisplayCustomized>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_OPERATING_MODE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_OPERATING_MODE>
+    <type>FmIoEnum</type>
+    <uuid>ea2609e4-9d3b-4b44-8289-92abcfe5b49e</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
+    <ioName>TEST_MAX_POINT_OPERATING_MODE</ioName>
+    <ioType>IoDataEnumerationEnumTestSm</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.OperatingModeEnum</enumClass>
+    <enumName>MOTOR</enumName>
+    <allowedEnums>
+      <enumName>MOTOR</enumName>
+      <enumName>BRAKE</enumName>
+      <enumName>GENERATOR</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_OPERATING_MODE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_POWER_ABSORBED_MACHINE>
     <type>FmIoMonovalue</type>
-    <uuid>1d56e8b4-5013-468f-bf3b-aa38a0545a3f</uuid>
+    <uuid>d868f22c-3b09-4382-9114-050e5d995520</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_MAX_POINT_POWER_ABSORBED_MACHINE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>320.301815577742</data>
+    <data>264.3001685933816</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_POWER_ABSORBED_MACHINE>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_POWER_ABSORBED_SYSTEM>
     <type>FmIoMonovalue</type>
-    <uuid>59ee0e6f-1f44-46e5-99a0-530cbd29c7a1</uuid>
+    <uuid>35bfb4a0-f551-4e29-bb96-e6667910d531</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_MAX_POINT_POWER_ABSORBED_SYSTEM</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>320.301815577742</data>
+    <data>264.3001685933816</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>W</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_POWER_ABSORBED_SYSTEM>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_POWER_ELECTRONICS_EFFCIENCY_POWER_ELECTRONICS>
     <type>FmIoMonovalue</type>
-    <uuid>157db2be-8d77-4b28-9385-50ca572168d3</uuid>
+    <uuid>eadf0278-dc36-496d-b0bb-3b898d74fe78</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_MAX_POINT_POWER_ELECTRONICS_EFFCIENCY_POWER_ELECTRONICS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -9187,14 +10076,24 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_POWER_ELECTRONICS_EFFCIENCY_POWER_ELECTRONICS>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_POWER_ELECTRONICS_EFFCIENCY_SYSTEM>
     <type>FmIoMonovalue</type>
-    <uuid>6b3947cb-5bfb-4f45-bfed-e0a395f1ff1c</uuid>
+    <uuid>c71b88f6-4752-4a92-b41f-021c04bc2f99</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_MAX_POINT_POWER_ELECTRONICS_EFFCIENCY_SYSTEM</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>0.7021955584189034</data>
+    <data>0.722140676405776</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_MAX_POINT_POWER_ELECTRONICS_EFFCIENCY_SYSTEM>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_USER_WORK_POINT_SPEED>
+    <type>FmIoMonovalue</type>
+    <uuid>dfd359f8-2120-49c8-98da-f905d3d1bb26</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
+    <ioName>TEST_USER_WORK_POINT_SPEED</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>NaN</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>rad/s</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_USER_WORK_POINT_SPEED>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_USER_WORK_POINT_SPEED>
     <type>FmIoMonovalue</type>
     <uuid>f378e761-11c8-453a-b9b5-216d18390b80</uuid>
@@ -9247,6 +10146,16 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_USER_WORK_POINT_TORQUE_USEFUL>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_USER_WORK_POINT_TORQUE_USEFUL>
     <type>FmIoMonovalue</type>
+    <uuid>2db09766-27f4-49c6-89cc-b2790450f2d2</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
+    <ioName>TEST_USER_WORK_POINT_TORQUE_USEFUL</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>NaN</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>N.m</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_USER_WORK_POINT_TORQUE_USEFUL>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult_TEST_USER_WORK_POINT_TORQUE_USEFUL>
+    <type>FmIoMonovalue</type>
     <uuid>7ed90b42-dcd1-4977-bbdd-cabf122f976d</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPm3PerformanceMappingEfficiencyMapResult</parentKey>
     <ioName>TEST_USER_WORK_POINT_TORQUE_USEFUL</ioName>
@@ -9283,9 +10192,37 @@
     </data>
     <unit>A/m</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_COERCIVE_FIELD_TMAG>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_COERCIVE_FIELD_TMAG>
+    <type>FmIoMultivalue</type>
+    <uuid>672cd1ac-b372-48db-b0b3-743530de1e30</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
+    <ioName>TEST_MAGNET_COERCIVE_FIELD_TMAG</ioName>
+    <ioType>IoDataNumberEnumTestSmPm</ioType>
+    <data>
+      <point>
+        <pointData>262600.0</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>A/m</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_COERCIVE_FIELD_TMAG>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_COERCIVE_FIELD_TREF>
     <type>FmIoMultivalue</type>
     <uuid>bf58e822-0043-46b8-88cc-34febc5818bc</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
+    <ioName>TEST_MAGNET_COERCIVE_FIELD_TREF</ioName>
+    <ioType>IoDataNumberEnumTestSmPm</ioType>
+    <data>
+      <point>
+        <pointData>262600.0</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>A/m</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_COERCIVE_FIELD_TREF>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_COERCIVE_FIELD_TREF>
+    <type>FmIoMultivalue</type>
+    <uuid>01f6833f-b293-4471-818f-9321c49323ec</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
     <ioName>TEST_MAGNET_COERCIVE_FIELD_TREF</ioName>
     <ioType>IoDataNumberEnumTestSmPm</ioType>
@@ -9313,6 +10250,17 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_COERCIVE_FIELD_TREF>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_MATERIAL_NAME>
     <type>FmIoMultistring</type>
+    <uuid>8ac326d8-2714-48e4-93fd-45345d24579b</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
+    <ioName>TEST_MAGNET_MATERIAL_NAME</ioName>
+    <strings>
+      <point>
+        <string>USER.FB6N</string>
+      </point>
+    </strings>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_MATERIAL_NAME>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_MATERIAL_NAME>
+    <type>FmIoMultistring</type>
     <uuid>f959da6d-1d7f-4c09-94cf-7f0f852cc8f2</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
     <ioName>TEST_MAGNET_MATERIAL_NAME</ioName>
@@ -9333,6 +10281,17 @@
       </point>
     </strings>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_MATERIAL_NAME>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_PART_NAME>
+    <type>FmIoMultistring</type>
+    <uuid>be9ede8d-4068-4e83-9319-d8354bf838d5</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
+    <ioName>TEST_MAGNET_PART_NAME</ioName>
+    <strings>
+      <point>
+        <string>Magnet</string>
+      </point>
+    </strings>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_PART_NAME>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_PART_NAME>
     <type>FmIoMultistring</type>
     <uuid>e51b0019-4202-4b8d-96a4-a8b7032e5850</uuid>
@@ -9383,6 +10342,34 @@
     </data>
     <unit>K</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_REFERENCE_TEMPERATURE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_REFERENCE_TEMPERATURE>
+    <type>FmIoMultivalue</type>
+    <uuid>5877e6df-2f7f-464a-9161-f8fc51c2083a</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
+    <ioName>TEST_MAGNET_REFERENCE_TEMPERATURE</ioName>
+    <ioType>IoDataNumberEnumTestSmPm</ioType>
+    <data>
+      <point>
+        <pointData>293.15</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>K</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_REFERENCE_TEMPERATURE>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_RELATIVE_PERMEABILITY_TMAG>
+    <type>FmIoMultivalue</type>
+    <uuid>cc5f724a-51ad-4cf7-8f06-a0ca3034a905</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
+    <ioName>TEST_MAGNET_RELATIVE_PERMEABILITY_TMAG</ioName>
+    <ioType>IoDataNumberEnumTestSmPm</ioType>
+    <data>
+      <point>
+        <pointData>1.354</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_RELATIVE_PERMEABILITY_TMAG>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_RELATIVE_PERMEABILITY_TMAG>
     <type>FmIoMultivalue</type>
     <uuid>e4454010-d677-4504-aefc-6a91f6d2983d</uuid>
@@ -9413,6 +10400,20 @@
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_RELATIVE_PERMEABILITY_TMAG>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_RELATIVE_PERMEABILITY_TREF>
     <type>FmIoMultivalue</type>
+    <uuid>b590bc58-3d45-4479-ac76-474f3e0423e3</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
+    <ioName>TEST_MAGNET_RELATIVE_PERMEABILITY_TREF</ioName>
+    <ioType>IoDataNumberEnumTestSmPm</ioType>
+    <data>
+      <point>
+        <pointData>1.354</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_RELATIVE_PERMEABILITY_TREF>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_RELATIVE_PERMEABILITY_TREF>
+    <type>FmIoMultivalue</type>
     <uuid>0fcb57cb-0654-4bb4-985e-1673f7b1c98d</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
     <ioName>TEST_MAGNET_RELATIVE_PERMEABILITY_TREF</ioName>
@@ -9439,6 +10440,20 @@
     </data>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_RELATIVE_PERMEABILITY_TREF>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_REMANENT_INDUCTION_TMAG>
+    <type>FmIoMultivalue</type>
+    <uuid>d1fcd662-53f6-4851-9396-deace6036ac9</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
+    <ioName>TEST_MAGNET_REMANENT_INDUCTION_TMAG</ioName>
+    <ioType>IoDataNumberEnumTestSmPm</ioType>
+    <data>
+      <point>
+        <pointData>0.44</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>T</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_REMANENT_INDUCTION_TMAG>
   <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_REMANENT_INDUCTION_TMAG>
     <type>FmIoMultivalue</type>
     <uuid>03bc826c-98ac-4704-ab65-cb0fb3830a13</uuid>
@@ -9495,9 +10510,23 @@
     </data>
     <unit>T</unit>
   </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_REMANENT_INDUCTION_TREF>
+  <STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_REMANENT_INDUCTION_TREF>
+    <type>FmIoMultivalue</type>
+    <uuid>010e67c4-e98d-4640-9df0-fa57933a113c</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings</parentKey>
+    <ioName>TEST_MAGNET_REMANENT_INDUCTION_TREF</ioName>
+    <ioType>IoDataNumberEnumTestSmPm</ioType>
+    <data>
+      <point>
+        <pointData>0.44</pointData>
+        <pointClass>java.lang.Double</pointClass>
+      </point>
+    </data>
+    <unit>T</unit>
+  </STAT_SINEWAVE_TORQUESPEED_BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings_TEST_MAGNET_REMANENT_INDUCTION_TREF>
   <STAT_SINEWAVE_TORQUESPEED_CURVE_TIME_VS_TORQUE_VS_SPEED_DUTY_CYCLE>
     <type>FmIoCurve1d</type>
-    <uuid>c4c10e38-6719-4028-9b3a-b46f4a27b739</uuid>
+    <uuid>29c4a64c-6927-4ffe-896f-1fd8d2cd3e46</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>CURVE_TIME_VS_TORQUE_VS_SPEED_DUTY_CYCLE</ioName>
     <ioOtherEnumName>TEST_USER_WORK_POINT_DUTY_CYCLE</ioOtherEnumName>
@@ -9506,7 +10535,7 @@
   </STAT_SINEWAVE_TORQUESPEED_CURVE_TIME_VS_TORQUE_VS_SPEED_DUTY_CYCLE>
   <STAT_SINEWAVE_TORQUESPEED_CURVE_TIME_VS_TORQUE_VS_SPEED_DUTY_CYCLE>
     <type>FmIoCurve1d</type>
-    <uuid>d547054c-b43c-496f-bf06-576e6057c4e8</uuid>
+    <uuid>589e8cd5-c142-445d-8a86-cce95dbbe04e</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>CURVE_TIME_VS_TORQUE_VS_SPEED_DUTY_CYCLE</ioName>
     <ioOtherEnumName>TEST_USER_WORK_POINT_DUTY_CYCLE</ioOtherEnumName>
@@ -9515,19 +10544,29 @@
   </STAT_SINEWAVE_TORQUESPEED_CURVE_TIME_VS_TORQUE_VS_SPEED_DUTY_CYCLE>
   <STAT_SINEWAVE_TORQUESPEED_DESIGN>
     <type>FmIoMotorDesign</type>
-    <uuid>ad098fb2-2957-4faf-9033-2858da165e5c</uuid>
+    <uuid>fca3df3d-2f7a-43c1-b315-f63ebc7a5654</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>DESIGN</ioName>
   </STAT_SINEWAVE_TORQUESPEED_DESIGN>
   <STAT_SINEWAVE_TORQUESPEED_DESIGN>
     <type>FmIoMotorDesign</type>
-    <uuid>6710aef0-d3b2-47e5-ada6-fccf9a873c14</uuid>
+    <uuid>5e850cad-699c-417b-8ef3-7ac9797f1fb6</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>DESIGN</ioName>
   </STAT_SINEWAVE_TORQUESPEED_DESIGN>
   <STAT_SINEWAVE_TORQUESPEED_PosInitResult_TEST_ROTOR_INITIAL_POSITION>
     <type>FmIoMonovalue</type>
     <uuid>35e46cbf-02b1-4b2c-a737-bdacfbe06692</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED_PosInitResult</parentKey>
+    <ioName>TEST_ROTOR_INITIAL_POSITION</ioName>
+    <ioType>IoDataNumberEnumTestCommon</ioType>
+    <data>0.7875623716699213</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>rad</unit>
+  </STAT_SINEWAVE_TORQUESPEED_PosInitResult_TEST_ROTOR_INITIAL_POSITION>
+  <STAT_SINEWAVE_TORQUESPEED_PosInitResult_TEST_ROTOR_INITIAL_POSITION>
+    <type>FmIoMonovalue</type>
+    <uuid>49771ec9-2441-47d4-9450-b5dfb23dfd60</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED_PosInitResult</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -9711,7 +10750,7 @@
   </STAT_SINEWAVE_TORQUESPEED_SETTING_THERMAL_MAGNET_SOLVING_MODE>
   <STAT_SINEWAVE_TORQUESPEED_SKEW_NUMBER_LAYER>
     <type>FmIoMonovalue</type>
-    <uuid>8c30d4cb-09bc-4958-a2f2-260a1ffc9948</uuid>
+    <uuid>33fed7c7-b1e3-4a5e-8733-745ccf3a794f</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>SKEW_NUMBER_LAYER</ioName>
     <ioType>IoDataNumberEnumDesign</ioType>
@@ -9721,7 +10760,7 @@
   </STAT_SINEWAVE_TORQUESPEED_SKEW_NUMBER_LAYER>
   <STAT_SINEWAVE_TORQUESPEED_SKEW_NUMBER_LAYER>
     <type>FmIoMonovalue</type>
-    <uuid>fe7d4c89-3748-4341-a3a3-fd660f0ddb52</uuid>
+    <uuid>74aae193-6d8e-4f96-8dd3-3ccb07135482</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>SKEW_NUMBER_LAYER</ioName>
     <ioType>IoDataNumberEnumDesign</ioType>
@@ -9741,7 +10780,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_ADDITIONAL_LOSS_PERCENT>
   <STAT_SINEWAVE_TORQUESPEED_TEST_ADDITIONAL_LOSS_PERCENT>
     <type>FmIoMonovalue</type>
-    <uuid>9e9fa6e0-c046-4dd0-b23a-8b1a3c97ce95</uuid>
+    <uuid>b3432fbe-f14a-404d-9808-257490f5a34d</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_ADDITIONAL_LOSS_PERCENT</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -9769,9 +10808,19 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_TEST_ADDITIONAL_LOSS_PERCENT>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_ADDITIONAL_LOSS_PERCENT>
+    <type>FmIoMonovalue</type>
+    <uuid>51695ac4-3389-4e2f-996f-083858f5c08d</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_ADDITIONAL_LOSS_PERCENT</ioName>
+    <ioType>IoDataNumberEnumTestCommon</ioType>
+    <data>0.0</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_ADDITIONAL_LOSS_PERCENT>
   <STAT_SINEWAVE_TORQUESPEED_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
     <type>FmIoMonovalue</type>
-    <uuid>d8608dcf-e9d0-466f-a740-b8dfccf56fe6</uuid>
+    <uuid>03b6a147-8768-47a2-9cf3-df6fe03dc887</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_AIRGAP_MESH_DENSITY_COEFFICIENT</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -9809,6 +10858,30 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
+    <type>FmIoMonovalue</type>
+    <uuid>75d3328d-80ba-412a-92f6-817987c83961</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_AIRGAP_MESH_DENSITY_COEFFICIENT</ioName>
+    <ioType>IoDataNumberEnumTestCommon</ioType>
+    <data>1.5</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_COMMAND_MODE>
+    <type>FmIoEnum</type>
+    <uuid>899e4b5f-1fa2-4ba5-a4bf-c25fc34f5794</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_COMMAND_MODE</ioName>
+    <ioType>IoDataEnumerationEnumTestCommon</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.CommandModeEnum</enumClass>
+    <enumName>MTPV</enumName>
+    <allowedEnums>
+      <enumName>MTPV</enumName>
+      <enumName>MTPA</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_COMMAND_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_COMMAND_MODE>
     <type>FmIoEnum</type>
     <uuid>8fba0220-b7af-41c2-9d54-d777825929e4</uuid>
@@ -9825,7 +10898,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_COMMAND_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_COMMAND_MODE>
     <type>FmIoEnum</type>
-    <uuid>2a60753d-3db5-4706-9750-a688287191ee</uuid>
+    <uuid>4469bf11-8ee6-4f3e-8e4f-fb0aeec49d41</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_COMMAND_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -9867,7 +10940,21 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_COMMAND_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DEFINITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>c30f226d-79dc-4191-bfb1-d008442f76c4</uuid>
+    <uuid>c6dcd8f6-8415-4043-bc5f-911c6a5d18b5</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_CURRENT_DEFINITION_MODE</ioName>
+    <ioType>IoDataEnumerationEnumTestSm</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.CurrentModeEnum</enumClass>
+    <enumName>CURRENT_DENSITY</enumName>
+    <allowedEnums>
+      <enumName>CURRENT</enumName>
+      <enumName>CURRENT_DENSITY</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DEFINITION_MODE>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DEFINITION_MODE>
+    <type>FmIoEnum</type>
+    <uuid>e49f158c-7bd3-4f05-9569-7c3ea7f40b04</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_CURRENT_DEFINITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestSm</ioType>
@@ -9923,7 +11010,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DEFINITION_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DEFINITION_MODE_POLY>
     <type>FmIoPoly</type>
-    <uuid>c00e8f96-d034-4d0e-8996-c0e70cd23168</uuid>
+    <uuid>b18528a1-aa17-4cac-892c-c16ae235aff8</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_CURRENT_DEFINITION_MODE_POLY</ioName>
     <modeElement>
@@ -9944,7 +11031,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DEFINITION_MODE_POLY>
   <STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DEFINITION_MODE_POLY>
     <type>FmIoPoly</type>
-    <uuid>2819e052-4a7f-46a5-b4c7-c88b4f82ddc7</uuid>
+    <uuid>bb91d8a7-6216-4ced-b8dc-376808a7af8a</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_CURRENT_DEFINITION_MODE_POLY</ioName>
     <modeElement>
@@ -9965,27 +11052,27 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DEFINITION_MODE_POLY>
   <STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DENSITY_RMS>
     <type>FmIoMonovalue</type>
-    <uuid>a0aded19-a350-48b6-ad41-1f2d22cb1b5b</uuid>
+    <uuid>9078a58c-7009-4457-a6b1-42911d0c35ad</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_CURRENT_DENSITY_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>2.5E7</data>
+    <data>4000000.0</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>A/m2</unit>
   </STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DENSITY_RMS>
   <STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DENSITY_RMS>
     <type>FmIoMonovalue</type>
-    <uuid>da876f16-3d37-4f99-aaad-94dda5ce2eec</uuid>
+    <uuid>e2850de8-6f73-4c12-a046-41e124d16868</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_CURRENT_DENSITY_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>2.5E7</data>
+    <data>4000000.0</data>
     <dataClass>java.lang.Double</dataClass>
     <unit>A/m2</unit>
   </STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_DENSITY_RMS>
   <STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_LINE_RMS>
     <type>FmIoMonovalue</type>
-    <uuid>0d65f7c2-0901-4ac6-a57f-76f9f89972e8</uuid>
+    <uuid>e9cf90c3-da03-4775-8dc6-23e8b2c7891d</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_CURRENT_LINE_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -9995,7 +11082,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_LINE_RMS>
   <STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_LINE_RMS>
     <type>FmIoMonovalue</type>
-    <uuid>7800b025-a8f6-40a7-8022-54eff6c92764</uuid>
+    <uuid>46b5eed6-7f96-42d6-b842-fb405c672a4e</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_CURRENT_LINE_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -10005,7 +11092,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_CURRENT_LINE_RMS>
   <STAT_SINEWAVE_TORQUESPEED_TEST_DUTY_CYCLE_INDEX_PLOT>
     <type>FmIoMonovalue</type>
-    <uuid>81220db1-f4dc-43a6-9482-531caf423c2a</uuid>
+    <uuid>ca95c6ea-9d08-4144-912d-01fcb7333b23</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_DUTY_CYCLE_INDEX_PLOT</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -10015,7 +11102,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_DUTY_CYCLE_INDEX_PLOT>
   <STAT_SINEWAVE_TORQUESPEED_TEST_DUTY_CYCLE_INDEX_PLOT>
     <type>FmIoMonovalue</type>
-    <uuid>5cbc47d6-ce7b-4c81-bbb4-5954e971c3d3</uuid>
+    <uuid>d3daa7dd-f17c-40fd-9d2d-fffd48393177</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_DUTY_CYCLE_INDEX_PLOT</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -10025,7 +11112,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_DUTY_CYCLE_INDEX_PLOT>
   <STAT_SINEWAVE_TORQUESPEED_TEST_DUTY_CYCLE_MAX_TIME_STEP>
     <type>FmIoMonovalue</type>
-    <uuid>985499f8-9648-43f1-ad18-ba49c4bb21b0</uuid>
+    <uuid>a360e59c-f2ad-4e5d-9476-cbf196706ea9</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_DUTY_CYCLE_MAX_TIME_STEP</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -10035,7 +11122,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_DUTY_CYCLE_MAX_TIME_STEP>
   <STAT_SINEWAVE_TORQUESPEED_TEST_DUTY_CYCLE_MAX_TIME_STEP>
     <type>FmIoMonovalue</type>
-    <uuid>dc0e6b65-861e-4465-a214-258becfc0aa3</uuid>
+    <uuid>6e1d93d2-d185-4d09-9db0-4c305f11eea7</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_DUTY_CYCLE_MAX_TIME_STEP</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -10043,6 +11130,24 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>s</unit>
   </STAT_SINEWAVE_TORQUESPEED_TEST_DUTY_CYCLE_MAX_TIME_STEP>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_FAMILY>
+    <type>FmIoEnum</type>
+    <uuid>b9c1e737-6739-4bed-8a20-59228dd44fa9</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_FAMILY</ioName>
+    <ioType>IoDataEnumerationEnumTestCommon</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestFamilyEnum</enumClass>
+    <enumName>STATIC_PERFORMANCE</enumName>
+    <allowedEnums>
+      <enumName>CHARACTERIZATION</enumName>
+      <enumName>CHARACTERIZATION_HIDDEN</enumName>
+      <enumName>DYNAMIC_PERFORMANCE</enumName>
+      <enumName>STATIC_PERFORMANCE</enumName>
+      <enumName>EXPORT</enumName>
+      <enumName>MECHANICS</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_FAMILY>
   <STAT_SINEWAVE_TORQUESPEED_TEST_FAMILY>
     <type>FmIoEnum</type>
     <uuid>be194973-1351-4bf6-b304-ee98d9c021fa</uuid>
@@ -10109,7 +11214,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_MAXIMUM_SPEED>
   <STAT_SINEWAVE_TORQUESPEED_TEST_MAXIMUM_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>b0e9058b-886f-4534-8469-c8103dee22f4</uuid>
+    <uuid>a1f67658-dde1-4e56-8674-356f8c3824ba</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_MAXIMUM_SPEED</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -10137,9 +11242,19 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>rad/s</unit>
   </STAT_SINEWAVE_TORQUESPEED_TEST_MAXIMUM_SPEED>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_MAXIMUM_SPEED>
+    <type>FmIoMonovalue</type>
+    <uuid>01d5756e-c979-4d12-a019-962c0ba6619a</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_MAXIMUM_SPEED</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>209.43951023931953</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>rad/s</unit>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_MAXIMUM_SPEED>
   <STAT_SINEWAVE_TORQUESPEED_TEST_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>0dee41e6-b48e-4c7a-b3e4-f50407c85e83</uuid>
+    <uuid>9e0577c0-4ca6-45be-a211-0ca6390b0115</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10153,7 +11268,21 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_MESH_ORDER>
   <STAT_SINEWAVE_TORQUESPEED_TEST_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>175487c7-94e7-4036-a808-287935c21a18</uuid>
+    <uuid>b3bf583c-29b4-4f2e-8635-5919abc7b7b7</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_MESH_ORDER</ioName>
+    <ioType>IoDataEnumerationEnumTestCommon</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.MeshOrderEnum</enumClass>
+    <enumName>SECOND_ORDER</enumName>
+    <allowedEnums>
+      <enumName>FIRST_ORDER</enumName>
+      <enumName>SECOND_ORDER</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_MESH_ORDER>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_MESH_ORDER>
+    <type>FmIoEnum</type>
+    <uuid>0dee41e6-b48e-4c7a-b3e4-f50407c85e83</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10193,6 +11322,38 @@
     </allowedEnums>
     <valueDisplayCustomized>false</valueDisplayCustomized>
   </STAT_SINEWAVE_TORQUESPEED_TEST_MESH_ORDER>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_MODE>
+    <type>FmIoEnum</type>
+    <uuid>d3ce64c6-4415-4ca9-9e16-519020d8e469</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_MODE</ioName>
+    <ioType>IoDataEnumerationEnumTestCommon</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeParentTypeEnum</enumClass>
+    <enumName>PERFMAPPING_SINEWAVE_MOTOR</enumName>
+    <allowedEnums>
+      <enumName>CHAR_OPENCIRCUIT_MOTORGEN</enumName>
+      <enumName>CHAR_OPENCIRCUIT_GENERATOR</enumName>
+      <enumName>CHAR_DATASHEET_MOTOR</enumName>
+      <enumName>CHAR_DATASHEET_GENERATOR</enumName>
+      <enumName>CHAR_MODEL_MOTOR</enumName>
+      <enumName>CHAR_MODEL_GENERATOR</enumName>
+      <enumName>CHAR_MODEL_MOTORGEN</enumName>
+      <enumName>CHAR_THERMAL_MOTORGEN</enumName>
+      <enumName>WORKINGPOINT_SINEWAVE_MOTOR</enumName>
+      <enumName>WORKINGPOINT_SINEWAVE_GENERATOR</enumName>
+      <enumName>WORKINGPOINT_SINEWAVE_MOTGEN</enumName>
+      <enumName>PERFMAPPING_SINEWAVE_MOTOR</enumName>
+      <enumName>PERFMAPPING_SINEWAVE_GENERATOR</enumName>
+      <enumName>WORKINGPOINT_SQUAREWAVE_MOTOR</enumName>
+      <enumName>WORKINGPOINT_SQUAREWAVE_GENERATOR</enumName>
+      <enumName>WORKINGPOINT_COSTANTSPEED_MOTGEN</enumName>
+      <enumName>NVH_WORKINGPOINT</enumName>
+      <enumName>NVH_SPECTROGRAM</enumName>
+      <enumName>EXPORT_TOPOLOGY_DEFAULT</enumName>
+      <enumName>CHAR_THERMAL_MOTORGEN_MATRIX</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_MODE>
     <type>FmIoEnum</type>
     <uuid>d7f5d5d3-14fa-4344-a06c-ff6d0b94563f</uuid>
@@ -10301,16 +11462,6 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
     <type>FmIoMonovalue</type>
-    <uuid>c5808b39-240d-4113-a7cd-70094f9a3988</uuid>
-    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
-    <ioName>TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS</ioName>
-    <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>5</data>
-    <dataClass>java.lang.Integer</dataClass>
-    <unit>1</unit>
-  </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
-  <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
-    <type>FmIoMonovalue</type>
     <uuid>d624cf9e-eb61-436a-9668-9c363656c9d6</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS</ioName>
@@ -10329,19 +11480,49 @@
     <dataClass>java.lang.Integer</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
+    <type>FmIoMonovalue</type>
+    <uuid>2a07ccfd-ed4e-4b0f-8ff9-554bc5338327</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>5</data>
+    <dataClass>java.lang.Integer</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
+    <type>FmIoMonovalue</type>
+    <uuid>7b91226f-9196-4296-a81b-e6dafd0b6df0</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>5</data>
+    <dataClass>java.lang.Integer</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>f9d9bb45-6dc4-4538-8d1f-9d6aa13fb385</uuid>
+    <uuid>a5ac77a1-8030-4f2a-87b0-f690e7c01999</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_COMPTUTATIONS_FOR_SPEED</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>100</data>
+    <data>25</data>
     <dataClass>java.lang.Integer</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_SPEED>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>4a27cc8b-6d9f-4345-bd77-996f9a82c4ae</uuid>
+    <uuid>d5d90350-ef99-4251-9237-f4fcc7b3d02d</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_NO_COMPTUTATIONS_FOR_SPEED</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>25</data>
+    <dataClass>java.lang.Integer</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_SPEED>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_SPEED>
+    <type>FmIoMonovalue</type>
+    <uuid>f9d9bb45-6dc4-4538-8d1f-9d6aa13fb385</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_COMPTUTATIONS_FOR_SPEED</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -10371,7 +11552,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_FOR_SPEED>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD>
     <type>FmIoMonovalue</type>
-    <uuid>9eaebb6e-80b9-4619-bb17-0fdd469ee57a</uuid>
+    <uuid>c7515c4e-5187-4d75-bdea-3f813bc24667</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -10381,7 +11562,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD>
     <type>FmIoMonovalue</type>
-    <uuid>f64ae46a-485a-4358-932b-99f89ae605fb</uuid>
+    <uuid>7b142dc5-cb96-4283-9302-9fa599a1dea1</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -10411,6 +11592,16 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPUTATIONS_FOR_TORQUE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPUTATIONS_FOR_TORQUE>
     <type>FmIoMonovalue</type>
+    <uuid>cb8163fd-42ce-455f-b06b-dc56ef868d42</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_NO_COMPUTATIONS_FOR_TORQUE</ioName>
+    <ioType>IoDataNumberEnumTestSm</ioType>
+    <data>25</data>
+    <dataClass>java.lang.Integer</dataClass>
+    <unit>1</unit>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPUTATIONS_FOR_TORQUE>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPUTATIONS_FOR_TORQUE>
+    <type>FmIoMonovalue</type>
     <uuid>ec81ceb7-ce60-4983-b552-7d844f3ac685</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_COMPUTATIONS_FOR_TORQUE</ioName>
@@ -10421,17 +11612,17 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPUTATIONS_FOR_TORQUE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPUTATIONS_FOR_TORQUE>
     <type>FmIoMonovalue</type>
-    <uuid>5884274e-f77b-4fe0-a3f8-dcecfdb75ffb</uuid>
+    <uuid>61c5bc45-5472-44df-8dc2-b2450001d7d2</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_COMPUTATIONS_FOR_TORQUE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
-    <data>100</data>
+    <data>25</data>
     <dataClass>java.lang.Integer</dataClass>
     <unit>1</unit>
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_COMPUTATIONS_FOR_TORQUE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_ELECTRICAL_PERIODS_ENUM>
     <type>FmIoEnum</type>
-    <uuid>12b6c2bd-6fe7-45dc-ba53-041b97fdbc2a</uuid>
+    <uuid>a4a6988a-a741-4670-8e30-da22a3b56f17</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_ELECTRICAL_PERIODS_ENUM</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10445,7 +11636,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_ELECTRICAL_PERIODS_ENUM>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_ELECTRICAL_PERIODS_ENUM>
     <type>FmIoEnum</type>
-    <uuid>3af27fc8-f6ab-491a-a5b4-bdd575802ae1</uuid>
+    <uuid>cdfd6a09-2897-48ba-837a-37a1fe6ad3f0</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_ELECTRICAL_PERIODS_ENUM</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10459,7 +11650,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_ELECTRICAL_PERIODS_ENUM>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_PER_SLOT_PITCH>
     <type>FmIoMonovalue</type>
-    <uuid>b45a3ee5-0751-4ed4-a04e-29471c84f8fb</uuid>
+    <uuid>dff6819c-0360-4920-93a2-7ae58e0ee5a2</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_POINTS_PER_SLOT_PITCH</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -10469,7 +11660,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_PER_SLOT_PITCH>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_PER_SLOT_PITCH>
     <type>FmIoMonovalue</type>
-    <uuid>4a638b53-6c25-49bb-817d-6ef3af3d4e6c</uuid>
+    <uuid>2d1611f4-a115-41a6-aded-7f9472a3d596</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_POINTS_PER_SLOT_PITCH</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -10479,7 +11670,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_PER_SLOT_PITCH>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>9797b6c5-365a-490b-bee3-73b0adc4319d</uuid>
+    <uuid>9624e835-5712-44d5-abcf-bc16728623d7</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestSm</ioType>
@@ -10493,7 +11684,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>75741456-9555-403f-9262-9f4f541812ca</uuid>
+    <uuid>178af170-b170-4e18-943a-c44bb141d6b3</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestSm</ioType>
@@ -10507,7 +11698,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE_POLY>
     <type>FmIoPoly</type>
-    <uuid>ef27d3f6-352c-4900-9e2a-56ac7b346910</uuid>
+    <uuid>dcc4eb38-e998-4fb2-ab1b-b37066572756</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE_POLY</ioName>
     <modeElement>
@@ -10528,7 +11719,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE_POLY>
   <STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE_POLY>
     <type>FmIoPoly</type>
-    <uuid>454e3833-cb36-41a8-800e-0e3ae3d2dfdd</uuid>
+    <uuid>1919d904-44be-4abf-8f2e-4d7468bbfef6</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE_POLY</ioName>
     <modeElement>
@@ -10549,7 +11740,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE_POLY>
   <STAT_SINEWAVE_TORQUESPEED_TEST_OPERATING_QUADRANTS>
     <type>FmIoEnum</type>
-    <uuid>a2edbb62-b3c4-47b6-8c59-8e9cf5a22b5d</uuid>
+    <uuid>f1fb0034-0690-4e2d-9a61-b455efcc881b</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_OPERATING_QUADRANTS</ioName>
     <ioType>IoDataEnumerationEnumTestSmPm</ioType>
@@ -10562,7 +11753,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_OPERATING_QUADRANTS>
   <STAT_SINEWAVE_TORQUESPEED_TEST_OPERATING_QUADRANTS>
     <type>FmIoEnum</type>
-    <uuid>0cffc3ad-1dda-4519-9f1b-1a2a1765d69c</uuid>
+    <uuid>f9307663-b02d-45ff-9948-81c5286ef905</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_OPERATING_QUADRANTS</ioName>
     <ioType>IoDataEnumerationEnumTestSmPm</ioType>
@@ -10573,6 +11764,32 @@
     </allowedEnums>
     <valueDisplayCustomized>false</valueDisplayCustomized>
   </STAT_SINEWAVE_TORQUESPEED_TEST_OPERATING_QUADRANTS>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_PACKAGE>
+    <type>FmIoEnum</type>
+    <uuid>e97cbc7a-906b-445a-bd70-8cb0b7933d33</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_PACKAGE</ioName>
+    <ioType>IoDataEnumerationEnumTestCommon</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestModeEnum</enumClass>
+    <enumName>PERFORMANCESSTATIC_SINEWAVEDRIVE_CONTEXT</enumName>
+    <allowedEnums>
+      <enumName>TEST_CONTEXT</enumName>
+      <enumName>CHARACTERISATION_IDDATASHEET_CONTEXT</enumName>
+      <enumName>CHARACTERISATION_OPENCIRCUIT_CONTEXT</enumName>
+      <enumName>CHARACTERISATION_SHORTCIRCUIT_CONTEXT</enumName>
+      <enumName>CHARACTERISATION_MODEL_CONTEXT</enumName>
+      <enumName>CHARACTERIZATION_THERMAL_CONTEXT</enumName>
+      <enumName>CHARACTERIZATION_THERMAL_CONTEXT_MATRIX</enumName>
+      <enumName>PERFORMANCESSTATIC_SINEWAVEDRIVE_CONTEXT</enumName>
+      <enumName>PERFORMANCESSTATIC_SQUAREWAVEDRIVE_CONTEXT</enumName>
+      <enumName>PERFORMANCESDYNAMIC_SINEWAVEDRIVE_CONTEXT</enumName>
+      <enumName>PERFORMANCESDYNAMIC_SQUAREWAVEDRIVE_CONTEXT</enumName>
+      <enumName>PERFORMANCESDYNAMIC_CONSTANTSPEED_CONTEXT</enumName>
+      <enumName>EXPORT_TOPOLOGY_CONTEXT</enumName>
+      <enumName>MECHANICS_NVH_CONTEXT</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_PACKAGE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_PACKAGE>
     <type>FmIoEnum</type>
     <uuid>08604fd5-a201-4366-948d-a9c5878a00cd</uuid>
@@ -10653,7 +11870,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_PACKAGE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_PARAMETER_DISPLAY_MODE>
     <type>FmIoEnum</type>
-    <uuid>ced422fb-aa77-4418-b67e-8762801d0f5c</uuid>
+    <uuid>e96e8c38-bb4a-49d3-a013-0f7c901d16f0</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_PARAMETER_DISPLAY_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10667,7 +11884,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_PARAMETER_DISPLAY_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_PARAMETER_DISPLAY_MODE>
     <type>FmIoEnum</type>
-    <uuid>05d91322-2509-46c2-aa40-43de7e4c4744</uuid>
+    <uuid>3459a351-bc3e-4ce0-a7ab-0e41e5bcfa4a</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_PARAMETER_DISPLAY_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10681,7 +11898,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_PARAMETER_DISPLAY_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION>
     <type>FmIoMonovalue</type>
-    <uuid>c63d225f-5b48-4fde-8ac8-7f9b3f1edf6c</uuid>
+    <uuid>1ccb5d22-d43d-47da-8e4b-cd99ed6880b5</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -10691,7 +11908,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION>
   <STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION>
     <type>FmIoMonovalue</type>
-    <uuid>1810f7e4-fbab-43ba-9730-35ed3692ebdb</uuid>
+    <uuid>767310de-9d8a-4e95-9864-ab6728791ab2</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -10701,7 +11918,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION>
   <STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>fe7b30cf-39d6-4c0b-995a-b21d4c46dfb7</uuid>
+    <uuid>49de7dce-3d7d-487f-ac9f-3bcad0b4edad</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10715,7 +11932,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>19078440-2d13-4f47-ade0-1b0a6c9405c2</uuid>
+    <uuid>4ce01569-b795-4d82-b463-c9d0d6691f8a</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10729,7 +11946,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION_MODE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
     <type>FmIoPolyToggle</type>
-    <uuid>0f7eefa2-5d05-4707-8288-e01c7411dbc7</uuid>
+    <uuid>c142157f-2b75-4c61-b9ac-5e34495c8f48</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE_POLY</ioName>
     <modeElement>
@@ -10760,7 +11977,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
   <STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
     <type>FmIoPolyToggle</type>
-    <uuid>6719321e-0ef5-4711-9bb7-13cb577339d7</uuid>
+    <uuid>70919b63-489c-4529-942f-b651f75ad945</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE_POLY</ioName>
     <modeElement>
@@ -10805,7 +12022,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_POSITION_DEPENDENCY>
   <STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_POSITION_DEPENDENCY>
     <type>FmIoEnum</type>
-    <uuid>347025e9-23a2-4a9d-bb06-577a76e64f02</uuid>
+    <uuid>fc0a231f-515a-4441-99f9-7ce360d44238</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_ROTOR_POSITION_DEPENDENCY</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10845,9 +12062,23 @@
     </allowedEnums>
     <valueDisplayCustomized>false</valueDisplayCustomized>
   </STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_POSITION_DEPENDENCY>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_POSITION_DEPENDENCY>
+    <type>FmIoEnum</type>
+    <uuid>737b2b12-5965-44d1-8133-8b0b659cb8f8</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_ROTOR_POSITION_DEPENDENCY</ioName>
+    <ioType>IoDataEnumerationEnumTestCommon</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.YesNoEnum</enumClass>
+    <enumName>NO</enumName>
+    <allowedEnums>
+      <enumName>NO</enumName>
+      <enumName>YES</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_ROTOR_POSITION_DEPENDENCY>
   <STAT_SINEWAVE_TORQUESPEED_TEST_SKEW_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>918d048c-ecb5-4ea0-9796-a395f7039cfd</uuid>
+    <uuid>f94c01eb-4052-4603-af84-5528cd273587</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_SKEW_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10861,7 +12092,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_SKEW_MESH_ORDER>
   <STAT_SINEWAVE_TORQUESPEED_TEST_SKEW_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>d9c01bd0-afa9-4185-969b-0dd9f378d489</uuid>
+    <uuid>02f65b49-5f0c-4943-876b-27b805ca8ac4</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_SKEW_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -10875,7 +12106,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_SKEW_MESH_ORDER>
   <STAT_SINEWAVE_TORQUESPEED_TEST_THERMAL_DUTY_CYCLE_RELAXATION_FACTOR>
     <type>FmIoMonovalue</type>
-    <uuid>f8cb6793-fc67-40e6-84d4-323246d2132a</uuid>
+    <uuid>00525159-e380-441a-bd15-d7b32ee2432e</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_THERMAL_DUTY_CYCLE_RELAXATION_FACTOR</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -10885,7 +12116,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_THERMAL_DUTY_CYCLE_RELAXATION_FACTOR>
   <STAT_SINEWAVE_TORQUESPEED_TEST_THERMAL_DUTY_CYCLE_RELAXATION_FACTOR>
     <type>FmIoMonovalue</type>
-    <uuid>1629eb93-fef4-4d7f-a859-7ee3c378e2a2</uuid>
+    <uuid>2667398c-ef8e-4efe-86f0-f65fd8eaaeea</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_THERMAL_DUTY_CYCLE_RELAXATION_FACTOR</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -10965,6 +12196,41 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_TYPE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_TYPE>
     <type>FmIoEnum</type>
+    <uuid>ce6faa9d-aabf-4244-adb3-e003ca1aa3ab</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_TYPE</ioName>
+    <ioType>IoDataEnumerationEnumTestCommon</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</enumClass>
+    <enumName>STAT_SINEWAVE_TORQUESPEED</enumName>
+    <allowedEnums>
+      <enumName>CHAR_OPENCIRCUIT_COGGING</enumName>
+      <enumName>CHAR_OPENCIRCUIT_BACKEMF</enumName>
+      <enumName>CHAR_MODEL_MAPS</enumName>
+      <enumName>CHAR_THERMAL_STEADY_STATE</enumName>
+      <enumName>CHAR_THERMAL_STEADY_STATE_FLOWSIM_SOLVER</enumName>
+      <enumName>CHAR_THERMAL_FITTING</enumName>
+      <enumName>CHAR_THERMAL_FITTING_FLOWSIM_SOLVER</enumName>
+      <enumName>CHAR_THERMAL_STEADY_STATE_MATRIX_CHECK</enumName>
+      <enumName>CHAR_THERMAL_TRANSIENT</enumName>
+      <enumName>CHAR_THERMAL_TRANSIENT_FLOWSIM_SOLVER</enumName>
+      <enumName>STAT_SINEWAVE_TORQUESPEED</enumName>
+      <enumName>PERF_SINEWAVE_GENERATOR_EFFICIENCYMAP</enumName>
+      <enumName>CHAR_DATASHEET_MOTOR</enumName>
+      <enumName>WP_SINE_MOT_CURRENTVOLTAGE</enumName>
+      <enumName>WP_SINE_MOT_CURRENTPSISPEED</enumName>
+      <enumName>WP_SINE_GEN_CURRENTPSISPEED</enumName>
+      <enumName>NVH_WP_SINE_CURRENTPSISPEED</enumName>
+      <enumName>NVH_SPECTROGRAM_SINE_CURRENTPSISPEED</enumName>
+      <enumName>NVH_SPECTROGRAM_SINE_TORQUESPEED</enumName>
+      <enumName>WP_SINE_GEN_RESINDSPEED</enumName>
+      <enumName>WP_SINE_MOT_TORQUESPEED</enumName>
+      <enumName>EXPORT_TOPOLOGY_INITIAL_POSITION</enumName>
+      <enumName>WP_SQUARE_MOT_CURRENT</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_TYPE>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_TYPE>
+    <type>FmIoEnum</type>
     <uuid>e50b0eae-705b-40c6-a68a-ccdc40e0b731</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_TYPE</ioName>
@@ -11000,7 +12266,22 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_TYPE>
   <STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_ANALYSIS>
     <type>FmIoEnum</type>
-    <uuid>b62e804d-596a-41cb-bbda-081ef18a5692</uuid>
+    <uuid>afaef699-cab3-4105-836e-022ca995be25</uuid>
+    <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
+    <ioName>TEST_USER_WORK_POINT_ANALYSIS</ioName>
+    <ioType>IoDataEnumerationEnumTestSm</ioType>
+    <enumClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.UserWPAnalysisEnum</enumClass>
+    <enumName>NONE</enumName>
+    <allowedEnums>
+      <enumName>NONE</enumName>
+      <enumName>SINGLE</enumName>
+      <enumName>DUTY_CYCLE</enumName>
+    </allowedEnums>
+    <valueDisplayCustomized>false</valueDisplayCustomized>
+  </STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_ANALYSIS>
+  <STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_ANALYSIS>
+    <type>FmIoEnum</type>
+    <uuid>0ce3a4b6-f8bb-4ea9-aea3-e551d5a1a46b</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_USER_WORK_POINT_ANALYSIS</ioName>
     <ioType>IoDataEnumerationEnumTestSm</ioType>
@@ -11060,7 +12341,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_ANALYSIS>
   <STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>1ec96a01-eb87-4ed6-8831-f6100d076c06</uuid>
+    <uuid>a4ac7dbd-b9f9-4ca0-8c67-34c5e9c26548</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_USER_WORK_POINT_SPEED</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -11070,7 +12351,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_SPEED>
   <STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>765fcee6-b988-4a76-a932-03f2c41f4bff</uuid>
+    <uuid>ec03fd7a-e1cf-4fde-bebf-1939de456c14</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_USER_WORK_POINT_SPEED</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -11080,7 +12361,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_SPEED>
   <STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_TORQUE_USEFUL>
     <type>FmIoMonovalue</type>
-    <uuid>84f9b4ce-8907-44d7-b147-ca3570344ac0</uuid>
+    <uuid>df5b6dbf-6cbb-41a1-aa6d-3fc0e70eae08</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_USER_WORK_POINT_TORQUE_USEFUL</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -11090,7 +12371,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_TORQUE_USEFUL>
   <STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_TORQUE_USEFUL>
     <type>FmIoMonovalue</type>
-    <uuid>b8734e20-a9c7-4489-9f8c-a2d2294d1dbb</uuid>
+    <uuid>324b3d74-db34-41be-ab38-2db00b7336f9</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_USER_WORK_POINT_TORQUE_USEFUL</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -11100,7 +12381,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_USER_WORK_POINT_TORQUE_USEFUL>
   <STAT_SINEWAVE_TORQUESPEED_TEST_VOLTAGE_LINE_RMS>
     <type>FmIoMonovalue</type>
-    <uuid>0361ac78-5955-4101-9786-8ad4cc6f2a37</uuid>
+    <uuid>2618792c-39ca-4f8f-8474-c466f90a0a63</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_VOLTAGE_LINE_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -11110,7 +12391,7 @@
   </STAT_SINEWAVE_TORQUESPEED_TEST_VOLTAGE_LINE_RMS>
   <STAT_SINEWAVE_TORQUESPEED_TEST_VOLTAGE_LINE_RMS>
     <type>FmIoMonovalue</type>
-    <uuid>3390ad3f-54e7-4d8d-9a64-23365b0ed6e6</uuid>
+    <uuid>363d27e2-91e8-4772-bd8e-99c9fdff26e3</uuid>
     <parentKey>STAT_SINEWAVE_TORQUESPEED</parentKey>
     <ioName>TEST_VOLTAGE_LINE_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -13724,6 +15005,12 @@
     <dataClass>java.lang.Double</dataClass>
     <unit>rad</unit>
   </WP_SQUARE_MOT_CURRENT_TEST_SQUARE_WP_RISE_AND_FALL_ANGLE_ELECTRICAL>
+  <_DESIGN>
+    <type>FmIoMotorDesign</type>
+    <uuid>0ac2d81d-88f1-4767-b00b-9f617605b84a</uuid>
+    <parentKey />
+    <ioName>DESIGN</ioName>
+  </_DESIGN>
   <_SETTING_MECH_LOSS_COMPUTATION_MODE>
     <type>FmIoEnum</type>
     <uuid>4bdc267f-b73c-4bce-9d8a-f89e407e58ac</uuid>
@@ -15257,6 +16544,16 @@
       </mapElement>
     </allowedEnums>
   </_TEST_FRAME_SP_TARGET_TEMPERATURE_MODE_POLY>
+  <_TEST_INERTIA_MOMENT_ROTOR>
+    <type>FmIoMonovalue</type>
+    <uuid>2d2cf935-c027-461d-a7c3-e15d94fc85eb</uuid>
+    <parentKey />
+    <ioName>TEST_INERTIA_MOMENT_ROTOR</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <data>4.946145296450268E-4</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>kg*m2/rad2</unit>
+  </_TEST_INERTIA_MOMENT_ROTOR>
   <_TEST_INTERNAL_FLUID_CS_TARGET_TEMPERATURE>
     <type>FmIoMonovalue</type>
     <uuid>d76084cb-b6ae-4741-ad6d-d27726c0a95a</uuid>
@@ -15699,6 +16996,36 @@
       </mapElement>
     </allowedEnums>
   </_TEST_MAGNET_TARGET_TEMPERATURE_MODE_POLY>
+  <_TEST_MASS_ROTOR_SHAFT>
+    <type>FmIoMonovalue</type>
+    <uuid>1505fb24-4e79-4f97-bd69-2a8207236dec</uuid>
+    <parentKey />
+    <ioName>TEST_MASS_ROTOR_SHAFT</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <data>0.5092148065232585</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>kg</unit>
+  </_TEST_MASS_ROTOR_SHAFT>
+  <_TEST_MASS_STATOR_FRAME_WINDING>
+    <type>FmIoMonovalue</type>
+    <uuid>83fc2387-eaf5-436e-b897-81336116508b</uuid>
+    <parentKey />
+    <ioName>TEST_MASS_STATOR_FRAME_WINDING</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <data>2.0269020066857344</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>kg</unit>
+  </_TEST_MASS_STATOR_FRAME_WINDING>
+  <_TEST_MASS_TOTAL>
+    <type>FmIoMonovalue</type>
+    <uuid>acd770a5-4e40-435e-a8d2-494c6bad12ac</uuid>
+    <parentKey />
+    <ioName>TEST_MASS_TOTAL</ioName>
+    <ioType>IoDataNumberEnumDesign</ioType>
+    <data>2.536116813208993</data>
+    <dataClass>java.lang.Double</dataClass>
+    <unit>kg</unit>
+  </_TEST_MASS_TOTAL>
   <_TEST_MAXIMUM_SPEED>
     <type>FmIoMonovalue</type>
     <uuid>6051aca2-5b95-4c68-9ec4-1798dc3ee8c6</uuid>
@@ -16861,55 +18188,9 @@
       </mapElement>
     </allowedEnums>
   </_TEST_WINDING_TARGET_TEMPERATURE_MODE_POLY>
-  <null_DESIGN>
-    <type>FmIoMotorDesign</type>
-    <uuid>0ac2d81d-88f1-4767-b00b-9f617605b84a</uuid>
-    <parentKey />
-    <ioName>DESIGN</ioName>
-  </null_DESIGN>
-  <null_TEST_INERTIA_MOMENT_ROTOR>
-    <type>FmIoMonovalue</type>
-    <uuid>2d2cf935-c027-461d-a7c3-e15d94fc85eb</uuid>
-    <parentKey />
-    <ioName>TEST_INERTIA_MOMENT_ROTOR</ioName>
-    <ioType>IoDataNumberEnumDesign</ioType>
-    <data>4.946145296450268E-4</data>
-    <dataClass>java.lang.Double</dataClass>
-    <unit>kg*m2/rad2</unit>
-  </null_TEST_INERTIA_MOMENT_ROTOR>
-  <null_TEST_MASS_ROTOR_SHAFT>
-    <type>FmIoMonovalue</type>
-    <uuid>1505fb24-4e79-4f97-bd69-2a8207236dec</uuid>
-    <parentKey />
-    <ioName>TEST_MASS_ROTOR_SHAFT</ioName>
-    <ioType>IoDataNumberEnumDesign</ioType>
-    <data>0.5092148065232585</data>
-    <dataClass>java.lang.Double</dataClass>
-    <unit>kg</unit>
-  </null_TEST_MASS_ROTOR_SHAFT>
-  <null_TEST_MASS_STATOR_FRAME_WINDING>
-    <type>FmIoMonovalue</type>
-    <uuid>83fc2387-eaf5-436e-b897-81336116508b</uuid>
-    <parentKey />
-    <ioName>TEST_MASS_STATOR_FRAME_WINDING</ioName>
-    <ioType>IoDataNumberEnumDesign</ioType>
-    <data>2.0269020066857344</data>
-    <dataClass>java.lang.Double</dataClass>
-    <unit>kg</unit>
-  </null_TEST_MASS_STATOR_FRAME_WINDING>
-  <null_TEST_MASS_TOTAL>
-    <type>FmIoMonovalue</type>
-    <uuid>acd770a5-4e40-435e-a8d2-494c6bad12ac</uuid>
-    <parentKey />
-    <ioName>TEST_MASS_TOTAL</ioName>
-    <ioType>IoDataNumberEnumDesign</ioType>
-    <data>2.536116813208993</data>
-    <dataClass>java.lang.Double</dataClass>
-    <unit>kg</unit>
-  </null_TEST_MASS_TOTAL>
   <null_WINDING_CONNECTION>
     <type>FmIoEnum</type>
-    <uuid>fbd98f30-34c6-4896-b2fd-e517ff259d48</uuid>
+    <uuid>c7ad71fd-c667-4568-bb60-f8ec92d55257</uuid>
     <parentKey />
     <ioName>WINDING_CONNECTION</ioName>
     <ioType>IoDataEnumerationEnumDesign</ioType>

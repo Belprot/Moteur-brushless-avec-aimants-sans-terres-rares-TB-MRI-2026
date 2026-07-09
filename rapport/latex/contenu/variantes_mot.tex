@@ -212,7 +212,7 @@ Les caractéristiques couple--vitesse présentées sur les figures \ref{fig:torq
 
 En contrepartie, la vitesse de base augmente, elle passe de 412~tr/min pour le moteur de référence à 853~tr/min pour cette variante. Cette augmentation est directement liée à la diminution du flux magnétique des aimants, qui réduit la constante de tension induite de mouvement \(K_u\). À tension d'alimentation identique, le moteur peut ainsi atteindre des vitesses plus élevées avant que le défluxage ne devienne nécessaire. La vitesse maximale en commande MTPA atteint ainsi 1315~tr/min, contre une valeur nettement plus faible pour le moteur de référence.
 
-
+La surface verte des deux figures correspond à la plage réelle de fonctionnement sans démagnétisation irréversible. Les explications détaillées sont présentées plus bas dans la section dédiée. En effet, les analyses montrent que le moteur ne supporte pas le courant de référence initialement défini sans atteindre la zone critique de démagnétisation. La densité de courant doit donc être réduite à \(J = 4~\mathrm{A/mm^2}\) afin de garantir un fonctionnement sûr des aimants.
 
 
 % ---------------------------------------------------------------------------
@@ -295,7 +295,9 @@ Les figures \ref{fig:torquevsspeedsansdefluxgrosvol} et \ref{fig:torquevsspeedav
 
 À courant de référence, le couple atteint \(2.65\)~Nm, contre \(2.46\)~Nm pour la variante à aimants ferrites de 3~mm, soit une augmentation relative de \(7.7\,\%\). Cette amélioration reste faible au regard de l'augmentation importante du volume d'aimants. En effet, l'épaisseur des aimants est ici multipliée par trois, mais le couple ne progresse que faiblement. Par rapport au moteur de référence à aimants NdFeB, le couple reste inférieur de \(57.8\,\%\).
 
-Ce résultat met en évidence les limites d'une simple augmentation du volume d'aimants ferrites en surface. Bien que l'épaisseur supplémentaire permette d'augmenter légèrement le flux magnétique, une part importante de ce flux ne contribue pas efficacement au couple utile. Cette limitation peut s'expliquer par l'augmentation de la réluctance associée à l'épaisseur des aimants, par les fuites magnétiques et par une exploitation moins favorable du circuit magnétique.\\ %Ainsi, l'augmentation du volume d'aimants conduit rapidement à des gains décroissants.
+Ce résultat met en évidence les limites d'une simple augmentation du volume d'aimants ferrites en surface. Bien que l'épaisseur supplémentaire permette d'augmenter légèrement le flux magnétique, une part importante de ce flux ne contribue pas efficacement au couple utile. Cette limitation peut s'expliquer par l'augmentation de la réluctance associée à l'épaisseur des aimants, par les fuites magnétiques et par une exploitation moins favorable du circuit magnétique. %Ainsi, l'augmentation du volume d'aimants conduit rapidement à des gains décroissants.
+
+La zone verte représentée sur les deux figures délimite le domaine de fonctionnement admissible vis-à-vis de la démagnétisation irréversible. La démagnétisation est décrite plus bas. Les résultats montrent que l'augmentation de l'épaisseur des aimants de \(3\)~mm à \(9\)~mm permet d'améliorer la tenue à la démagnétisation et d'augmenter la densité de courant admissible d'environ \(60\,\%\). La densité de courant maximale compatible avec un fonctionnement sûr des aimants atteint ainsi \(J = 10~\mathrm{A/mm^2}\). Les aimants restent alors dans leur domaine de fonctionnement réversible.\\
 
 %La comparaison des caractéristiques couple--vitesse montre donc que cette solution améliore légèrement les performances par rapport à la variante ferrite initiale, mais reste très éloignée du moteur de référence. Elle ne constitue donc pas une solution suffisante pour compenser la faible induction rémanente des ferrites dans une topologie à aimants montés en surface.
 
@@ -335,7 +337,7 @@ En revanche, le dernier cas, correspondant au fonctionnement en défluxage à co
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/demag_induction_inverse}
+	\boxed{\includegraphics[width=0.98\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/demag_induction_inverse}}
 	\caption{Vecteurs d'induction magnétique dans un des aimants}
 	\label{fig:demaginductioninverse}
 \end{figure}
@@ -361,6 +363,52 @@ En revanche, le dernier cas, correspondant au fonctionnement en défluxage à co
 	\label{fig:inductionaimants9mmdeflux2000rpm2825a}
 \end{minipage}
 
+La figure \ref{fig:inductionaimantsmethode22825a2000rpm} met clairement en évidence la forte diminution de l'induction dans les aimants lors du fonctionnement en défluxage à courant maximal. Certaines zones présentent même une induction négative, ce qui signifie que la composante du champ magnétique s'oppose localement à la direction d'aimantation. Ce résultat confirme donc le caractère critique de ce point de fonctionnement vis-à-vis du risque de démagnétisation irréversible.
+
+L'induction atteint localement des valeurs supérieures à \(165\)~mT en sens inverse. Cette inversion importante du champ montre que certaines régions des aimants sont soumises à une sollicitation fortement démagnétisante. Ces zones quittent donc largement le domaine de fonctionnement réversible du matériau, ce qui laisse présager un risque élevé de démagnétisation irréversible.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/induction_aimants_methode2_28_25A_2000rpm}
+	\caption{Induction magnétique dans les aimants en fonction de la position de mesure}
+	\label{fig:inductionaimantsmethode22825a2000rpm}
+\end{figure}
+
+Une macro disponible dans Flux2D permet de calculer la démagnétisation irréversible des aimants. Cette fonctionnalité rend ensuite possible l'analyse du moteur avec des aimants partiellement démagnétisés, par exemple afin d'évaluer l'influence de cette dégradation sur le couple, la tension induite de mouvement ou les autres grandeurs caractéristiques de la machine.
+
+Dans ce travail, l'étude est limitée à une analyse de l'induction rémanente des aimants après démagnétisation. L'objectif est principalement de visualiser les zones affectées et de valider le fonctionnement de cette fonctionnalité du logiciel en vue d'une utilisation plus approfondie dans de futurs travaux.
+
+Pour réaliser cette analyse, les aimants doivent être modélisés à l'aide d'une loi non linéaire, contrairement au modèle linéaire utilisé dans les simulations précédentes. Cette modification augmente sensiblement le temps de calcul, mais permet de représenter le comportement irréversible du matériau lorsque son point de fonctionnement dépasse le coude de la courbe de démagnétisation.
+
+Les aimants sont donc configuré sur flux2D "Aimant non linéaire décrit par les modules $H_{cB}$ $H_{cJ}$ et $B_r$" avec comme relation:
+
+\begin{equation}
+	B(H)=\mu_0 H+\frac{2J_s}{\pi}
+	\arctan\left[
+	\left(\frac{H}{H_{cJ}}+1\right)
+	\tan\left(\frac{\pi}{2J_s}B_r\right)
+	\right]
+\end{equation}
+
+où les paramètres des ferrites sont extraites de la documentation TDK FB6N:
+
+\begin{itemize}
+	\item Induction rémanente : \(B_r = 0.44~\mathrm{T}\)
+	\item Coercivité normale : \(H_{cB} = 258600~\mathrm{A/m}\)
+	\item Coercivité intrinsèque : \(H_{cJ} = 262600~\mathrm{A/m}\)
+	\item Perméabilité du matériau : \(\mu_r = 1.05\)\\
+\end{itemize}
+
+Les résultats de l'induction rémanente après calcul de la démagnétisation sont présentés à la figure \ref{fig:demagmacro}. Les zones démagnétisées apparaissent principalement aux extrémités des aimants, en particulier au niveau des bords d'attaque et de fuite. Cette localisation est cohérente avec les analyses précédentes, qui mettaient déjà en évidence une sollicitation plus importante des parties externes des aimants sous l'effet de la réaction d'induit et du fonctionnement en défluxage. 
+
+Les parties les plus impactées ont pratiquement une induction rémanente nulle.\\
+
+\begin{figure}[H]
+	\centering
+	\boxed{\includegraphics[width=0.99\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/demag_macro}}
+	\caption{Induction rémanente dans les aimants après défluxage}
+	\label{fig:demagmacro}
+\end{figure}
 
 
 
@@ -381,19 +429,17 @@ Ainsi, malgré l'amélioration observée à vide et au courant de référence, c
 \subsection{Variante spoke avec ferrites}
 
 
-\begin{minipage}[t]{0.49\textwidth}
-	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/torque_vs_speed_sans_deflux}
-	\captionof{figure}{Couple en fonction de la vitesse sans défluxage}
-	\label{fig:torquevsspeedsansdefluxspokeferr}
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.49\textwidth}
-	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/torque_vs_speed_avec_deflux}
-	\captionof{figure}{Couple en fonction de la vitesse avec défluxage}
-	\label{fig:torquevsspeedavecdefluxspokeferr}
-\end{minipage}
+% ---------------------------------------------------------------------------
+\subsubsection{Topologies}
+Les topologies présentés dans ce chapitre sont inspirées de différentes études scientifiques cités ici: ... \cite{Zhu2025}
+
+% ---------------------------------------------------------------------------
+\subsubsection{Optimmisation}
+
+% ---------------------------------------------------------------------------
+\subsubsection{Caractéristique couple--vitesse}
+
+
 
 \newpage
 

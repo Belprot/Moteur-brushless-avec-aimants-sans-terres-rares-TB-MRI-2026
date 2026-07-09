@@ -1,7 +1,132 @@
 #! Flux2D 25.0
 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/mot_ref_ferrites_thickmag_9mm_v1.FLU')
 
-DeleteAllResults(deletePostprocessingResults='yes')
+Scenario(name='600RPM_IMAX_SANS_DEFLUX')
+
+startMacroTransaction()
+
+Scenario['600RPM_IMAX_SANS_DEFLUX'].addPilot(pilot=MultiValues(parameter=VariationParameter['TIME'],
+                                                               intervals=[IntervalStepNumber(minValue=0.0,
+                                                                                             maxValue=0.001,
+                                                                                             stepNumber=5)]))
+
+Scenario['600RPM_IMAX_SANS_DEFLUX'].addPilot(pilot=MultiValues(parameter=VariationParameter['CURRENT'],
+                                                               intervals=[IntervalStepValue(minValue=3.0,
+                                                                                            maxValue=8.0,
+                                                                                            stepValue=0.5)]))
+
+Scenario['600RPM_IMAX_SANS_DEFLUX'].addPilot(pilot=MonoValue(parameter=VariationParameter['POS_INI'],
+                                                             value=0.0))
+
+Scenario['600RPM_IMAX_SANS_DEFLUX'].addPilot(pilot=MonoValue(parameter=VariationParameter['SPEED'],
+                                                             value=600.0))
+
+endMacroTransaction()
+
+Scenario['600RPM_IMAX_SANS_DEFLUX'].printConfiguration(mode=-1)
+
+displayIsovalues()
+
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_1',
+                     formula='B',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['MAG']])
+
+startMacroTransaction()
+Scenario['600RPM_IMAX_SANS_DEFLUX'].pilots['CURRENT']=MultiValues(parameter=VariationParameter['CURRENT'],
+                                                                  intervals=[IntervalStepValue(minValue=5.0,
+                                                                                               maxValue=10.0,
+                                                                                               stepValue=0.5)])
+Scenario['600RPM_IMAX_SANS_DEFLUX'].pilots['POS_INI']=MonoValue(parameter=VariationParameter['POS_INI'],
+                                                                value=0.0)
+endMacroTransaction()
+
+Scenario['600RPM_IMAX_SANS_DEFLUX'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/mot_ref_ferrites_thickmag_9mm_v1.FLU')
+
+selectCurrentStep(activeScenario=Scenario['600RPM_IMAX_SANS_DEFLUX'],
+                  parameterValue=['CURRENT=7.0',
+                                  'POS_INI=0.0',
+                                  'SPEED=600.0',
+                                  'TIME=0.001'])
+
+startMacroTransaction()
+Scenario['600RPM_IMAX_SANS_DEFLUX'].pilots['CURRENT']=MultiValues(parameter=VariationParameter['CURRENT'],
+                                                                  intervals=[IntervalStepValue(minValue=8.0,
+                                                                                               maxValue=12.0,
+                                                                                               stepValue=0.5)])
+Scenario['600RPM_IMAX_SANS_DEFLUX'].pilots['POS_INI']=MonoValue(parameter=VariationParameter['POS_INI'],
+                                                                value=0.0)
+endMacroTransaction()
+
+startMacroTransaction()
+Scenario['600RPM_IMAX_SANS_DEFLUX'].pilots['POS_INI']=MonoValue(parameter=VariationParameter['POS_INI'],
+                                                                value=0.0)
+endMacroTransaction()
+
+Scenario['600RPM_IMAX_SANS_DEFLUX'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/mot_ref_ferrites_thickmag_9mm_v1.FLU')
+
+selectCurrentStep(activeScenario=Scenario['600RPM_IMAX_SANS_DEFLUX'],
+                  parameterValue=['CURRENT=11.0',
+                                  'POS_INI=0.0',
+                                  'SPEED=600.0',
+                                  'TIME=0.001'])
+
+selectCurrentStep(activeScenario=Scenario['600RPM_IMAX_SANS_DEFLUX'],
+                  parameterValue=['CURRENT=10.5',
+                                  'POS_INI=0.0',
+                                  'SPEED=600.0',
+                                  'TIME=0.001'])
+
+selectCurrentStep(activeScenario=Scenario['600RPM_IMAX_SANS_DEFLUX'],
+                  parameterValue=['CURRENT=10.5',
+                                  'POS_INI=0.0',
+                                  'SPEED=600.0',
+                                  'TIME=2.5E-4'])
+
+selectCurrentStep(activeScenario=Scenario['600RPM_IMAX_SANS_DEFLUX'],
+                  parameterValue=['CURRENT=11.0',
+                                  'POS_INI=0.0',
+                                  'SPEED=600.0',
+                                  'TIME=2.5E-4'])
+
+startMacroTransaction()
+Scenario['BALAYAGE_ANGLE_INIT'].pilots['CURRENT']=MonoValue(parameter=VariationParameter['CURRENT'],
+                                                            value=11.3)
+endMacroTransaction()
+
+Scenario['BALAYAGE_ANGLE_INIT'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/mot_ref_ferrites_thickmag_9mm_v1.FLU')
+
+saveProject()
+
+EvolutiveCurve3D(name='EvolutiveCurve3D_1',
+                 evolutivePath=EvolutivePath(parameterSet=[SetParameterYVariable(paramEvol=VariationParameter['POS_INI'],
+                                                                                 limitMin=-20.0,
+                                                                                 limitMax=0.0),
+                                                           SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
+                                                                             currentValue=11.3),
+                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
+                                                                             currentValue=2000.0),
+                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
+                                                                                 limitMin=0.0,
+                                                                                 limitMax=0.006)]),
+                 formula=['TorqueElecMag(ROTOR)'])
+
+result = Scenario['DEFLUX_2000RPM_28_25A'].clone(name='DEFLUX_2000RPM_11_3A')
+
+startMacroTransaction()
+Scenario['DEFLUX_2000RPM_11_3A'].pilots['CURRENT']=MonoValue(parameter=VariationParameter['CURRENT'],
+                                                             value=11.3)
+Scenario['DEFLUX_2000RPM_11_3A'].pilots['POS_INI']=MonoValue(parameter=VariationParameter['POS_INI'],
+                                                             value=-17.8)
+endMacroTransaction()
+
+Scenario['DEFLUX_2000RPM_11_3A'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/mot_ref_ferrites_thickmag_9mm_v1.FLU')
+
+Scenario['DEFLUX_2000RPM_11_3A'].continueToSolve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/mot_ref_ferrites_thickmag_9mm_v1.FLU',
+                                                 option='IterateOnNonConvergentSteps')
+
+saveProject()
 
 closeProject()
 

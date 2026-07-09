@@ -963,7 +963,7 @@ Les encoches et les dents ne sont donc pas identiques mais restent tout de même
 % ---------------------------------------------------------------------------
 \paragraph{Pertes de frottement}
 
-Les pertes par frottement sont estimées à environ $W_{mec} = 5$ W pour une vitesse de fonctionnement $N = 400$ tr/min. La vitesse de référence est prise égale à $N_0 = 400$ tr/min, vitesse proche de la vitesse de base du moteur pour une alimentation de 48V.
+Les pertes par frottement sont estimées à environ $W_{0} = 5$ W pour une vitesse de fonctionnement $N = 400$ tr/min. La vitesse de référence est prise égale à $N_0 = 400$ tr/min, vitesse proche de la vitesse de base du moteur pour une alimentation de 48V.
 
 Les pertes sont calculées comme suit selon FluxMotor:
 \begin{equation}
@@ -1327,7 +1327,7 @@ La tension induite de mouvement obtenue via la simulation FluxMotor est égale �
 
 Ainsi, \(K_{u,\mathrm{RMS,phase}} = 383.7\ \mathrm{mV/rad/s}\). Cette valeur est très proche de celle obtenue avec Flux2D, ce qui confirme la cohérence entre les deux modèles. L'erreur relative n'est que de \(0.3\,\%\). Les constantes de couple \(K_T\) et du moteur \(K_m\) présentent également des valeurs très proches de celles déterminées sous Flux2D, validant ainsi la concordance des résultats obtenus avec les deux outils de simulation.
 
-\newpage
+
 
 
 % ---------------------------------------------------------------------------
@@ -1353,27 +1353,43 @@ Cette erreur reste suffisamment faible pour que la méthode soit considérée co
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/trace_mesure_induction}
+	\boxed{\includegraphics[width=0.98\linewidth]{../../simus/pics/trace_mesure_induction}}
 	\caption{Illustration des trois tracés de mesure d'induction}
 	\label{fig:tracemesureinduction}
 \end{figure}
 
-\newpage
+Les figures \ref{fig:inductionaimants0a600rpm}, \ref{fig:inductionaimants565a600rpm} et \ref{fig:inductionaimants2825a2000rpm} présentent la répartition de l'induction magnétique dans les aimants selon la première méthode, pour trois conditions de fonctionnement distinctes. La première correspond à un fonctionnement en génératrice à vide à une vitesse fixée à 600 tr/min, la deuxième au point de fonctionnement avec le courant de référence et toujours 600 tr/min, et la troisième à une situation de surcharge caractérisée par le courant maximal \(I_{\max}\) avec défluxage.
 
-La figure \ref{fig:analysemethode22825a2000rpm} présente les valeurs d'induction extraites aux différents points de mesure positionnés sur les aimants. Ces points parcourent l'ensemble de la zone analysée et permettent de suivre l'évolution locale de l'induction lors d'un fonctionnement en défluxage avec un courant maximal de \(28.25\)~A.
+Une augmentation progressive des variations d'induction au sein des aimants est observée lorsque le courant statorique augmente. Le cas le plus contraignant correspond logiquement à la condition de courant maximal avec défluxage.
 
-La zone rouge représente le domaine d'induction à ne pas atteindre pour un aimant de grade N35, 150 mT. Un passage dans cette zone indique que certaines régions de l'aimant se rapprochent de la limite de fonctionnement réversible, ce qui laisse présager un risque de démagnétisation irréversible.
+Il convient toutefois de noter que la valeur minimale de \(37.298\,\mathrm{mT}\), observée sur l'échelle à gauche de la figure \ref{fig:inductionaimants2825a2000rpm}, correspond à une zone très localisée de l'aimant. Cette valeur ponctuelle peut être liée à un effet local, notamment à proximité d'une arête ou d'une zone fortement perturbée, et ne reflète donc pas nécessairement l'état magnétique représentatif de l'aimant.
 
-La valeur la plus faible sortie de ce graphe correspond à -160 mT.\\
+Pour l'évaluation du risque de démagnétisation irréversible, l'analyse ne repose donc pas uniquement sur la valeur minimale absolue relevée en un point. Elle s'appuie plutôt sur l'observation des zones critiques présentant une baisse significative de l'induction sur une surface suffisamment étendue. Cette approche permet de conserver une analyse locale, nécessaire pour identifier les régions sensibles à la démagnétisation, tout en évitant de conclure à partir d'un point isolé non représentatif.
 
-\begin{figure}[H]
+Ainsi, les valeurs retenues correspondent à une interprétation des zones les plus défavorables de l'aimant, sans être assimilées à une moyenne globale. Cette méthode permet d'évaluer de manière plus pertinente la tenue magnétique des aimants en tenant compte à la fois des minima locaux et de l'étendue des régions concernées.
+
+\begin{minipage}[t]{0.32\textwidth}
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref/analysemethode2_28_25A_2000rpm}
-	\caption{Induction magnétique dans les aimants en fonction de la position de mesure}
-	\label{fig:analysemethode22825a2000rpm}
-\end{figure}
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants_0A_600rpm}}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant nul et 600 rpm}
+	\label{fig:inductionaimants0a600rpm}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants_5_65A_600rpm}}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{ref} = 5.65$ A et 600 rpm}
+	\label{fig:inductionaimants565a600rpm}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+	\centering
+	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants_28_25A_2000rpm}}
+	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{\max} = 28.25$ A et 2000 rpm}
+	\label{fig:inductionaimants2825a2000rpm}
+\end{minipage}\\
 
-Les résultats obtenus avec la première méthode d'analyse sont présentés dans le tableau \ref{tab:Bmin_defluxagemethode1}, tandis que ceux issus de la seconde méthode sont regroupés dans le tableau \ref{tab:Bmin_defluxagemethode2}.
+Les résultats obtenus avec la première méthode d'analyse sont présentés dans le tableau \ref{tab:Bmin_defluxagemethode1}.
 
 \begin{table}[H]
 	\centering
@@ -1397,12 +1413,41 @@ Les résultats obtenus avec la première méthode d'analyse sont présentés dan
 		2000 & -- & -- & 0.38 & 0.23 & 0.12 \\
 		\hline
 	\end{tabular}
-	\caption{Induction magnétique minimale en [T] dans les aimants $B_{\mathrm{min}}$ salon méthode d'analyse n1}
+	\caption{Induction magnétique minimale \(B_{\mathrm{min}}\) en [T] dans les aimants, selon la première méthode d'analyse}
 	\label{tab:Bmin_defluxagemethode1}
 \end{table}
 
+La figure \ref{fig:analysemethode22825a2000rpm} présente les valeurs d'induction extraites aux différents points de mesure positionnés sur les aimants, selon les trois chemins définis précédemment. Ces points couvrent l'ensemble de la zone analysée et permettent de suivre l'évolution locale de l'induction lors d'un fonctionnement en défluxage. Dans le cas présenté, le courant maximal appliqué est de \(28.25\)~A.
 
-Comme les points de fonctionnement en défluxage à 1000, 1500 et 2000 tr/min se superposent, seul le cas à 2000 tr/min à été étudié avec la méthode d'analyse n2.\\
+Chaque condition de fonctionnement est analysée de manière similaire. Les valeurs minimales d'induction obtenues pour les différents cas sont ensuite reportées dans le tableau \ref{tab:Bmin_defluxagemethode2}.
+
+La zone rouge représente le domaine critique dans lequel l'induction des aimants ne doit jamais entrer pour un aimant de grade N35. Cette limite est fixée ici à \(150\)~mT d'après la caractéristique d'Arnold Magnetic. Un passage dans cette zone indique que certaines régions de l'aimant atteignent une condition proche de la limite de fonctionnement réversible, laissant présager un risque de démagnétisation irréversible.
+
+Les bandes grisées correspondent aux régions d'air situées entre deux aimants successifs. Elles permettent de distinguer les passages dans la zone critique qui se produisent à l'intérieur des aimants de ceux qui apparaissent uniquement dans l'air. Ainsi, seules les portions de courbe situées hors des bandes grisées sont prises en compte pour l'évaluation du risque de démagnétisation irréversible.\\
+
+%La valeur la plus faible extraite de ce graphe correspond à -160 mT.\\
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref/analysemethode2_28_25A_2000rpm}
+	\caption{Induction magnétique dans les aimants en fonction de la position de mesure}
+	\label{fig:analysemethode22825a2000rpm}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref/analysemethode2_InulIrefImax}
+	\caption{Induction magnétique dans les aimants en fonction de la position de mesure}
+	\label{fig:analysemethode2inulirefimax}
+\end{figure}
+
+La figure \ref{fig:analysemethode2inulirefimax} montre la transition de l'induction dans les aimants sur le tracé externe pour $I=0$ et 600 tr/min, $I_{ref}$ et $\Omega_b$, et finalement $I_{\max}$ et $\Omega_{\max}$. Cela permet de mettre en évidence les différences de fonctionnement. Cela montre en particulier le cas du défluxage (en jaune) qui creuse cette valeur d'induction pour se rapprocher de la zone de démagnétisation irréversible. Entre le fonctionnement en génératrice et celui à courant de référence et vitesse de base, la différence est très faible.
+
+Les valeurs d'induction minimales obtenus avec la seconde méthode sont présentés dans le tableau \ref{tab:Bmin_defluxagemethode2}.
+
+Comme les points de fonctionnement en défluxage à \(1000\), \(1500\) et \(2000\)~tr/min se superposent, seule la condition à \(2000\)~tr/min a été étudiée avec cette méthode d'analyse.
+
+Deux points supplémentaires, sans défluxage, ont également été ajoutés au tableau à titre indicatif. Ils permettent de vérifier la cohérence de la méthode en comparant les valeurs obtenues avec celles issues de conditions de fonctionnement moins sévères.\\
 
 \begin{table}[H]
 	\centering
@@ -1427,17 +1472,22 @@ Comme les points de fonctionnement en défluxage à 1000, 1500 et 2000 tr/min se
 		2000 & -- & -- & -- & 0.385 & 0.256 & 0.160 \\
 		\hline
 	\end{tabular}
-	\caption{Induction magnétique minimale en [T] dans les aimants $B_{\mathrm{min}}$ salon méthode d'analyse n2}
+	\caption{Induction magnétique minimale \(B_{\mathrm{min}}\) en [T] dans les aimants, selon la seconde méthode d'analyse}
 	\label{tab:Bmin_defluxagemethode2}
 \end{table}
 
-D'après les analyses effectués, lorsque le moteur est soumis à une densité de courant de \(J = 25\,\mathrm{A/mm^2}\) en régime de défluxage, le grade requis pour les aimants diffère de celui déterminé précédemment dans la section \ref{par:gradeAimant}. En effet, les contraintes électromagnétiques supplémentaires induites par ce fonctionnement conduisent à une réévaluation du choix des matériaux. 
+Les deux méthodes présentent des valeurs proches, ce qui met en évidence une bonne cohérence entre les résultats obtenus. La seconde méthode permet d'obtenir une valeur plus précise de l'induction, puisqu'elle repose sur l'extraction de la composante selon les tracés définis dans les aimants. Elle présente toutefois une limite, l'analyse est uniquement réalisée sur les points appartenant à ces tracés.
 
-Les classes d’aimants retenues dans ce contexte sont présentées dans le tableau \ref{tab:classeaimantsdeflux}, qui constitue une mise à jour du tableau \ref{tab:classeaimants}. Dans ce cas, seule la classe d’aimant définie à \(60^\circ\mathrm{C}\) est modifiée, nécessitant une teneur plus élevée en dysprosium afin de garantir la tenue magnétique aux conditions de défluxage.\\
+La première méthode reste donc complémentaire, car elle permet d'observer l'ensemble de la carte d'induction et d'identifier d'éventuelles zones fortement soumises à un champ démagnétisant qui ne seraient pas interceptées par les tracés de la seconde méthode. L'association des deux approches permet ainsi de limiter le risque de ne pas détecter une zone localement critique dans les aimants.
+
+Ces deux méthodes d'analyse seront donc conservées et appliquées aux variantes étudiées dans la suite de ce travail, afin d'évaluer de manière cohérente et comparative le risque de démagnétisation irréversible des aimants.\\
+
+D'après les analyses effectuées, le fonctionnement en régime de défluxage sous une densité de courant de \(J = 25\,\mathrm{A/mm^2}\) impose des contraintes plus sévères aux aimants. Le grade requis diffère alors de celui déterminé précédemment dans la section \ref{par:gradeAimant}. En effet, la composante démagnétisante associée au courant de défluxage entraîne une diminution plus importante de l'induction dans certaines zones des aimants, ce qui nécessite une réévaluation du choix du matériau.
+
+Les classes d'aimants retenues dans ce contexte sont présentées dans le tableau \ref{tab:classeaimantsdeflux}, qui constitue une mise à jour du tableau \ref{tab:classeaimants}. Dans ce cas, seule la classe d'aimant définie pour une température de \(60^\circ\mathrm{C}\) est modifiée. Cette condition nécessite un grade présentant une meilleure tenue à la démagnétisation, impliquant une teneur plus élevée en dysprosium afin de garantir la stabilité magnétique des aimants lors du fonctionnement en défluxage.\\
 
 \begin{table}[H]
 	\centering
-	
 	\begin{tabular}{| l | l | >{\color{red}}l | l | l | l | l | l |}
 		\hline
 		Temp. de fonctionnement & 20°C & 60°C & 80°C & 100°C & 120°C & 150°C & 180°C \\
@@ -1451,32 +1501,7 @@ Les classes d’aimants retenues dans ce contexte sont présentées dans le tabl
 \end{table}
 
 
-Les figures \ref{fig:inductionaimants0a600rpm}, \ref{fig:inductionaimants565a600rpm} et \ref{fig:inductionaimants2825a2000rpm} présentent la répartition de l'induction magnétique dans les aimants pour trois conditions de fonctionnement distinctes. La première correspond à un fonctionnement en génératrice à vide à une vitesse fixée à 600 tr/min, la deuxième au point de fonctionnement avec le courant de référence et toujours 600 tr/min, et la troisième à une situation de surcharge caractérisée par le courant maximal \(I_{\max}\) avec défluxage.
 
-Une augmentation progressive des variations d'induction au sein des aimants est observée lorsque le courant statorique augmente. Le cas le plus contraignant correspond logiquement à la condition de courant maximal avec défluxage.
-
-Il convient toutefois de noter que la valeur minimale de \(37.298\,\mathrm{mT}\), observée sur l'échelle de la figure \ref{fig:inductionaimants2825a2000rpm}, correspond à une zone très localisée de l'aimant. Cette valeur ponctuelle résulte d'un pic local et ne reflète donc pas l'état magnétique global de l'aimant. Pour l'évaluation du risque de démagnétisation irréversible, l'analyse est ainsi basée sur l'évolution de l'induction moyenne dans les aimants, représentative de leur point de fonctionnement global.\\
-
-\begin{minipage}[t]{0.32\textwidth}
-	\centering
-	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants_0A_600rpm}}
-	\captionof{figure}{Induction magnétique dans les aimants avec courant nul et 600 rpm}
-	\label{fig:inductionaimants0a600rpm}
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.32\textwidth}
-	\centering
-	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants_5_65A_600rpm}}
-	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{ref} = 5.65$ A et 600 rpm}
-	\label{fig:inductionaimants565a600rpm}
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.32\textwidth}
-	\centering
-	\boxed{\includegraphics[width=0.95\linewidth]{../../simus/pics/induction_aimants_28_25A_2000rpm}}
-	\captionof{figure}{Induction magnétique dans les aimants avec courant $I_{\max} = 28.25$ A et 2000 rpm}
-	\label{fig:inductionaimants2825a2000rpm}
-\end{minipage}
 
 
 
@@ -1522,7 +1547,7 @@ Enfin, la figure \ref{fig:caractjdjqworkpointj5amm2} montre les points de foncti
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/caract_JdJq_workpoint_J=5A_mm2}
 	\captionof{figure}{Points de fonctionnement dans le plan ($J_d$, $J_q$)}
 	\label{fig:caractjdjqworkpointj5amm2}
-\end{minipage}
+\end{minipage}\\
 
 Les graphes des figures \ref{fig:caractjdjqj5amm2} et \ref{fig:caractjdjqj25amm2} illustrent le plan $J_d$--$J_q$ du moteur avec la commande MTPV décrite précédemment pour une densité de courant de 5 A/mm$^2$ et 25 A/mm$^2$. Les points de fonctionnement ont plus d'intérêt à être lu sur ce graphe car illustrent en tout point le fonctionnement du moteur. \\
 
