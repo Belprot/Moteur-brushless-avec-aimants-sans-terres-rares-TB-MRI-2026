@@ -3,131 +3,158 @@
 
 # Your project log file has become too 
 # large and it is unsafe to open in Flux.
-# It has been archived as C:\Users\ricch\Desktop\TB\simus\mot_spoke\mot_spoke_v6.3.FLU\persistent\Jython_log\Project_PyFlux_Log_19.py.
+# It has been archived as C:\Users\ricch\Desktop\TB\simus\mot_spoke\mot_spoke_v6.3.FLU\persistent\Jython_log\Project_PyFlux_Log_20.py.
 # If needed, consider opening it in a high 
 # performance dedicated editor.
 
 saveProjectAs('mot_spoke_v6.3.FLU')
 
-displayArrows()
+deleteMesh()
+
+ParameterGeom['MAG_THIC_A'].expression='9'
+
 
 saveProject()
+
+meshDomain()
+
+Scenario['600RPM_5_65A'].solve(projectName='mot_spoke_v6.3.FLU')
+
+displayIsovalues()
 
 Scenario['600RPM_5_65A'].deleteAllResults()
 
+result = Scenario['600RPM_5_65A'].clone(name='600RPM_11_3A')
+
+startMacroTransaction()
+Scenario['600RPM_11_3A'].pilots['CURRENT']=MonoValue(parameter=VariationParameter['CURRENT'],
+                                                     value=11.3)
+endMacroTransaction()
+
+Scenario['600RPM_11_3A'].solve(projectName='mot_spoke_v6.3.FLU')
+
+displayIsovalues()
+
+displayIsolines()
+
+displayIsovalues()
+
+DeleteAllResults(deletePostprocessingResults='yes')
+
 deleteMesh()
 
-lastInstance = TransfRotation3AnglesPivotCoord(name='TRSROT_A',
-                                coordSys=CoordSys['STATOR'],
-                                pivotCoord=['0',
-                                            '0'],
-                                rotationAngles=RotationAngles(angleZ='BETA_DEG'))
-
-lastInstance = TransfRotation3AnglesPivotCoord(name='TRSROT_C',
-                                coordSys=CoordSys['STATOR'],
-                                pivotCoord=['0',
-                                            '0'],
-                                rotationAngles=RotationAngles(angleZ='BETA_DEG'))
-
-lastInstance = TransfRotation3AnglesPivotCoord(name='TRSROT_D',
-                                coordSys=CoordSys['STATOR'],
-                                pivotCoord=['0',
-                                            '0'],
-                                rotationAngles=RotationAngles(angleZ='BETA_DEG'))
-
-TransfRotation3AnglesPivotCoord['TRSROT_B'].deleteForce()
-ParameterGeom['MAG_THIC_A'].expression='6'
+ParameterGeom['MAG_LEN'].expression='18'
 
 
-ParameterGeom['MAG_THIC_B'].expression='6'
+ParameterGeom['ROT_TIP_GAP'].expression='5'
 
 
-ParameterGeom['MAG_THIC_B'].expression='5'
+ParameterGeom['MAG_THIC_B'].expression='8'
 
 
-lastInstance = ParameterGeom(name='FLUX_BAR_LEN',
-              expression='5')
-
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['ROTOR'],
-                 uvw=['ROT_MAG_BEG/Cosd(Atan2d(MAG_THIC_B/2,ROT_MAG_BEG))+FLUX_BAR_LEN',
-                      'BETA_DEG/2'],
-                 nature=Nature['STANDARD'])
-
-Point[272].color=Color['Pink_Dark']
+ParameterGeom['MAG_THIC_A'].expression='10'
 
 
-lastInstance = ParameterGeom(name='FLUX_BAR_THI',
-              expression='2')
-
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[272],
-                      Point[265]],
-            nature=Nature['STANDARD'])
-
-LineSegment[333].delete()
-LineSegment[333].deleteForce()
-LineSegment[334].delete()
-LineSegment[334].deleteForce()
-LineArcPivotCoord[332,285].deleteForce()
-LineArcPivotCoord[331].delete()
-buildFaces()
-
-LineSegment[330].delete()
-LineSegment[330].deleteForce()
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[366],
-                      Point[272]],
-            nature=Nature['STANDARD'])
-
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[272],
-                      Point[247]],
-            nature=Nature['STANDARD'])
-
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['ROTOR'],
-                 uvw=['ROT_MAG_BEG/Cosd(Atan2d(MAG_THIC_B/2,ROT_MAG_BEG))+FLUX_BAR_LEN',
-                      '-BETA_DEG/2'],
-                 nature=Nature['STANDARD'])
-
-Point[273].color=Color['Pink_Dark']
+ParameterGeom['MAG_THIC_A'].expression='8'
 
 
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[264],
-                      Point[273]],
-            nature=Nature['STANDARD'])
+ParameterGeom['MAG_THIC_A'].expression='9'
 
-buildFaces()
 
-LineSegment[329].deleteForce()
+ParameterGeom['FLU_BAR_BEG_THI'].expression='7'
+
+
+ParameterGeom['FLU_BAR_BEG_THI'].expression='8'
+
+
+ParameterGeom['FLU_BAR_BEG_THI'].expression='9'
+
+
+ParameterGeom['FLU_BAR_LEN'].expression='15'
+
+
+checkMesh()
+
+meshDomain()
+
+Scenario['600RPM_11_3A'].solve(projectName='mot_spoke_v6.3.FLU')
+
+displayIsovalues()
+
+displayIsolines()
+
+displayIsovalues()
+
+displayIsolines()
+
+Scenario['600RPM_11_3A'].deleteAllResults()
+
+deleteMesh()
+
+ParameterGeom['ROT_BEG_GAP_DEPT'].expression='2'
+
+
+ParameterGeom['ROT_TIP_DEP'].expression='2'
+
+
+ParameterGeom['ROT_TIP_DEP'].expression='2.5'
+
+
 saveProject()
 
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[365],
-                      Point[273]],
-            nature=Nature['STANDARD'])
+checkMesh()
 
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[248],
-                      Point[273]],
-            nature=Nature['STANDARD'])
+meshDomain()
 
-LineSegment[338].delete()
-LineSegment[338].deleteForce()
-LineSegment[339].delete()
-buildFaces()
+Scenario(name='Flux_barrier')
 
-saveProject()
+startMacroTransaction()
+
+Scenario['Flux_barrier'].addPilot(pilot=MultiValues(parameter=VariationParameter['TIME'],
+                                                    intervals=[IntervalStepNumber(minValue=0.0,
+                                                                                  maxValue=0.001,
+                                                                                  stepNumber=2)]))
+
+Scenario['Flux_barrier'].addPilot(pilot=MonoValue(parameter=VariationParameter['CURRENT'],
+                                                  value=5.65))
+
+Scenario['Flux_barrier'].addPilot(pilot=MultiValues(parameter=VariationParameter['FLU_BAR_LEN'],
+                                                    intervals=[IntervalStepValue(minValue=0.0,
+                                                                                 maxValue=15.0,
+                                                                                 stepValue=5.0)]))
+
+Scenario['Flux_barrier'].addPilot(pilot=MonoValue(parameter=VariationParameter['SPEED'],
+                                                  value=600.0))
+
+endMacroTransaction()
+
+Scenario['Flux_barrier'].printConfiguration(mode=-1)
+
+meshDomain()
+
+#! Fri Jul 10 10:51:28 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.3.FLU')
+
+displayIsovalues()
+
+displayIsovalues()
+
+selectCurrentStep(activeScenario=Scenario['FLUX_BARRIER'],
+                  parameterValue=['FLU_BAR_LEN=0.0',
+                                  'CURRENT=5.65',
+                                  'SPEED=600.0',
+                                  'TIME=0.001'])
+
+displayIsovalues()
+
+displayIsovalues()
+
+displayIsolines()
+
+displayIsolines()
+
+displayIsovalues()
+
+displayIsovalues()
 
 saveProject()
 

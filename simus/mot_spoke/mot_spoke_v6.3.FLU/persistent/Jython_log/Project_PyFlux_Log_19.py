@@ -517,33 +517,3 @@ saveProject()
 
 meshDomain()
 
-Scenario['600RPM_5_65A'].solve(projectName='mot_spoke_v6.2.1.FLU')
-
-displayIsovalues()
-
-lastInstance = GroupRegionFace(name='Groupspatial_1',
-                regionface=[RegionFace['MAGNET_9'],
-                            RegionFace['MAGNET_8'],
-                            RegionFace['MAGNET_10'],
-                            RegionFace['MAGNET_1'],
-                            RegionFace['MAGNET_2'],
-                            RegionFace['MAGNET_3'],
-                            RegionFace['MAGNET_4'],
-                            RegionFace['MAGNET_5'],
-                            RegionFace['MAGNET_6'],
-                            RegionFace['MAGNET_7']])
-
-lastInstance = IsovalueSpatialGroup(name='ISOVAL_1',
-                     formula='B',
-                     forceVisibility='yes',
-                     smoothValues='yes',
-                     group=[Groupspatial['GROUPSPATIAL_1']])
-
-displayIsolines()
-
-displayIsovalues()
-
-displayIsolines()
-
-displayArrows()
-
