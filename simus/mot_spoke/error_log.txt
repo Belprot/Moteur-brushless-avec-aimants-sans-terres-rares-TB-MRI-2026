@@ -1,394 +1,366 @@
 Error message :
-Delete the following entities is impossible :
-Point[276]  used by others entities.
-.
-Check that they are not used by another objects by using "Find usages" method.
+Failed execution
 ##########################################################################
 Stack trace :
-stdcom.error.JavaException: Delete the following entities is impossible :
-Point[276]  used by others entities.
-.
-Check that they are not used by another objects by using "Find usages" method.
-	at cad.core.kernel.components.TransactionDeleteInstance.addWarningUndeletebaleInstances(TransactionDeleteInstance.java:641)
-	at cad.core.kernel.components.TransactionDeleteInstance.commit(TransactionDeleteInstance.java:450)
-	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:286)
-	at cad.core.kernel.components.TransactionManager.processTransactionDeleteInstance(TransactionManager.java:812)
-	at cad.core.kernel.components.TransactionManager.deleteProjectInstance(TransactionManager.java:831)
-	at cad.core.kernel.Supervisor.deleteProjectInstance(Supervisor.java:1616)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
-	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
-	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
-	at org.python.core.PyObject.__call__(PyObject.java:486)
-	at org.python.core.PyObject.__call__(PyObject.java:490)
-	at org.python.core.PyMethod.__call__(PyMethod.java:141)
-	at pydb$py.deleteObject$247(pydb.py:2234)
-	at pydb$py.call_function(pydb.py)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:150)
-	at org.python.core.PyFunction.__call__(PyFunction.java:426)
-	at org.python.core.PyMethod.__call__(PyMethod.java:141)
-	at pydb$py.delete$88(pydb.py:892)
-	at pydb$py.call_function(pydb.py)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:134)
-	at org.python.core.PyFunction.__call__(PyFunction.java:416)
-	at org.python.core.PyMethod.__call__(PyMethod.java:126)
-	at org.python.pycode._pyx32.f$0(<string>:1)
-	at org.python.pycode._pyx32.call_function(<string>)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyCode.call(PyCode.java:18)
-	at org.python.core.Py.runCode(Py.java:1713)
-	at org.python.core.Py.exec(Py.java:1757)
-	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
-	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
-	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
-	at cad.core.kernel.actions.implementation.instance.DeleteInstanceAction.doAction(DeleteInstanceAction.java:79)
-	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
-	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
-	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
-	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
-	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
-	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
-	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
-	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.actDelete(DeleteInstanceAction.java:183)
-	at cad.core.frontal.actions.implementation.instance.DeleteInstanceAction.act(DeleteInstanceAction.java:214)
-	at cad.core.frontal.actions.implementation.ModlessImplementer.internalRun(ModlessImplementer.java:64)
-	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
-	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
-##########################################################################
-
-Error message :
-Center is not equidistant from the ends of line
-Failed to modify an instance.
-Can not execute the following command :
-startMacroTransaction()
-Point[275].uvw=['R_D_I/2+1',
-                '-BETA_DEG/2',
-                '0']
-
-endMacroTransaction()
-
-##########################################################################
-Stack trace :
-None
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
 ##########################################################################
 
 Error message :
 Failed execution
- 
-Failed to modify an instance.
-Can not execute the following command :
-startMacroTransaction()
-Point[275].uvw=['R_D_I/2+1',
-                '-BETA_DEG/2',
-                '0']
-
-endMacroTransaction()
-
 ##########################################################################
 Stack trace :
-stdcom.error.SoftwareFortranException: Failed execution
- 
-	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
-	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.evaluateInstances(Native Method)
-	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.evaluateInstances(FGCProjectDbAdapter.java:1145)
-	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.evaluateProjectInstances(FGCProjectDbAdapter.java:1069)
-	at cad.core.kernel.dbmanager.DbManager.evaluateProjectInstances(DbManager.java:2096)
-	at cad.flux.kernel.components.FGTransactionModifyInstance.processDBEvaluation(FGTransactionModifyInstance.java:408)
-	at cad.core.kernel.components.TransactionModifyInstance.commit(TransactionModifyInstance.java:660)
-	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:298)
-	at cad.core.kernel.components.TransactionManager.processTransactionModifyInstance(TransactionManager.java:450)
-	at cad.core.kernel.components.TransactionManager.setFieldValue(TransactionManager.java:483)
-	at cad.core.kernel.Supervisor.setFieldValue(Supervisor.java:1709)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
-	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
-	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
-	at org.python.core.PyObject.__call__(PyObject.java:521)
-	at org.python.core.PyObject.__call__(PyObject.java:526)
-	at org.python.core.PyMethod.__call__(PyMethod.java:171)
-	at pydb$py.setFieldValue$227(pydb.py:1838)
-	at pydb$py.call_function(pydb.py)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
-	at org.python.core.PyFunction.__call__(PyFunction.java:485)
-	at org.python.core.PyMethod.__call__(PyMethod.java:187)
-	at pydb$py.__setattr__$87(pydb.py:886)
-	at pydb$py.call_function(pydb.py)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
-	at org.python.core.PyFunction.__call__(PyFunction.java:437)
-	at org.python.core.PyFunction.__call__(PyFunction.java:431)
-	at org.python.core.PyInstance.instance___setattr__(PyInstance.java:303)
-	at org.python.core.PyInstance.__setattr__(PyInstance.java:280)
-	at org.python.pycode._pyx86.f$0(<string>:1)
-	at org.python.pycode._pyx86.call_function(<string>)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyCode.call(PyCode.java:18)
-	at org.python.core.Py.runCode(Py.java:1713)
-	at org.python.core.Py.exec(Py.java:1757)
-	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
-	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
-	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
-	at cad.core.kernel.actions.implementation.instance.EditInstanceAction.doAction(EditInstanceAction.java:152)
-	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
-	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
-	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
-	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
-	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
-	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
-	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
-	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.postAct(EditInstanceAction.java:164)
-	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.postAct(FGEditInstanceAction.java:199)
-	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.interpret(EditInstanceAction.java:182)
-	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.interpret(FGEditInstanceAction.java:122)
-	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:296)
-	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
-	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
 ##########################################################################
 
 Error message :
 Failed execution
- 
-Failed to modify an instance.
-Can not execute the following command :
-startMacroTransaction()
-Point[275].uvw=['R_D_I/2',
-                '-BETA_DEG/2',
-                '0']
-
-endMacroTransaction()
-
 ##########################################################################
 Stack trace :
-stdcom.error.SoftwareFortranException: Failed execution
- 
-	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
-	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.evaluateInstances(Native Method)
-	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.evaluateInstances(FGCProjectDbAdapter.java:1145)
-	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.evaluateProjectInstances(FGCProjectDbAdapter.java:1069)
-	at cad.core.kernel.dbmanager.DbManager.evaluateProjectInstances(DbManager.java:2096)
-	at cad.flux.kernel.components.FGTransactionModifyInstance.processDBEvaluation(FGTransactionModifyInstance.java:408)
-	at cad.core.kernel.components.TransactionModifyInstance.commit(TransactionModifyInstance.java:660)
-	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:298)
-	at cad.core.kernel.components.TransactionManager.processTransactionModifyInstance(TransactionManager.java:450)
-	at cad.core.kernel.components.TransactionManager.setFieldValue(TransactionManager.java:483)
-	at cad.core.kernel.Supervisor.setFieldValue(Supervisor.java:1709)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
-	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
-	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
-	at org.python.core.PyObject.__call__(PyObject.java:521)
-	at org.python.core.PyObject.__call__(PyObject.java:526)
-	at org.python.core.PyMethod.__call__(PyMethod.java:171)
-	at pydb$py.setFieldValue$227(pydb.py:1838)
-	at pydb$py.call_function(pydb.py)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
-	at org.python.core.PyFunction.__call__(PyFunction.java:485)
-	at org.python.core.PyMethod.__call__(PyMethod.java:187)
-	at pydb$py.__setattr__$87(pydb.py:886)
-	at pydb$py.call_function(pydb.py)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
-	at org.python.core.PyFunction.__call__(PyFunction.java:437)
-	at org.python.core.PyFunction.__call__(PyFunction.java:431)
-	at org.python.core.PyInstance.instance___setattr__(PyInstance.java:303)
-	at org.python.core.PyInstance.__setattr__(PyInstance.java:280)
-	at org.python.pycode._pyx89.f$0(<string>:1)
-	at org.python.pycode._pyx89.call_function(<string>)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyCode.call(PyCode.java:18)
-	at org.python.core.Py.runCode(Py.java:1713)
-	at org.python.core.Py.exec(Py.java:1757)
-	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
-	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
-	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
-	at cad.core.kernel.actions.implementation.instance.EditInstanceAction.doAction(EditInstanceAction.java:152)
-	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
-	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
-	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
-	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
-	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
-	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
-	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
-	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.postAct(EditInstanceAction.java:164)
-	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.postAct(FGEditInstanceAction.java:199)
-	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.interpret(EditInstanceAction.java:182)
-	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.interpret(FGEditInstanceAction.java:122)
-	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:306)
-	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
-	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
-##########################################################################
-
-Error message :
-POINT already existing
-Failed to create a new instance of Point.
-Can not execute the following command :
-lastInstance = PointCoordinates(color=Color['Pink_Dark'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['ROTOR'],
-                 uvw=['R_D_O/2',
-                      'BETA_DEG/2'],
-                 nature=Nature['STANDARD'],
-                 mesh=MeshPoint['MAGNET'])
-
-##########################################################################
-Stack trace :
-None
-##########################################################################
-
-Error message :
-R_GAP_MAG1 is not a valid parameter name
-R_GAP_MAG1 is not a valid parameter name
-Parameter_geom with the same name of a parameter_var
-Unable to change the name of the geometric parameter
-Failed to modify an instance.
-Can not execute the following command :
-startMacroTransaction()
-Point[268].uvw=['R_D_O/2-SP_7-SP_1-MAG_LEN-SP_5',
-                'Asind((R_GAP_MAG1/2)/(R_D_O/2-SP_7-SP_1-MAG_LEN-SP_5))',
-                '0']
-
-endMacroTransaction()
-
-##########################################################################
-Stack trace :
-setFieldStringValue => failed
-##########################################################################
-
-Error message :
-Center is not equidistant from the ends of line
-Failed to modify an instance.
-Can not execute the following command :
-startMacroTransaction()
-Point[244].uvw=['R_D_O/2-SP_7-SP_1-MAG_LEN-SP_5-SP_6',
-                'BETA_DEG/2',
-                '0']
-
-endMacroTransaction()
-
-##########################################################################
-Stack trace :
-None
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
 ##########################################################################
 
 Error message :
 Failed execution
- 
-Failed to modify an instance.
-Can not execute the following command :
-startMacroTransaction()
-Point[244].uvw=['R_D_O/2-SP_7-SP_1-MAG_LEN-SP_5-SP_6',
-                'BETA_DEG/2',
-                '0']
-
-endMacroTransaction()
-
 ##########################################################################
 Stack trace :
-stdcom.error.SoftwareFortranException: Failed execution
- 
-	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
-	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.evaluateInstances(Native Method)
-	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.evaluateInstances(FGCProjectDbAdapter.java:1145)
-	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.evaluateProjectInstances(FGCProjectDbAdapter.java:1069)
-	at cad.core.kernel.dbmanager.DbManager.evaluateProjectInstances(DbManager.java:2096)
-	at cad.flux.kernel.components.FGTransactionModifyInstance.processDBEvaluation(FGTransactionModifyInstance.java:408)
-	at cad.core.kernel.components.TransactionModifyInstance.commit(TransactionModifyInstance.java:660)
-	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:298)
-	at cad.core.kernel.components.TransactionManager.processTransactionModifyInstance(TransactionManager.java:450)
-	at cad.core.kernel.components.TransactionManager.setFieldValue(TransactionManager.java:483)
-	at cad.core.kernel.Supervisor.setFieldValue(Supervisor.java:1709)
-	at jdk.internal.reflect.GeneratedMethodAccessor379.invoke(Unknown Source)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
-	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
-	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
-	at org.python.core.PyObject.__call__(PyObject.java:521)
-	at org.python.core.PyObject.__call__(PyObject.java:526)
-	at org.python.core.PyMethod.__call__(PyMethod.java:171)
-	at pydb$py.setFieldValue$227(pydb.py:1838)
-	at pydb$py.call_function(pydb.py)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
-	at org.python.core.PyFunction.__call__(PyFunction.java:485)
-	at org.python.core.PyMethod.__call__(PyMethod.java:187)
-	at pydb$py.__setattr__$87(pydb.py:886)
-	at pydb$py.call_function(pydb.py)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
-	at org.python.core.PyFunction.__call__(PyFunction.java:437)
-	at org.python.core.PyFunction.__call__(PyFunction.java:431)
-	at org.python.core.PyInstance.instance___setattr__(PyInstance.java:303)
-	at org.python.core.PyInstance.__setattr__(PyInstance.java:280)
-	at org.python.pycode._pyx224.f$0(<string>:1)
-	at org.python.pycode._pyx224.call_function(<string>)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyCode.call(PyCode.java:18)
-	at org.python.core.Py.runCode(Py.java:1713)
-	at org.python.core.Py.exec(Py.java:1757)
-	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
-	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
-	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
-	at cad.core.kernel.actions.implementation.instance.EditInstanceAction.doAction(EditInstanceAction.java:152)
-	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
-	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
-	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
-	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
-	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
-	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
-	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
-	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.postAct(EditInstanceAction.java:164)
-	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.postAct(FGEditInstanceAction.java:199)
-	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.interpret(EditInstanceAction.java:182)
-	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.interpret(FGEditInstanceAction.java:122)
-	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:306)
-	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
-	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
 ##########################################################################
 
 Error message :
-POINT already existing
-Failed to create a new instance of Point.
-Can not execute the following command :
-lastInstance = PointCoordinates(color=Color['Pink_Dark'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['ROTOR'],
-                 uvw=['R_D_O/2-SP_7-SP_1-MAG_LEN-SP_5',
-                      'Asind((R_MAG_GAP1/2)/(R_D_O/2-SP_7-SP_1-MAG_LEN-SP_5))'],
-                 nature=Nature['STANDARD'],
-                 mesh=MeshPoint['MAGNET'])
-
+Failed execution
 ##########################################################################
 Stack trace :
-None
-##########################################################################
-
-Error message :
-POINT already existing
-Failed to create a new instance of Point.
-Can not execute the following command :
-lastInstance = PointCoordinates(color=Color['Pink_Dark'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['ROTOR'],
-                 uvw=['R_D_O/2-SP_7-SP_1-MAG_LEN-SP_5',
-                      'Asind((R_MAG_GAP1/2)/(R_D_O/2-SP_7-SP_1-MAG_LEN-SP_5))'],
-                 nature=Nature['STANDARD'],
-                 mesh=MeshPoint['MAGNET'])
-
-##########################################################################
-Stack trace :
-None
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
 ##########################################################################
 

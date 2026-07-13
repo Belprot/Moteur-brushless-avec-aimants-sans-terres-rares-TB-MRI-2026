@@ -60,7 +60,7 @@ Les différentes cotes géométriques, telles que la largeur des dents ainsi que
 
 Le stator est composé d’un assemblage de tôles en FeSi de nuance M400-50A, dont le facteur d’empilage est de 0,97. Cette nuance de tôle, largement utilisée dans les machines électriques industrielles, présente des caractéristiques magnétiques adaptées aux applications de conversion électromécanique tout en conservant un coût de production modéré.
 
-Le coefficient de 0.97, signifie que sur le volume total du stator, 97\,\% est constitué d'acier magnétique pur et 3\,\% correspond à l'isolant verni qui sépare les plaques. L'utilisation de cette référence spécifique de 0,50 mm d'épaisseur permet de diviser le bloc en fines couches isolées afin de réduire les courants de Foucault. La courbe $B(H)$ de ce matériau est illsutré sur la figure  \ref{fig:magneticfluxdensityvsmagneticfieldintensitym40050a}.\vspace{5mm}
+Le coefficient de 0.97, signifie que sur le volume total du stator, 97\,\% est constitué d'acier magnétique pur et 3\,\% correspond à l'isolant verni qui sépare les plaques. L'utilisation de cette référence spécifique de 0,50 mm d'épaisseur permet de diviser le bloc en fines couches isolées afin de réduire les courants de Foucault. La courbe $B(H)$ de ce matériau est illsutré sur la figure  \ref{fig:magneticfluxdensityvsmagneticfieldintensitym40050a}.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -88,7 +88,7 @@ Les paramètres retenus pour le ST52 sont : $J_s = 1.65~\text{T}$ et $\mu_r = 15
 
 Cette formulation permet de reproduire le comportement non linéaire du matériau ainsi que sa saturation magnétique à partir d'un nombre limité de paramètres.
 
-La courbe \(B(H)\) obtenue à partir de ces paramètres est représentée à la figure \ref{fig:st52plot}.
+La courbe \(B(H)\) obtenue à partir de ces paramètres est représentée à la figure \ref{fig:st52plot}.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -138,7 +138,7 @@ B_r = 1.17~\text{T}
 	\label{fig:n35tab}
 \end{figure}
 
-Comme le montre la figure \ref{fig:aimantation}, les aimants sont modélisés avec une aimantation parallèle, une solution généralement plus simple et moins coûteuse à produire qu'une aimantation radiale.
+Comme le montre la figure \ref{fig:aimantation}, les aimants sont modélisés avec une aimantation parallèle, une solution généralement plus simple et moins coûteuse à produire qu'une aimantation radiale.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -749,6 +749,8 @@ L'inductance synchrone est finalement obtenue à partir de la relation:
 	= 4.58~\text{mH}
 \end{equation}
 
+\newpage
+
 
 
 % --------------------------------------------------------------------------- 
@@ -767,17 +769,29 @@ La figure \ref{fig:schemamoteur} illustre le schéma du moteur simulé. Les deux
 
 \paragraph{Couple optimal}
 
-La position initiale du rotor dans le modèle Flux2D a été déterminée lors de la phase de simulation. L’analyse de l’évolution du couple électromagnétique en fonction de l’angle rotorique a permis d’identifier une position optimale correspondant à un angle de \(\theta_r = -3^\circ\).
+La position initiale du rotor dans le modèle Flux2D a été déterminée à partir d'une étude préalable du couple électromagnétique en fonction de l'angle rotorique. Cette analyse a permis d'identifier, pour le courant de référence \(I_{\mathrm{ref}}\), une position optimale correspondant à un angle initial de \(\theta_r = -4^\circ\).
 
-Pour un moteur synchrone à aimants permanents sans défluxage, le couple électromagnétique est maximal lorsque la tension induite de mouvement et le courant statorique sont en phase, soit pour un angle \(\gamma = 0^\circ\). Cette condition est mise en évidence par l’expression du couple \cite{Besson2023} :
+L'évolution de l'angle optimal pour différents niveaux de courant est présentée à la figure \ref{fig:optiangleinitref}. Les résultats montrent que la position initiale optimale varie légèrement en fonction du courant injecté. Cette analyse est donc nécessaire afin de configurer correctement chaque simulation selon le point de fonctionnement étudié et de garantir que le couple obtenu correspond bien au fonctionnement maximal pour le courant considéré.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref/opti_angle_init_ref}
+	\caption{Couple en fonction de la position du rotor}
+	\label{fig:optiangleinitref}
+\end{figure}
+
+
+En effet, un moteur synchrone à aimants permanents sans défluxage, le couple électromagnétique est maximal lorsque la tension induite de mouvement et le courant statorique sont en phase, soit pour un angle \(\gamma = 0^\circ\). Cette condition est mise en évidence par l’expression du couple \cite{Besson2023} :
 
 \begin{equation}
 	T_{em} = 3 \cdot \frac{U_{im}}{\Omega} \cdot I \cdot \cos \gamma
 	\label{eq:gamma_couple}
 \end{equation}
 
-où \(U_{im}\) représente l’amplitude de la tension induite, \(\Omega\) la vitesse angulaire mécanique, \(I\) le courant statorique et \(\gamma\) l’angle entre la tension induite de mouvement et le courant. Une position initiale de \(-3^\circ\) est choisie afin d’assurer un fonctionnement à couple maximal, correspondant à \(\gamma = 0\).
-\newpage
+où \(U_{im}\) représente l’amplitude de la tension induite, \(\Omega\) la vitesse angulaire mécanique, \(I\) le courant statorique et \(\gamma\) l’angle entre la tension induite de mouvement et le courant. Une position initiale de \(-4^\circ\) est choisie afin d’assurer un fonctionnement à couple maximal, correspondant à \(\gamma = 0\).
+
+%Lors du défluxage, le graphe de la figure \ref{fig:optiangleinitref} permet 
+
 
 
 

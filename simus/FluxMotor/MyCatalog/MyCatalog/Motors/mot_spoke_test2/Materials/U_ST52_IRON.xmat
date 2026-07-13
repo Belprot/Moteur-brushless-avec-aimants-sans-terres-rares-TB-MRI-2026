@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<U_ST52_IRON>
+  <Type>SOLID</Type>
+  <BaseType>USER</BaseType>
+  <version>2025.0.0</version>
+  <marketingVersion>2025</marketingVersion>
+  <Name>ST52_IRON</Name>
+  <Author>ricch</Author>
+  <Date>Jun 09 2026, 09:19</Date>
+  <Comments />
+  <Manufacturer />
+  <magneticBehavior>
+    <magneticCurvatureCoefficient>0.8</magneticCurvatureCoefficient>
+    <magneticSaturationInduction>1.65</magneticSaturationInduction>
+    <magneticOriginRelativePermeability>1500.0</magneticOriginRelativePermeability>
+    <magneticLinearBehavior>false</magneticLinearBehavior>
+  </magneticBehavior>
+  <electrokineticBehavior>
+    <electrokineticReferenceTemperature>293.15</electrokineticReferenceTemperature>
+    <electrokineticResistivityAtReferenceTemperature>7.2E-7</electrokineticResistivityAtReferenceTemperature>
+    <electrokineticResistivityCoefficient>0.001</electrokineticResistivityCoefficient>
+  </electrokineticBehavior>
+  <mechanicalBehavior>
+    <mechanicalMassDensity>7900.0</mechanicalMassDensity>
+    <mechanicalYoungModulus>2.1E11</mechanicalYoungModulus>
+    <mechanicalPoissonRatio>0.25</mechanicalPoissonRatio>
+  </mechanicalBehavior>
+  <economicBehavior>
+    <economicPrice>0.0</economicPrice>
+  </economicBehavior>
+  <thermicBehavior>
+    <thermicReferenceTemperature>293.15</thermicReferenceTemperature>
+    <thermicConductivityAtTref>30.0</thermicConductivityAtTref>
+    <thermicSpecificHeatAtTref>460.0</thermicSpecificHeatAtTref>
+  </thermicBehavior>
+  <evaluationBehavior />
+</U_ST52_IRON>

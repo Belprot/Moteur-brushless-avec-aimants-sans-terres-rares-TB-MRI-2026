@@ -682,3 +682,7 @@ smPmIr3V250.runTest(testType="STAT_SINEWAVE_TORQUESPEED")
 #smPmIr3V250.exportTestResult(createExportFolder=smPmIr3V250.YesNoEnum.YES,destinationFolder="C:\\Users\\ricch",exportFormat=smPmIr3V250.ExportFileExtensionEnum.XLS,exportName="Efficiency map",mergedResults=smPmIr3V250.YesNoEnum.NO,mode=smPmIr3V250.ActionModeEnum.FORCED,result=["torqueCurve"],siUnits=smPmIr3V250.YesNoEnum.NO,testType="STAT_SINEWAVE_TORQUESPEED")
 smPmIr3V250.exportTestResult(createExportFolder=smPmIr3V250.YesNoEnum.YES,destinationFolder="C:\\Users\\ricch",exportFormat=smPmIr3V250.ExportFileExtensionEnum.XLS,exportName="Efficiency map",mergedResults=smPmIr3V250.YesNoEnum.NO,mode=smPmIr3V250.ActionModeEnum.FORCED,result=["torqueCurve"],siUnits=smPmIr3V250.YesNoEnum.NO,testType="STAT_SINEWAVE_TORQUESPEED")
 smPmIr3V250.saveMotor()
+#2026/07/13 16:25:11 CEST
+#ricch
+materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
+#smPmIr3V250.openMotor(catalogName="MyCatalog",motorName="mot_ref_ferrites_v1")

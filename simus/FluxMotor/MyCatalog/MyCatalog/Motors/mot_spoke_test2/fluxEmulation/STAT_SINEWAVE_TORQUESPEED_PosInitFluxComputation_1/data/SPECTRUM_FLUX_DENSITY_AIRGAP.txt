@@ -1,0 +1,51 @@
+
+13/07/26 16:33:58
+
+Formula: B*N
+Parameter on the abscissa: HARMONIC_NUMBER                                      
+Fundamental: 21.9524060551611 Hz                                                
+Calculated harmonics: 1023                                                      
+Creation information                                                            
+   Associated curve: CURVE_INDUCTION_NORMAL_AIRGAP_VS_POSITION
+   Period: Half period                                                          
+   Symmetry: Normal                                                             
+   User's harmonics: 15                                                         
+   DC component: No                                                             
+   Reference value: Set with respect to the first harmonic                      
+   Amplitude of the harmonic: 100                                               
+
+SPECTRUM_FLUX_DENSITY_AIRGAP
+
+Column labels
+  Column 1 = HARMONIC_NUMBER
+  Column 2 = AMPLITUDE(B*N)
+  Column 3 = Decibel / Magnitude \\ AMPLITUDE_DB(B*N) : dB
+  Column 4 = Phase / Phase \\ PHASE(B*N) : rad
+  Column 5 = Frequency / Frequency \\ FREQUENCY : Hz
+
+Values
+            Column 1            Column 2            Column 3            Column 4            Column 5
+      1.00000000E+00      4.31631114E-01      1.00000000E+02     -2.36950072E-05      2.19524061E+01
+      2.00000000E+00      6.10999629E-18     -6.84907180E+01     -2.79144148E+00      4.39048121E+01
+      3.00000000E+00      1.27917660E-01      9.47181776E+01     -3.14159185E+00      6.58572182E+01
+      4.00000000E+00      3.62024948E-18     -7.07637424E+01      9.18033416E-01      8.78096242E+01
+      5.00000000E+00      5.92239727E-02      9.13738479E+01     -4.62403835E-04      1.09762030E+02
+      6.00000000E+00      3.50239916E-18     -7.09074710E+01     -9.45226503E-01      1.31714436E+02
+      7.00000000E+00      2.75066635E-02      8.80432517E+01      3.14073260E+00      1.53666842E+02
+      8.00000000E+00      5.15711230E-18     -6.92270615E+01      2.88810969E+00      1.75619248E+02
+      9.00000000E+00      9.90790006E-03      8.36086887E+01     -4.62218774E-04      1.97571654E+02
+      1.00000000E+01      6.38536825E-18     -6.82992679E+01      2.85745614E-01      2.19524061E+02
+      1.10000000E+01      1.30609495E-04      6.48086201E+01     -2.80461221E+00      2.41476467E+02
+      1.20000000E+01      7.12702311E-18     -6.78220458E+01     -2.46377522E+00      2.63428873E+02
+      1.30000000E+01      4.58181780E-03      8.02592507E+01      3.12338503E+00      2.85381279E+02
+      1.40000000E+01      6.95955007E-18     -6.79253158E+01      1.14661542E+00      3.07333685E+02
+      1.50000000E+01      5.94996003E-03      8.13940131E+01     -2.18297026E-02      3.29286091E+02
+
+Additional information:
+    curve type = spatiale
+    item number = 4
+    1. formula=AMPLITUDE(B*N), component number=1, scalar by component=1, label=C1, factor convert=1.00000000:0.00,
+    2. formula=AMPLITUDE_DB(B*N), component number=1, scalar by component=1, label=Decibel / Magnitude, factor convert=1.00000000:0.00,
+    3. formula=PHASE(B*N), component number=1, scalar by component=1, label=Phase / Phase, factor convert=1.00000000:0.00,
+    4. formula=FREQUENCY, component number=1, scalar by component=1, label=Frequency / Frequency, factor convert=1.00000000:0.00,
+

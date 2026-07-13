@@ -122,3 +122,55 @@ saveProject()
 
 saveProject()
 
+#! Fri Jul 10 18:45:28 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.5.FLU')
+
+lastInstance = PointCoordinates(color=Color['Grey'],
+                 visibility=Visibility['VISIBLE'],
+                 coordSys=CoordSys['ROTOR'],
+                 uvw=['R_MAG_BEG/Cosd(Atan2d(R_BEG_GAP/2,R_MAG_BEG))-MAG_GAP_DEP2',
+                      'Asind((MAG_TH_B/2)/(R_MAG_BEG/Cosd(Atan2d(R_BEG_GAP/2,R_MAG_BEG))-MAG_GAP_DEP2))'],
+                 nature=Nature['STANDARD'])
+
+ParameterGeom['MAG_TH_A'].expression='8'
+
+
+ParameterGeom['MAG_TH_B'].expression='8'
+
+
+lastInstance = LineSegment(color=Color['Grey'],
+            visibility=Visibility['VISIBLE'],
+            defPoint=[Point[270],
+                      Point[265]],
+            nature=Nature['STANDARD'])
+
+ParameterGeom['MAG_GAP_DEP2'].name='R_G_M2'
+
+
+ParameterGeom['MAG_LEN'].name='MAG_L'
+
+
+ParameterGeom['MAG_TH_A'].name='MAG_T2'
+
+
+ParameterGeom['MAG_TH_B'].name='MAG_T1'
+
+
+saveProject()
+
+lastInstance = PointCoordinates(color=Color['Grey'],
+                 visibility=Visibility['VISIBLE'],
+                 coordSys=CoordSys['ROTOR'],
+                 uvw=['R_MAG_BEG/Cosd(Atan2d(R_BEG_GAP/2,R_MAG_BEG))-R_G_M2',
+                      '-Asind((MAG_T1/2)/(R_MAG_BEG/Cosd(Atan2d(R_BEG_GAP/2,R_MAG_BEG))-R_G_M2))'],
+                 nature=Nature['STANDARD'])
+
+lastInstance = LineSegment(color=Color['Grey'],
+            visibility=Visibility['VISIBLE'],
+            defPoint=[Point[264],
+                      Point[271]],
+            nature=Nature['STANDARD'])
+
+saveProject()
+
+saveProject()
+

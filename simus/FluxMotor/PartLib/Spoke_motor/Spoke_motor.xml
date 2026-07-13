@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library readOnly="false" type="Inner magnet">
+  <version>2025.0.0</version>
+  <marketingVersion>2025</marketingVersion>
+  <mainData>
+    <_MANAGER_COMMENT>
+      <type>FmIoMonostring</type>
+      <uuid>4caec10c-d8cd-492f-976a-3f350c649adb</uuid>
+      <parentKey />
+      <ioName>MANAGER_COMMENT</ioName>
+      <string />
+    </_MANAGER_COMMENT>
+    <_MANAGER_AUTHOR>
+      <type>FmIoMonostring</type>
+      <uuid>918738ad-3481-4855-8a57-c28f25eb7b94</uuid>
+      <parentKey />
+      <ioName>MANAGER_AUTHOR</ioName>
+      <string>ricch</string>
+    </_MANAGER_AUTHOR>
+    <_MANAGER_CREATION_DATE>
+      <type>FmIoDate</type>
+      <uuid>134c24a2-549c-4751-ac21-0ae666d56e7b</uuid>
+      <parentKey />
+      <ioName>MANAGER_CREATION_DATE</ioName>
+      <date>1783940809968</date>
+    </_MANAGER_CREATION_DATE>
+    <_MANAGER_MODIFICATION_DATE>
+      <type>FmIoDate</type>
+      <uuid>c6b05f2d-fa54-48e6-b17b-d6be53c5841b</uuid>
+      <parentKey />
+      <ioName>MANAGER_MODIFICATION_DATE</ioName>
+      <date>1783954363858</date>
+    </_MANAGER_MODIFICATION_DATE>
+    <_MANAGER_REMINDER>
+      <type>FmIoMonostring</type>
+      <uuid>61038ecd-88be-4b4d-825d-fb4242cd619f</uuid>
+      <parentKey />
+      <ioName>MANAGER_REMINDER</ioName>
+      <string />
+    </_MANAGER_REMINDER>
+  </mainData>
+</library>

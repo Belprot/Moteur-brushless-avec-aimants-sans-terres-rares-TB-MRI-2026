@@ -1,0 +1,35 @@
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: ricch
+[JLC] [upgrade] Data writing date: Mon Jul 13 16:28:31 CEST 2026
+[JLC] [upgrade] Data reading date: Mon Jul 13 16:28:31 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Users/ricch/Desktop/TB/simus/FluxMotor/PartLib/Spoke_motor/Parts/cococo2/cococo2.part' read
+[JLC] Added to database: [ COORDSYS_3, COORDSYS_3_center, FACE1, FACE2, FACE3, FACE4, FACE5, FACE6, FPN1, FPN2, FPN3, GEOM_ABSOLUTE_EPSILON, HOLE, Hole_1Loc, Hole_2Loc, Hole_3Loc, Hole_4Loc, ID, IR, LINE1, LINE2, LINE277, LINE278, LINE279, LINE282, LINE3, LINE322, LINE323, LINE330, LINE331, LINE335, LINE340, LINE341, LINE342, LINE345, LINE348, LINE349, LINE4, LINE5, LINE6, LINE7, LINE8, LINE9, LOOP1, LOOP3, LOOP4, LOOP5, LOOP6, LOOP7, MAGNETIC_CIRCUIT, MAGNETS, MAGNET_1, Magnet_1Loc, NF16, OD, OR, P243, P246, P262, P265, P268, P269, P270, P272, P281, P282, P283, P285, P286, P289, P290, PN, PS1, PS2, PS3, PS4, PSC, SL, TM, VE, XY1, YOKE, Yoke_1Loc, _B_Air, _B_M330_35A, _B_SmCo_1040_1800, cart, cart_center, magnetRot, magnetSym, partImport, partInnerMagnet, polar, polar_center, sym_cart, sym_cart_center, sym_polar, sym_polar_center, u1, ua, ul, uv ]
+
+[JLC] 2026-07-13 16:28:31 [1u] Add partImport
+
+[JLC] 2026-07-13 16:28:31 [2u] Replace WritingTime
+
+[JLC] 2026-07-13 16:28:56 [1u] Replace [ PN, ID, OD ]
+
+[JLC] 2026-07-13 16:28:56 [2u] Replace [  ]
+
+[JLC] 2026-07-13 16:28:56 [3u] Replace [ PN, ID, OD ]
+
+[JLC] 2026-07-13 16:28:57 [1u] Replace [ PN, ID, OD ]
+
+[JLC] 2026-07-13 16:28:57 [2u] Replace [  ]
+
+[JLC] 2026-07-13 16:28:57 [4u] Replace [ PN, ID, OD ]
+
+[JLC] 2026-07-13 16:29:11 [1u] Replace [ PN, ID, OD ]
+
+[JLC] 2026-07-13 16:29:11 [2u] Replace [  ]
+
+[JLC] 2026-07-13 16:29:11 [5u] Replace [ PN, ID, OD ]

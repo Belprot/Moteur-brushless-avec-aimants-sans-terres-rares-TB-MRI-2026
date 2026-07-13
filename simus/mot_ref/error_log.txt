@@ -1,14 +1,27 @@
 Error message :
-Failed execution
+UserException()
 ##########################################################################
 Stack trace :
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
+Traceback (most recent call last):
+  File "<input>", line 1, in <module>
+  File "<string>", line 51, in CreateFluxMotorInnerMagnet
+  File "<string>", line 403, in checkSectorAngle
+__main__.UserException: 
+*** Error: sector border line or the aperture angle of the sector (360.0) is incorrect.
+It must be defined as following: 180/n (with 'n' = integer)
+
+
+	at cad.core.kernel.components.PythonWrapper.execute(PythonWrapper.java:670)
+	at cad.core.kernel.components.PythonWrapper.executeFunction(PythonWrapper.java:733)
+	at cad.core.kernel.encoder.CommandServerRequestsInputPlug.executeCommand(CommandServerRequestsInputPlug.java:79)
+	at stdcom.protocole.commandserverrequests.CommandServerRequestsRouter.executeCommand(CommandServerRequestsRouter.java:70)
+	at stdcom.protocole.commandserverrequests.CommandServerRequestsOutputPlug.executeCommand(CommandServerRequestsOutputPlug.java:111)
+	at cad.core.frontal.decoder.FrontalDecoder.executeCommand(FrontalDecoder.java:694)
+	at cad.core.frontal.actions.implementation.GeneralAction.executeBox(GeneralAction.java:286)
+	at cad.core.frontal.actions.implementation.GeneralAction.postAct(GeneralAction.java:254)
+	at cad.core.frontal.actions.implementation.GeneralAction.interpret(GeneralAction.java:315)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:296)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
 ##########################################################################
 
