@@ -13,3 +13,6 @@ partV250.resetStructuralData()
 #2026/07/13 16:52:25 CEST
 #ricch
 #partV250.openPart(libraryName="Spoke_motor",partName="cococo2")
+#2026/07/15 11:22:35 CEST
+#ricch
+#partV250.openPart(libraryName="Spoke_motor",partName="spoke_v6_5_3_no_param")

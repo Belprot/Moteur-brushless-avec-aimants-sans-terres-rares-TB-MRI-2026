@@ -435,117 +435,299 @@ Dans cette section, sont montrés différentes topologies de moteur spoke testé
 
 Dans ce travail, les contraintes choisies sont en particulier, un moteur réalisable sans qu'il y ait des complication mécaniques couteuses, ...
 
-\newpage
 
 
 
 % ---------------------------------------------------------------------------
-\subsection{Variante 1 à rotor spoke avec aimants ferrites}
+\subsection{Variantes à rotor spoke avec aimants ferrites}
 
-Cette variante repose sur une topologie à concentration de flux de type spoke. Contrairement aux variantes précédentes, dans lesquelles les aimants ferrites étaient montés en surface, les aimants sont ici placés radialement dans le rotor. Cette disposition permet d'exploiter un effet de concentration de flux afin de compenser partiellement la faible induction rémanente des ferrites.
+Cette nouvelle variante repose sur l'étude d'une topologie rotorique à concentration de flux de type spoke. Contrairement aux configurations précédentes, dans lesquelles les aimants ferrites étaient montés en surface, les aimants sont ici intégrés radialement dans le rotor. Cette disposition vise à mieux exploiter le flux produit par les ferrites, dont l'induction rémanente reste nettement inférieure à celle des aimants NdFeB.
 
-L'objectif de cette variante n'est pas uniquement de maximiser le couple électromagnétique, mais de rechercher une géométrie rotorique compatible avec la tenue à la démagnétisation des aimants. La topologie statorique, le bobinage et le nombre de pôles étant imposés, l'optimisation porte uniquement sur la géométrie du rotor, notamment la position des aimants, les barrières de flux et les ponts magnétiques.
+Deux configurations de rotor spoke sont étudiées dans cette partie. Elles conservent une géométrie générale similaire, mais se distinguent par la conception de la partie centrale du rotor. Cette comparaison permet d'évaluer l'influence de cette zone sur les performances électromagnétiques, les fuites de flux et la tenue à la démagnétisation des aimants.
+
+L'objectif de cette étude est d'identifier si une topologie spoke permet d'améliorer les performances obtenues avec les variantes à aimants ferrites en surface, tout en conservant une marge suffisante vis-à-vis de la démagnétisation irréversible. La topologie statorique, le bobinage et le nombre de pôles étant conservés, l'analyse porte principalement sur l'influence de la géométrie rotorique.
 
 
 % ---------------------------------------------------------------------------
-\subsubsection{Contexte} %v6.5.4
+\subsubsection{Contexte}
 
-La première topologie spoke étudiée, présentée à la figure \ref{fig:variantespoke1avecaimantation}, s'inspire du papier \cite{Zhu2025}, consacré au dimensionnement d'un moteur synchrone à aimants ferrites haute performance pour des applications de traction électrique. Cette étude met en évidence l'intérêt des rotors à concentration de flux pour compenser la faible induction rémanente $B_r$ des ferrites, tout en soulignant l'importance de la tenue à la démagnétisation dans le choix de la géométrie rotorique.
+Les deux configurations étudiées sont illustrées à la figure \ref{fig:comparaisonvariantespoke}. Elles reposent sur une même architecture générale de rotor à concentration de flux, mais se distinguent par la conception de la partie centrale du rotor. Dans la première configuration, le rotor est entièrement réalisé en fer ST52 massif. Dans la seconde, la partie centrale est remplacée par un matériau non ferromagnétique (illustré en vert), maintenu mécaniquement par des assemblages en queue d'aronde.
 
-Une différence notable entre le travail cité et le cas présent concerne toutefois le matériau magnétique utilisé. En effet, l'étude \cite{Zhu2025} repose sur des ferrites haute performance dopées au lanthane et au cobalt. Le lanthane étant une terre rare, ces aimants ne correspondent pas à l'objectif premier de ce travail, qui vise à évaluer des solutions sans terres rares. Les aimants utilisés ici présentent donc des propriétés magnétiques plus faibles (aimants FB6N \ref{fig:courbebhfb6n}), notamment en termes de coercivité, ce qui influence directement leur résistance à la démagnétisation.
+Ces deux configurations s'inspirent des travaux présentés dans \cite{Zhu2025}, consacrés au dimensionnement d'un moteur synchrone à aimants ferrites haute performance pour des applications de traction électrique. Cette étude met en évidence l'intérêt des rotors à concentration de flux pour compenser la faible induction rémanente \(B_r\) des ferrites, tout en soulignant l'importance de la tenue à la démagnétisation dans le choix de la géométrie rotorique.
 
-L'objectif n'est pas de reproduire directement la machine présentée dans cette étude, dont les dimensions, le nombre d'encoches, le nombre de pôles et les contraintes de fonctionnement sont différents. La topologie proposée est plutôt utilisée comme point de départ afin de concevoir une première géométrie spoke adaptée au moteur étudié dans ce travail. Comme pour les variantes précédentes, le stator est conservé identique à celui du moteur de référence. L'adaptation porte donc uniquement sur le rotor, tout en maintenant la configuration imposée de \(12\) encoches et \(10\) pôles.
+Une différence importante doit toutefois être soulignée entre l'étude citée et le présent travail. Les aimants utilisés dans \cite{Zhu2025} sont des ferrites haute performance dopées au lanthane et au cobalt. Le lanthane étant une terre rare, ces aimants ne correspondent pas à l'objectif principal de ce travail, qui vise à évaluer des solutions sans terres rares. Les aimants retenus ici sont des ferrites FB6N, dont les propriétés magnétiques sont plus faibles, notamment en termes de coercivité. Cette différence influence directement la résistance à la démagnétisation et impose donc une attention particulière lors du dimensionnement du rotor.
 
-Une phase d'optimisation a ensuite été réalisée afin d'adapter cette géométrie aux contraintes du moteur étudié. Cette optimisation repose sur plusieurs simulations paramétriques portant principalement sur les dimensions des aimants, l'ouverture de flux vers l'entrefer, les barrières de flux et l'épaisseur des ponts magnétiques. Les paramètres retenus correspondent au meilleur compromis obtenu entre le couple produit, la limitation de la saturation dans le rotor et la tenue à la démagnétisation des aimants.
+L'objectif n'est pas de reproduire directement la machine présentée dans \cite{Zhu2025}, dont les dimensions, le nombre d'encoches, le nombre de pôles et les contraintes de fonctionnement sont différents. La topologie proposée est plutôt utilisée comme point de départ pour développer une première géométrie spoke adaptée au moteur étudié. Comme pour les variantes précédentes, le stator, le bobinage et la combinaison \(12\) encoches--\(10\) pôles sont conservés. L'adaptation porte donc uniquement sur la géométrie du rotor.
+
+Une phase d'optimisation a ensuite été menée afin d'adapter cette topologie aux contraintes du moteur étudié. Les simulations paramétriques ont principalement porté sur les dimensions des aimants, l'ouverture du flux vers l'entrefer, la forme des barrières de flux et l'épaisseur des ponts magnétiques. La géométrie retenue correspond au meilleur compromis obtenu entre le couple produit, la limitation de la saturation dans le rotor et la tenue à la démagnétisation des aimants.
+
+Un point important concerne la densité de courant maximale dans les enroulements, fixée à \(J = 10\)~A/mm\(^{2}\) à l'issue des essais préliminaires. Au-delà de cette valeur, la démagnétisation des aimants devenait trop importante. L'optimisation a donc été réalisée en respectant cette contrainte, sans recourir au défluxage. En effet, comme observé précédemment avec les aimants en ferrite montés en surface, l'induction dans les aimants passe rapidement sous le seuil critique de démagnétisation.
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.8\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/variante_spoke_1_avec_aimantation}
-	\caption{Illustration de la variante avec aimantation}
-	\label{fig:variantespoke1avecaimantation}
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/variante_spoke_1_avec_aimantation2}
+		\caption{type 1}
+		\label{fig:variantespoke1avecaimantation2}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_2/variante_spoke_2_avec_aimantation2}
+		\caption{type 2}
+		\label{fig:variantespoke2avecaimantation2}
+	\end{subfigure}
+	\caption{Variantes de rotor spoke}
+	\label{fig:comparaisonvariantespoke}
 \end{figure}
 
 
 
+
 % ---------------------------------------------------------------------------
-\paragraph{Paramètres géométriques}
+\subsubsection{Paramètres géométriques}
 
-Cette première topologie conserve un diamètre extérieur de rotor de \(D_{\mathrm{rot,ext}} = 71\)~mm, identique à celui du moteur de référence afin de garder un entrefer $\delta = 1$~mm. Le diamètre intérieur du rotor est quant à lui fixé à \(D_{\mathrm{rot,int}} = 21\)~mm. Cette réduction du diamètre intérieur permet d'augmenter l'espace disponible pour l'intégration des aimants ferrites et des barrières de flux.
+Cette topologie conserve un diamètre extérieur de rotor de \(D_{\mathrm{rot,ext}} = 71\)~mm, identique à celui du moteur de référence, afin de maintenir un entrefer \(\delta = 1\)~mm. Le diamètre intérieur du rotor est fixé à \(D_{\mathrm{rot,int}} = 21\)~mm. Cette réduction du diamètre intérieur permet d'augmenter l'espace disponible pour l'intégration des aimants ferrites et des barrières de flux tout en gardant assez d'espace pour un axe avec clavette.
 
-Les aimants présentent des dimensions de \(19 \times 7\)~mm et sont disposés radialement dans le rotor. Cette disposition permet de créer un effet de concentration de flux afin de compenser partiellement la plus faible induction rémanente des ferrites par rapport aux aimants NdFeB.
+Les aimants présentent des dimensions de \(19 \times 7\)~mm et sont disposés radialement dans le rotor. Cette implantation permet de créer un effet de concentration de flux afin de compenser partiellement la plus faible induction rémanente des ferrites par rapport aux aimants NdFeB. La direction d'aimantation des aimants est illustrée à la figure \ref{fig:comparaisonvariantespoke} à l'aide de flèches. Cette représentation met en évidence l'orientation alternée des aimants et le principe de concentration du flux vers les pôles rotoriques. L'ouverture de flux vers l'entrefer présente une largeur de \(3\)~mm.
 
-La direction d'aimantation des aimants est illustrée à la figure \ref{fig:variantespoke1avecaimantation} à l'aide de flèches. Cette représentation met en évidence l'orientation alternée des aimants et le principe de concentration du flux vers les pôles rotoriques. L'ouverture de flux vers l'entrefer présente une largeur de \(3\)~mm. % et permet de canaliser le flux produit par les aimants vers la surface du rotor.
+Pour la première configuration, illustrée à la figure \ref{fig:variantespoke1zoomannote}, les ponts magnétiques présentent une épaisseur de \(1.25\)~mm. Leur dimensionnement constitue un compromis entre la limitation des fuites de flux, la saturation locale du circuit magnétique et la tenue mécanique du rotor. Des ponts trop épais favorisent les fuites internes et réduisent le flux utile dans l'entrefer, tandis que des ponts trop fins peuvent entraîner une fragilité mécanique trop importante. Aucune simulation par éléments finis de tenue mécanique n'a été réalisée dans le cadre de ce travail.
 
-Les ponts magnétiques ont une épaisseur de \(1.25\)~mm. Leur dimensionnement constitue un compromis entre la limitation des fuites de flux, la saturation locale du circuit magnétique et la tenue mécanique du rotor. Des ponts trop épais favorisent les fuites internes et réduisent le flux utile dans l'entrefer, tandis que des ponts trop fins peuvent entraîner une saturation importante et une fragilité mécanique. Aucune simulation FEA (Finite Element Analysis) de tenue mécanique n'a été réalisé pour ce travail.
+Pour la seconde configuration, illustrée à la figure \ref{fig:variantespoke2zoomannote}, la partie centrale non ferromagnétique présente une épaisseur de \(1.75\)~mm. Elle est maintenue par des assemblages en queue d'aronde de \(1.5\)~mm de hauteur, avec une largeur de \(3\)~mm à la racine et de \(7\)~mm en extrémité. Cette configuration vise à limiter les chemins de fuite internes au centre du rotor, tout en assurant une liaison mécanique entre les différentes parties du rotor.
 
 Les barrières de flux sont constituées d'évidements triangulaires. Chaque demi-barrière forme un triangle rectangle défini par un angle de \(50^\circ\) et un côté adjacent de \(4\)~mm. Ces barrières ont pour rôle d'augmenter la réluctance des chemins de fuite internes et de favoriser le passage du flux vers l'entrefer. Leur géométrie influence donc directement le couple produit, la saturation du rotor et la tenue à la démagnétisation des aimants.
 
-Les dimensions retenues ne résultent donc pas d'un choix arbitraire, mais d'une première phase d'ajustement géométrique. Cette étape a permis d'écarter les configurations présentant des fuites de flux trop importantes, une saturation excessive ou une démagnétisation trop précoce des aimants.
+Les dimensions retenues ne résultent pas d'un choix arbitraire, mais d'une première phase d'ajustement géométrique. Cette étape a permis d'écarter les configurations présentant des fuites de flux trop importantes, une saturation excessive ou une démagnétisation trop précoce des aimants.
 
-La figure \ref{fig:variantespoke1zoomannote} résume les dimensions graphiquement.\\
+La figure \ref{fig:variantespokeannote} résume graphiquement les principales dimensions des deux configurations de rotor étudiées.\\
+
+
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.8\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/variante_spoke_1_zoom_annote}
-	\caption{Dimensions du rotor}
-	\label{fig:variantespoke1zoomannote}
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=01\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/variante_spoke_1_zoom_annote}
+		\caption{type 1}
+		\label{fig:variantespoke1zoomannote}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=01\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_2/variante_spoke_2_zoom_annote}
+		\caption{type 2}
+		\label{fig:variantespoke2zoomannote}
+	\end{subfigure}
+	\caption{Dimensions des rotors}
+	\label{fig:variantespokeannote}
 \end{figure}
 
 
+\newpage
+
+
 % ---------------------------------------------------------------------------
-\subsubsection{Fonctionnement sans courant}
+\subsubsection{Fonctionnement en génératrice à vide}
+Les simulations sont effectués à une vitesse de 600 tr/min avec courant $I = 0$ A à vide.
 
 % ---------------------------------------------------------------------------
 \paragraph{Lignes de champ}
 
-La figure \ref{fig:ligneschampsanscourantspokev653} illustre les lignes de champ dans le moteur en absence de courant statorique. Elle met en évidence un phénomène attendu, mais défavorable au fonctionnement de la machine : la présence de flux de fuite au centre du rotor. En effet, le rotor étant entièrement constitué de fer massif ST52, certaines lignes de champ peuvent se refermer directement par la partie centrale du rotor sans traverser l'entrefer. Ce flux ne contribue donc pas au couple électromagnétique utile.
+Les figures~\ref{fig:ligneschampsanscourantspokev653} et~\ref{fig:ligneschampsanscourantspokev6} illustrent la répartition des lignes de champ dans les deux moteurs en l'absence de courant statorique.
 
-Une solution possible consisterait à adopter une topologie rotorique en deux parties, dans laquelle la pièce centrale serait découplée magnétiquement du reste du rotor. Le remplacement de cette zone centrale par un matériau non ferromagnétique, tel que l'aluminium, permettrait d'augmenter la réluctance des chemins de fuite internes et de limiter le rebouclage du flux au centre du rotor. Cette solution favoriserait ainsi le passage du flux vers l'entrefer.
+Les différences entre les deux types de rotor apparaissent particulièrement clairement sur ces représentations. Les lignes de champ sortant et entrant dans chaque aimant peuvent être séparées en deux catégories. Les premières se referment en traversant l'entrefer et le stator. Elles participent ainsi à la production du couple électromagnétique. Les secondes se referment directement à travers la partie centrale du rotor et constituent des fuites magnétiques.
 
-Cette modification présente toutefois un inconvénient du point de vue de la fabrication. La réalisation d'un rotor en plusieurs parties, associant des matériaux ferromagnétiques et non ferromagnétiques, complexifie l'assemblage et peut également soulever des contraintes mécaniques supplémentaires.
-% A VOIR COMMENT TOURNER LA PHRASE EN FONCTION DU DESIGN SUIVANT
+Dans la première variante, constituée entièrement de fer massif ST52, les fuites représentent environ 30~\% des lignes de flux produites par les aimants.
 
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/lignes_champ_sans_courant_spoke_v6_5_3}
-	\caption{Lignes de champs dans le moteur}
-	\label{fig:ligneschampsanscourantspokev653}
-\end{figure}
+La seconde variante permet de limiter ce phénomène en remplaçant certains chemins magnétiques par des zones de plus faible perméabilité. Le flux est ainsi davantage contraint à traverser l'entrefer et le stator plutôt qu'à se refermer par le centre du rotor. Cette modification réduit les fuites à environ 15~\% des lignes de flux produites par les aimants.
+
 
 % ---------------------------------------------------------------------------
 \paragraph{Induction magnétique}
+Les figures \ref{fig:inductionsanscourantspokev653} et \ref{fig:inductionsanscourantspokev6} présentent l'induction magnétique dans les moteurs.
+
+Le premier moteur (figure \ref{fig:inductionsanscourantspokev653}) présente une induction élevée dans la partie centrale du rotor, atteignant plus de 2~T au niveau des ponts magnétiques. Cette valeur confirme la présence d'une saturation importante, principalement causée par les flux de fuite.
+
+Pour le second moteur (figure \ref{fig:inductionsanscourantspokev6}), l'induction dans la partie centrale du rotor est nettement plus faible. Elle atteint environ 1~T au niveau des queues d'aronde, ce qui traduit une réduction significative des flux de fuite et de la saturation magnétique.
+
+\clearpage
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.85\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/lignes_champ_sans_courant_spoke_v6_5_3}
+	\caption{Lignes de champs dans le moteur type 1 sans courant à 600 tr/min}
+	\label{fig:ligneschampsanscourantspokev653}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.85\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_2/lignes_champ_sans_courant_spoke_v6.8}
+	\caption{Lignes de champs dans le moteur type 2 sans courant à 600 tr/min}
+	\label{fig:ligneschampsanscourantspokev6}
+\end{figure}
+
+\clearpage
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.85\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/induction_sans_courant_spoke_v6_5_3}
+	\caption{Induction magnétique dans le moteur type 1 sans courant à 600 tr/min}
+	\label{fig:inductionsanscourantspokev653}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.85\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_2/induction_sans_courant_spoke_v6.8}
+	\caption{dans le moteur type 2 sans courant à 600 tr/min}
+	\label{fig:inductionsanscourantspokev6}
+\end{figure}
 
 
 
 % ---------------------------------------------------------------------------
-\paragraph{Couple de détente}
+\paragraph{Couple de détente}\label{sec:coupleDetenteSpoke}
 
-Le couple de détente est présenté à la figure \ref{fig:coupledetentespokev653}. Sa valeur maximale atteint \(31.6\)~mNm, soit environ quatre fois celle obtenue pour le moteur de référence. Cette augmentation s'explique par la géométrie plus saillante du rotor spoke et par la présence d'ouvertures de flux et de barrières qui modifient fortement la perméance vue depuis l'entrefer.
+Les couples de détente sont présentés à la figure~\ref{fig:coupledetentespoke}. Leur valeur maximale atteint \(31.6\)~mNm pour le premier moteur et \(40.0\)~mNm pour le second. Ces valeurs correspondent respectivement à environ quatre et cinq fois celle obtenue avec le moteur de référence, soit \(7.9\)~mNm.
 
-Contrairement à un rotor à aimants montés en surface, la topologie spoke présente une variation plus marquée de la réluctance en fonction de la position rotorique. Cette variation entraîne une interaction plus importante entre les dents du stator et les pôles rotoriques, ce qui augmente naturellement le couple de détente.
+Cette augmentation s'explique par la géométrie plus saillante du rotor de type \textit{spoke}, ainsi que par la présence d'ouvertures de flux et de barrières magnétiques, qui modifient fortement la perméance vue depuis l'entrefer.
+
+Contrairement à un rotor à aimants montés en surface, la topologie \textit{spoke} présente une variation plus importante de la réluctance en fonction de la position rotorique. Cette variation renforce l'interaction entre les dents du stator et les pôles du rotor, ce qui conduit naturellement à une augmentation du couple de détente.
+
+Une optimisation spécifique de la géométrie permettrait probablement de réduire davantage ce couple de détente. Cet aspect ne constituant toutefois pas un objectif central du présent travail, aucune optimisation complémentaire n'a été menée.
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/couple_detente_spoke_v6_5_3}
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/couple_detente_spoke}
 	\caption{Couple de détente en fonction de la position du rotor}
-	\label{fig:coupledetentespokev653}
+	\label{fig:coupledetentespoke}
 \end{figure}
 
 
 % ---------------------------------------------------------------------------
-\subsubsection{Fonctionnement au courant de référence}
+\paragraph{Tension induite de mouvement}
 
-Un premier essai est réalisé au courant de référence afin d'évaluer le comportement de la topologie spoke dans des conditions de fonctionnement en régime continu. Cette étape permet de vérifier si la concentration de flux apportée par la géométrie rotorique permet d'obtenir un niveau de couple satisfaisant, tout en conservant une saturation acceptable du circuit magnétique et une marge suffisante vis-à-vis de la démagnétisation des aimants.
+La tension induite de mouvement des deux moteurs se trouvent affichée sur la figure \ref{fig:tensioninduitefcttempsspoke}. Son pic s'élève à 15.2~V pour le type 1 et 17.1~V pour le type 2.
+
+La valeur efficace de la tension induite de mouvement moyenne des trois phases est:
+\[
+	U_{im,t1}=10.8~\text{V} \hspace{1cm} U_{im,t2}=12.1~\text{V}
+\]
+Ainsi en utilisant la formule \ref{eq:ku}:
+\begin{equation*}
+	K_{u,t1} = 171.9~\text{mV/rad/s} \hspace{1cm} K_{u,t1} = 192.6~\text{mV/rad/s} 
+\end{equation*}
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/tension_induite_fct_temps_spoke}
+	\caption{Tension induite de mouvement en fonction du temps}
+	\label{fig:tensioninduitefcttempsspoke}
+\end{figure}
+
+
+
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Fonctionnement moteur en circuit ouvert}
+
+Un premier essai est réalisé au courant de référence afin d'évaluer le comportement de la topologie spoke dans des conditions de fonctionnement en régime continu. Cette étape permet de vérifier si la concentration de flux apportée par la géométrie rotorique 
+permet d'obtenir un niveau de couple satisfaisant, tout en conservant une saturation acceptable du circuit magnétique et une marge suffisante vis-à-vis de la démagnétisation des aimants.
 
 Le moteur est alimenté avec le courant de référence \(I_{\mathrm{ref}} = 5.65\)~A, correspondant à une densité de courant de \(J = 5~\mathrm{A/mm^2}\). La vitesse de rotation est fixée à \(\Omega = 600\)~tr/min. %Les résultats obtenus sont ensuite comparés à ceux du moteur de référence et des variantes à aimants ferrites montés en surface.
 
+
+% ---------------------------------------------------------------------------
+\paragraph{Couple optimal}
+
+Pour les deux moteurs considérés, l'étude du couple électromagnétique en fonction de la position rotorique conduit à un angle initial optimal de \(\theta_r = -24^\circ\) au courant de référence \(I_{\mathrm{ref}}\) et \(\theta_r = -25^\circ\) pour un courant de 11.3 A. 
+
+L'évolution de cet angle est montré sur la figure~\ref{fig:optiangleinitspoke}.\\
+
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/opti_angle_init_spokev6_5_3}
-	\caption{Couple en fonction de la position du rotor}
-	\label{fig:optiangleinitspokev653}
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/opti_angle_init_spoke}
+	\caption{}
+	\label{fig:optiangleinitspoke}
 \end{figure}
 
+
+% ---------------------------------------------------------------------------
+\paragraph{Couple en fonction du temps}
+
+La figure~\ref{fig:couplefctcourantspoke} présente l'évolution du couple en fonction du temps pour différents niveaux de courant. Le moteur de type~2, dont la partie centrale du rotor est constituée d'un matériau non ferromagnétique, développe un couple supérieur à celui du moteur de type~1, entièrement réalisé en fer.
+
+Au courant de référence \(I_{\mathrm{ref}}\), le couple moyen passe de \(2.99\)~Nm pour le moteur de type~1 à \(3.32\)~Nm pour le moteur de type~2, soit une augmentation relative d'environ \(11~\%\).
+
+Ce résultat est cohérent avec les observations précédentes. Les dimensions des aimants étant identiques pour les deux configurations, la réduction des flux de fuite dans le moteur de type~2 augmente la part du flux utile traversant l'entrefer et, par conséquent, le couple électromagnétique produit.\\
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/couple_fct_courant_spoke}
+	\caption{Couple en fonction du temps pour différentes valeurs de courant}
+	\label{fig:couplefctcourantspoke}
+\end{figure}
+
+Le tableau~\ref{tab:couple_types_1_2} met en évidence une augmentation notable de l'ondulation du couple. Au courant de référence \(I_{\mathrm{ref}}\), celle-ci s'élève à \(2.98~\%\) pour le moteur de référence, contre \(5.42~\%\) pour le moteur spoke de type~1 et \(4.93~\%\) pour le moteur spoke de type~2. Cela correspond à des augmentations respectives d'environ \(82~\%\) et \(65~\%\).
+
+Bien que ces niveaux d'ondulation soient relativement élevés, ils restent acceptables dans le cadre du présent travail. Comme indiqué précédemment dans la section consacrée au couple de détente (section~\ref{sec:coupleDetenteSpoke}), une optimisation plus approfondie de la géométrie pourrait permettre de les réduire.\\
+
+\begin{table}[H]
+	\centering
+	\small
+	\setlength{\tabcolsep}{5pt}
+	\begin{tabular}{|c|l|c|c|c|c|c|}
+		\hline
+		Type & Grandeur
+		& 0 $I_{\mathrm{ref}}$
+		& 0.5 $I_{\mathrm{ref}}$
+		& 1 $I_{\mathrm{ref}}$
+		& 1.5 $I_{\mathrm{ref}}$
+		& 2 $I_{\mathrm{ref}}$ \\
+		\hline
+		
+		\multirow{6}{*}{Type 1}
+		& $T_{\max}$ [Nm]         & 0.03  & 1.50 & 3.07 & 4.63 & 5.96 \\
+		& $T_{\min}$ [Nm]         & -0.03 & 1.39 & 2.91 & 4.44 & 5.73 \\
+		& $T_{\mathrm{moy}}$ [Nm] & 0.00  & 1.45 & 2.99 & 4.54 & 5.83 \\
+		& $\Delta T$ [Nm]         & 0.06  & 0.10 & 0.16 & 0.19 & 0.22 \\
+		& Ondulation [\%]         & --    & 7.08 & 5.42 & 4.29 & 3.84 \\
+		& $T_{\mathrm{moy}}/I$ [Nm/A$_{\mathrm{eff}}$]
+		& --    & 0.51 & 0.53 & 0.54 & 0.52 \\
+		\hline
+		
+		\multirow{6}{*}{Type 2}
+		& $T_{\max}$ [Nm]         & 0.04  & 1.68 & 3.41 & 5.09 & 6.43 \\
+		& $T_{\min}$ [Nm]         & -0.04 & 1.56 & 3.24 & 4.92 & 6.26 \\
+		& $T_{\mathrm{moy}}$ [Nm] & 0.00  & 1.62 & 3.32 & 5.00 & 6.34 \\
+		& $\Delta T$ [Nm]         & 0.08  & 0.12 & 0.16 & 0.17 & 0.16 \\
+		& Ondulation [\%]         & --    & 7.40 & 4.93 & 3.48 & 2.60 \\
+		& $T_{\mathrm{moy}}/I$ [Nm/A$_{\mathrm{eff}}$]
+		& --    & 0.57 & 0.59 & 0.59 & 0.56 \\
+		\hline
+	\end{tabular}
+	\caption{Évolution du couple en fonction du courant pour les moteurs de types 1 et 2}
+	\label{tab:couple_types_1_2}
+\end{table}
+
+Les résultats montrent une évolution globalement linéaire du couple moyen en fonction du courant statorique sur les 2 premiers points, en accord avec le comportement attendu d’une machine à aimants permanents en régime non saturé. Pour les courants plus élevés, une légère déviation par rapport à cette linéarité est observée. Celle-ci peut être attribuée à des effets de saturation locale dans les dents du stator. L’ondulation de couple reste globalement faible et atteint son minimum au voisinage de $3 \cdot I_{ref}$ courant nominal.\\
+
+Selon les résultats précédents, la constante de couple peut être exprimée:
+\[
+K_T = 1.14~\text{Nm/A}
+\]
+
+La figure \ref{fig:ccc} montre la caractéristique du couple électromagnétique moyen en fonction du courant. La saturation apparait à partir d'un courant de $2 \cdot I_{ref}$.\\
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/Kt_spoke}
+	\caption{Couple en fonction du courant}
+	\label{fig:ktspoke}
+\end{figure}
 
 
 \newpage
@@ -555,12 +737,9 @@ Le moteur est alimenté avec le courant de référence \(I_{\mathrm{ref}} = 5.65
 
 
 % ---------------------------------------------------------------------------
-\subsubsection{Optimmisation}
-
-% ---------------------------------------------------------------------------
 \subsubsection{Caractéristique couple--vitesse}
 
-Les topologies présentés dans ce chapitre sont inspirées de différentes études scientifiques cités ici: ... \cite{Zhu2025}
+
 
 \newpage
 

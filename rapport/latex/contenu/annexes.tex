@@ -1,0 +1,99 @@
+\section{Transfert d'un modèle Flux2D vers FluxMotor}
+\label{annexe:transf_2dmot}
+
+Cette annexe présente une procédure synthétique permettant de transférer un modèle de rotor à aimants enterrées depuis Flux2D vers FluxMotor. Elle s'appuie sur la documentation d'Altair \cite{Flux2D2018}, qui décrit la procédure d'export de manière relativement succincte, ainsi que sur l'expérience acquise lors de l'utilisation des deux logiciels. La procédure présenté ne permet pas par la suite de modifier la géométrie ( paramétrique) depuis FluxMotor. En effet, certains contraintes de design doivent être prises en compte dès le début sur Flux2D. 
+
+\paragraph{1. Préparation de la pièce}
+
+Afin de garantir la compatibilité de la géométrie avec FluxMotor, plusieurs règles doivent être respectées. La première concerne la symétrie de la pièce. La géométrie doit être divisée en deux parties symétriques, comme illustré à la figure~\ref{fig:traitementpiece}.
+
+La méthode la plus simple consiste à créer une copie de la géométrie du moteur sur Flux2D afin de conserver le modèle initial. Les résultats et le maillage doivent ensuite être supprimés afin de permettre la modification de la géométrie.
+
+Toutes les propagations géométriques, le stator complet ainsi que la boîte infinie doivent également être supprimés. À l'issue de cette opération, seule la partie rotorique doit subsister, comme illustré à la figure~\ref{fig:piececompl1}. Tout point ou toute ligne superflue peut entraîner des problèmes.
+
+Les points et les lignes nécessaires doivent ensuite être créés afin de diviser la pièce en deux parties symétriques. Le résultat attendu est présenté à la figure~\ref{fig:piecedivisee1}.
+
+\begin{figure}[H]
+	\centering
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=0.7\linewidth]{../../simus/pics/guide_export/piece_compl1}
+		\caption{Pièce complète}
+		\label{fig:piececompl1}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=0.7\linewidth]{../../simus/pics/guide_export/piece_divisee1}
+		\caption{Pièce divisée}
+		\label{fig:piecedivisee1}
+	\end{subfigure}
+	\caption{Préparation de la pièce}
+	\label{fig:traitementpiece}
+\end{figure}
+
+
+\paragraph{2. Ouverture de la macro}
+
+Une fois la préparation de la géométrie terminée, la macro nécessaire à l'export doit être chargée. Pour cela, suivre l'arborescence suivante :
+
+\begin{center}
+	\texttt{Project} $\rightarrow$ \texttt{Macro} $\rightarrow$ \texttt{Load}
+\end{center}
+
+Une fenêtre contenant plusieurs fichiers et dossiers s'ouvre alors. Sélectionner le dossier \texttt{Macros\_FluxMotor}, puis double-cliquer sur le fichier \texttt{CreateFluxMotorInnerMagnet.PFM}.
+
+Une fois la macro chargée, une icône supplémentaire apparaît dans la barre d'outils située en haut de l'écran, comme illustré à la figure~\ref{fig:barremenu}. Cliquer sur cette icône afin de lancer la macro.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{../../simus/pics/guide_export/barremenu}
+	\caption{Icône de lancement de la macro dans la barre d'outils}
+	\label{fig:barremenu}
+\end{figure}
+
+
+\paragraph{3. Configuration de l'exportation}
+
+La configuration de l'exportation consiste principalement à sélectionner les faces et les éléments géométriques demandés par la macro.
+
+Le premier champ permet de définir le chemin d'enregistrement ainsi que le nom du fichier dans lequel les données exportées seront enregistrées.
+
+Le deuxième champ permet d'indiquer si la pièce est symétrique ou non.
+
+Le troisième champ, intitulé \texttt{Yoke faces}, correspond aux parties métalliques du rotor.
+
+Le quatrième champ, intitulé \texttt{Magnet faces}, correspond aux faces des aimants.
+
+Le cinquième champ, intitulé \texttt{Line to display polarization per magnet}, correspond à la ligne perpendiculaire à la direction d'aimantation de chaque aimant.
+
+Le sixième champ, intitulé \texttt{CoordSys to orient polarization per magnet}, permet de définir le système de coordonnées utilisé comme référentiel pour orienter l'aimantation des aimants.
+
+Le septième champ, intitulé \texttt{Consequent poles}, permet d'indiquer si la configuration du rotor comporte ou non des pôles conséquents.
+
+
+\paragraph{4. Importation dans la bibliothèque de composants de FluxMotor}
+
+Une fois le fichier Excel généré, celui-ci doit être importé dans la sous-application \textit{Part Library} de FluxMotor.
+
+Pour cela, créer une bibliothèque personnelle à l'aide du raccourci \texttt{Ctrl+L}, puis sélectionner l'icône \textit{Create New Part}, comme illustré à la figure~\ref{fig:createnewpart}.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{../../simus/pics/guide_export/CreateNewpart}
+	\caption{Création d'un nouveau composant dans la bibliothèque de FluxMotor}
+	\label{fig:createnewpart}
+\end{figure}
+
+Renseigner ensuite le nom souhaité pour le composant, puis sélectionner le fichier généré précédemment.
+
+Une fois l'importation terminée, ouvrir le composant en double-cliquant dessus. La sous-application \textit{Part Factory} s'ouvre alors automatiquement. Vérifier dans le tableau \textit{Status} qu'aucune erreur n'est signalée et que l'ensemble des contrôles est validé. Le logiciel peut ensuite être fermé.
+
+
+
+\paragraph{5. Importation dans FluxMotor}
+
+La dernière étape consiste à intégrer le rotor importé dans un modèle de moteur sous FluxMotor. Les diamètres intérieur et extérieur définis dans FluxMotor doivent impérativement correspondre à ceux de la pièce précédemment importée depuis Flux2D.
+
+Une fois la géométrie intégrée, la direction de magnétisation des aimants doit être vérifiée. En cas d'orientation incorrecte, celle-ci peut être corrigée en ajustant l'angle de magnétisation.
+

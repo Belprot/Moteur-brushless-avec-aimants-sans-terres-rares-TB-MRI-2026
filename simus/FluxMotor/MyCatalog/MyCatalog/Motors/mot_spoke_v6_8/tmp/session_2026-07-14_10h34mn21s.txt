@@ -1,0 +1,244 @@
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: ricch
+[JLC] [upgrade] Data writing date: Mon Jul 13 16:49:21 CEST 2026
+[JLC] [upgrade] Data reading date: Tue Jul 14 10:34:27 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Users/ricch/Desktop/TB/simus/FluxMotor/MyCatalog/MyCatalog/Motors/mot_spoke_v6_8/mot_spoke_v6_8.motor' read
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: ricch
+[JLC] [upgrade] Data writing date: Tue Jul 14 10:32:28 CEST 2026
+[JLC] [upgrade] Data reading date: Tue Jul 14 10:35:02 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Users/ricch/Desktop/TB/simus/FluxMotor/PartLib/Spoke_motor/Parts/spoke_v6_8/spoke_v6_8.part' read
+[JLC] Added to database: [ _IM_COORDSYS_1, _IM_COORDSYS_1_center, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_GEOM_ABSOLUTE_EPSILON, _IM_HOLE, _IM_Hole_1Loc, _IM_Hole_2Loc, _IM_Hole_3Loc, _IM_Hole_4Loc, _IM_ID, _IM_IR, _IM_LINE1, _IM_LINE2, _IM_LINE277, _IM_LINE278, _IM_LINE279, _IM_LINE282, _IM_LINE283, _IM_LINE3, _IM_LINE322, _IM_LINE323, _IM_LINE331, _IM_LINE340, _IM_LINE341, _IM_LINE342, _IM_LINE344, _IM_LINE345, _IM_LINE348, _IM_LINE349, _IM_LINE350, _IM_LINE351, _IM_LINE4, _IM_LINE5, _IM_LOOP1, _IM_LOOP2, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP7, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MAGNET_1, _IM_Magnet_1Loc, _IM_NF16, _IM_OD, _IM_OR, _IM_P243, _IM_P246, _IM_P262, _IM_P265, _IM_P268, _IM_P269, _IM_P270, _IM_P275, _IM_P281, _IM_P282, _IM_P283, _IM_P285, _IM_P286, _IM_PN, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_SL, _IM_TM, _IM_VE, _IM_XY1, _IM_YOKE, _IM_Yoke_1Loc, _IM__B_Air, _IM__B_M330_35A, _IM__B_SmCo_1040_1800, _IM_cart, _IM_cart_center, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_polar, _IM_polar_center, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv ]
+
+[JLC] 2026-07-14 10:35:02 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-14 10:35:02 [1u] Replace [ _IM_PN, _IM_ID, _IM_OD ]
+
+[JLC] 2026-07-14 10:35:02 [2u] Replace [  ]
+
+[JLC] 2026-07-14 10:35:02 [2u] Replace [ _IM_PN, _IM_ID, _IM_OD ]
+
+[JLC] 2026-07-14 10:35:02 [3u] Replace [ _IM_XY1, _IM_cart, _IM_polar ]
+
+[JLC] 2026-07-14 10:35:02 [4u] Replace _IM_SL
+
+[JLC] 2026-07-14 10:35:02 [5u] Replace [ _IM_MAGNET_1, _IM_YOKE, _IM_HOLE ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_CART, _IM_COORDSYS_1, _IM_COORDSYS_1_center, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_GEOM_ABSOLUTE_EPSILON, _IM_HOLE, _IM_Hole_1Loc, _IM_Hole_2Loc, _IM_Hole_3Loc, _IM_Hole_4Loc, _IM_ID, _IM_IR, _IM_LINE1, _IM_LINE2, _IM_LINE277, _IM_LINE278, _IM_LINE279, _IM_LINE282, _IM_LINE283, _IM_LINE3, _IM_LINE322, _IM_LINE323, _IM_LINE331, _IM_LINE340, _IM_LINE341, _IM_LINE342, _IM_LINE344, _IM_LINE345, _IM_LINE348, _IM_LINE349, _IM_LINE350, _IM_LINE351, _IM_LINE4, _IM_LINE5, _IM_LOOP1, _IM_LOOP2, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP7, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MAGNET_1, _IM_Magnet_1Loc, _IM_NF16, _IM_OD, _IM_OR, _IM_P243, _IM_P246, _IM_P262, _IM_P265, _IM_P268, _IM_P269, _IM_P270, _IM_P275, _IM_P281, _IM_P282, _IM_P283, _IM_P285, _IM_P286, _IM_PN, _IM_POLAR, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_RT1_C, _IM_SL, _IM_TM, _IM_VE, _IM_XY1_C, _IM_YOKE, _IM_Yoke_1Loc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-14 10:35:02 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-14 10:35:02 [2u] Replace [  ]
+
+[JLC] 2026-07-14 10:35:02 [1u] Replace [ _IM_partInnerMagnet ]
+
+[JLC] 2026-07-14 10:35:11 [2u] Replace [  ]
+
+[JLC] 2026-07-14 10:35:11 [3u] Replace _IM_partInnerMagnet
+
+[JLC] 2026-07-14 10:35:11 [4u] Replace WritingTime
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_D, Id_norm, Id_norm_form, Iq_norm, Iq_norm_form, phiD ]
+
+[JLC] 2026-07-14 10:36:38 [1u] Add phiD
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_Q, phiQ ]
+
+[JLC] 2026-07-14 10:36:38 [2u] Add phiQ
+[JLC] Added to database: [ ELEMENT_TORQUE_ELECTROMAG_PARK, electromagTorque ]
+
+[JLC] 2026-07-14 10:36:38 [3u] Add electromagTorque
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-07-14 10:36:38 [4u] Add ELEMENT_STATOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-07-14 10:36:38 [5u] Add ELEMENT_STATOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-07-14 10:36:38 [6u] Add ELEMENT_STATOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-07-14 10:36:38 [7u] Add ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-07-14 10:36:38 [8u] Add ELEMENT_ROTOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add ELEMENT_ROTOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ If, vf ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add vf
+[JLC] Added to database: [ Id, Iq, i ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add i
+[JLC] Added to database: [ rms_phase_current ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add rms_phase_current
+[JLC] Added to database: [ rms_line_current ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add rms_line_current
+[JLC] Added to database: [ revSpeed, rms_line_voltage, rms_phase_voltage, speed_norm, v ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add rms_line_voltage
+
+[JLC] 2026-07-14 10:36:38 [9u] Add rms_phase_voltage
+
+[JLC] 2026-07-14 10:36:38 [9u] Add v
+[JLC] Added to database: [ mechLossRefSpeed ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add mechLossRefSpeed
+[JLC] Added to database: [ mechLossAtRefSpeed ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add mechLossAtRefSpeed
+[JLC] Added to database: [ mechLossExponent ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add mechLossExponent
+[JLC] Added to database: [ addLoss, mechLoss, rotorIronLoss, statorIronLoss, usefulTorque, usefulTorqueUnbounded ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add usefulTorque
+[JLC] Added to database: [ jouleLoss, rotorJouleLoss, statorJouleLoss, totalLoss ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add totalLoss
+[JLC] Added to database: [ absorbedPower, effiency, electromagPower, usefulPower ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add effiency
+[JLC] Added to database: [ psi ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add psi
+[JLC] Added to database: [ imSj, power_factor, reSj, vd, vq ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add power_factor
+[JLC] Added to database: [ stator_electrical_power ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add stator_electrical_power
+[JLC] Added to database: [ excitation_power ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add excitation_power
+
+[JLC] 2026-07-14 10:36:38 [9u] Add usefulPower
+[JLC] Added to database: [ usefulPowerUnbounded ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add usefulPowerUnbounded
+[JLC] Added to database: [ Id_norm_output, Id_param ]
+
+[JLC] 2026-07-14 10:36:38 [9u] Add Id_norm_output
+
+[JLC] 2026-07-14 10:36:39 [9u] Replace Id_norm
+
+[JLC] 2026-07-14 10:36:39 [9u] Replace Iq_norm
+
+[JLC] 2026-07-14 10:36:39 [9u] Replace speed_norm
+
+[JLC] 2026-07-14 10:36:39 [9u] Replace revSpeed
+
+[JLC] 2026-07-14 10:36:44 [9u] Replace revSpeed
+
+[JLC] 2026-07-14 10:36:49 [9u] Replace speed_norm
+
+[JLC] 2026-07-14 10:36:49 [9u] Replace revSpeed
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_D, Id_norm, Id_norm_form, Iq_norm, Iq_norm_form, phiD ]
+
+[JLC] 2026-07-14 10:37:41 [1u] Add phiD
+[JLC] Added to database: [ ELEMENT_FLUX_PHASE_Q, phiQ ]
+
+[JLC] 2026-07-14 10:37:41 [2u] Add phiQ
+[JLC] Added to database: [ ELEMENT_TORQUE_ELECTROMAG_PARK, electromagTorque ]
+
+[JLC] 2026-07-14 10:37:41 [3u] Add electromagTorque
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-07-14 10:37:41 [4u] Add ELEMENT_STATOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-07-14 10:37:41 [5u] Add ELEMENT_STATOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_STATOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-07-14 10:37:41 [6u] Add ELEMENT_STATOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS ]
+
+[JLC] 2026-07-14 10:37:41 [7u] Add ELEMENT_ROTOR_IRON_LOSS_HYSTERESIS
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_CLASSICAL ]
+
+[JLC] 2026-07-14 10:37:41 [8u] Add ELEMENT_ROTOR_IRON_LOSS_CLASSICAL
+[JLC] Added to database: [ ELEMENT_ROTOR_IRON_LOSS_EXCES ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add ELEMENT_ROTOR_IRON_LOSS_EXCES
+[JLC] Added to database: [ If, vf ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add vf
+[JLC] Added to database: [ Id, Iq, i ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add i
+[JLC] Added to database: [ rms_phase_current ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add rms_phase_current
+[JLC] Added to database: [ rms_line_current ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add rms_line_current
+[JLC] Added to database: [ revSpeed, rms_line_voltage, rms_phase_voltage, speed_norm, v ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add rms_line_voltage
+
+[JLC] 2026-07-14 10:37:41 [9u] Add rms_phase_voltage
+
+[JLC] 2026-07-14 10:37:41 [9u] Add v
+[JLC] Added to database: [ mechLossRefSpeed ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add mechLossRefSpeed
+[JLC] Added to database: [ mechLossAtRefSpeed ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add mechLossAtRefSpeed
+[JLC] Added to database: [ mechLossExponent ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add mechLossExponent
+[JLC] Added to database: [ addLoss, mechLoss, rotorIronLoss, statorIronLoss, usefulTorque, usefulTorqueUnbounded ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add usefulTorque
+[JLC] Added to database: [ jouleLoss, rotorJouleLoss, statorJouleLoss, totalLoss ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add totalLoss
+[JLC] Added to database: [ absorbedPower, effiency, electromagPower, usefulPower ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add effiency
+[JLC] Added to database: [ psi ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add psi
+[JLC] Added to database: [ imSj, power_factor, reSj, vd, vq ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add power_factor
+[JLC] Added to database: [ stator_electrical_power ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add stator_electrical_power
+[JLC] Added to database: [ excitation_power ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add excitation_power
+
+[JLC] 2026-07-14 10:37:41 [9u] Add usefulPower
+[JLC] Added to database: [ usefulPowerUnbounded ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add usefulPowerUnbounded
+[JLC] Added to database: [ Id_norm_output, Id_param ]
+
+[JLC] 2026-07-14 10:37:41 [9u] Add Id_norm_output
+
+[JLC] 2026-07-14 10:37:41 [9u] Replace Id_norm
+
+[JLC] 2026-07-14 10:37:41 [9u] Replace Iq_norm
+
+[JLC] 2026-07-14 10:37:41 [9u] Replace speed_norm
+
+[JLC] 2026-07-14 10:37:41 [9u] Replace revSpeed

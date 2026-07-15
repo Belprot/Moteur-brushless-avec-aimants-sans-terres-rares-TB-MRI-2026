@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ios>
+  <version>2025.0.0</version>
+  <SCRIPT_SCRIPT_EXPORT_CATALOG_NAME>
+    <type>FmIoMonostring</type>
+    <uuid>15a53aca-4f00-4320-8a6d-89bb02d6a8c9</uuid>
+    <parentKey>SCRIPT</parentKey>
+    <ioName>SCRIPT_EXPORT_CATALOG_NAME</ioName>
+    <string>User_SM_PM_IR_3Ph</string>
+  </SCRIPT_SCRIPT_EXPORT_CATALOG_NAME>
+  <SCRIPT_SCRIPT_EXPORT_DESTINATION_FOLDER>
+    <type>FmIoFile</type>
+    <uuid>48eb0b54-7a71-4a48-b91f-1304da9d53db</uuid>
+    <parentKey>SCRIPT</parentKey>
+    <ioName>SCRIPT_EXPORT_DESTINATION_FOLDER</ioName>
+    <path>C:\Users\ricch</path>
+  </SCRIPT_SCRIPT_EXPORT_DESTINATION_FOLDER>
+  <SCRIPT_SCRIPT_EXPORT_MOTOR_NAME>
+    <type>FmIoMonostring</type>
+    <uuid>7cb35471-bd0c-4a88-9c10-d4a822d32ca0</uuid>
+    <parentKey>SCRIPT</parentKey>
+    <ioName>SCRIPT_EXPORT_MOTOR_NAME</ioName>
+    <string>Motor</string>
+  </SCRIPT_SCRIPT_EXPORT_MOTOR_NAME>
+  <SCRIPT_SCRIPT_EXPORT_SCRIPT_NAME>
+    <type>FmIoMonostring</type>
+    <uuid>d6c51cc0-83cd-4929-930b-4f25ce0a70b8</uuid>
+    <parentKey>SCRIPT</parentKey>
+    <ioName>SCRIPT_EXPORT_SCRIPT_NAME</ioName>
+    <string>Script</string>
+  </SCRIPT_SCRIPT_EXPORT_SCRIPT_NAME>
+</ios>
