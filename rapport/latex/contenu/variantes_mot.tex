@@ -272,7 +272,7 @@ La variante présentée dans la section \ref{sec:var_ref_ferrites} n'étant pas 
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.4\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/vue_moteur}
+	\includegraphics[width=0.6\linewidth]{../../simus/pics/mot_ref_ferrites_thickmag/vue_moteur}
 	\caption{Vue d'ensemble du moteur}
 	\label{fig:vuemoteurrefferritesthickmag}
 \end{figure}
@@ -423,29 +423,58 @@ Cette limitation est cohérente avec les observations rapportées dans la litté
 
 Ainsi, malgré l'amélioration observée à vide et au courant de référence, cette variante ne peut pas être considérée comme viable pour remplacer directement les aimants NdFeB dans les mêmes conditions de fonctionnement. Le problème principal ne provient donc pas uniquement d'un manque de volume d'aimant, mais aussi de l'exposition directe des aimants ferrites en surface à la réaction d'induit. Une topologie rotorique différente, telle qu'une structure à aimants enterrés ou à concentration de flux, apparaît donc nécessaire afin de mieux protéger les aimants et d'exploiter plus efficacement les ferrites.
 
-\newpage
-
-
-
 
 % ---------------------------------------------------------------------------
-\subsection{Variantes à rotor spoke avec aimants ferrites testé}
+\subsection{Variantes à rotor spoke avec aimants en ferrite}
 
-Dans cette section, sont montrés différentes topologies de moteur spoke testé afin de décider quelles variantes sont pertinentes à ce travail. En effet, certaines topologies fonctionnenet selon le nombre de pole, la facilité de fabrciation désirée, ...
+Cette variante repose sur l'étude d'une topologie rotorique à concentration de flux de type spoke. Contrairement aux configurations précédentes, dans lesquelles les aimants en ferrite étaient montés en surface, les aimants sont ici intégrés radialement dans le rotor. Cette disposition vise à mieux exploiter le flux produit par les ferrites, dont l'induction rémanente est nettement inférieure à celle des aimants NdFeB.
 
-Dans ce travail, les contraintes choisies sont en particulier, un moteur réalisable sans qu'il y ait des complication mécaniques couteuses, ...
+Plusieurs topologies de rotor ont été étudiées au cours d'une phase préliminaire afin d'identifier les configurations les mieux adaptées aux contraintes et aux objectifs du présent travail.
 
+Les performances de ces topologies dépendent notamment du nombre de pôles, de la disposition et des dimensions des aimants, de la géométrie des barrières de flux, du niveau de saturation magnétique ainsi que des contraintes de fabrication. Une configuration adaptée à une application donnée ne constitue donc pas nécessairement la solution la plus pertinente pour le moteur considéré.
 
+Les variantes présentées à la figure~\ref{fig:variantes_spoke_etudiees} ont été établies à partir de différentes topologies proposées dans la littérature~\cite{1348545,9236321,9947369,8294293}. Elles ont été adaptées au moteur étudié, puis modélisées et testées. Toutefois, les résultats obtenus se sont révélés insuffisants, principalement en raison d'un couple électromagnétique trop faible ou d'une tenue insuffisante des aimants vis-à-vis de la démagnétisation. Ces quatre variantes n'ont donc pas été retenues pour la suite de l'étude.
 
+\begin{figure}[H]
+	\centering
+	
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=0.8\linewidth]{../../simus/pics/autres/MotV6_7_3}
+		\caption{Variante 1}
+		\label{fig:motv673}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=0.8\linewidth]{../../simus/pics/autres/MotV6_6}
+		\caption{Variante 2}
+		\label{fig:motv66}
+	\end{subfigure}
+	
+	\medskip
+	
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=0.8\linewidth]{../../simus/pics/autres/MotV6_3_1}
+		\caption{Variante 3}
+		\label{fig:motv631}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=0.8\linewidth]{../../simus/pics/autres/MotV6_1}
+		\caption{Variante 4}
+		\label{fig:motv61}
+	\end{subfigure}
+	
+	\caption{Variantes préliminaires de rotors de type \textit{spoke} à aimants en ferrite}
+	\label{fig:variantes_spoke_etudiees}
+\end{figure}
 
-% ---------------------------------------------------------------------------
-\subsection{Variantes à rotor spoke avec aimants ferrites}
+À l'issue de cette phase préliminaire, deux autres configurations de rotor de type spoke ont été retenues pour une étude approfondie. Présentées dans les sections suivantes, elles possèdent une géométrie générale similaire, mais se distinguent par la conception de la partie centrale du rotor. Leur comparaison permet d'évaluer l'influence de cette zone sur le couple électromagnétique, les flux de fuite, la saturation magnétique et la tenue des aimants vis-à-vis de la démagnétisation.
 
-Cette nouvelle variante repose sur l'étude d'une topologie rotorique à concentration de flux de type spoke. Contrairement aux configurations précédentes, dans lesquelles les aimants ferrites étaient montés en surface, les aimants sont ici intégrés radialement dans le rotor. Cette disposition vise à mieux exploiter le flux produit par les ferrites, dont l'induction rémanente reste nettement inférieure à celle des aimants NdFeB.
-
-Deux configurations de rotor spoke sont étudiées dans cette partie. Elles conservent une géométrie générale similaire, mais se distinguent par la conception de la partie centrale du rotor. Cette comparaison permet d'évaluer l'influence de cette zone sur les performances électromagnétiques, les fuites de flux et la tenue à la démagnétisation des aimants.
-
-L'objectif de cette étude est d'identifier si une topologie spoke permet d'améliorer les performances obtenues avec les variantes à aimants ferrites en surface, tout en conservant une marge suffisante vis-à-vis de la démagnétisation irréversible. La topologie statorique, le bobinage et le nombre de pôles étant conservés, l'analyse porte principalement sur l'influence de la géométrie rotorique.
+L'objectif est de déterminer si une topologie de type spoke permet d'améliorer les performances obtenues avec les variantes à aimants en ferrite montés en surface, tout en conservant une marge suffisante vis-à-vis de la démagnétisation irréversible. La topologie statorique, le bobinage et le nombre de pôles étant conservés, l'analyse porte principalement sur l'influence de la géométrie rotorique.
 
 
 % ---------------------------------------------------------------------------
@@ -467,18 +496,18 @@ Un point important concerne la densité de courant maximale dans les enroulement
 	\centering
 	\begin{subfigure}[t]{0.49\textwidth}
 		\centering
-		\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/variante_spoke_1_avec_aimantation2}
+		\includegraphics[width=0.8\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/variante_spoke_1_avec_aimantation2}
 		\caption{type 1}
 		\label{fig:variantespoke1avecaimantation2}
 	\end{subfigure}
 	\hfill
 	\begin{subfigure}[t]{0.49\textwidth}
 		\centering
-		\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_2/variante_spoke_2_avec_aimantation2}
+		\includegraphics[width=0.8\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_2/variante_spoke_2_avec_aimantation2}
 		\caption{type 2}
 		\label{fig:variantespoke2avecaimantation2}
 	\end{subfigure}
-	\caption{Variantes de rotor spoke}
+	\caption{Variantes de rotor spoke étudiées}
 	\label{fig:comparaisonvariantespoke}
 \end{figure}
 
@@ -524,7 +553,6 @@ La figure \ref{fig:variantespokeannote} résume graphiquement les principales di
 \end{figure}
 
 
-\newpage
 
 
 % ---------------------------------------------------------------------------
@@ -670,6 +698,19 @@ Ce résultat est cohérent avec les observations précédentes. Les dimensions d
 	\label{fig:couplefctcourantspoke}
 \end{figure}
 
+La figure~\ref{fig:couplefcttemps4cas} présente l'évolution du couple en fonction du temps pour quatre configurations de moteur : les deux moteurs à rotor de type \textit{spoke}, désignés par types~1 et~2, le moteur de référence équipé d'aimants NdFeB montés en surface, ainsi que le moteur à aimants en ferrite montés en surface, d'une épaisseur de \(9\)~mm.
+
+Cette comparaison met clairement en évidence les différences de couple moyen et d'ondulation entre les différentes configurations. Le moteur à aimants en ferrite montés en surface présente notamment une ondulation de couple plus faible que les deux moteurs à rotor de type spoke.
+
+Au courant de référence, le couple moyen atteint \(6.41\)~Nm pour le moteur de référence, contre \(3.32\)~Nm pour le moteur spoke de type~2. Cette différence correspond à une diminution d'environ \(48~\%\).\\
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/couple_fct_temps_4cas}
+	\caption{}
+	\label{fig:couplefcttemps4cas}
+\end{figure}
+
 Le tableau~\ref{tab:couple_types_1_2} met en évidence une augmentation notable de l'ondulation du couple. Au courant de référence \(I_{\mathrm{ref}}\), celle-ci s'élève à \(2.98~\%\) pour le moteur de référence, contre \(5.42~\%\) pour le moteur spoke de type~1 et \(4.93~\%\) pour le moteur spoke de type~2. Cela correspond à des augmentations respectives d'environ \(82~\%\) et \(65~\%\).
 
 Bien que ces niveaux d'ondulation soient relativement élevés, ils restent acceptables dans le cadre du présent travail. Comme indiqué précédemment dans la section consacrée au couple de détente (section~\ref{sec:coupleDetenteSpoke}), une optimisation plus approfondie de la géométrie pourrait permettre de les réduire.\\
@@ -712,15 +753,15 @@ Bien que ces niveaux d'ondulation soient relativement élevés, ils restent acce
 	\label{tab:couple_types_1_2}
 \end{table}
 
-Les résultats montrent une évolution globalement linéaire du couple moyen en fonction du courant statorique sur les 2 premiers points, en accord avec le comportement attendu d’une machine à aimants permanents en régime non saturé. Pour les courants plus élevés, une légère déviation par rapport à cette linéarité est observée. Celle-ci peut être attribuée à des effets de saturation locale dans les dents du stator. L’ondulation de couple reste globalement faible et atteint son minimum au voisinage de $3 \cdot I_{ref}$ courant nominal.\\
+D'après les résultats précédents, les constantes de couple des deux moteurs peuvent être exprimées par :
 
-Selon les résultats précédents, la constante de couple peut être exprimée:
 \[
-K_T = 1.14~\text{Nm/A}
+K_{T,\mathrm{t1}} = 0.530~\mathrm{Nm/A}
+\qquad
+K_{T,\mathrm{t2}} = 0.588~\mathrm{Nm/A}.
 \]
 
-La figure \ref{fig:ccc} montre la caractéristique du couple électromagnétique moyen en fonction du courant. La saturation apparait à partir d'un courant de $2 \cdot I_{ref}$.\\
-
+La figure~\ref{fig:ktspoke} présente l'évolution du couple électromagnétique moyen en fonction du courant. Sur la plage étudiée, limitée à \(2I_{\mathrm{ref}}\), aucune saturation magnétique notable n'est observée. Des niveaux de courant plus élevés seraient nécessaires pour mettre clairement en évidence l'apparition de ce phénomène.\\
 
 \begin{figure}[H]
 	\centering
@@ -730,16 +771,110 @@ La figure \ref{fig:ccc} montre la caractéristique du couple électromagnétique
 \end{figure}
 
 
+% ---------------------------------------------------------------------------
+\subsubsection{Caractéristique couple--vitesse}
+
+Les deux caractéristiques illsutrées sur les figure \ref{fig:couplevitessemtpaspoke} et  \ref{fig:couplevitessemtpvspoke} montrent le couple en fonction de la vitesse pour les deux modes de commande MTPA et MTPV donc avec et sans défluxage. 
+
+La vitesse de base des deux types de moteur sont à 632 tr/min pour le type 1 et 603 tr/min pour le type 2 avec le courant de référence $I_{ref}$.\\
+
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/couple_vitesse_MTPA_SPOKE}
+	\captionof{figure}{Couple en fonction de la vitesse sans défluxage}
+	\label{fig:couplevitessemtpaspoke}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/couple_vitesse_MTPV_SPOKE}
+	\captionof{figure}{Couple en fonction de la vitesse avec défluxage}
+	\label{fig:couplevitessemtpvspoke}
+\end{minipage}\\
+
 \newpage
 
-
+% ---------------------------------------------------------------------------
+\subsubsection{Défluxage}
 
 
 
 % ---------------------------------------------------------------------------
-\subsubsection{Caractéristique couple--vitesse}
+\subsubsection{Induction dans les aimants}
 
+Selon les mesures effectuées sur les simulations illsutrées sur les figures \ref{fig:inducaimants_points_fonctionnement1} et \ref{fig:inducaimants_points_fonctionnement2}, l'induction magnétique dans les aimants reste au dessus de coude de 150~mT pour 
 
+\begin{figure}[H]
+	\centering
+	
+	\begin{subfigure}[t]{0.32\textwidth}
+		\centering
+		\fbox{%
+			\includegraphics[width=0.95\linewidth]
+			{../../simus/pics/mot_spoke_ferrites/variante_1/induc_aimants_0A_600rpm}%
+		}
+		\caption{Courant nul à \(600\)~tr/min}
+		\label{fig:inducaimants0a600rpm1}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.32\textwidth}
+		\centering
+		\fbox{%
+			\includegraphics[width=0.95\linewidth]
+			{../../simus/pics/mot_spoke_ferrites/variante_1/induc_aimants_5.65A_632rpm}%
+		}
+		\caption{\(I = I_{\mathrm{ref}} = 5.65\)~A à \(632\)~tr/min}
+		\label{fig:inducaimants51}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.32\textwidth}
+		\centering
+		\fbox{%
+			\includegraphics[width=0.95\linewidth]
+			{../../simus/pics/mot_spoke_ferrites/variante_1/induc_aimants_11.3A_2000rpm}%
+		}
+		\caption{\(I = 11.3\)~A à \(2000\)~tr/min avec défluxage}
+		\label{fig:inducaimants11a2000rpm1}
+	\end{subfigure}
+	
+	\caption{Induction magnétique dans les aimants du moteur spoke type 1 pour différents points de fonctionnement}
+	\label{fig:inducaimants_points_fonctionnement1}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\begin{subfigure}[t]{0.32\textwidth}
+		\centering
+		\fbox{%
+			\includegraphics[width=0.95\linewidth]
+			{../../simus/pics/mot_spoke_ferrites/variante_2/induc_aimants_0A_600rpm}%
+		}
+		\caption{Courant nul à \(600\)~tr/min}
+		\label{fig:inducaimants0a600rpm}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.32\textwidth}
+		\centering
+		\fbox{%
+			\includegraphics[width=0.95\linewidth]
+			{../../simus/pics/mot_spoke_ferrites/variante_2/induc_aimants_5.65A_603rpm}%
+		}
+		\caption{\(I = I_{\mathrm{ref}} = 5.65\)~A à \(603\)~tr/min}
+		\label{fig:inducaimants5a}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.32\textwidth}
+		\centering
+		\fbox{%
+			\includegraphics[width=0.95\linewidth]
+			{{../../simus/pics/mot_spoke_ferrites/variante_2/induc_aimants_11.3A_2000rpm}}%
+		}
+		\caption{\(I = 11.3\)~A à \(2000\)~tr/min avec défluxage}
+		\label{fig:inducaimants11a2000rpm}
+	\end{subfigure}
+	\caption{Induction magnétique dans les aimants du moteur spoke type 2 pour différents points de fonctionnement}
+	\label{fig:inducaimants_points_fonctionnement2}
+\end{figure}
 
 \newpage
 

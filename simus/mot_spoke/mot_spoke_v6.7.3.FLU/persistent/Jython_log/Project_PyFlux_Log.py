@@ -327,3 +327,14 @@ displayArrows()
 
 saveProject()
 
+#! Thu Jul 16 18:09:25 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.7.3.FLU')
+
+displayIsovalues()
+
+FaceAutomatic[93,94].setInvisible()
+
+FaceAutomatic[166,75,84,85,76,86,77,87,78,88,79,89,80,90,81,69,64,82,73,83,74,140,149,131,122,104,113,141,150,132,165,6,56,11,55,10,112,103,121,130,148,139,111,102,120,9,54,53,5,129,147,138,65,66,68,2,19,63,18,62,17,61,16,60,15,14,59,13,58,12,57,123,105,114,142,151,133,124,106,115,143,152,134,125,107,116,144,153,135,126,108,117,145,154,136,127,109,118,146,155,137,128,110,119,72,71,70].setInvisible()
+
+printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\MotV6_7_3.png',width=1500,height=1500)
+saveProject()
+

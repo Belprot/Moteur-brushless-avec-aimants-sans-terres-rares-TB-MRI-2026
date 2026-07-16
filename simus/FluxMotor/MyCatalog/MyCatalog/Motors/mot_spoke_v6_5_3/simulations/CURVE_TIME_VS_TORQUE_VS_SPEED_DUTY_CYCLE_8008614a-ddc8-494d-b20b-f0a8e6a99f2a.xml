@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curve>
+  <Version>2025.0.0</Version>
+  <uuid>1b1f6259-a0e2-4551-a162-1ff6262b76f4</uuid>
+  <date />
+  <axes>
+    <axis>
+      <ioName>AXIS_TIME</ioName>
+      <values />
+    </axis>
+  </axes>
+  <curveElements>
+    <curveElement>
+      <ioName>ELEMENT_SPEED</ioName>
+      <type>CurveElement</type>
+      <values />
+    </curveElement>
+    <curveElement>
+      <ioName>ELEMENT_TORQUE_USEFUL_DUTYCYCLE</ioName>
+      <type>CurveElement</type>
+      <values />
+    </curveElement>
+  </curveElements>
+</curve>

@@ -9,24 +9,28 @@ RG_RRAEM_2 => Calculation failed
 ##########################################################################
 
 Error message :
-executeAlgo_c : Execution failed.
-Failed execution
+The creation/modification/deletion of these entities is forbidden because the geometry is meshed.
+To carry out this command, first delete the mesh.
+Failed to modify an instance.
+Can not execute the following command :
+startMacroTransaction()
+ParameterGeom['MAG_THIC_A'].expression='8'
+
+endMacroTransaction()
+
 ##########################################################################
 Stack trace :
-executeAlgo_c => failed
-stdcom.error.SoftwareFortranException: executeAlgo_c : Execution failed.
-Failed execution
-	at cad.core.common.error.ErrorManager.createFortranException(ErrorManager.java:174)
-	at cad.flux.kernel.dbmanager.FGCProjectDbWrapper.executeAlgo(Native Method)
-	at cad.flux.kernel.dbmanager.FGCProjectDbAdapter.executeAlgo(FGCProjectDbAdapter.java:939)
-	at cad.flux.kernel.dbmanager.FGCDbManager.executeAlgo(FGCDbManager.java:151)
-	at cad.flux.kernel.FGSupervisor.executeNativeCommand(FGSupervisor.java:2249)
-	at cad.flux.kernel.actions.implementation.algo.project.KContinueToSolveAction.doAction(KContinueToSolveAction.java:159)
-	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
-	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:347)
-	at cad.core.kernel.Supervisor.executeJavaCommand(Supervisor.java:2933)
-	at cad.core.kernel.Supervisor.executeCommand(Supervisor.java:2111)
-	at cad.core.kernel.Supervisor.executeMethod(Supervisor.java:2230)
+stdcom.error.JavaException: The creation/modification/deletion of these entities is forbidden because the geometry is meshed.
+To carry out this command, first delete the mesh.
+	at cad.flux.kernel.components.FGTransactionModifyInstance.checkTransactionMesh(FGTransactionModifyInstance.java:327)
+	at cad.flux.kernel.components.FGTransactionModifyInstance.checkTransaction(FGTransactionModifyInstance.java:164)
+	at cad.core.kernel.components.TransactionModifyInstance.buildMergeInstances(TransactionModifyInstance.java:869)
+	at cad.flux.kernel.components.FGTransactionModifyInstance.processDBEvaluation(FGTransactionModifyInstance.java:383)
+	at cad.core.kernel.components.TransactionModifyInstance.commit(TransactionModifyInstance.java:660)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:298)
+	at cad.core.kernel.components.TransactionManager.processTransactionModifyInstance(TransactionManager.java:450)
+	at cad.core.kernel.components.TransactionManager.setFieldValue(TransactionManager.java:483)
+	at cad.core.kernel.Supervisor.setFieldValue(Supervisor.java:1709)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -36,373 +40,44 @@ Failed execution
 	at org.python.core.PyObject.__call__(PyObject.java:521)
 	at org.python.core.PyObject.__call__(PyObject.java:526)
 	at org.python.core.PyMethod.__call__(PyMethod.java:171)
-	at pydb$py.executeMethod$212(pydb.py:1733)
-	at pydb$py.call_function(pydb.py)
-	at org.python.core.PyTableCode.call(PyTableCode.java:173)
-	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
-	at org.python.core.PyFunction.__call__(PyFunction.java:437)
-	at org.python.core.PyMethod.__call__(PyMethod.java:156)
-	at pydb$py.__call__$179(pydb.py:1504)
+	at pydb$py.setFieldValue$227(pydb.py:1838)
 	at pydb$py.call_function(pydb.py)
 	at org.python.core.PyTableCode.call(PyTableCode.java:173)
 	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
 	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
 	at org.python.core.PyFunction.__call__(PyFunction.java:485)
-	at org.python.core.PyMethod.instancemethod___call__(PyMethod.java:237)
-	at org.python.core.PyMethod.__call__(PyMethod.java:228)
-	at org.python.core.PyMethod.__call__(PyMethod.java:223)
-	at org.python.core.PyObject.invoke(PyObject.java:3634)
-	at org.python.core.PyInstance.instance___call__(PyInstance.java:377)
-	at org.python.core.PyInstance.__call__(PyInstance.java:372)
-	at org.python.core.PyObject.__call__(PyObject.java:409)
-	at org.python.pycode._pyx52.f$0(<input>:1)
-	at org.python.pycode._pyx52.call_function(<input>)
+	at org.python.core.PyMethod.__call__(PyMethod.java:187)
+	at pydb$py.__setattr__$87(pydb.py:886)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
+	at org.python.core.PyFunction.__call__(PyFunction.java:437)
+	at org.python.core.PyFunction.__call__(PyFunction.java:431)
+	at org.python.core.PyInstance.instance___setattr__(PyInstance.java:303)
+	at org.python.core.PyInstance.__setattr__(PyInstance.java:280)
+	at org.python.pycode._pyx10.f$0(<string>:1)
+	at org.python.pycode._pyx10.call_function(<string>)
 	at org.python.core.PyTableCode.call(PyTableCode.java:173)
 	at org.python.core.PyCode.call(PyCode.java:18)
 	at org.python.core.Py.runCode(Py.java:1713)
 	at org.python.core.Py.exec(Py.java:1757)
-	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:277)
-	at cad.core.kernel.components.PythonWrapper.runCode(PythonWrapper.java:655)
-	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:650)
-	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:625)
-	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:620)
-	at cad.core.kernel.components.PythonWrapper.execute(PythonWrapper.java:665)
-	at cad.core.kernel.components.PythonWrapper.executeFunction(PythonWrapper.java:733)
-	at cad.core.kernel.encoder.CommandServerRequestsInputPlug.executeCommand(CommandServerRequestsInputPlug.java:79)
-	at stdcom.protocole.commandserverrequests.CommandServerRequestsRouter.executeCommand(CommandServerRequestsRouter.java:70)
-	at stdcom.protocole.commandserverrequests.CommandServerRequestsOutputPlug.executeCommand(CommandServerRequestsOutputPlug.java:111)
-	at cad.core.frontal.decoder.FrontalDecoder.executeCommand(FrontalDecoder.java:694)
-	at cad.core.frontal.actions.implementation.GeneralAction.executeBox(GeneralAction.java:286)
-	at cad.core.frontal.actions.implementation.GeneralAction.postAct(GeneralAction.java:254)
-	at cad.core.frontal.actions.implementation.GeneralAction.interpret(GeneralAction.java:315)
-	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:296)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:268)
+	at cad.core.kernel.components.PythonWrapper.exec(PythonWrapper.java:1193)
+	at cad.core.kernel.components.PythonWrapper.executeTuiRequest(PythonWrapper.java:767)
+	at cad.core.kernel.actions.implementation.instance.EditInstanceAction.doAction(EditInstanceAction.java:152)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.postAct(EditInstanceAction.java:164)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.postAct(FGEditInstanceAction.java:199)
+	at cad.core.frontal.actions.implementation.instance.EditInstanceAction.interpret(EditInstanceAction.java:182)
+	at cad.flux.frontal.actions.implementation.instance.FGEditInstanceAction.interpret(FGEditInstanceAction.java:122)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:306)
 	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
 	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
-##########################################################################
-
-Error message :
-Failed execution
-##########################################################################
-Stack trace :
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-##########################################################################
-
-Error message :
-Failed execution
-##########################################################################
-Stack trace :
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-##########################################################################
-
-Error message :
-Failed execution
-##########################################################################
-Stack trace :
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
 ##########################################################################
 

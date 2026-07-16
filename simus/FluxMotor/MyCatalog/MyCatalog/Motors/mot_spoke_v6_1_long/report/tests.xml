@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tests>
+  <version>2025.0.0</version>
+  <REPORT>
+    <uuid>e06a17cf-6f78-4b3d-8bd6-2f6a222700fd</uuid>
+    <class>com.altair.fluxmotor.motorcommon.report.test.ReportTest</class>
+    <exportInputsUuid>
+      <REPORT_EXPORT_EXPORT_FORMAT>058c3baf-de45-4887-805b-88b8c14f35f4</REPORT_EXPORT_EXPORT_FORMAT>
+      <REPORT_EXPORT_REPORT_NAME>8e9218b4-6efc-41c5-83b4-2769dfaa69f8</REPORT_EXPORT_REPORT_NAME>
+      <REPORT_EXPORT_STORAGE_FOLDER>6cb304e3-e3fb-4d75-826d-290756dc8670</REPORT_EXPORT_STORAGE_FOLDER>
+      <REPORT_EXPORT_ATTACHED_TO_MOTOR>a8aef68b-b52f-412c-8990-6cc662c5ba6c</REPORT_EXPORT_ATTACHED_TO_MOTOR>
+    </exportInputsUuid>
+    <designNodeInputsUuid />
+    <testNodeInputsUuid>
+      <REPORT_NODE>ef9257f1-f193-4da2-89d5-2b8a1960057a</REPORT_NODE>
+      <REPORT_NODE>febf72b3-a69d-43ab-a5c2-051c9e17adc1</REPORT_NODE>
+      <REPORT_NODE>ee606c38-afb7-42f2-8b93-d9590e706031</REPORT_NODE>
+      <REPORT_NODE>e5c84e66-495d-44de-b972-2474a9df5b3c</REPORT_NODE>
+      <REPORT_NODE>f2af20b1-0fa0-4365-96e0-de4e36824358</REPORT_NODE>
+    </testNodeInputsUuid>
+    <materialNodeInputsUuid />
+    <archiveNodeInputsUuid />
+  </REPORT>
+</tests>

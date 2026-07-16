@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curve>
+  <Version>2025.0.0</Version>
+  <uuid>2a89afb1-1301-43d1-8fff-d4a4b1168de2</uuid>
+  <date />
+  <axes>
+    <axis>
+      <ioName>AXIS_LINE_CURRENT</ioName>
+      <values />
+    </axis>
+  </axes>
+  <curveElements>
+    <curveElement>
+      <ioName>ELEMENT_CONTROL_ANGLE</ioName>
+      <type>CurveElement</type>
+      <values />
+    </curveElement>
+    <curveElement>
+      <ioName>ELEMENT_SPEED</ioName>
+      <type>CurveElement</type>
+      <values />
+    </curveElement>
+    <curveElement>
+      <ioName>ELEMENT_MAGNET_TEMPERATURE</ioName>
+      <type>CurveElement</type>
+      <values />
+    </curveElement>
+  </curveElements>
+</curve>

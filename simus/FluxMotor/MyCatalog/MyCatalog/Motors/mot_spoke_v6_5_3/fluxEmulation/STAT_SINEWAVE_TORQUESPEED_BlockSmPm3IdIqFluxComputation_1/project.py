@@ -1268,8 +1268,8 @@ SolvingOptions['SOLVING_OPTIONS'].newtonRaphsonParameters=ParametersNewtonRaphso
                                                                                                                                        strengtheningParams=ParametersNewtonRaphsonThresholdStrengtheningDeactivated()),
                                                                                   stopSolve='stopTransientSolving',
                                                                                   relaxationFactorComputationMethod=ParametersNewtonRaphsonRelaxationFactorComputationMethodAutomatic())
-Scenario['SCENARIO_1'].addPilot(pilot=MultiValues(parameter=VariationParameter['ID_PILOT'], intervals=[IntervalStepNumber(minValue=-7.997189288685059, maxValue=0.0, stepNumber=5)]))
-Scenario['SCENARIO_1'].addPilot(pilot=MultiValues(parameter=VariationParameter['IQ_PILOT'], intervals=[IntervalStepNumber(minValue=0.0, maxValue=7.997189288685059, stepNumber=5)]))
+Scenario['SCENARIO_1'].addPilot(pilot=MultiValues(parameter=VariationParameter['ID_PILOT'], intervals=[IntervalStepNumber(minValue=-15.994378577370117, maxValue=0.0, stepNumber=5)]))
+Scenario['SCENARIO_1'].addPilot(pilot=MultiValues(parameter=VariationParameter['IQ_PILOT'], intervals=[IntervalStepNumber(minValue=0.0, maxValue=15.994378577370117, stepNumber=5)]))
 Scenario['SCENARIO_1'].addPilot(pilot=MonoValue(parameter=VariationParameter['TEMP_MAGNET_PILOT'], value=20.0))
 Scenario['SCENARIO_1'].addPilot(pilot=MonoValue(parameter=VariationParameter['ANGPOS_ROTOR'], value=27.0))
 Scenario['SCENARIO_1'].solve(projectName='PROJECT_INDUCTION_MAP.FLU')
@@ -1281,11 +1281,11 @@ with open(".\\data\\steps.properties", "a") as ftime:
 post_process_timer_start=time.time()
 ## Post processing
 TXTExportTable(evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['ID_PILOT'],
-                                                                                 limitMin=-7.997189288685059,
+                                                                                 limitMin=-15.994378577370117,
                                                                                  limitMax=0.0),
                                                            SetParameterXVariable(paramEvol=VariationParameter['IQ_PILOT'],
                                                                                  limitMin=0.0,
-                                                                                 limitMax=7.997189288685059),
+                                                                                 limitMax=15.994378577370117),
                                                            SetParameterFixed(paramEvol=VariationParameter['ANGPOS_ROTOR'],
                                                                            currentValue=27.0),
                                                            SetParameterFixed(paramEvol=VariationParameter['TEMP_MAGNET_PILOT'],
@@ -1293,11 +1293,11 @@ TXTExportTable(evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(p
                parameter=[VariationParameter['PHI_D']],
                filename='.\\data\\phi_d')
 TXTExportTable(evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['ID_PILOT'],
-                                                                                 limitMin=-7.997189288685059,
+                                                                                 limitMin=-15.994378577370117,
                                                                                  limitMax=0.0),
                                                            SetParameterXVariable(paramEvol=VariationParameter['IQ_PILOT'],
                                                                                  limitMin=0.0,
-                                                                                 limitMax=7.997189288685059),
+                                                                                 limitMax=15.994378577370117),
                                                            SetParameterFixed(paramEvol=VariationParameter['ANGPOS_ROTOR'],
                                                                            currentValue=27.0),
                                                            SetParameterFixed(paramEvol=VariationParameter['TEMP_MAGNET_PILOT'],
@@ -1305,11 +1305,11 @@ TXTExportTable(evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(p
                parameter=[VariationParameter['PHI_Q']],
                filename='.\\data\\phi_q')
 TXTExportTable(evolutivePath=EvolutivePath(parameterSet=[SetParameterXVariable(paramEvol=VariationParameter['ID_PILOT'],
-                                                                                 limitMin=-7.997189288685059,
+                                                                                 limitMin=-15.994378577370117,
                                                                                  limitMax=0.0),
                                                            SetParameterXVariable(paramEvol=VariationParameter['IQ_PILOT'],
                                                                                  limitMin=0.0,
-                                                                                 limitMax=7.997189288685059),
+                                                                                 limitMax=15.994378577370117),
                                                            SetParameterFixed(paramEvol=VariationParameter['ANGPOS_ROTOR'],
                                                                            currentValue=27.0),
                                                            SetParameterFixed(paramEvol=VariationParameter['TEMP_MAGNET_PILOT'],

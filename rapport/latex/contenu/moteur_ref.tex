@@ -448,34 +448,34 @@ Les résultats montrent néanmoins que, selon la position du rotor, des zones lo
 
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/magnetostatic_vector_potential}
+	\includegraphics[width=0.85\linewidth]{../../simus/pics/magnetostatic_vector_potential}
 	\caption{Lignes de champ en simulation magnétostatique sans courant}
 	\label{fig:magnetostaticvectorpotential}
 \end{figure}
 
 \begin{figure}[htbp]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/magnetostatic_flux_densitiy}
+	\includegraphics[width=0.85\linewidth]{../../simus/pics/magnetostatic_flux_densitiy}
 	\caption{Induction magnétique en simulation magnéto-statique sans courant}
 	\label{fig:magnetostaticfluxdensitiy}
 \end{figure}
 
+
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/magnetostatic_flux_densitiy_1_25T}
+	\includegraphics[width=0.85\linewidth]{../../simus/pics/magnetostatic_flux_densitiy_1_25T}
 	\caption{Induction magnétique en simulation magnéto-statique sans courant avec échelle ajustée}
 	\label{fig:magnetostaticfluxdensitiy125t}
 \end{figure}
 
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/vecteurs_induction_aimants}
+	\includegraphics[width=0.85\linewidth]{../../simus/pics/vecteurs_induction_aimants}
 	\caption{Vecteurs d'induction magnétique}
 	\label{fig:vecteursinductionaimants}
 \end{figure}
 
-\pagebreak
-
+\clearpage
 
 
 \paragraph{Induction magnétique normale dans l'entrefer}
@@ -937,7 +937,7 @@ Il convient de noter que la température des aimants reste généralement infér
 
 % ---------------------------------------------------------------------------
 \subsection{Design et simulation du modèle sur FluxMotor}
-L'utilisaton du logiciel FluxMotor permet de compléter les caractéristiques du moteur dessiné sur Flux2D. Il permet notemment de généréer les courbes du couple en fonction de la vitesse.
+L'utilisaton du logiciel FluxMotor permet de compléter les caractéristiques du moteur développé sur Flux2D. Il permet notemment de généréer les courbes du couple en fonction de la vitesse.
 
 % ---------------------------------------------------------------------------
 \subsubsection{Modélisation}
@@ -945,16 +945,16 @@ L'utilisaton du logiciel FluxMotor permet de compléter les caractéristiques du
 % ---------------------------------------------------------------------------
 \paragraph{Géométrie du moteur}
 
-La géométrie du moteur, illustré sur la figure \ref{fig:topologiereffluxmotorannote}, est définie à partir des mêmes paramètres que ceux documentés dans la section \ref{sec:geomrefflux2d}. Toutefois, le logiciel utilisé ne permet pas un niveau de précision aussi élevé que Flux2D, mais il permet de concevoir le moteur dans des temps de calcul et de modélisation nettement plus courts.\\
+La géométrie du moteur, présentée à la figure~\ref{fig:topologiereffluxmotorannote}, est définie à partir des mêmes paramètres que ceux décrits dans la section~\ref{sec:geomrefflux2d}. Toutefois, FluxMotor offre un niveau de précision géométrique inférieur à celui de Flux2D. En contrepartie, il permet de réduire considérablement les temps de modélisation.
 
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.5\linewidth]{../../simus/pics/Topologie_ref_FluxMotor_annote}
-	\caption{Moteur de référence modélisé sur FluxMotor}
+	\caption{Moteur de référence modélisé sous FluxMotor}
 	\label{fig:topologiereffluxmotorannote}
 \end{figure}
 
-Les encoches et les dents ne sont donc pas identiques mais restent tout de même très proches du moteur de Flux2D. Celles-ci sont illustré sur les figures \ref{fig:dentcompflux2D} et \ref{fig:dentcompfluxmotor}.
+La géométrie des encoches et des dents n'est donc pas strictement identique à celle du modèle Flux2D. Les différences restent néanmoins limitées et ne devraient avoir qu'une faible influence sur les propriétés électromagnétiques du modèle. Les deux géométries sont comparées aux figures~\ref{fig:dentcompflux2D} et~\ref{fig:dentcompfluxmotor}.
 
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
@@ -970,8 +970,20 @@ Les encoches et les dents ne sont donc pas identiques mais restent tout de même
 	\label{fig:dentcompfluxmotor}
 \end{minipage}
 
-
 \newpage
+
+
+% ---------------------------------------------------------------------------
+\paragraph{Tension d'alimentation}
+
+Dans FluxMotor, l'alimentation et la commande du moteur sont modélisées de manière à se rapprocher de son fonctionnement réel. Le moteur est ainsi alimenté par l'intermédiaire d'un onduleur, qui permet d'appliquer les stratégies de commande MTPA et MTPV présentées dans la section~\ref{sec:MTPA-MTPV}. Cette approche tient compte des limitations électriques imposées par l'alimentation et le convertisseur, contrairement à une alimentation idéale directement imposée aux enroulements.
+
+La tension du bus continu doit donc être définie afin de déterminer la tension maximale pouvant être appliquée au moteur. Dans le cadre de cette étude, elle a été fixée à \(48\)~V. Ce niveau de tension est couramment utilisé dans les entraînements électriques basse tension.
+
+Le choix de cette tension influence directement la plage de fonctionnement du moteur. À basse vitesse, le fonctionnement est principalement limité par le courant maximal admissible. Lorsque la vitesse augmente, la force électromotrice induite devient plus importante et la tension disponible aux bornes du moteur peut devenir insuffisante. La commande doit alors recourir au défluxage, puis à une stratégie MTPV, afin d'étendre la plage de vitesse tout en respectant la limite de tension imposée par l'onduleur.
+
+La valeur de \(48\)~V a été conservée pour l'ensemble des configurations étudiées afin de permettre une comparaison cohérente de leurs performances dans des conditions d'alimentation identiques.
+
 
 
 % ---------------------------------------------------------------------------
@@ -1231,6 +1243,7 @@ Le point critique, comme illustré sur la figure \ref{fig:pointcritiquetheorie} 
 Un cas particulier se présente lorsque la saillance $\xi = 1$, auquel cas les ellipses de limitation se transforment en cercles.\\
 
 Dans le plan $(I_d, I_q)$, la contrainte de courant est représentée par un cercle centré à l’origine du repère, de rayon égal à l’amplitude maximale du courant $I_{\max}$ (voir figure \ref{fig:limitecourantidiq}). Selon les paramètres de la machine et les conditions de fonctionnement, le point critique peut se situer à l’intérieur de ce cercle ou en dehors, du côté des valeurs négatives de $I_d$.
+
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=0.4\linewidth]{../../simus/pics/limite_courant_IdIq}
@@ -1240,18 +1253,18 @@ Dans le plan $(I_d, I_q)$, la contrainte de courant est représentée par un cer
 
 La figure \ref{fig:courantplanidiq} illustre le deuxième quadrant du plan $I_d,I_q$ caractérisée par $I_d < 0$ et $I_q > 0$. Les coordonnées du point $I(I_d, I_q)$ permettent de définir l’angle $\gamma$. %Pour chaque point de cette région, il est possible de déterminer, notamment à l’aide de simulations par éléments finis, les inductances $L_d$ et $L_q$, les flux $\Psi_d$ et $\Psi_q$, ainsi que le couple électromagnétique associé.
 
-L’intersection entre le cercle de limitation de courant et l’ellipse de limitation de tension définit le point de fonctionnement correspondant à la vitesse de base $\Omega_b$ sur la caractéristique couple-vitesse au point A sur la figure \ref{fig:coupleenfctvitesseex}. 
+L’intersection entre le cercle de limitation de courant et l’ellipse de limitation de tension définit le point de fonctionnement correspondant à la vitesse de base $\Omega_b$ sur la caractéristique couple-vitesse au point A sur la figure \ref{fig:coupleenfctvitesseex}. \\
 
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
-	\includegraphics[width=0.8\linewidth]{../../simus/pics/courant_plan_IdIq}
+	\includegraphics[width=0.7\linewidth]{../../simus/pics/courant_plan_IdIq}
 	\captionof{figure}{Courant dans le plan ($I_d$, $I_q$) \cite{Besson2020}}
 	\label{fig:courantplanidiq}
 \end{minipage}
 \hfill
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
-	\includegraphics[width=0.9\linewidth]{../../simus/pics/couple_en_fct_vitesse_ex}
+	\includegraphics[width=0.8\linewidth]{../../simus/pics/couple_en_fct_vitesse_ex}
 	\captionof{figure}{Caractéristique couple-vitesse \cite{Besson2020}}
 	\label{fig:coupleenfctvitesseex}
 \end{minipage}
@@ -1296,7 +1309,7 @@ Les figures \ref{fig:isovaleurcoupleldinflq} et \ref{fig:isovaleurcoupleldeqlq} 
 	\label{fig:isovaleurcoupleldeqlq}
 \end{minipage}
 
-\paragraph{Commande MPTA et MTPV}
+\paragraph{Commande MPTA et MTPV}\label{sec:MTPA-MTPV}
 
 Le contrôle d’un moteur synchrone à aimants permanents consiste à déterminer les références de courant $I_{d}$ et $I_{q}$ en fonction du couple de consigne et de la vitesse, tout en respectant les contraintes de courant et de tension. Deux modes de commande sont utilisés : MTPA (Maximum Torque Per Ampere) et MTPV (Maximum Torque Per Volt).
 

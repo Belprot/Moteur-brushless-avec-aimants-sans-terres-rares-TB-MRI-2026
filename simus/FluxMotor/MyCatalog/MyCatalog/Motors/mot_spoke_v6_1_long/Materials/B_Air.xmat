@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<B_Air>
+  <Type>GAS</Type>
+  <BaseType>BASIC</BaseType>
+  <version>2025.0.0</version>
+  <marketingVersion>2025</marketingVersion>
+  <Name>Air</Name>
+  <Author>FluxMotor</Author>
+  <Date>2024/10/31 11:28:59</Date>
+  <Comments />
+  <Manufacturer>FluxMotor</Manufacturer>
+  <magneticBehavior />
+  <electrokineticBehavior />
+  <mechanicalBehavior>
+    <mechanicalReferencePressure>101330.0</mechanicalReferencePressure>
+    <mechanicalMassDensityReferenceTemperature>293.15</mechanicalMassDensityReferenceTemperature>
+    <mechanicalMassDensityAtTrefPref>1.2</mechanicalMassDensityAtTrefPref>
+    <mechanicalMassDensityFirstOrderCoefficient>-0.0030733</mechanicalMassDensityFirstOrderCoefficient>
+    <mechanicalMassDensitySecondOrderCoefficient>5.5183E-6</mechanicalMassDensitySecondOrderCoefficient>
+    <mechanicalDynamicViscosityReferenceTemperature>293.15</mechanicalDynamicViscosityReferenceTemperature>
+    <mechanicalDynamicViscosityAtTref>1.821E-5</mechanicalDynamicViscosityAtTref>
+    <mechanicalDynamicViscosityFirstOrderCoefficient>0.0025124</mechanicalDynamicViscosityFirstOrderCoefficient>
+    <mechanicalDynamicViscositySecondOrderCoefficient>-1.0428E-6</mechanicalDynamicViscositySecondOrderCoefficient>
+  </mechanicalBehavior>
+  <economicBehavior>
+    <economicPrice>0.0</economicPrice>
+  </economicBehavior>
+  <thermicBehavior>
+    <thermicConductivityReferenceTemperature>293.15</thermicConductivityReferenceTemperature>
+    <thermicConductivityAtTref>0.02568</thermicConductivityAtTref>
+    <thermicConductivityFirstOrderCoefficient>0.002956</thermicConductivityFirstOrderCoefficient>
+    <thermicConductivitySecondOrderCoefficient>-8.5942E-7</thermicConductivitySecondOrderCoefficient>
+    <thermicSpecificHeatReferenceTemperature>293.15</thermicSpecificHeatReferenceTemperature>
+    <thermicSpecificHeatAtTrefPref>1006.0</thermicSpecificHeatAtTrefPref>
+    <thermicSpecificHeatFirstOrderCoefficient>6.9145E-5</thermicSpecificHeatFirstOrderCoefficient>
+    <thermicSpecificHeatSecondOrderCoefficient>2.2833E-7</thermicSpecificHeatSecondOrderCoefficient>
+  </thermicBehavior>
+  <evaluationBehavior>
+    <evaluationPressure>101330.0</evaluationPressure>
+  </evaluationBehavior>
+</B_Air>

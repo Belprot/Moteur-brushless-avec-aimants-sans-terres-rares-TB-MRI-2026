@@ -10,3 +10,11 @@ Line[114,140,157,174,57,191,63,69,208,33,39,45,51,104,24,25,259,242,225,75,81,87
 printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\mot_ref\moteur_ref_plan.png',width=1500,height=1500)
 saveProject()
 
+#! Thu Jul 16 17:20:58 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref/mot_ref_ndfeb_3mm_v1.FLU')
+
+exportDXF(fileName='../../documentation_produite/ref_NdFeB')
+
+exportDXF(fileName='../../documentation_produite/mot_ref_NdFeB')
+
+saveProject()
+

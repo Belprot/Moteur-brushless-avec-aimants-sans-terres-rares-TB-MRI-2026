@@ -731,3 +731,11 @@ smPmIr3V250.changeStatSinewaveTorquespeedParameter(maximumCurrentDensity=5000000
 smPmIr3V250.runTest(testType="STAT_SINEWAVE_TORQUESPEED")
 smPmIr3V250.exportTestResult(createExportFolder=smPmIr3V250.YesNoEnum.YES,destinationFolder="C:\\Users\\ricch\\Downloads",exportFormat=smPmIr3V250.ExportFileExtensionEnum.XLS,exportName="Efficiency map",mergedResults=smPmIr3V250.YesNoEnum.NO,mode=smPmIr3V250.ActionModeEnum.FORCED,result=["torqueCurve"],siUnits=smPmIr3V250.YesNoEnum.NO,testType="STAT_SINEWAVE_TORQUESPEED")
 smPmIr3V250.saveMotor()
+#2026/07/16 13:36:46 CEST
+#ricch
+materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
+#smPmIr3V250.openMotor(catalogName="MyCatalog",motorName="mot_spoke_v6_5_3")
+smPmIr3V250.changeStatSinewaveTorquespeedParameter(noComputationsForSpeed=100,noComputationsForTorque=100)
+smPmIr3V250.changeStatSinewaveTorquespeedParameter(maximumCurrentDensity=1.0E7)
+smPmIr3V250.runTest(testType="STAT_SINEWAVE_TORQUESPEED")
+smPmIr3V250.saveMotor()
