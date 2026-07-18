@@ -1,0 +1,681 @@
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: ricch
+[JLC] [upgrade] Data writing date: Thu Jul 16 19:29:25 CEST 2026
+[JLC] [upgrade] Data reading date: Fri Jul 17 10:55:43 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Users/ricch/Desktop/TB/simus/FluxMotor/MyCatalog/MyCatalog/Motors/mot_spoke_v6_1_long/mot_spoke_v6_1_long.motor' read
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: FR-FMQA03W11$
+[JLC] [upgrade] Data writing date: Thu Oct 31 11:46:58 CET 2024
+[JLC] [upgrade] Data reading date: Fri Jul 17 10:59:22 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/Libraries/imi_VBlock/Parts/imi_VBlock_03A/imi_VBlock_03A.part' read
+[JLC] Added to database: [ _IM_BRIDGE, _IM_BridgeLoc, _IM_C1, _IM_C1_C0, _IM_C1_C0_F, _IM_C1_func, _IM_C1_imp, _IM_C1_k, _IM_C2, _IM_C2P, _IM_C2_C0, _IM_C2_C0_F, _IM_C2_func, _IM_C2_imp, _IM_C2_k, _IM_CP, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DChord_virt, _IM_DRvirt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FACE8, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K4, _IM_K5, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE24, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_LOOP9, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_PostLoc, _IM_R10, _IM_R6, _IM_SL, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_Teta, _IM_Teta_virt, _IM_V6, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VP, _IM_W1, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WQ, _IM_WebLoc, _IM_X0, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM__B_Air, _IM__B_M330_35A, _IM__B_SmCo_1040_1800, _IM_cart, _IM_cart_center, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_polar, _IM_polar_center, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv ]
+
+[JLC] 2026-07-17 10:59:23 [1u] Add _IM_partInnerMagnet
+[JLC] Added to database: [ _IM_OD, _IM_OD_imp ]
+
+[JLC] 2026-07-17 10:59:23 [1u] Add _IM_OD_imp
+[JLC] Added to database: [ _IM_ID, _IM_ID_imp, _IM_PN, _IM_uv ]
+
+[JLC] 2026-07-17 10:59:23 [2u] Add _IM_ID_imp
+[JLC] Added to database: [ _IM_Teta ]
+
+[JLC] 2026-07-17 10:59:23 [3u] Add _IM_Teta
+[JLC] Added to database: [ _IM_ID_k, _IM_ID_virt ]
+
+[JLC] 2026-07-17 10:59:23 [4u] Add _IM_ID_virt
+[JLC] Added to database: [ _IM_DRvirt ]
+
+[JLC] 2026-07-17 10:59:23 [5u] Add _IM_DRvirt
+[JLC] Added to database: [ _IM_Teta_virt ]
+
+[JLC] 2026-07-17 10:59:23 [6u] Add _IM_Teta_virt
+[JLC] Added to database: [ _IM_DTeta ]
+
+[JLC] 2026-07-17 10:59:23 [7u] Add _IM_DTeta
+[JLC] Added to database: [ _IM_Chord_virt ]
+
+[JLC] 2026-07-17 10:59:23 [8u] Add _IM_Chord_virt
+[JLC] Added to database: [ _IM_DChord_virt ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_DChord_virt
+[JLC] Added to database: [ _IM_PN_virt ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_PN_virt
+[JLC] Added to database: [ _IM_TM_imp, _IM_TM_k ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_TM_imp
+[JLC] Added to database: [ _IM_WM_imp, _IM_WM_k ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_WM_imp
+[JLC] Added to database: [ _IM_C1_imp, _IM_C1_k ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_C1_imp
+[JLC] Added to database: [ _IM_C2_imp, _IM_C2_k ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_C2_imp
+[JLC] Added to database: [ _IM_T2_imp, _IM_T2_k ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_T2_imp
+[JLC] Added to database: [ _IM_W2_imp, _IM_W2_k ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_W2_imp
+[JLC] Added to database: [ _IM_VM_imp ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_VM_imp
+[JLC] Added to database: [ _IM_TM, _IM_TM_func ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_TM
+[JLC] Added to database: [ _IM_WM, _IM_WM_func ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_WM
+[JLC] Added to database: [ _IM_C1, _IM_C1_func ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_C1
+[JLC] Added to database: [ _IM_C2, _IM_C2_func ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_C2
+[JLC] Added to database: [ _IM_T2, _IM_T2_func ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_T2
+[JLC] Added to database: [ _IM_W2, _IM_W2_func ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_W2
+[JLC] Added to database: [ _IM_VM, _IM_VM_func ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Add _IM_VM
+
+[JLC] 2026-07-17 10:59:23 [9u] Replace [ _IM_PN, _IM_ID, _IM_OD ]
+
+[JLC] 2026-07-17 10:59:23 [9u] Replace [ _IM_TM, _IM_WM, _IM_C1, _IM_C2, _IM_T2, _IM_W2, _IM_VM ]
+
+[JLC] 2026-07-17 10:59:23 [2u] Replace [ _IM_PN, _IM_ID, _IM_OD, _IM_OD_imp, _IM_ID_imp, _IM_Teta, _IM_ID_virt, _IM_DRvirt, _IM_Teta_virt, _IM_DTeta, _IM_Chord_virt, _IM_DChord_virt, _IM_PN_virt, _IM_TM_imp, _IM_WM_imp, _IM_C1_imp, _IM_C2_imp, _IM_T2_imp, _IM_W2_imp, _IM_VM_imp, _IM_TM, _IM_WM, _IM_C1, _IM_C2, _IM_T2, _IM_W2, _IM_VM ]
+
+[JLC] 2026-07-17 10:59:23 [3u] Replace [ _IM_XY1, _IM_cart, _IM_polar ]
+
+[JLC] 2026-07-17 10:59:23 [4u] Replace _IM_SL
+
+[JLC] 2026-07-17 10:59:23 [5u] Replace [ _IM_MAGNET, _IM_YOKE, _IM_BRIDGE, _IM_WEB, _IM_POLE_SHOE, _IM_EDGE ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_C1, _IM_C1_C0, _IM_C1_C0_F, _IM_C1_func, _IM_C1_imp, _IM_C1_k, _IM_C2, _IM_C2P, _IM_C2_C0, _IM_C2_C0_F, _IM_C2_func, _IM_C2_imp, _IM_C2_k, _IM_CART, _IM_CP, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DChord_virt, _IM_DRvirt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FACE8, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K4, _IM_K5, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE24, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_LOOP9, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_PostLoc, _IM_R10, _IM_R6, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_Teta, _IM_Teta_virt, _IM_V6, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VP, _IM_W1, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WQ, _IM_WebLoc, _IM_X0, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 10:59:23 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 10:59:23 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 10:59:23 [1u] Replace [ _IM_partInnerMagnet ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_C1, _IM_C1_C0, _IM_C1_C0_F, _IM_C1_func, _IM_C1_imp, _IM_C1_k, _IM_C2, _IM_C2P, _IM_C2_C0, _IM_C2_C0_F, _IM_C2_func, _IM_C2_imp, _IM_C2_k, _IM_CART, _IM_CP, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DChord_virt, _IM_DRvirt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FACE8, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K4, _IM_K5, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE24, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_LOOP9, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_PostLoc, _IM_R10, _IM_R6, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_Teta, _IM_Teta_virt, _IM_V6, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VP, _IM_W1, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WQ, _IM_WebLoc, _IM_X0, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 10:59:35 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 10:59:35 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 10:59:35 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 10:59:35 [3u] Replace [  ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_C1, _IM_C1_C0, _IM_C1_C0_F, _IM_C1_func, _IM_C1_imp, _IM_C1_k, _IM_C2, _IM_C2P, _IM_C2_C0, _IM_C2_C0_F, _IM_C2_func, _IM_C2_imp, _IM_C2_k, _IM_CART, _IM_CP, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DChord_virt, _IM_DRvirt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FACE8, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K4, _IM_K5, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE24, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_LOOP9, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_PostLoc, _IM_R10, _IM_R6, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_Teta, _IM_Teta_virt, _IM_V6, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VP, _IM_W1, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WQ, _IM_WebLoc, _IM_X0, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 10:59:42 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 10:59:42 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 10:59:42 [4u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 10:59:42 [5u] Replace [  ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_C1, _IM_C1_C0, _IM_C1_C0_F, _IM_C1_func, _IM_C1_imp, _IM_C1_k, _IM_C2, _IM_C2P, _IM_C2_C0, _IM_C2_C0_F, _IM_C2_func, _IM_C2_imp, _IM_C2_k, _IM_CART, _IM_CP, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DChord_virt, _IM_DRvirt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FACE8, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K4, _IM_K5, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE24, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_LOOP9, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_PostLoc, _IM_R10, _IM_R6, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_Teta, _IM_Teta_virt, _IM_V6, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VP, _IM_W1, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WQ, _IM_WebLoc, _IM_X0, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 10:59:58 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 10:59:58 [2u] Replace [ _IM_WM ]
+
+[JLC] 2026-07-17 10:59:58 [6u] Replace [ _IM_WM ]
+
+[JLC] 2026-07-17 10:59:58 [7u] Replace [  ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_C1, _IM_C1_C0, _IM_C1_C0_F, _IM_C1_func, _IM_C1_imp, _IM_C1_k, _IM_C2, _IM_C2P, _IM_C2_C0, _IM_C2_C0_F, _IM_C2_func, _IM_C2_imp, _IM_C2_k, _IM_CART, _IM_CP, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DChord_virt, _IM_DRvirt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FACE8, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K4, _IM_K5, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE24, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_LOOP9, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_PostLoc, _IM_R10, _IM_R6, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_Teta, _IM_Teta_virt, _IM_V6, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VP, _IM_W1, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WQ, _IM_WebLoc, _IM_X0, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:00:04 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:00:04 [2u] Replace [ _IM_WM ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_C1, _IM_C1_C0, _IM_C1_C0_F, _IM_C1_func, _IM_C1_imp, _IM_C1_k, _IM_C2, _IM_C2P, _IM_C2_C0, _IM_C2_C0_F, _IM_C2_func, _IM_C2_imp, _IM_C2_k, _IM_CART, _IM_CP, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DChord_virt, _IM_DRvirt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FACE8, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K4, _IM_K5, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE24, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_LOOP9, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_PostLoc, _IM_R10, _IM_R6, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_Teta, _IM_Teta_virt, _IM_V6, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VP, _IM_W1, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WQ, _IM_WebLoc, _IM_X0, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:00:09 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:00:09 [2u] Replace [ _IM_WM ]
+
+[JLC] 2026-07-17 11:00:09 [8u] Replace [ _IM_WM ]
+
+[JLC] 2026-07-17 11:00:09 [9u] Replace [  ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_C1, _IM_C1_C0, _IM_C1_C0_F, _IM_C1_func, _IM_C1_imp, _IM_C1_k, _IM_C2, _IM_C2P, _IM_C2_C0, _IM_C2_C0_F, _IM_C2_func, _IM_C2_imp, _IM_C2_k, _IM_CART, _IM_CP, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DChord_virt, _IM_DRvirt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FACE8, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K4, _IM_K5, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE24, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_LOOP9, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_PostLoc, _IM_R10, _IM_R6, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_Teta, _IM_Teta_virt, _IM_V6, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VP, _IM_W1, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WQ, _IM_WebLoc, _IM_X0, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:00:43 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:00:43 [2u] Replace [ _IM_TM ]
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: FR-FMQA03W11$
+[JLC] [upgrade] Data writing date: Thu Oct 31 11:30:57 CET 2024
+[JLC] [upgrade] Data reading date: Fri Jul 17 11:01:01 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/Libraries/imi_Block/Parts/imi_Block_03I/imi_Block_03I.part' read
+[JLC] Added to database: [ _IM_BRIDGE, _IM_BridgeLoc, _IM_C1, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K1, _IM_K1a, _IM_K2, _IM_K2a, _IM_K3, _IM_K3a, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE24, _IM_LINE25, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P17, _IM_P18, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_SL, _IM_T1, _IM_T1_C0, _IM_T1_C0_F, _IM_T1_func, _IM_T1_imp, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_T4, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_Teta, _IM_Teta_virt, _IM_V1, _IM_V1_C0, _IM_V1_C0_F, _IM_V1_func, _IM_V1_imp, _IM_V2, _IM_V2_C0, _IM_V2_C0_F, _IM_V2_func, _IM_V2_imp, _IM_VE, _IM_VP, _IM_W1, _IM_W1_C0, _IM_W1_C0_F, _IM_W1_func, _IM_W1_imp, _IM_W1_k, _IM_W2, _IM_W2_C0, _IM_W2_C0_F, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_W3, _IM_W3_C0, _IM_W3_C0_F, _IM_W3_func, _IM_W3_imp, _IM_W3_k, _IM_W4, _IM_W5, _IM_WEB, _IM_WM, _IM_WM_C0, _IM_WM_C0_F, _IM_WM_func, _IM_WM_imp, _IM_WebLoc, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X16, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X7a, _IM_X8, _IM_X9, _IM_XY1, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y16, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM__B_Air, _IM__B_M330_35A, _IM__B_SmCo_1040_1800, _IM_cart, _IM_cart_center, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_polar, _IM_polar_center, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv ]
+
+[JLC] 2026-07-17 11:01:01 [1u] Add _IM_partInnerMagnet
+[JLC] Added to database: [ _IM_OD, _IM_OD_imp ]
+
+[JLC] 2026-07-17 11:01:01 [1u] Add _IM_OD_imp
+[JLC] Added to database: [ _IM_ID, _IM_ID_imp, _IM_KCD, _IM_PN, _IM_uv ]
+
+[JLC] 2026-07-17 11:01:01 [2u] Add _IM_ID_imp
+[JLC] Added to database: [ _IM_Teta ]
+
+[JLC] 2026-07-17 11:01:01 [3u] Add _IM_Teta
+[JLC] Added to database: [ _IM_ID_k, _IM_ID_virt ]
+
+[JLC] 2026-07-17 11:01:01 [4u] Add _IM_ID_virt
+[JLC] Added to database: [ _IM_Teta_virt ]
+
+[JLC] 2026-07-17 11:01:01 [5u] Add _IM_Teta_virt
+[JLC] Added to database: [ _IM_DTeta ]
+
+[JLC] 2026-07-17 11:01:01 [6u] Add _IM_DTeta
+[JLC] Added to database: [ _IM_Chord_virt ]
+
+[JLC] 2026-07-17 11:01:01 [7u] Add _IM_Chord_virt
+[JLC] Added to database: [ _IM_PN_virt ]
+
+[JLC] 2026-07-17 11:01:01 [8u] Add _IM_PN_virt
+[JLC] Added to database: [ _IM_TM_imp ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_TM_imp
+[JLC] Added to database: [ _IM_WM_imp ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_WM_imp
+[JLC] Added to database: [ _IM_T1_imp ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_T1_imp
+[JLC] Added to database: [ _IM_T2_imp, _IM_T2_k ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_T2_imp
+[JLC] Added to database: [ _IM_W1_imp, _IM_W1_k ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_W1_imp
+[JLC] Added to database: [ _IM_W2_imp, _IM_W2_k ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_W2_imp
+[JLC] Added to database: [ _IM_W3_imp, _IM_W3_k ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_W3_imp
+[JLC] Added to database: [ _IM_V1_imp ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_V1_imp
+[JLC] Added to database: [ _IM_V2_imp ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_V2_imp
+[JLC] Added to database: [ _IM_TM, _IM_TM_func ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_TM
+[JLC] Added to database: [ _IM_WM, _IM_WM_func ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_WM
+[JLC] Added to database: [ _IM_T1, _IM_T1_func ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_T1
+[JLC] Added to database: [ _IM_T2, _IM_T2_func ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_T2
+[JLC] Added to database: [ _IM_W1, _IM_W1_func ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_W1
+[JLC] Added to database: [ _IM_W2, _IM_W2_func ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_W2
+[JLC] Added to database: [ _IM_W3, _IM_W3_func ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_W3
+[JLC] Added to database: [ _IM_V1, _IM_V1_func ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_V1
+[JLC] Added to database: [ _IM_V2, _IM_V2_func ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Add _IM_V2
+
+[JLC] 2026-07-17 11:01:01 [9u] Replace [ _IM_PN, _IM_ID, _IM_OD ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Replace [ _IM_TM, _IM_WM, _IM_T1, _IM_T2, _IM_W1, _IM_W2, _IM_W3, _IM_V1, _IM_V2 ]
+
+[JLC] 2026-07-17 11:01:01 [2u] Replace [ _IM_PN, _IM_ID, _IM_OD, _IM_OD_imp, _IM_ID_imp, _IM_Teta, _IM_ID_virt, _IM_Teta_virt, _IM_DTeta, _IM_Chord_virt, _IM_PN_virt, _IM_TM_imp, _IM_WM_imp, _IM_T1_imp, _IM_T2_imp, _IM_W1_imp, _IM_W2_imp, _IM_W3_imp, _IM_V1_imp, _IM_V2_imp, _IM_TM, _IM_WM, _IM_T1, _IM_T2, _IM_W1, _IM_W2, _IM_W3, _IM_V1, _IM_V2 ]
+
+[JLC] 2026-07-17 11:01:01 [3u] Replace [ _IM_XY1, _IM_cart, _IM_polar ]
+
+[JLC] 2026-07-17 11:01:01 [4u] Replace _IM_SL
+
+[JLC] 2026-07-17 11:01:01 [5u] Replace [ _IM_MAGNET, _IM_YOKE, _IM_BRIDGE, _IM_WEB, _IM_POLE_SHOE, _IM_EDGE ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_C1, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K1, _IM_K1a, _IM_K2, _IM_K2a, _IM_K3, _IM_K3a, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE24, _IM_LINE25, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P17, _IM_P18, _IM_P2, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T1_C0, _IM_T1_C0_F, _IM_T1_func, _IM_T1_imp, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_T4, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_func, _IM_TM_imp, _IM_Teta, _IM_Teta_virt, _IM_V1, _IM_V1_C0, _IM_V1_C0_F, _IM_V1_func, _IM_V1_imp, _IM_V2, _IM_V2_C0, _IM_V2_C0_F, _IM_V2_func, _IM_V2_imp, _IM_VE, _IM_VP, _IM_W1, _IM_W1_C0, _IM_W1_C0_F, _IM_W1_func, _IM_W1_imp, _IM_W1_k, _IM_W2, _IM_W2_C0, _IM_W2_C0_F, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_W3, _IM_W3_C0, _IM_W3_C0_F, _IM_W3_func, _IM_W3_imp, _IM_W3_k, _IM_W4, _IM_W5, _IM_WEB, _IM_WM, _IM_WM_C0, _IM_WM_C0_F, _IM_WM_func, _IM_WM_imp, _IM_WebLoc, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X16, _IM_X2, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X7a, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y16, _IM_Y2, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:01:01 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:01:01 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 11:01:01 [9u] Replace [ _IM_partInnerMagnet ]
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: FR-FMQA03W11$
+[JLC] [upgrade] Data writing date: Thu Oct 31 11:35:22 CET 2024
+[JLC] [upgrade] Data reading date: Fri Jul 17 11:01:49 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/Libraries/imi_Layer/Parts/imi_Layer_03B/imi_Layer_03B.part' read
+[JLC] Added to database: [ _IM_BRIDGE, _IM_BridgeLoc, _IM_CS1, _IM_CS1_center, _IM_CS2, _IM_CS2_center, _IM_DR_virt, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_FPN4, _IM_FPN5, _IM_FPN6, _IM_FPN7, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_MAGNET1, _IM_MAGNET2, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_Magnet1Loc, _IM_Magnet2Loc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P10A, _IM_P10B, _IM_P1A, _IM_P1B, _IM_P2A, _IM_P2B, _IM_P2C4A, _IM_P2C4B, _IM_P4A, _IM_P4B, _IM_P5A, _IM_P5B, _IM_P5C1A, _IM_P5C1B, _IM_P7A, _IM_P8A, _IM_P8B, _IM_P9A, _IM_P9B, _IM_P9C10A, _IM_P9C10B, _IM_PN, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoe1Loc, _IM_PoleShoe2Loc, _IM_R2C4A, _IM_R2C4B, _IM_R5C1A, _IM_R5C1B, _IM_R9C10A, _IM_R9C10B, _IM_SL, _IM_T1A, _IM_T1A_C0, _IM_T1A_C0_F, _IM_T1A_func, _IM_T1A_imp, _IM_T1A_k, _IM_T1B, _IM_T1B_C0, _IM_T1B_C0_F, _IM_T1B_func, _IM_T1B_imp, _IM_T1B_k, _IM_T2A, _IM_T2A_C0, _IM_T2A_C0_F, _IM_T2A_func, _IM_T2A_imp, _IM_T2A_k, _IM_T2B, _IM_T2B_C0, _IM_T2B_C0_F, _IM_T2B_func, _IM_T2B_imp, _IM_T2B_k, _IM_T3A, _IM_T3A_C0, _IM_T3A_C0_F, _IM_T3A_func, _IM_T3A_imp, _IM_T3A_k, _IM_T3B, _IM_T3B_C0, _IM_T3B_C0_F, _IM_T3B_func, _IM_T3B_imp, _IM_T3B_k, _IM_T4, _IM_TMA, _IM_TMA_C0, _IM_TMA_C0_F, _IM_TMA_func, _IM_TMA_imp, _IM_TMA_k, _IM_TMB, _IM_TMB_C0, _IM_TMB_C0_F, _IM_TMB_func, _IM_TMB_imp, _IM_TMB_k, _IM_Teta, _IM_Teta_virt, _IM_VA, _IM_VA_C0, _IM_VA_C0_F, _IM_VA_C1, _IM_VA_C1_F, _IM_VA_func, _IM_VA_imp, _IM_VA_k, _IM_VA_web, _IM_VB, _IM_VB_C0, _IM_VB_C0_F, _IM_VB_C1, _IM_VB_C1_F, _IM_VB_func, _IM_VB_imp, _IM_VB_k, _IM_VB_web, _IM_VE, _IM_X10A, _IM_X10B, _IM_X1A, _IM_X1B, _IM_X2A, _IM_X2B, _IM_X2C4A, _IM_X2C4B, _IM_X4A, _IM_X4B, _IM_X5A, _IM_X5B, _IM_X5C1A, _IM_X5C1B, _IM_X7A, _IM_X8A, _IM_X8B, _IM_X9A, _IM_X9B, _IM_X9C10A, _IM_X9C10B, _IM_XY1, _IM_Y10A, _IM_Y10B, _IM_Y1A, _IM_Y1B, _IM_Y2A, _IM_Y2B, _IM_Y2C4A, _IM_Y2C4B, _IM_Y4A, _IM_Y4B, _IM_Y5A, _IM_Y5B, _IM_Y5C1A, _IM_Y5C1B, _IM_Y7A, _IM_Y8A, _IM_Y8B, _IM_Y9A, _IM_Y9B, _IM_Y9C10A, _IM_Y9C10B, _IM_YOKE, _IM_YokeLoc, _IM__B_M330_35A, _IM__B_SmCo_1040_1800, _IM_cart, _IM_cart_center, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_polar, _IM_polar_center, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv ]
+
+[JLC] 2026-07-17 11:01:49 [1u] Add _IM_partInnerMagnet
+[JLC] Added to database: [ _IM_OD, _IM_OD_imp ]
+
+[JLC] 2026-07-17 11:01:49 [1u] Add _IM_OD_imp
+[JLC] Added to database: [ _IM_ID, _IM_ID_imp, _IM_KCD, _IM_PN, _IM_uv ]
+
+[JLC] 2026-07-17 11:01:49 [2u] Add _IM_ID_imp
+[JLC] Added to database: [ _IM_Teta ]
+
+[JLC] 2026-07-17 11:01:49 [3u] Add _IM_Teta
+[JLC] Added to database: [ _IM_ID_k, _IM_ID_virt ]
+
+[JLC] 2026-07-17 11:01:49 [4u] Add _IM_ID_virt
+[JLC] Added to database: [ _IM_DR_virt ]
+
+[JLC] 2026-07-17 11:01:49 [5u] Add _IM_DR_virt
+[JLC] Added to database: [ _IM_Teta_virt ]
+
+[JLC] 2026-07-17 11:01:49 [6u] Add _IM_Teta_virt
+[JLC] Added to database: [ _IM_TMA_imp, _IM_TMA_k ]
+
+[JLC] 2026-07-17 11:01:49 [7u] Add _IM_TMA_imp
+[JLC] Added to database: [ _IM_T1A_imp, _IM_T1A_k ]
+
+[JLC] 2026-07-17 11:01:49 [8u] Add _IM_T1A_imp
+[JLC] Added to database: [ _IM_T2A_imp, _IM_T2A_k ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T2A_imp
+[JLC] Added to database: [ _IM_T3A_imp, _IM_T3A_k ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T3A_imp
+[JLC] Added to database: [ _IM_VA_web ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_VA_web
+[JLC] Added to database: [ _IM_VA_imp, _IM_VA_k ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_VA_imp
+[JLC] Added to database: [ _IM_TMB_imp, _IM_TMB_k ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_TMB_imp
+[JLC] Added to database: [ _IM_T1B_imp, _IM_T1B_k ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T1B_imp
+[JLC] Added to database: [ _IM_T2B_imp, _IM_T2B_k ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T2B_imp
+[JLC] Added to database: [ _IM_T3B_imp, _IM_T3B_k ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T3B_imp
+[JLC] Added to database: [ _IM_VB_web ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_VB_web
+[JLC] Added to database: [ _IM_VB_imp, _IM_VB_k ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_VB_imp
+[JLC] Added to database: [ _IM_TMA, _IM_TMA_func ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_TMA
+[JLC] Added to database: [ _IM_T1A, _IM_T1A_func ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T1A
+[JLC] Added to database: [ _IM_T2A, _IM_T2A_func ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T2A
+[JLC] Added to database: [ _IM_T3A, _IM_T3A_func ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T3A
+[JLC] Added to database: [ _IM_VA, _IM_VA_func ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_VA
+[JLC] Added to database: [ _IM_TMB, _IM_TMB_func ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_TMB
+[JLC] Added to database: [ _IM_T1B, _IM_T1B_func ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T1B
+[JLC] Added to database: [ _IM_T2B, _IM_T2B_func ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T2B
+[JLC] Added to database: [ _IM_T3B, _IM_T3B_func ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_T3B
+[JLC] Added to database: [ _IM_VB, _IM_VB_func ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Add _IM_VB
+
+[JLC] 2026-07-17 11:01:49 [9u] Replace [ _IM_PN, _IM_ID, _IM_OD ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Replace [ _IM_TMA, _IM_T1A, _IM_T2A, _IM_T3A, _IM_VA, _IM_TMB, _IM_T1B, _IM_T2B, _IM_T3B, _IM_VB ]
+
+[JLC] 2026-07-17 11:01:49 [2u] Replace [ _IM_PN, _IM_ID, _IM_OD, _IM_OD_imp, _IM_ID_imp, _IM_Teta, _IM_ID_virt, _IM_DR_virt, _IM_Teta_virt, _IM_TMA_imp, _IM_T1A_imp, _IM_T2A_imp, _IM_T3A_imp, _IM_VA_web, _IM_VA_imp, _IM_TMB_imp, _IM_T1B_imp, _IM_T2B_imp, _IM_T3B_imp, _IM_VB_web, _IM_VB_imp, _IM_TMA, _IM_T1A, _IM_T2A, _IM_T3A, _IM_VA, _IM_TMB, _IM_T1B, _IM_T2B, _IM_T3B, _IM_VB ]
+
+[JLC] 2026-07-17 11:01:49 [3u] Replace [ _IM_XY1, _IM_cart, _IM_polar ]
+
+[JLC] 2026-07-17 11:01:49 [4u] Replace _IM_SL
+
+[JLC] 2026-07-17 11:01:49 [5u] Replace [ _IM_MAGNET1, _IM_MAGNET2, _IM_YOKE, _IM_BRIDGE, _IM_POLE_SHOE ]
+[JLC] Added to database: [ XY1, _IM_BRIDGE, _IM_BridgeLoc, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_CS2, _IM_CS2_center, _IM_DR_virt, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_FPN4, _IM_FPN5, _IM_FPN6, _IM_FPN7, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_MAGNET1, _IM_MAGNET2, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_Magnet1Loc, _IM_Magnet2Loc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P10A, _IM_P10B, _IM_P1A, _IM_P1B, _IM_P2A, _IM_P2B, _IM_P2C4A, _IM_P2C4B, _IM_P4A, _IM_P4B, _IM_P5A, _IM_P5B, _IM_P5C1A, _IM_P5C1B, _IM_P7A, _IM_P8A, _IM_P8B, _IM_P9A, _IM_P9B, _IM_P9C10A, _IM_P9C10B, _IM_PN, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoe1Loc, _IM_PoleShoe2Loc, _IM_R2C4A, _IM_R2C4B, _IM_R5C1A, _IM_R5C1B, _IM_R9C10A, _IM_R9C10B, _IM_RT1_C, _IM_SL, _IM_T1A, _IM_T1A_C0, _IM_T1A_C0_F, _IM_T1A_func, _IM_T1A_imp, _IM_T1A_k, _IM_T1B, _IM_T1B_C0, _IM_T1B_C0_F, _IM_T1B_func, _IM_T1B_imp, _IM_T1B_k, _IM_T2A, _IM_T2A_C0, _IM_T2A_C0_F, _IM_T2A_func, _IM_T2A_imp, _IM_T2A_k, _IM_T2B, _IM_T2B_C0, _IM_T2B_C0_F, _IM_T2B_func, _IM_T2B_imp, _IM_T2B_k, _IM_T3A, _IM_T3A_C0, _IM_T3A_C0_F, _IM_T3A_func, _IM_T3A_imp, _IM_T3A_k, _IM_T3B, _IM_T3B_C0, _IM_T3B_C0_F, _IM_T3B_func, _IM_T3B_imp, _IM_T3B_k, _IM_T4, _IM_TMA, _IM_TMA_C0, _IM_TMA_C0_F, _IM_TMA_func, _IM_TMA_imp, _IM_TMA_k, _IM_TMB, _IM_TMB_C0, _IM_TMB_C0_F, _IM_TMB_func, _IM_TMB_imp, _IM_TMB_k, _IM_Teta, _IM_Teta_virt, _IM_VA, _IM_VA_C0, _IM_VA_C0_F, _IM_VA_C1, _IM_VA_C1_F, _IM_VA_func, _IM_VA_imp, _IM_VA_k, _IM_VA_web, _IM_VB, _IM_VB_C0, _IM_VB_C0_F, _IM_VB_C1, _IM_VB_C1_F, _IM_VB_func, _IM_VB_imp, _IM_VB_k, _IM_VB_web, _IM_VE, _IM_X10A, _IM_X10B, _IM_X1A, _IM_X1B, _IM_X2A, _IM_X2B, _IM_X2C4A, _IM_X2C4B, _IM_X4A, _IM_X4B, _IM_X5A, _IM_X5B, _IM_X5C1A, _IM_X5C1B, _IM_X7A, _IM_X8A, _IM_X8B, _IM_X9A, _IM_X9B, _IM_X9C10A, _IM_X9C10B, _IM_XY1_C, _IM_Y10A, _IM_Y10B, _IM_Y1A, _IM_Y1B, _IM_Y2A, _IM_Y2B, _IM_Y2C4A, _IM_Y2C4B, _IM_Y4A, _IM_Y4B, _IM_Y5A, _IM_Y5B, _IM_Y5C1A, _IM_Y5C1B, _IM_Y7A, _IM_Y8A, _IM_Y8B, _IM_Y9A, _IM_Y9B, _IM_Y9C10A, _IM_Y9C10B, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:01:49 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:01:49 [2u] Replace [ _IM_TMA, _IM_TMB ]
+
+[JLC] 2026-07-17 11:01:49 [9u] Replace [ _IM_partInnerMagnet ]
+[JLC] Added to database: [ XY1, _IM_BRIDGE, _IM_BridgeLoc, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_CS2, _IM_CS2_center, _IM_DR_virt, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_FPN4, _IM_FPN5, _IM_FPN6, _IM_FPN7, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_MAGNET1, _IM_MAGNET2, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_Magnet1Loc, _IM_Magnet2Loc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P10A, _IM_P10B, _IM_P1A, _IM_P1B, _IM_P2A, _IM_P2B, _IM_P2C4A, _IM_P2C4B, _IM_P4A, _IM_P4B, _IM_P5A, _IM_P5B, _IM_P5C1A, _IM_P5C1B, _IM_P7A, _IM_P8A, _IM_P8B, _IM_P9A, _IM_P9B, _IM_P9C10A, _IM_P9C10B, _IM_PN, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoe1Loc, _IM_PoleShoe2Loc, _IM_R2C4A, _IM_R2C4B, _IM_R5C1A, _IM_R5C1B, _IM_R9C10A, _IM_R9C10B, _IM_RT1_C, _IM_SL, _IM_T1A, _IM_T1A_C0, _IM_T1A_C0_F, _IM_T1A_func, _IM_T1A_imp, _IM_T1A_k, _IM_T1B, _IM_T1B_C0, _IM_T1B_C0_F, _IM_T1B_func, _IM_T1B_imp, _IM_T1B_k, _IM_T2A, _IM_T2A_C0, _IM_T2A_C0_F, _IM_T2A_func, _IM_T2A_imp, _IM_T2A_k, _IM_T2B, _IM_T2B_C0, _IM_T2B_C0_F, _IM_T2B_func, _IM_T2B_imp, _IM_T2B_k, _IM_T3A, _IM_T3A_C0, _IM_T3A_C0_F, _IM_T3A_func, _IM_T3A_imp, _IM_T3A_k, _IM_T3B, _IM_T3B_C0, _IM_T3B_C0_F, _IM_T3B_func, _IM_T3B_imp, _IM_T3B_k, _IM_T4, _IM_TMA, _IM_TMA_C0, _IM_TMA_C0_F, _IM_TMA_func, _IM_TMA_imp, _IM_TMA_k, _IM_TMB, _IM_TMB_C0, _IM_TMB_C0_F, _IM_TMB_func, _IM_TMB_imp, _IM_TMB_k, _IM_Teta, _IM_Teta_virt, _IM_VA, _IM_VA_C0, _IM_VA_C0_F, _IM_VA_C1, _IM_VA_C1_F, _IM_VA_func, _IM_VA_imp, _IM_VA_k, _IM_VA_web, _IM_VB, _IM_VB_C0, _IM_VB_C0_F, _IM_VB_C1, _IM_VB_C1_F, _IM_VB_func, _IM_VB_imp, _IM_VB_k, _IM_VB_web, _IM_VE, _IM_X10A, _IM_X10B, _IM_X1A, _IM_X1B, _IM_X2A, _IM_X2B, _IM_X2C4A, _IM_X2C4B, _IM_X4A, _IM_X4B, _IM_X5A, _IM_X5B, _IM_X5C1A, _IM_X5C1B, _IM_X7A, _IM_X8A, _IM_X8B, _IM_X9A, _IM_X9B, _IM_X9C10A, _IM_X9C10B, _IM_XY1_C, _IM_Y10A, _IM_Y10B, _IM_Y1A, _IM_Y1B, _IM_Y2A, _IM_Y2B, _IM_Y2C4A, _IM_Y2C4B, _IM_Y4A, _IM_Y4B, _IM_Y5A, _IM_Y5B, _IM_Y5C1A, _IM_Y5C1B, _IM_Y7A, _IM_Y8A, _IM_Y8B, _IM_Y9A, _IM_Y9B, _IM_Y9C10A, _IM_Y9C10B, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:02:06 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:02:06 [2u] Replace [ _IM_TMA ]
+
+[JLC] 2026-07-17 11:02:06 [9u] Replace [ _IM_TMA ]
+
+[JLC] 2026-07-17 11:02:06 [9u] Replace [  ]
+[JLC] Added to database: [ XY1, _IM_BRIDGE, _IM_BridgeLoc, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_CS2, _IM_CS2_center, _IM_DR_virt, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_FPN4, _IM_FPN5, _IM_FPN6, _IM_FPN7, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_MAGNET1, _IM_MAGNET2, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_Magnet1Loc, _IM_Magnet2Loc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P10A, _IM_P10B, _IM_P1A, _IM_P1B, _IM_P2A, _IM_P2B, _IM_P2C4A, _IM_P2C4B, _IM_P4A, _IM_P4B, _IM_P5A, _IM_P5B, _IM_P5C1A, _IM_P5C1B, _IM_P7A, _IM_P8A, _IM_P8B, _IM_P9A, _IM_P9B, _IM_P9C10A, _IM_P9C10B, _IM_PN, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoe1Loc, _IM_PoleShoe2Loc, _IM_R2C4A, _IM_R2C4B, _IM_R5C1A, _IM_R5C1B, _IM_R9C10A, _IM_R9C10B, _IM_RT1_C, _IM_SL, _IM_T1A, _IM_T1A_C0, _IM_T1A_C0_F, _IM_T1A_func, _IM_T1A_imp, _IM_T1A_k, _IM_T1B, _IM_T1B_C0, _IM_T1B_C0_F, _IM_T1B_func, _IM_T1B_imp, _IM_T1B_k, _IM_T2A, _IM_T2A_C0, _IM_T2A_C0_F, _IM_T2A_func, _IM_T2A_imp, _IM_T2A_k, _IM_T2B, _IM_T2B_C0, _IM_T2B_C0_F, _IM_T2B_func, _IM_T2B_imp, _IM_T2B_k, _IM_T3A, _IM_T3A_C0, _IM_T3A_C0_F, _IM_T3A_func, _IM_T3A_imp, _IM_T3A_k, _IM_T3B, _IM_T3B_C0, _IM_T3B_C0_F, _IM_T3B_func, _IM_T3B_imp, _IM_T3B_k, _IM_T4, _IM_TMA, _IM_TMA_C0, _IM_TMA_C0_F, _IM_TMA_func, _IM_TMA_imp, _IM_TMA_k, _IM_TMB, _IM_TMB_C0, _IM_TMB_C0_F, _IM_TMB_func, _IM_TMB_imp, _IM_TMB_k, _IM_Teta, _IM_Teta_virt, _IM_VA, _IM_VA_C0, _IM_VA_C0_F, _IM_VA_C1, _IM_VA_C1_F, _IM_VA_func, _IM_VA_imp, _IM_VA_k, _IM_VA_web, _IM_VB, _IM_VB_C0, _IM_VB_C0_F, _IM_VB_C1, _IM_VB_C1_F, _IM_VB_func, _IM_VB_imp, _IM_VB_k, _IM_VB_web, _IM_VE, _IM_X10A, _IM_X10B, _IM_X1A, _IM_X1B, _IM_X2A, _IM_X2B, _IM_X2C4A, _IM_X2C4B, _IM_X4A, _IM_X4B, _IM_X5A, _IM_X5B, _IM_X5C1A, _IM_X5C1B, _IM_X7A, _IM_X8A, _IM_X8B, _IM_X9A, _IM_X9B, _IM_X9C10A, _IM_X9C10B, _IM_XY1_C, _IM_Y10A, _IM_Y10B, _IM_Y1A, _IM_Y1B, _IM_Y2A, _IM_Y2B, _IM_Y2C4A, _IM_Y2C4B, _IM_Y4A, _IM_Y4B, _IM_Y5A, _IM_Y5B, _IM_Y5C1A, _IM_Y5C1B, _IM_Y7A, _IM_Y8A, _IM_Y8B, _IM_Y9A, _IM_Y9B, _IM_Y9C10A, _IM_Y9C10B, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:02:16 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:02:16 [2u] Replace [ _IM_T1A, _IM_TMA ]
+
+[JLC] 2026-07-17 11:02:16 [9u] Replace [ _IM_T1A, _IM_TMA ]
+
+[JLC] 2026-07-17 11:02:16 [9u] Replace [  ]
+[JLC] Added to database: [ XY1, _IM_BRIDGE, _IM_BridgeLoc, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_CS2, _IM_CS2_center, _IM_DR_virt, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_FPN4, _IM_FPN5, _IM_FPN6, _IM_FPN7, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_MAGNET1, _IM_MAGNET2, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_Magnet1Loc, _IM_Magnet2Loc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P10A, _IM_P10B, _IM_P1A, _IM_P1B, _IM_P2A, _IM_P2B, _IM_P2C4A, _IM_P2C4B, _IM_P4A, _IM_P4B, _IM_P5A, _IM_P5B, _IM_P5C1A, _IM_P5C1B, _IM_P7A, _IM_P8A, _IM_P8B, _IM_P9A, _IM_P9B, _IM_P9C10A, _IM_P9C10B, _IM_PN, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoe1Loc, _IM_PoleShoe2Loc, _IM_R2C4A, _IM_R2C4B, _IM_R5C1A, _IM_R5C1B, _IM_R9C10A, _IM_R9C10B, _IM_RT1_C, _IM_SL, _IM_T1A, _IM_T1A_C0, _IM_T1A_C0_F, _IM_T1A_func, _IM_T1A_imp, _IM_T1A_k, _IM_T1B, _IM_T1B_C0, _IM_T1B_C0_F, _IM_T1B_func, _IM_T1B_imp, _IM_T1B_k, _IM_T2A, _IM_T2A_C0, _IM_T2A_C0_F, _IM_T2A_func, _IM_T2A_imp, _IM_T2A_k, _IM_T2B, _IM_T2B_C0, _IM_T2B_C0_F, _IM_T2B_func, _IM_T2B_imp, _IM_T2B_k, _IM_T3A, _IM_T3A_C0, _IM_T3A_C0_F, _IM_T3A_func, _IM_T3A_imp, _IM_T3A_k, _IM_T3B, _IM_T3B_C0, _IM_T3B_C0_F, _IM_T3B_func, _IM_T3B_imp, _IM_T3B_k, _IM_T4, _IM_TMA, _IM_TMA_C0, _IM_TMA_C0_F, _IM_TMA_func, _IM_TMA_imp, _IM_TMA_k, _IM_TMB, _IM_TMB_C0, _IM_TMB_C0_F, _IM_TMB_func, _IM_TMB_imp, _IM_TMB_k, _IM_Teta, _IM_Teta_virt, _IM_VA, _IM_VA_C0, _IM_VA_C0_F, _IM_VA_C1, _IM_VA_C1_F, _IM_VA_func, _IM_VA_imp, _IM_VA_k, _IM_VA_web, _IM_VB, _IM_VB_C0, _IM_VB_C0_F, _IM_VB_C1, _IM_VB_C1_F, _IM_VB_func, _IM_VB_imp, _IM_VB_k, _IM_VB_web, _IM_VE, _IM_X10A, _IM_X10B, _IM_X1A, _IM_X1B, _IM_X2A, _IM_X2B, _IM_X2C4A, _IM_X2C4B, _IM_X4A, _IM_X4B, _IM_X5A, _IM_X5B, _IM_X5C1A, _IM_X5C1B, _IM_X7A, _IM_X8A, _IM_X8B, _IM_X9A, _IM_X9B, _IM_X9C10A, _IM_X9C10B, _IM_XY1_C, _IM_Y10A, _IM_Y10B, _IM_Y1A, _IM_Y1B, _IM_Y2A, _IM_Y2B, _IM_Y2C4A, _IM_Y2C4B, _IM_Y4A, _IM_Y4B, _IM_Y5A, _IM_Y5B, _IM_Y5C1A, _IM_Y5C1B, _IM_Y7A, _IM_Y8A, _IM_Y8B, _IM_Y9A, _IM_Y9B, _IM_Y9C10A, _IM_Y9C10B, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:02:27 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:02:27 [2u] Replace [ _IM_T1A ]
+
+[JLC] 2026-07-17 11:02:27 [9u] Replace [ _IM_T1A ]
+
+[JLC] 2026-07-17 11:02:27 [9u] Replace [  ]
+[JLC] Added to database: [ XY1, _IM_BRIDGE, _IM_BridgeLoc, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_CS2, _IM_CS2_center, _IM_DR_virt, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_FPN4, _IM_FPN5, _IM_FPN6, _IM_FPN7, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_MAGNET1, _IM_MAGNET2, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_Magnet1Loc, _IM_Magnet2Loc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P10A, _IM_P10B, _IM_P1A, _IM_P1B, _IM_P2A, _IM_P2B, _IM_P2C4A, _IM_P2C4B, _IM_P4A, _IM_P4B, _IM_P5A, _IM_P5B, _IM_P5C1A, _IM_P5C1B, _IM_P7A, _IM_P8A, _IM_P8B, _IM_P9A, _IM_P9B, _IM_P9C10A, _IM_P9C10B, _IM_PN, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoe1Loc, _IM_PoleShoe2Loc, _IM_R2C4A, _IM_R2C4B, _IM_R5C1A, _IM_R5C1B, _IM_R9C10A, _IM_R9C10B, _IM_RT1_C, _IM_SL, _IM_T1A, _IM_T1A_C0, _IM_T1A_C0_F, _IM_T1A_func, _IM_T1A_imp, _IM_T1A_k, _IM_T1B, _IM_T1B_C0, _IM_T1B_C0_F, _IM_T1B_func, _IM_T1B_imp, _IM_T1B_k, _IM_T2A, _IM_T2A_C0, _IM_T2A_C0_F, _IM_T2A_func, _IM_T2A_imp, _IM_T2A_k, _IM_T2B, _IM_T2B_C0, _IM_T2B_C0_F, _IM_T2B_func, _IM_T2B_imp, _IM_T2B_k, _IM_T3A, _IM_T3A_C0, _IM_T3A_C0_F, _IM_T3A_func, _IM_T3A_imp, _IM_T3A_k, _IM_T3B, _IM_T3B_C0, _IM_T3B_C0_F, _IM_T3B_func, _IM_T3B_imp, _IM_T3B_k, _IM_T4, _IM_TMA, _IM_TMA_C0, _IM_TMA_C0_F, _IM_TMA_func, _IM_TMA_imp, _IM_TMA_k, _IM_TMB, _IM_TMB_C0, _IM_TMB_C0_F, _IM_TMB_func, _IM_TMB_imp, _IM_TMB_k, _IM_Teta, _IM_Teta_virt, _IM_VA, _IM_VA_C0, _IM_VA_C0_F, _IM_VA_C1, _IM_VA_C1_F, _IM_VA_func, _IM_VA_imp, _IM_VA_k, _IM_VA_web, _IM_VB, _IM_VB_C0, _IM_VB_C0_F, _IM_VB_C1, _IM_VB_C1_F, _IM_VB_func, _IM_VB_imp, _IM_VB_k, _IM_VB_web, _IM_VE, _IM_X10A, _IM_X10B, _IM_X1A, _IM_X1B, _IM_X2A, _IM_X2B, _IM_X2C4A, _IM_X2C4B, _IM_X4A, _IM_X4B, _IM_X5A, _IM_X5B, _IM_X5C1A, _IM_X5C1B, _IM_X7A, _IM_X8A, _IM_X8B, _IM_X9A, _IM_X9B, _IM_X9C10A, _IM_X9C10B, _IM_XY1_C, _IM_Y10A, _IM_Y10B, _IM_Y1A, _IM_Y1B, _IM_Y2A, _IM_Y2B, _IM_Y2C4A, _IM_Y2C4B, _IM_Y4A, _IM_Y4B, _IM_Y5A, _IM_Y5B, _IM_Y5C1A, _IM_Y5C1B, _IM_Y7A, _IM_Y8A, _IM_Y8B, _IM_Y9A, _IM_Y9B, _IM_Y9C10A, _IM_Y9C10B, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:02:31 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:02:31 [2u] Replace [ _IM_T1A ]
+[JLC] Added to database: [ XY1, _IM_BRIDGE, _IM_BridgeLoc, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_CS2, _IM_CS2_center, _IM_DR_virt, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_FPN4, _IM_FPN5, _IM_FPN6, _IM_FPN7, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_MAGNET1, _IM_MAGNET2, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_Magnet1Loc, _IM_Magnet2Loc, _IM_NF2, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P10A, _IM_P10B, _IM_P1A, _IM_P1B, _IM_P2A, _IM_P2B, _IM_P2C4A, _IM_P2C4B, _IM_P4A, _IM_P4B, _IM_P5A, _IM_P5B, _IM_P5C1A, _IM_P5C1B, _IM_P7A, _IM_P8A, _IM_P8B, _IM_P9A, _IM_P9B, _IM_P9C10A, _IM_P9C10B, _IM_PN, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoe1Loc, _IM_PoleShoe2Loc, _IM_R2C4A, _IM_R2C4B, _IM_R5C1A, _IM_R5C1B, _IM_R9C10A, _IM_R9C10B, _IM_RT1_C, _IM_SL, _IM_T1A, _IM_T1A_C0, _IM_T1A_C0_F, _IM_T1A_func, _IM_T1A_imp, _IM_T1A_k, _IM_T1B, _IM_T1B_C0, _IM_T1B_C0_F, _IM_T1B_func, _IM_T1B_imp, _IM_T1B_k, _IM_T2A, _IM_T2A_C0, _IM_T2A_C0_F, _IM_T2A_func, _IM_T2A_imp, _IM_T2A_k, _IM_T2B, _IM_T2B_C0, _IM_T2B_C0_F, _IM_T2B_func, _IM_T2B_imp, _IM_T2B_k, _IM_T3A, _IM_T3A_C0, _IM_T3A_C0_F, _IM_T3A_func, _IM_T3A_imp, _IM_T3A_k, _IM_T3B, _IM_T3B_C0, _IM_T3B_C0_F, _IM_T3B_func, _IM_T3B_imp, _IM_T3B_k, _IM_T4, _IM_TMA, _IM_TMA_C0, _IM_TMA_C0_F, _IM_TMA_func, _IM_TMA_imp, _IM_TMA_k, _IM_TMB, _IM_TMB_C0, _IM_TMB_C0_F, _IM_TMB_func, _IM_TMB_imp, _IM_TMB_k, _IM_Teta, _IM_Teta_virt, _IM_VA, _IM_VA_C0, _IM_VA_C0_F, _IM_VA_C1, _IM_VA_C1_F, _IM_VA_func, _IM_VA_imp, _IM_VA_k, _IM_VA_web, _IM_VB, _IM_VB_C0, _IM_VB_C0_F, _IM_VB_C1, _IM_VB_C1_F, _IM_VB_func, _IM_VB_imp, _IM_VB_k, _IM_VB_web, _IM_VE, _IM_X10A, _IM_X10B, _IM_X1A, _IM_X1B, _IM_X2A, _IM_X2B, _IM_X2C4A, _IM_X2C4B, _IM_X4A, _IM_X4B, _IM_X5A, _IM_X5B, _IM_X5C1A, _IM_X5C1B, _IM_X7A, _IM_X8A, _IM_X8B, _IM_X9A, _IM_X9B, _IM_X9C10A, _IM_X9C10B, _IM_XY1_C, _IM_Y10A, _IM_Y10B, _IM_Y1A, _IM_Y1B, _IM_Y2A, _IM_Y2B, _IM_Y2C4A, _IM_Y2C4B, _IM_Y4A, _IM_Y4B, _IM_Y5A, _IM_Y5B, _IM_Y5C1A, _IM_Y5C1B, _IM_Y7A, _IM_Y8A, _IM_Y8B, _IM_Y9A, _IM_Y9B, _IM_Y9C10A, _IM_Y9C10B, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:02:35 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:02:35 [2u] Replace [ _IM_T1A ]
+
+[JLC] 2026-07-17 11:02:35 [9u] Replace [ _IM_T1A ]
+
+[JLC] 2026-07-17 11:02:35 [9u] Replace [  ]
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: FR-FMQA03W11$
+[JLC] [upgrade] Data writing date: Thu Oct 31 11:29:25 CET 2024
+[JLC] [upgrade] Data reading date: Fri Jul 17 11:02:55 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/Libraries/imi_Block/Parts/imi_Block_01A/imi_Block_01A.part' read
+[JLC] Added to database: [ _IM_AM, _IM_AMa, _IM_AMb, _IM_BRIDGE, _IM_Bridge1Loc, _IM_Bridge2Loc, _IM_C, _IM_C1, _IM_CS1, _IM_CS1_center, _IM_C_C0, _IM_C_C0_F, _IM_C_C1, _IM_C_C1_F, _IM_C_func, _IM_C_imp, _IM_C_k, _IM_Chord_virt, _IM_DTeta, _IM_EDGE, _IM_EdgeLoc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_H, _IM_H_C0, _IM_H_C0_F, _IM_H_func, _IM_H_imp, _IM_H_k, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF13, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P2, _IM_P2C3, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_R1, _IM_R1_C0, _IM_R1_C0_F, _IM_R1_C1, _IM_R1_C1_F, _IM_R1_func, _IM_R1_imp, _IM_R2, _IM_R4, _IM_R5, _IM_SL, _IM_T1, _IM_T1_C0, _IM_T1_C0_F, _IM_T1_func, _IM_T1_imp, _IM_T2, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_C1, _IM_TM_C1_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_TX5, _IM_Teta, _IM_Teta_virt, _IM_V1, _IM_V3, _IM_V4, _IM_V7, _IM_VE, _IM_VP, _IM_W, _IM_WEB, _IM_WM, _IM_WM_C0, _IM_WM_C0_F, _IM_WM_func, _IM_WM_imp, _IM_W_C0, _IM_W_C0_F, _IM_W_func, _IM_W_imp, _IM_W_k, _IM_WebLoc, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X2, _IM_X2C3, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y2, _IM_Y2C3, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM__B_Air, _IM__B_M330_35A, _IM__B_SmCo_1040_1800, _IM_cart, _IM_cart_center, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_polar, _IM_polar_center, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv ]
+
+[JLC] 2026-07-17 11:02:55 [1u] Add _IM_partInnerMagnet
+[JLC] Added to database: [ _IM_OD, _IM_OD_imp ]
+
+[JLC] 2026-07-17 11:02:55 [1u] Add _IM_OD_imp
+[JLC] Added to database: [ _IM_ID, _IM_ID_imp, _IM_KCD, _IM_PN, _IM_uv ]
+
+[JLC] 2026-07-17 11:02:55 [2u] Add _IM_ID_imp
+[JLC] Added to database: [ _IM_Teta ]
+
+[JLC] 2026-07-17 11:02:55 [3u] Add _IM_Teta
+[JLC] Added to database: [ _IM_ID_k, _IM_ID_virt ]
+
+[JLC] 2026-07-17 11:02:55 [4u] Add _IM_ID_virt
+[JLC] Added to database: [ _IM_Teta_virt ]
+
+[JLC] 2026-07-17 11:02:55 [5u] Add _IM_Teta_virt
+[JLC] Added to database: [ _IM_DTeta ]
+
+[JLC] 2026-07-17 11:02:55 [6u] Add _IM_DTeta
+[JLC] Added to database: [ _IM_Chord_virt ]
+
+[JLC] 2026-07-17 11:02:55 [7u] Add _IM_Chord_virt
+[JLC] Added to database: [ _IM_PN_virt ]
+
+[JLC] 2026-07-17 11:02:55 [8u] Add _IM_PN_virt
+[JLC] Added to database: [ _IM_TM_imp, _IM_TM_k ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_TM_imp
+[JLC] Added to database: [ _IM_H_imp, _IM_H_k ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_H_imp
+[JLC] Added to database: [ _IM_WM_imp ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_WM_imp
+[JLC] Added to database: [ _IM_C_imp, _IM_C_k ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_C_imp
+[JLC] Added to database: [ _IM_R1_imp ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_R1_imp
+[JLC] Added to database: [ _IM_T1_imp ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_T1_imp
+[JLC] Added to database: [ _IM_W_imp, _IM_W_k ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_W_imp
+[JLC] Added to database: [ _IM_TM, _IM_TM_func ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_TM
+[JLC] Added to database: [ _IM_H, _IM_H_func ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_H
+[JLC] Added to database: [ _IM_WM, _IM_WM_func ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_WM
+[JLC] Added to database: [ _IM_C, _IM_C_func ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_C
+[JLC] Added to database: [ _IM_R1, _IM_R1_func ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_R1
+[JLC] Added to database: [ _IM_T1, _IM_T1_func ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_T1
+[JLC] Added to database: [ _IM_W, _IM_W_func ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Add _IM_W
+
+[JLC] 2026-07-17 11:02:55 [9u] Replace [ _IM_PN, _IM_ID, _IM_OD ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Replace [ _IM_TM, _IM_H, _IM_WM, _IM_C, _IM_R1, _IM_T1, _IM_W ]
+
+[JLC] 2026-07-17 11:02:55 [2u] Replace [ _IM_PN, _IM_ID, _IM_OD, _IM_OD_imp, _IM_ID_imp, _IM_Teta, _IM_ID_virt, _IM_Teta_virt, _IM_DTeta, _IM_Chord_virt, _IM_PN_virt, _IM_TM_imp, _IM_H_imp, _IM_WM_imp, _IM_C_imp, _IM_R1_imp, _IM_T1_imp, _IM_W_imp, _IM_TM, _IM_H, _IM_WM, _IM_C, _IM_R1, _IM_T1, _IM_W ]
+
+[JLC] 2026-07-17 11:02:55 [3u] Replace [ _IM_XY1, _IM_cart, _IM_polar ]
+
+[JLC] 2026-07-17 11:02:55 [4u] Replace _IM_SL
+
+[JLC] 2026-07-17 11:02:55 [5u] Replace [ _IM_MAGNET, _IM_YOKE, _IM_BRIDGE, _IM_WEB, _IM_POLE_SHOE, _IM_EDGE ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_AM, _IM_AMa, _IM_AMb, _IM_BRIDGE, _IM_Bridge1Loc, _IM_Bridge2Loc, _IM_C, _IM_C1, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_C_C0, _IM_C_C0_F, _IM_C_C1, _IM_C_C1_F, _IM_C_func, _IM_C_imp, _IM_C_k, _IM_Chord_virt, _IM_DTeta, _IM_EDGE, _IM_EdgeLoc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_H, _IM_H_C0, _IM_H_C0_F, _IM_H_func, _IM_H_imp, _IM_H_k, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF13, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P2, _IM_P2C3, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_R1, _IM_R1_C0, _IM_R1_C0_F, _IM_R1_C1, _IM_R1_C1_F, _IM_R1_func, _IM_R1_imp, _IM_R2, _IM_R4, _IM_R5, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T1_C0, _IM_T1_C0_F, _IM_T1_func, _IM_T1_imp, _IM_T2, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_C1, _IM_TM_C1_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_TX5, _IM_Teta, _IM_Teta_virt, _IM_V1, _IM_V3, _IM_V4, _IM_V7, _IM_VE, _IM_VP, _IM_W, _IM_WEB, _IM_WM, _IM_WM_C0, _IM_WM_C0_F, _IM_WM_func, _IM_WM_imp, _IM_W_C0, _IM_W_C0_F, _IM_W_func, _IM_W_imp, _IM_W_k, _IM_WebLoc, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X2, _IM_X2C3, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y2, _IM_Y2C3, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:02:55 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:02:55 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 11:02:55 [9u] Replace [ _IM_partInnerMagnet ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_AM, _IM_AMa, _IM_AMb, _IM_BRIDGE, _IM_Bridge1Loc, _IM_Bridge2Loc, _IM_C, _IM_C1, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_C_C0, _IM_C_C0_F, _IM_C_C1, _IM_C_C1_F, _IM_C_func, _IM_C_imp, _IM_C_k, _IM_Chord_virt, _IM_DTeta, _IM_EDGE, _IM_EdgeLoc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_H, _IM_H_C0, _IM_H_C0_F, _IM_H_func, _IM_H_imp, _IM_H_k, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF13, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P2, _IM_P2C3, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_R1, _IM_R1_C0, _IM_R1_C0_F, _IM_R1_C1, _IM_R1_C1_F, _IM_R1_func, _IM_R1_imp, _IM_R2, _IM_R4, _IM_R5, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T1_C0, _IM_T1_C0_F, _IM_T1_func, _IM_T1_imp, _IM_T2, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_C1, _IM_TM_C1_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_TX5, _IM_Teta, _IM_Teta_virt, _IM_V1, _IM_V3, _IM_V4, _IM_V7, _IM_VE, _IM_VP, _IM_W, _IM_WEB, _IM_WM, _IM_WM_C0, _IM_WM_C0_F, _IM_WM_func, _IM_WM_imp, _IM_W_C0, _IM_W_C0_F, _IM_W_func, _IM_W_imp, _IM_W_k, _IM_WebLoc, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X2, _IM_X2C3, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y2, _IM_Y2C3, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:03:04 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:03:04 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 11:03:05 [9u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 11:03:05 [9u] Replace [  ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_AM, _IM_AMa, _IM_AMb, _IM_BRIDGE, _IM_Bridge1Loc, _IM_Bridge2Loc, _IM_C, _IM_C1, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_C_C0, _IM_C_C0_F, _IM_C_C1, _IM_C_C1_F, _IM_C_func, _IM_C_imp, _IM_C_k, _IM_Chord_virt, _IM_DTeta, _IM_EDGE, _IM_EdgeLoc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_H, _IM_H_C0, _IM_H_C0_F, _IM_H_func, _IM_H_imp, _IM_H_k, _IM_ID, _IM_ID_imp, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LINEMAG, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF13, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P2, _IM_P2C3, _IM_P3, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_R1, _IM_R1_C0, _IM_R1_C0_F, _IM_R1_C1, _IM_R1_C1_F, _IM_R1_func, _IM_R1_imp, _IM_R2, _IM_R4, _IM_R5, _IM_RT1_C, _IM_SL, _IM_T1, _IM_T1_C0, _IM_T1_C0_F, _IM_T1_func, _IM_T1_imp, _IM_T2, _IM_T3, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_C1, _IM_TM_C1_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_TX5, _IM_Teta, _IM_Teta_virt, _IM_V1, _IM_V3, _IM_V4, _IM_V7, _IM_VE, _IM_VP, _IM_W, _IM_WEB, _IM_WM, _IM_WM_C0, _IM_WM_C0_F, _IM_WM_func, _IM_WM_imp, _IM_W_C0, _IM_W_C0_F, _IM_W_func, _IM_W_imp, _IM_W_k, _IM_WebLoc, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X2, _IM_X2C3, _IM_X3, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y2, _IM_Y2C3, _IM_Y3, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:03:15 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:03:15 [2u] Replace [ _IM_H ]
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_SI_multiple.py' file
+[JLC] Executing: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/configurations/Got_units_usual.py' file
+[JLC] [upgrade] Data written by software: MOTOR_V2025-00-00
+[JLC] [upgrade] Software build version : MOTOR_V2025-00-00
+[JLC] [upgrade] Data written by user: FR-FMQA03W11$
+[JLC] [upgrade] Data writing date: Thu Oct 31 11:46:25 CET 2024
+[JLC] [upgrade] Data reading date: Fri Jul 17 11:03:43 CEST 2026
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades00_FluxMotor.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Third_party/GOT-V2024-09-04/Got2/upgrades/upgrades01.py' file
+[JLC] Running: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/JLC/ujlc/upgrades/upgrades02_FluxMotor.py' file
+[JLC] MOTOR_V2025-00-00
+[JLC] NamedObjectBase file: 'C:/Program Files/Altair/2025/flux/FluxMotor/Resources/Libraries/imi_VBlock/Parts/imi_VBlock_02E/imi_VBlock_02E.part' read
+[JLC] Added to database: [ _IM_BRIDGE, _IM_BridgeLoc, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_imp1, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K1, _IM_K2, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_P9C10, _IM_PN, _IM_PN_virt, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_R, _IM_R1, _IM_R10, _IM_R7, _IM_R_C0, _IM_R_C0_F, _IM_R_func, _IM_R_imp, _IM_R_k, _IM_SL, _IM_T, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_T4, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_C1, _IM_TM_C1_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_TX10, _IM_Teta, _IM_Teta_virt, _IM_Teta_virt1, _IM_V1, _IM_V10, _IM_V1_C0, _IM_V1_C0_F, _IM_V1_C1, _IM_V1_C1_F, _IM_V1_func, _IM_V1_imp, _IM_V2, _IM_V7, _IM_V8, _IM_V9, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VM_k, _IM_VP, _IM_W1, _IM_W1_func, _IM_W1_imp, _IM_W1_k, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WebLoc, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X16, _IM_X2, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_X9C10, _IM_XY1, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y16, _IM_Y2, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_Y9C10, _IM_YOKE, _IM_YokeLoc, _IM__B_Air, _IM__B_M330_35A, _IM__B_SmCo_1040_1800, _IM_cart, _IM_cart_center, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_polar, _IM_polar_center, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv ]
+
+[JLC] 2026-07-17 11:03:44 [1u] Add _IM_partInnerMagnet
+[JLC] Added to database: [ _IM_OD, _IM_OD_imp ]
+
+[JLC] 2026-07-17 11:03:44 [1u] Add _IM_OD_imp
+[JLC] Added to database: [ _IM_PN, _IM_Teta, _IM_uv ]
+
+[JLC] 2026-07-17 11:03:44 [2u] Add _IM_Teta
+[JLC] Added to database: [ _IM_ID_imp1, _IM_KCD ]
+
+[JLC] 2026-07-17 11:03:44 [3u] Add _IM_ID_imp1
+[JLC] Added to database: [ _IM_ID, _IM_ID_imp ]
+
+[JLC] 2026-07-17 11:03:44 [4u] Add _IM_ID_imp
+[JLC] Added to database: [ _IM_ID_k, _IM_ID_virt ]
+
+[JLC] 2026-07-17 11:03:44 [5u] Add _IM_ID_virt
+[JLC] Added to database: [ _IM_Teta_virt1 ]
+
+[JLC] 2026-07-17 11:03:44 [6u] Add _IM_Teta_virt1
+[JLC] Added to database: [ _IM_Teta_virt ]
+
+[JLC] 2026-07-17 11:03:44 [7u] Add _IM_Teta_virt
+[JLC] Added to database: [ _IM_DTeta ]
+
+[JLC] 2026-07-17 11:03:44 [8u] Add _IM_DTeta
+[JLC] Added to database: [ _IM_Chord_virt ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_Chord_virt
+[JLC] Added to database: [ _IM_PN_virt ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_PN_virt
+[JLC] Added to database: [ _IM_TM_imp, _IM_TM_k ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_TM_imp
+[JLC] Added to database: [ _IM_WM_imp, _IM_WM_k ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_WM_imp
+[JLC] Added to database: [ _IM_VM_imp, _IM_VM_k ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_VM_imp
+[JLC] Added to database: [ _IM_T2_imp, _IM_T2_k ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_T2_imp
+[JLC] Added to database: [ _IM_W1_imp, _IM_W1_k ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_W1_imp
+[JLC] Added to database: [ _IM_W2_imp, _IM_W2_k ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_W2_imp
+[JLC] Added to database: [ _IM_V1_imp ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_V1_imp
+[JLC] Added to database: [ _IM_R_imp, _IM_R_k ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_R_imp
+[JLC] Added to database: [ _IM_TM, _IM_TM_func ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_TM
+[JLC] Added to database: [ _IM_WM, _IM_WM_func ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_WM
+[JLC] Added to database: [ _IM_VM, _IM_VM_func ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_VM
+[JLC] Added to database: [ _IM_T2, _IM_T2_func ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_T2
+[JLC] Added to database: [ _IM_W1, _IM_W1_func ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_W1
+[JLC] Added to database: [ _IM_W2, _IM_W2_func ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_W2
+[JLC] Added to database: [ _IM_V1, _IM_V1_func ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_V1
+[JLC] Added to database: [ _IM_R, _IM_R_func ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Add _IM_R
+
+[JLC] 2026-07-17 11:03:44 [9u] Replace [ _IM_PN, _IM_ID, _IM_OD ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Replace [ _IM_TM, _IM_WM, _IM_VM, _IM_T2, _IM_W1, _IM_W2, _IM_V1, _IM_R ]
+
+[JLC] 2026-07-17 11:03:44 [2u] Replace [ _IM_PN, _IM_ID, _IM_OD, _IM_OD_imp, _IM_Teta, _IM_ID_imp1, _IM_ID_imp, _IM_ID_virt, _IM_Teta_virt1, _IM_Teta_virt, _IM_DTeta, _IM_Chord_virt, _IM_PN_virt, _IM_TM_imp, _IM_WM_imp, _IM_VM_imp, _IM_T2_imp, _IM_W1_imp, _IM_W2_imp, _IM_V1_imp, _IM_R_imp, _IM_TM, _IM_WM, _IM_VM, _IM_T2, _IM_W1, _IM_W2, _IM_V1, _IM_R ]
+
+[JLC] 2026-07-17 11:03:44 [3u] Replace [ _IM_XY1, _IM_cart, _IM_polar ]
+
+[JLC] 2026-07-17 11:03:44 [4u] Replace _IM_SL
+
+[JLC] 2026-07-17 11:03:44 [5u] Replace [ _IM_MAGNET, _IM_YOKE, _IM_BRIDGE, _IM_WEB, _IM_POLE_SHOE, _IM_EDGE ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_imp1, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K1, _IM_K2, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_P9C10, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_R, _IM_R1, _IM_R10, _IM_R7, _IM_RT1_C, _IM_R_C0, _IM_R_C0_F, _IM_R_func, _IM_R_imp, _IM_R_k, _IM_SL, _IM_T, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_T4, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_C1, _IM_TM_C1_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_TX10, _IM_Teta, _IM_Teta_virt, _IM_Teta_virt1, _IM_V1, _IM_V10, _IM_V1_C0, _IM_V1_C0_F, _IM_V1_C1, _IM_V1_C1_F, _IM_V1_func, _IM_V1_imp, _IM_V2, _IM_V7, _IM_V8, _IM_V9, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VM_k, _IM_VP, _IM_W1, _IM_W1_func, _IM_W1_imp, _IM_W1_k, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WebLoc, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X16, _IM_X2, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_X9C10, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y16, _IM_Y2, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_Y9C10, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:03:44 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:03:44 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 11:03:44 [9u] Replace [ _IM_partInnerMagnet ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_imp1, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K1, _IM_K2, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_P9C10, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_R, _IM_R1, _IM_R10, _IM_R7, _IM_RT1_C, _IM_R_C0, _IM_R_C0_F, _IM_R_func, _IM_R_imp, _IM_R_k, _IM_SL, _IM_T, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_T4, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_C1, _IM_TM_C1_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_TX10, _IM_Teta, _IM_Teta_virt, _IM_Teta_virt1, _IM_V1, _IM_V10, _IM_V1_C0, _IM_V1_C0_F, _IM_V1_C1, _IM_V1_C1_F, _IM_V1_func, _IM_V1_imp, _IM_V2, _IM_V7, _IM_V8, _IM_V9, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VM_k, _IM_VP, _IM_W1, _IM_W1_func, _IM_W1_imp, _IM_W1_k, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WebLoc, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X16, _IM_X2, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_X9C10, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y16, _IM_Y2, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_Y9C10, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:03:52 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:03:52 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 11:03:52 [9u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 11:03:52 [9u] Replace [  ]
+[JLC] Added to database: [ XY1, _B_Air, _IM_BRIDGE, _IM_BridgeLoc, _IM_CART, _IM_CS1, _IM_CS1_center, _IM_Chord_virt, _IM_DTeta, _IM_EDGE, _IM_Edge1Loc, _IM_Edge2Loc, _IM_FACE1, _IM_FACE2, _IM_FACE3, _IM_FACE4, _IM_FACE5, _IM_FACE6, _IM_FACE7, _IM_FPN1, _IM_FPN2, _IM_FPN3, _IM_ID, _IM_ID_imp, _IM_ID_imp1, _IM_ID_k, _IM_ID_virt, _IM_IR, _IM_K1, _IM_K2, _IM_KCD, _IM_LINE1, _IM_LINE10, _IM_LINE11, _IM_LINE12, _IM_LINE13, _IM_LINE14, _IM_LINE15, _IM_LINE16, _IM_LINE17, _IM_LINE18, _IM_LINE19, _IM_LINE2, _IM_LINE20, _IM_LINE21, _IM_LINE22, _IM_LINE23, _IM_LINE3, _IM_LINE4, _IM_LINE5, _IM_LINE6, _IM_LINE7, _IM_LINE8, _IM_LINE9, _IM_LOOP1, _IM_LOOP3, _IM_LOOP4, _IM_LOOP5, _IM_LOOP6, _IM_LOOP7, _IM_LOOP8, _IM_MAGNET, _IM_MAGNETIC_CIRCUIT, _IM_MAGNETS, _IM_MagnetLoc, _IM_NF3, _IM_OD, _IM_OD_imp, _IM_OR, _IM_P1, _IM_P10, _IM_P11, _IM_P12, _IM_P13, _IM_P14, _IM_P15, _IM_P16, _IM_P2, _IM_P4, _IM_P5, _IM_P6, _IM_P7, _IM_P8, _IM_P9, _IM_P9C10, _IM_PN, _IM_PN_virt, _IM_POLAR, _IM_POLE_SHOE, _IM_PS1, _IM_PS2, _IM_PS3, _IM_PS4, _IM_PSC, _IM_PoleShoeLoc, _IM_R, _IM_R1, _IM_R10, _IM_R7, _IM_RT1_C, _IM_R_C0, _IM_R_C0_F, _IM_R_func, _IM_R_imp, _IM_R_k, _IM_SL, _IM_T, _IM_T1, _IM_T2, _IM_T2_C0, _IM_T2_C0_F, _IM_T2_func, _IM_T2_imp, _IM_T2_k, _IM_T3, _IM_T4, _IM_TM, _IM_TM_C0, _IM_TM_C0_F, _IM_TM_C1, _IM_TM_C1_F, _IM_TM_func, _IM_TM_imp, _IM_TM_k, _IM_TX10, _IM_Teta, _IM_Teta_virt, _IM_Teta_virt1, _IM_V1, _IM_V10, _IM_V1_C0, _IM_V1_C0_F, _IM_V1_C1, _IM_V1_C1_F, _IM_V1_func, _IM_V1_imp, _IM_V2, _IM_V7, _IM_V8, _IM_V9, _IM_VE, _IM_VM, _IM_VM_C0, _IM_VM_C0_F, _IM_VM_func, _IM_VM_imp, _IM_VM_k, _IM_VP, _IM_W1, _IM_W1_func, _IM_W1_imp, _IM_W1_k, _IM_W2, _IM_W2_func, _IM_W2_imp, _IM_W2_k, _IM_WEB, _IM_WM, _IM_WM_func, _IM_WM_imp, _IM_WM_k, _IM_WebLoc, _IM_X1, _IM_X10, _IM_X11, _IM_X12, _IM_X13, _IM_X14, _IM_X15, _IM_X16, _IM_X2, _IM_X4, _IM_X5, _IM_X6, _IM_X7, _IM_X8, _IM_X9, _IM_X9C10, _IM_XY1_C, _IM_Y1, _IM_Y10, _IM_Y11, _IM_Y12, _IM_Y13, _IM_Y14, _IM_Y15, _IM_Y16, _IM_Y2, _IM_Y4, _IM_Y5, _IM_Y6, _IM_Y7, _IM_Y8, _IM_Y9, _IM_Y9C10, _IM_YOKE, _IM_YokeLoc, _IM_magnetRot, _IM_magnetSym, _IM_partInnerMagnet, _IM_sym_cart, _IM_sym_cart_center, _IM_sym_polar, _IM_sym_polar_center, _IM_u1, _IM_ua, _IM_ul, _IM_uv, _U_FB6N, _U_ST52_IRON, _VS ]
+
+[JLC] 2026-07-17 11:03:59 [1u] Add _IM_partInnerMagnet
+
+[JLC] 2026-07-17 11:03:59 [2u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 11:03:59 [9u] Replace [ _IM_TM ]
+
+[JLC] 2026-07-17 11:03:59 [9u] Replace [  ]

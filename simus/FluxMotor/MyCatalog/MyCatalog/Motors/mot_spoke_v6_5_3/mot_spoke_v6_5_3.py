@@ -735,7 +735,29 @@ smPmIr3V250.saveMotor()
 #ricch
 materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
 #smPmIr3V250.openMotor(catalogName="MyCatalog",motorName="mot_spoke_v6_5_3")
-smPmIr3V250.changeStatSinewaveTorquespeedParameter(noComputationsForSpeed=100,noComputationsForTorque=100)
-smPmIr3V250.changeStatSinewaveTorquespeedParameter(maximumCurrentDensity=1.0E7)
+#2026/07/16 15:21:43 CEST
+#meven.ricchier
+materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
+#smPmIr3V250.openMotor(catalogName="MonCatalogue",motorName="mot_spoke_v6_5_3")
+smPmIr3V250.changeStatSinewaveTorquespeedParameter(maximumCurrentDensity=1.0E7,noComputationsForSpeed=150,noComputationsForTorque=150)
 smPmIr3V250.runTest(testType="STAT_SINEWAVE_TORQUESPEED")
 smPmIr3V250.saveMotor()
+smPmIr3V250.saveMotor()
+#2026/07/17 12:50:28 CEST
+#meven.ricchier
+materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
+#smPmIr3V250.openMotor(catalogName="MonCatalogue",motorName="mot_spoke_v6_5_3")
+#2026/07/17 13:06:46 CEST
+#ricch
+materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
+#smPmIr3V250.openMotor(catalogName="MyCatalog",motorName="mot_spoke_v6_5_3")
+smPmIr3V250.changeStatSinewaveTorquespeedParameter(maximumCurrentDensity=5000000.0)
+smPmIr3V250.saveTestResult(description="",saveName="10A_mm2_150pt_mtpv",testType="STAT_SINEWAVE_TORQUESPEED")
+smPmIr3V250.changeStatSinewaveTorquespeedParameter(noComputationsForSpeed=100,noComputationsForTorque=100)
+smPmIr3V250.runTest(testType="STAT_SINEWAVE_TORQUESPEED")
+smPmIr3V250.saveTestResult(description="",saveName="5A_mm2_100pt_mtpv",testType="STAT_SINEWAVE_TORQUESPEED")
+smPmIr3V250.saveMotor()
+#2026/07/18 16:06:39 CEST
+#ricch
+materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
+#smPmIr3V250.openMotor(catalogName="MyCatalog",motorName="mot_spoke_v6_5_3")

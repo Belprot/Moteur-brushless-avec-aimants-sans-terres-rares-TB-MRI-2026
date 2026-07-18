@@ -1,31 +1,75 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.3.1.FLU')
+loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.8.FLU')
 
-DeleteAllResults(deletePostprocessingResults='yes')
+cleanInvalidPaths()
 
-deleteMesh()
-
-ParameterGeom['OFST_A'].expression='1'
-
-
-ParameterGeom['ROT_BEG_GAP'].expression='4'
-
-
-ParameterGeom['ROT_BEG_GAP_DEPT'].expression='0.1'
-
-
-ParameterGeom['OFST_A'].expression='0.1'
+PathStraightLine2PTS(name='Path_4',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['14.2', 'Atan2d(3.5,14.2)']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.6', 'Atan2d(3.5,32.6)']))
 
 
-ParameterGeom['ROT_BEG_GAP'].expression='5'
+lastInstance = CompoundPath(name='DEMAG_3',
+             paths=[Path['PATH_4']],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
+
+cleanInvalidPaths()
+
+CompoundPath['COMPOUNDPATH_1','DEMAG_3','DEMAG_1'].delete()
+PathStraightLine2PTS(name='Path_1',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=50),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['14', '0']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.5', '0']))
 
 
-ParameterGeom['ROT_BEG_GAP'].expression='4'
+lastInstance = CompoundPath(name='demag_1',
+             paths=[Path['PATH_1']],
+             mechanicalSet=MechanicalSet['ROTOR'],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
+
+cleanInvalidPaths()
+
+saveProject()
+
+PathStraightLine2PTS(name='PATH_3',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['14.2', 'Atan2D(3,14)']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.6', 'Atan2d(3,32.6)']))
 
 
-FaceAutomatic[116,12,57,6,115,100,99,98,10,55,11,56,13,58,14,59,101,102,15,60,16,61,103,17,62,104,18,63,105,2,19,5,53,66,97,9,54,93,94].setInvisible()
+lastInstance = CompoundPath(name='DEMAG_2',
+             paths=[Path['PATH_3']],
+             mechanicalSet=MechanicalSet['ROTOR'],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
 
-printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\autres\MotV6_3_1.png',width=1500,height=1500)
+cleanInvalidPaths()
+
+saveProject()
+
+cleanInvalidPaths()
+
+cleanInvalidPaths()
+
+saveProject()
+
 closeProject()
 
 exit()

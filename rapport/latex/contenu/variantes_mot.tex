@@ -435,6 +435,12 @@ Les performances de ces topologies dépendent notamment du nombre de pôles, de 
 
 Les variantes présentées à la figure~\ref{fig:variantes_spoke_etudiees} ont été établies à partir de différentes topologies proposées dans la littérature~\cite{1348545,9236321,9947369,8294293}. Elles ont été adaptées au moteur étudié, puis modélisées et testées. Toutefois, les résultats obtenus se sont révélés insuffisants, principalement en raison d'un couple électromagnétique trop faible ou d'une tenue insuffisante des aimants vis-à-vis de la démagnétisation. Ces quatre variantes n'ont donc pas été retenues pour la suite de l'étude.
 
+% ---------------------------------------------------------------------------
+\subsubsection{Remarque}
+
+Certaines analyses de ces moteurs, notamment les caractéristiques couple--vitesse et les cartes de rendement, ont été réalisées sous FluxMotor. Il a donc été nécessaire de transférer les données géométriques du rotor depuis Flux2D vers ce logiciel. Cette opération nécessitant plusieurs manipulations spécifiques, une procédure synthétique est présentée à l'annexe~\ref{annexe:transf_2dmot}.
+
+
 \begin{figure}[H]
 	\centering
 	
@@ -622,7 +628,7 @@ Cette augmentation s'explique par la géométrie plus saillante du rotor de type
 
 Contrairement à un rotor à aimants montés en surface, la topologie \textit{spoke} présente une variation plus importante de la réluctance en fonction de la position rotorique. Cette variation renforce l'interaction entre les dents du stator et les pôles du rotor, ce qui conduit naturellement à une augmentation du couple de détente.
 
-Une optimisation spécifique de la géométrie permettrait probablement de réduire davantage ce couple de détente. Cet aspect ne constituant toutefois pas un objectif central du présent travail, aucune optimisation complémentaire n'a été menée.
+Une optimisation spécifique de la géométrie permettrait probablement de réduire davantage ce couple de détente. Cet aspect ne constituant toutefois pas un objectif central du présent travail, aucune optimisation complémentaire n'a été menée.\\
 
 \begin{figure}[H]
 	\centering
@@ -654,7 +660,52 @@ Ainsi en utilisant la formule \ref{eq:ku}:
 	\label{fig:tensioninduitefcttempsspoke}
 \end{figure}
 
+L'analyse harmonique de la tension induite ne met pas en évidence d'harmoniques d'amplitude excessive, comme le montrent les figures \ref{fig:fftpercentvsharmonict1} et \ref{fig:fftpercentvsharmonict2}. Les amplitudes des principaux harmoniques restent faibles par rapport au fondamental, ce qui indique une forme de tension induite relativement peu déformée pour les deux variantes de rotor spoke. Les valeurs correspondantes sont regroupées dans le tableau \ref{tab:harmoniques_spoke_type1_type2}, où sont présentées à la fois les amplitudes absolues et les amplitudes relatives exprimées en pourcentage du fondamental.
 
+\begin{figure}[H]
+	\centering
+	
+	\begin{subfigure}[t]{0.95\textwidth}
+		\centering
+		\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/fft_percent_vs_harmonic_t1}
+		\caption{Type 1}
+		\label{fig:fftpercentvsharmonict1}
+	\end{subfigure}
+	
+	\vspace{0.4cm}
+	
+	\begin{subfigure}[t]{0.95\textwidth}
+		\centering
+		\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/fft_percent_vs_harmonic_t2}
+		\caption{Type 2}
+		\label{fig:fftpercentvsharmonict2}
+	\end{subfigure}
+	
+	\caption{Analyse harmonique de la tension induite pour les deux variantes de rotor spoke}
+	\label{fig:fftpercentvsharmonic_spoke}
+\end{figure}
+
+\begin{table}[!htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.2}
+	\begin{tabular}{| l | l | c | c | c | c | c | c | c |}
+		\hline
+		Type & Grandeur & $^1\hat{U}$ & $^3\hat{U}$ & $^5\hat{U}$ & $^7\hat{U}$ & $^9\hat{U}$ & $^{11}\hat{U}$ & $^{13}\hat{U}$ \\
+		\hline
+		\multirow{2}{*}{Type 1}
+		& Amplitude [V] & 15.18 & 0.30 & 0.21 & 0.04 & 0.03 & 0.08 & 0.10 \\
+		\cline{2-9}
+		& Amplitude relative [\%] & 100 & 1.97 & 1.37 & 0.26 & 0.20 & 0.54 & 0.63 \\
+		\hline
+		\multirow{2}{*}{Type 2}
+		& Amplitude [V] & 17.08 & 0.33 & 0.21 & 0.05 & 0.03 & 0.09 & 0.11 \\
+		\cline{2-9}
+		& Amplitude relative [\%] & 100 & 1.95 & 1.23 & 0.31 & 0.19 & 0.53 & 0.65 \\
+		\hline
+	\end{tabular}
+	\caption{Amplitudes relatives des harmoniques pour les deux variantes de rotor spoke}
+	\label{tab:harmoniques_spoke_type1_type2}
+\end{table}
 
 
 
@@ -677,7 +728,7 @@ L'évolution de cet angle est montré sur la figure~\ref{fig:optiangleinitspoke}
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/opti_angle_init_spoke}
-	\caption{}
+	\caption{Couple en fonction de la position du rotor}
 	\label{fig:optiangleinitspoke}
 \end{figure}
 
@@ -707,7 +758,7 @@ Au courant de référence, le couple moyen atteint \(6.41\)~Nm pour le moteur de
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/couple_fct_temps_4cas}
-	\caption{}
+	\caption{Couple en fonction du temps pour différentes topologies}
 	\label{fig:couplefcttemps4cas}
 \end{figure}
 
@@ -795,8 +846,49 @@ La vitesse de base des deux types de moteur sont à 632 tr/min pour le type 1 et
 \newpage
 
 % ---------------------------------------------------------------------------
+\subsubsection{Efficacité}
+
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_1/efficacite_spoke1}
+	\captionof{figure}{Carte du rendement du type 1 dans le plan couple-vitesse pour une densité de courant de 5 A/mm$^2$}
+	\label{fig:efficacitespoke1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/variante_2/efficacite_spoke2}
+	\captionof{figure}{Carte du rendement du type 2 dans le plan couple-vitesse pour une densité de courant de 5 A/mm$^2$}
+	\label{fig:efficacitespoke2}
+\end{minipage}
+
+
+
+\newpage
+
+
+% ---------------------------------------------------------------------------
 \subsubsection{Défluxage}
 
+Les caractéristiques \(J_d-J_q\) illustrées aux figures \ref{fig:mtpvt1} et \ref{fig:mtpvt2} mettent en évidence la saillance des deux variantes de rotor spoke. En effet, la stratégie MTPA conduit dès les faibles niveaux de courant à une composante négative sur l'axe \(d\). Cette évolution se traduit par une trajectoire arrondie dans le plan \(J_d-J_q\), contrairement au moteur de référence dont la caractéristique était plus proche d'une évolution verticale.
+
+Ce comportement s'explique par la contribution du couple de réluctance, plus importante dans une topologie spoke. La commande MTPA exploite alors simultanément le couple lié aux aimants permanents et le couple de réluctance, ce qui nécessite l'injection d'un courant \(J_d\) négatif afin de maximiser le couple produit pour un courant donné.
+
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_spoke_ferrites/MTPV_t1}
+	\captionof{figure}{Caractéristique $J_d-J_q$ avec densité de courant de 10~A/mm$^2$ pour le moteur spoke type 1}
+	\label{fig:mtpvt1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_spoke_ferrites/MTPV_t2}
+	\captionof{figure}{Caractéristique $J_d-J_q$ avec densité de courant de 10~A/mm$^2$ pour moteur spoke type 2}
+	\label{fig:mtpvt2}
+\end{minipage}\\
+
+\newpage
 
 
 % ---------------------------------------------------------------------------
@@ -875,6 +967,117 @@ Selon les mesures effectuées sur les simulations illsutrées sur les figures \r
 	\caption{Induction magnétique dans les aimants du moteur spoke type 2 pour différents points de fonctionnement}
 	\label{fig:inducaimants_points_fonctionnement2}
 \end{figure}
+
+\newpage
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Fiche technique des deux types de moteur spoke}
+
+\begin{table}[H]
+	\centering
+	
+	\begin{tabular}{|l|l|c|c|c|}
+		\hline
+		\multicolumn{5}{|c|}{\textbf{Paramètres physiques}} \\
+		\hline
+		\textbf{Symbole} & \textbf{Grandeur} & \textbf{Unité} & \textbf{Type 1} & \textbf{Type 2} \\
+		\hline
+		$\phi_{st,ext}$ & Diamètre externe du stator & mm & 125 & 125 \\
+		$\phi_{st,int}$ & Diamètre interne du stator & mm & 73 & 73 \\
+		$\phi_{rot,ext}$ & Diamètre externe du rotor & mm & 71 & 71 \\
+		$\phi_{rot,int}$ & Diamètre interne du rotor & mm & 21 & 21 \\
+		$L_{act}$ & Longueur active du paquet de tôles & mm & 40 & 40 \\
+		$p$ & Nombre de paires de pôles & -- & 5 & 5 \\
+		$m$ & Nombre de phases & -- & 3 & 3 \\
+		$m_{tot}$ & Masse totale & kg &  &  \\
+		$m_{sta}$ & Masse stator & kg &  &  \\
+		$m_{rot}$ & Masse rotor & kg &  &  \\
+		$m_{aim}$ & Masse des aimants & kg &  &  \\
+		$J$ & Moment d'inertie du rotor & g·m$^2$ &  &  \\
+		$T_r$ & Couple de détente pic & mNm & 31.6 & 40.0 \\
+		\hline
+		
+		\multicolumn{5}{|c|}{\textbf{Performances en régime permanent}} \\
+		\hline
+		$I_{ref}$ & Courant de référence ($J = 5A/mm^2$) & A & 5.65 & 5.65 \\
+		$\Omega_b$ & Vitesse de base & rpm & 632 & 603 \\
+		$\Omega_{\max}$ & Vitesse maximale & rpm & 1057 & 948 \\
+		$P_b$ & Puissance à $\Omega_b$ & W &  &  \\
+		$P_{\Omega_{\max}}$ & Puissance à $\Omega_{\max}$ & W &  &  \\
+		$T_b$ & Couple méc. à $\Omega_b$ & Nm & 2.813 & 3.153 \\
+		$T_{\Omega_{\max}}$ & Couple méc. à $\Omega_{\max}$ & Nm &  &  \\
+		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ à $\Omega_b$ & mH &  &  \\
+		\hline
+		
+		\multicolumn{5}{|c|}{\textbf{Performances en régime transitoire court}} \\
+		\hline
+		$I_{\max}$ & Courant max ($J = 10A/mm^2$)& A & 11.3 & 11.3 \\
+		$\Omega_b$ & Vitesse de base & rpm & 391 & 387 \\
+		$\Omega_{\max}$ & Vitesse maximale & rpm & 2000 & 2000 \\
+		$P_b$ & Puissance à $\Omega_b$ & W &  &  \\
+		$P_{\Omega_{\max}}$ & Puissance à $\Omega_{\max}$ & W &  &  \\
+		$T_b$ & Couple méc. à $\Omega_b$ & Nm &  &  \\
+		$T_{\Omega_{\max}}$ & Couple méc. à $\Omega_{\max}$ & Nm & 0.923 & 1.048 \\
+		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ à $\Omega_b$ & mH &  &  \\
+		\hline
+		
+		\multicolumn{5}{|c|}{\textbf{Constantes du moteur}} \\
+		\hline
+		$K_T$ & Constante de couple à 20°C & Nm/A &  &  \\
+		$K_u$ & Constante de tension induite à 20°C & mV/(rad/s) &  &  \\
+		$K_m$ & Constante du moteur à 20°C & Nm/$\sqrt{\mathrm{W}}$ &  &  \\
+		\hline
+		
+		\multicolumn{5}{|c|}{\textbf{Paramètres électriques}} \\
+		\hline
+		$U_{DC}$ & Tension nominale du bus DC & V & 48 & 48 \\
+		$R_{ph,20^\circ C}$ & Résistance de phase à 20°C & $\Omega$ & 0.425 & 0.425 \\
+		%$R_{ph,130^\circ C}$ & Résistance de phase à 130°C & $\Omega$ &  &  \\
+		%$t_e$ & Constante de temps électrique & ms &  &  \\
+		\hline
+	\end{tabular}
+	\caption{Fiche technique des moteurs de types 1 et 2}
+	\label{tab:parametres_moteurs}
+\end{table}
+
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Supplément}
+
+Moteur plus long
+
+
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Conclusion}
+
+
+
+\newpage
+
+
+
+
+% ---------------------------------------------------------------------------
+\subsection{Variante à rotor spoke avec aimants en MnBi}
+
+Les sources étant limités ...
+
+
+
+\newpage
+
+
+
+
+% ---------------------------------------------------------------------------
+\subsection{Variante à rotor XXXX}
+
+variante à définir. Analyser simplement
+
 
 \newpage
 

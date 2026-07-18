@@ -3,108 +3,326 @@
 
 # Your project log file has become too 
 # large and it is unsafe to open in Flux.
-# It has been archived as C:\Users\ricch\Desktop\TB\simus\mot_spoke\mot_spoke_v6.8.FLU\persistent\Jython_log\Project_PyFlux_Log_27.py.
+# It has been archived as C:\Users\ricch\Desktop\TB\simus\mot_spoke\mot_spoke_v6.8.FLU\persistent\Jython_log\Project_PyFlux_Log_28.py.
 # If needed, consider opening it in a high 
 # performance dedicated editor.
 
-#! Thu Jul 16 14:38:58 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.8.FLU')
+#! Fri Jul 17 15:45:15 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.8.FLU')
 
-startMacroTransaction()
-Scenario['TEST_DEFLUX_2000RPM'].addPilot(pilot=MonoValue(parameter=VariationParameter['CURRENT'],
-                                                         value=5.65))
-endMacroTransaction()
+cleanInvalidPaths()
 
-startMacroTransaction()
-Scenario['TEST_DEFLUX_2000RPM'].addPilot(pilot=MonoValue(parameter=VariationParameter['POS_INI'],
-                                                         value=-26.5))
-Scenario['TEST_DEFLUX_2000RPM'].addPilot(pilot=MonoValue(parameter=VariationParameter['SPEED'],
-                                                         value=608.0))
-endMacroTransaction()
+PathStraightLine2PTS(name='Path_4',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['14.2', 'Atan2d(3.5,14.2)']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.6', 'Atan2d(3.5,32.6)']))
 
-startMacroTransaction()
-Scenario['TEST_DEFLUX_2000RPM'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                           intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                         maxValue=1.0E-4,
-                                                                                         stepNumber=10)])
-endMacroTransaction()
 
-startMacroTransaction()
-Scenario['TEST_DEFLUX_2000RPM'].name='INDUCTION_A_OMEGA_B_IREF'
-endMacroTransaction()
+lastInstance = CompoundPath(name='DEMAG_3',
+             paths=[Path['PATH_4']],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
 
-Scenario['INDUCTION_A_OMEGA_B_IREF'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.8.FLU')
+cleanInvalidPaths()
 
-Scenario['INDUCTION_A_OMEGA_B_IREF'].deleteAllResults()
+CompoundPath['COMPOUNDPATH_1','DEMAG_3','DEMAG_1'].delete()
+PathStraightLine2PTS(name='Path_1',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=50),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['14', '0']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.5', '0']))
 
-startMacroTransaction()
-Scenario['INDUCTION_A_OMEGA_B_IREF'].pilots['SPEED']=MonoValue(parameter=VariationParameter['SPEED'],
-                                                               value=603.0)
-endMacroTransaction()
 
-Scenario['INDUCTION_A_OMEGA_B_IREF'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.8.FLU')
+lastInstance = CompoundPath(name='demag_1',
+             paths=[Path['PATH_1']],
+             mechanicalSet=MechanicalSet['ROTOR'],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
+
+cleanInvalidPaths()
 
 saveProject()
 
-result = Scenario['TEST_DEFLUX_1500RPM'].clone(name='TEST_DEFLUX_2000RPM')
+PathStraightLine2PTS(name='PATH_3',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['14.2', 'Atan2D(3,14)']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.6', 'Atan2d(3,32.6)']))
+
+
+lastInstance = CompoundPath(name='DEMAG_2',
+             paths=[Path['PATH_3']],
+             mechanicalSet=MechanicalSet['ROTOR'],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
+
+cleanInvalidPaths()
+
+saveProject()
+
+cleanInvalidPaths()
+
+cleanInvalidPaths()
+
+saveProject()
+
+#! Sat Jul 18 16:22:16 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.8.FLU')
+
+PathStraightLine2PTS(name='Path_4',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['14.2', 'Atan2d(-3,14)']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.7', 'Atan2d(-3,32.7)']))
+
+
+cleanInvalidPaths()
+
+cleanInvalidPaths()
+
+CompoundPath['DEMAG_2'].delete()
+CompoundPath['DEMAG_1'].delete()
+PathStraightLine2PTS(name='Path_1',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['14.2', 'Atan2d(-3,14)']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.7', 'Atan2d(-3,32.7)']))
+
+
+lastInstance = CompoundPath(name='DEMAG_3',
+             paths=[Path['PATH_1']],
+             mechanicalSet=MechanicalSet['ROTOR'],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
+
+cleanInvalidPaths()
+
+CompoundPath['DEMAG_3'].name='DEMAG_5'
+
+
+cleanInvalidPaths()
+
+PathStraightLine2PTS(name='PATH_3',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['14.2', 'Atan2d(3,14)']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.7', 'Atan2d(3,32.7)']))
+
+
+lastInstance = CompoundPath(name='DEMAG_1',
+             paths=[Path['PATH_3']],
+             mechanicalSet=MechanicalSet['ROTOR'],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
+
+cleanInvalidPaths()
+
+PathStraightLine2PTS(name='PATH_4',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['14.2', '0']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.7', '0']))
+
+
+cleanInvalidPaths()
+
+PathStraightLine2PTS(name='Path_4',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['13.9', '0']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.6', '0']))
+
+
+lastInstance = CompoundPath(name='DEMAG_3',
+             paths=[Path['PATH_4']],
+             mechanicalSet=MechanicalSet['ROTOR'],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
+
+cleanInvalidPaths()
+
+saveProject()
+
+#! Sat Jul 18 17:33:05 CEST 2026 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.8.FLU')
+
+displayIsovalues()
+
+displayIsovalues()
+
+cleanInvalidPaths()
+
+PathStraightLine2PTS(name='Path_5',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['13.98', 'atan2d(1.5,14)']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.62', 'atan2d(1.5,32.7)']))
+
+
+lastInstance = CompoundPath(name='DEMAG_2',
+             paths=[Path['PATH_5']],
+             mechanicalSet=MechanicalSet['ROTOR'],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
+
+cleanInvalidPaths()
+
+cleanInvalidPaths()
+
+PathStraightLine2PTS(name='PATH_6',
+                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
+                     regionFace='MAGNET_1',
+                     color=Color['White'],
+                     visibility=Visibility['VISIBLE'],
+                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                          uvw=['13.98', 'atan2d(-1.5,14)']),
+                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
+                                        uvw=['32.65', 'atan2d(-1.5,32.7)']))
+
+
+lastInstance = CompoundPath(name='DEMAG_4',
+             paths=[Path['PATH_6']],
+             mechanicalSet=MechanicalSet['ROTOR'],
+             color=Color['Turquoise'],
+             visibility=Visibility['VISIBLE'])
+
+cleanInvalidPaths()
+
+cleanInvalidPaths()
+
+saveProject()
+
+SpatialCurve(name='Demag1',
+             compoundPath=CompoundPath['DEMAG_1'],
+             formula=['B*N'])
+
+SpatialCurve(name='Demag2',
+             compoundPath=CompoundPath['DEMAG_2'],
+             formula=['B*N'])
+
+SpatialCurve(name='demag3',
+             compoundPath=CompoundPath['DEMAG_3'],
+             formula=['B*N'])
+
+SpatialCurve(name='demag4',
+             compoundPath=CompoundPath['DEMAG_4'],
+             formula=['B*N'])
+
+SpatialCurve(name='demag5',
+             compoundPath=CompoundPath['DEMAG_5'],
+             formula=['B*N'])
+
+lastInstance = Grid2DRectangularXY(name='Grid2D_1',
+                    coordSys=CoordSys['ROTOR'],
+                    visibility=Visibility['VISIBLE'],
+                    color=Color['Turquoise'],
+                    origin=['0',
+                            '0'],
+                    alongX=['10',
+                            '10',
+                            '10'],
+                    alongY=['10',
+                            '10',
+                            '10'],
+                    mechanicalSet=MechanicalSet['ROTOR'])
+
+Grid2D['GRID2D_1'].origin=['0',
+                           '10']
+
 
 startMacroTransaction()
-Scenario['TEST_DEFLUX_2000RPM'].addPilot(pilot=MonoValue(parameter=VariationParameter['CURRENT'],
-                                                         value=11.3))
-Scenario['TEST_DEFLUX_2000RPM'].addPilot(pilot=MonoValue(parameter=VariationParameter['POS_INI'],
-                                                         value=-37.7))
-Scenario['TEST_DEFLUX_2000RPM'].addPilot(pilot=MonoValue(parameter=VariationParameter['SPEED'],
-                                                         value=2000.0))
-Scenario['TEST_DEFLUX_2000RPM'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                           intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                         maxValue=0.001,
-                                                                                         stepNumber=10)])
+Grid2D['GRID2D_1'] = Grid2DAnnular(name='GRID2D_1',
+                                   coordSys=CoordSys['ROTOR'],
+                                   visibility=Visibility['VISIBLE'],
+                                   color=Color['Turquoise'],
+                                   origin=['0',
+                                           '0'],
+                                   radius=['10',
+                                           '15',
+                                           '10'],
+                                   theta=['20',
+                                          '25',
+                                          '5'],
+                                   mechanicalSet=MechanicalSet['ROTOR'])
 endMacroTransaction()
 
-Scenario['TEST_DEFLUX_2000RPM'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.8.FLU')
+Grid2DAnnular['GRID2D_1'].setVisible()
 
-Scenario['TEST_DEFLUX_2000RPM'].continueToSolve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.8.FLU',
-                                                option='IterateOnNonConvergentSteps')
+Grid2D['GRID2D_1'].color=Color['Brown']
 
-selectCurrentStep(activeScenario=Scenario['TENSION_INDUITE_MOUVEMENT'],
-                  parameterValue=['CURRENT=0.0',
-                                  'POS_INI=0.0',
-                                  'SPEED=600.0',
-                                  'TIME=0.0'])
 
-lastInstance = GroupRegionFace(name='Groupspatial_4',
-                regionface=[RegionFace['MAGNET_7'],
-                            RegionFace['MAGNET_8'],
-                            RegionFace['MAGNET_9'],
-                            RegionFace['MAGNET_10'],
-                            RegionFace['MAGNET_1'],
-                            RegionFace['MAGNET_2'],
-                            RegionFace['MAGNET_3'],
-                            RegionFace['MAGNET_4'],
-                            RegionFace['MAGNET_5'],
-                            RegionFace['MAGNET_6']])
+Grid2D['GRID2D_1'].origin=['0',
+                           '10']
 
-lastInstance = IsovalueSpatialGroup(name='ISOVAL_4',
-                     formula='B',
-                     forceVisibility='yes',
-                     smoothValues='yes',
-                     group=[Groupspatial['GROUPSPATIAL_4']])
 
-printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\mot_spoke_ferrites\variante_2\induc_aimants_0A_600rpm.png',width=1000,height=1000)
-selectCurrentStep(activeScenario=Scenario['INDUCTION_A_OMEGA_B_IREF'],
-                  parameterValue=['CURRENT=5.65',
-                                  'POS_INI=-26.5',
-                                  'SPEED=603.0',
-                                  'TIME=0.0'])
+Grid2DAnnular['GRID2D_1'].delete()
+ParametrizedSpatialPathCurve3D(name='ParametrizedSpatialPathCurve3D_1',
+                               compoundPath=CompoundPath['DEMAG_1'],
+                               evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
+                                                                                           currentValue=0.0),
+                                                                         SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
+                                                                                           currentValue=0.0),
+                                                                         SetParameterFixed(paramEvol=VariationParameter['SPEED'],
+                                                                                           currentValue=600.0),
+                                                                         SetParameterXVariable(paramEvol=VariationParameter['TIME'],
+                                                                                               limitMin=0.0,
+                                                                                               limitMax=0.03)]),
+                               formula=['B*N'])
 
-printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\mot_spoke_ferrites\variante_2\induc_aimants_5.65A_603rpm.png',width=1500,height=1500)
 selectCurrentStep(activeScenario=Scenario['TEST_DEFLUX_2000RPM'],
                   parameterValue=['CURRENT=11.3',
                                   'POS_INI=-37.7',
                                   'SPEED=2000.0',
                                   'TIME=0.0'])
 
-printGraphicToFile(fileName='C:\Users\ricch\Desktop\TB\simus\pics\mot_spoke_ferrites\variante_2\induc_aimants_11.3A_2000rpm.png',width=1000,height=1000)
-saveProject()
+ParametrizedSpatialPathCurve3D(name='ParametrizedSpatialPathCurve3D_2',
+                               compoundPath=CompoundPath['DEMAG_1'],
+                               evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
+                                                                                           currentValue=11.3),
+                                                                         SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
+                                                                                           currentValue=-37.7),
+                                                                         SetParameterFixed(paramEvol=VariationParameter['SPEED'],
+                                                                                           currentValue=2000.0),
+                                                                         SetParameterXVariable(paramEvol=VariationParameter['TIME'],
+                                                                                               limitMin=0.0,
+                                                                                               limitMax=0.001)]),
+                               formula=['B*N'])
+
+result = PointPropagated[428].computePointDistance(point=[Point[438]])
 
 saveProject()
 

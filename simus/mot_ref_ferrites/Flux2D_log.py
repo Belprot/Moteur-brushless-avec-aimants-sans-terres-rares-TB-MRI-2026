@@ -1,44 +1,31 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/mot_ref_ferrites_thickmag_9mm_v1.FLU')
+loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/mot_ref_ferrites_thickmag_9mm_nonlinear_v1.FLU')
 
-Scenario(name='Couple_IREF_600RPM')
+lastInstance = GroupRegionFace(name='Groupspatial_1',
+                regionface=[RegionFace['MAGNET_10'],
+                            RegionFace['MAGNET_9'],
+                            RegionFace['MAGNET_8'],
+                            RegionFace['MAGNET_7'],
+                            RegionFace['MAGNET_6'],
+                            RegionFace['MAGNET_5'],
+                            RegionFace['MAGNET_4'],
+                            RegionFace['MAGNET_3'],
+                            RegionFace['MAGNET_2'],
+                            RegionFace['MAGNET_1']])
 
-startMacroTransaction()
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_2',
+                     formula='BRMIN_6',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['GROUPSPATIAL_1']])
 
-Scenario['Couple_IREF_600RPM'].addPilot(pilot=MultiValues(parameter=VariationParameter['TIME'],
-                                                          intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                        maxValue=0.02,
-                                                                                        stepNumber=101)]))
+selectCurrentStep(activeScenario=Scenario['TEST_DEMAG'],
+                  parameterValue=['CURRENT=28.25',
+                                  'POS_INI=-19.5',
+                                  'SPEED=2000.0',
+                                  'TIME=2.4E-4'])
 
-Scenario['Couple_IREF_600RPM'].addPilot(pilot=MonoValue(parameter=VariationParameter['CURRENT'],
-                                                        value=5.65))
-
-Scenario['Couple_IREF_600RPM'].addPilot(pilot=MonoValue(parameter=VariationParameter['POS_INI'],
-                                                        value=-3.0))
-
-Scenario['Couple_IREF_600RPM'].addPilot(pilot=MonoValue(parameter=VariationParameter['SPEED'],
-                                                        value=600.0))
-
-endMacroTransaction()
-
-Scenario['Couple_IREF_600RPM'].printConfiguration(mode=-1)
-
-Scenario['COUPLE_IREF_600RPM'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_ferrites/mot_ref_ferrites_thickmag_9mm_v1.FLU')
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
-                                                                             currentValue=5.65),
-                                                           SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
-                                                                             currentValue=-3.0),
-                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
-                                                                             currentValue=600.0),
-                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.02)]),
-                 formula=['TorqueElecMag(ROTOR)'])
-
-saveProject()
-
+DemagnetizationRatio['DEMAGNETIZATION_1','DEMAGNETIZATION_2','DEMAGNETIZATION_3'].delete()
 closeProject()
 
 exit()
