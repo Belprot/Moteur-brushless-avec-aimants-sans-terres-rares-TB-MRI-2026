@@ -2559,8 +2559,9 @@
     <bcf:citekey order="168" intorder="1">Zhu2025</bcf:citekey>
     <bcf:citekey order="169" intorder="1">Zhu2025</bcf:citekey>
     <bcf:citekey order="170" intorder="1">Zhu2025</bcf:citekey>
-    <bcf:citekey order="171" intorder="1">Flux2D2018</bcf:citekey>
-    <bcf:citekey order="172" intorder="1">VegaFeCrCo</bcf:citekey>
+    <bcf:citekey order="171" intorder="1">lebreton2026aimants</bcf:citekey>
+    <bcf:citekey order="172" intorder="1">Flux2D2018</bcf:citekey>
+    <bcf:citekey order="173" intorder="1">VegaFeCrCo</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">

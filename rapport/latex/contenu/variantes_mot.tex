@@ -7,7 +7,7 @@ Pour chacune des variantes, les performances électromagnétiques sont analysée
 
 
 % ---------------------------------------------------------------------------
-\subsection{Variante sans dysprosium}
+\subsection{Variante du moteur de référence sans dysprosium}
 
 Cette variante a pour objectif d'évaluer la possibilité de supprimer le dysprosium des aimants NdFeB en compensant la diminution de la coercivité par une augmentation du volume des aimants. L'hypothèse retenue est une température maximale de fonctionnement des aimants de \(80^\circ\)C. Dans le cas du moteur de référence, cette température impose l'utilisation d'aimants de classe N35SH afin de garantir une marge suffisante vis-à-vis de la démagnétisation irréversible.
 
@@ -266,7 +266,7 @@ Par ailleurs, l'étude de la démagnétisation met en évidence que les points d
 
 
 % ---------------------------------------------------------------------------
-\subsection{Variante avec grand volume de ferrites}
+\subsection{Variante aimants en surface avec grand volume de ferrites}
 
 La variante présentée dans la section \ref{sec:var_ref_ferrites} n'étant pas viable, une nouvelle approche est étudiée en conservant la même géométrie du moteur tout en augmentant le volume des aimants en ferrite. Cette variante est illustrée à la figure \ref{fig:vuemoteurrefferritesthickmag}. L'épaisseur des aimants est portée à 9~mm afin d'augmenter le flux magnétique produit et, par conséquent, les performances électromagnétiques de la machine tout en faisant monter le point de fonctionnement.
 
@@ -1163,6 +1163,38 @@ La zone rouge représente le domaine critique dans lequel l'induction ne doit pa
 	\label{tab:parametres_moteurs}
 \end{table}
 
+
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/couple_vitesse_MTPA_SPOKE}
+	\captionof{figure}{Couple en fonction de la vitesse sans défluxage}
+	\label{fig:couplevitessemtpaspokedatasheet}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/couple_vitesse_MTPV_SPOKE}
+	\captionof{figure}{Couple en fonction de la vitesse avec défluxage}
+	\label{fig:couplevitessemtpvspokedatasheet}
+\end{minipage}\\
+
+\vspace*{1cm}
+
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=0.75\linewidth]{../../simus/pics/mot_spoke_ferrites/PlanV2_1}
+	\captionof{figure}{Plan du moteur vue en coupe}
+	\label{fig:planv21}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/PlanV2_2}
+	\captionof{figure}{Plan du moteur vue de côté et vue isométrique}
+	\label{fig:planv22}
+\end{minipage}
+
+
 \newpage
 
 % ---------------------------------------------------------------------------
@@ -1257,24 +1289,25 @@ En revanche, le fonctionnement en régime de défluxage est plus favorable pour 
 
 
 % ---------------------------------------------------------------------------
-\subsection{Variante à rotor spoke avec aimants en MnBi}
+\subsection{Variante à rotor spoke avec aimants en Sm-Fe-N}
 
-Les sources étant limités ...
+Les résultats obtenus au cours de ce travail mettent en évidence les limites associées à la suppression complète des terres rares dans les aimants permanents. En particulier, malgré leur faible coût et leur bonne résistance à la corrosion, les ferrites ne permettent pas de remplacer de manière générale les aimants NdFeB, notamment en raison de leurs performances magnétiques plus faibles et de leur sensibilité à la démagnétisation dans certaines conditions de fonctionnement.
+
+L’étude de variantes utilisant des matériaux sans terres rares, tels que le nitrure de fer Fe$_{16}$N$_2$ ou le MnBi, aurait également présenté un intérêt important. Cependant, les données techniques actuellement disponibles pour ces matériaux restent insuffisantes, en particulier concernant les courbes de désaimantation et l’évolution des propriétés magnétiques avec la température. Dans ces conditions, leur intégration dans un modèle de moteur ne permettrait pas de garantir une simulation suffisamment représentative du comportement physique réel.
+
+Pour cette raison, une dernière variante à aimants en surface utilisant des aimants samarium-fer-azote, notés SmFeN, est étudiée dans cette section. Bien que le samarium appartienne à la famille des terres rares, son utilisation présente un intérêt particulier. Comme indiqué à la section~\ref{sec:SmFeN}, le samarium est actuellement disponible en excédent, car il est extrait comme coproduit lors du traitement d’autres terres rares et peut, en l’absence de débouchés suffisants, être stocké.
+
+L’article de Le Breton \cite{lebreton2026aimants}, publié le 10 juillet 2026, présente les SmFeN comme une nouvelle génération d’aimants permanents particulièrement prometteuse. Ces matériaux possèdent une aimantation élevée, comparable à celle des NdFeB, ainsi qu’une meilleure stabilité thermique et une bonne résistance à la corrosion. Leur température de Curie plus élevée limite également la dégradation de leurs propriétés magnétiques lorsque la température augmente. De plus, leur composition ne nécessite ni néodyme ni dysprosium, ce qui permet de réduire la dépendance à ces éléments critiques.
 
 
 
-\newpage
-
-
-
-
-% ---------------------------------------------------------------------------
-\subsection{Variante à rotor XXXX}
-
-variante à définir. Analyser simplement
 
 
 \newpage
+
+
+
+
 
 
 

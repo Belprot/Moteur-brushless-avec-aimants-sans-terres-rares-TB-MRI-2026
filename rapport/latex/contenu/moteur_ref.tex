@@ -16,7 +16,7 @@ Enfin, le comportement de la machine en fonctionnement moteur est étudié à tr
 
 
 
-%\newpage
+\newpage
 
 % --------------------------------------------------------------------------- 
 \subsection{Design et simulation du modèle sur Flux2D}
@@ -28,7 +28,7 @@ Le moteur présente un diamètre extérieur de 125 mm ainsi qu’une longueur ax
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.65\linewidth]{../../simus/pics/Topologie_ref_annote}
+	\includegraphics[width=0.8\linewidth]{../../simus/pics/Topologie_ref_annote}
 	\caption{Moteur de référence modélisé sur Flux2D}
 	\label{fig:topologieref}
 \end{figure}
@@ -241,6 +241,7 @@ La longueur de cuivre d'une phase est donc:
 La résistance de phase à d'autres températures se calcule donc comme suite, en prenant comme coefficient de température de la résistivité du cuivre $\alpha_{cu}$ de 0.004 1/K.
 \begin{equation}
 	R_{ph,T\degres C} = R_{ph,20\degres C} \cdot (1+\alpha_{cu} \cdot \Delta T)
+	\label{eq:res_temp}
 \end{equation}
 où:\\[2mm]
 \begin{tabular}{l l l}
@@ -251,7 +252,7 @@ où:\\[2mm]
 
 À une température de fonctionnement usuelle de \(130^\circ\mathrm{C}\), la résistance de phase atteint :
 \[
-R_{ph,130^\circ\mathrm{C}} = 442~\mathrm{m\Omega}.
+R_{ph,130^\circ\mathrm{C}} = 612~\mathrm{m\Omega}.
 \]
 
 La densité de courant $J_{ref}$ définie est de 5 A/mm$^2$. Le courant de référence est ainsi obtenu avec la relation suivante:
@@ -387,7 +388,8 @@ Les différentes matériaux utilisés dans ce moteur de référence et leurs car
 \newpage
 
 % --------------------------------------------------------------------------- 
-\subsubsection{Maillage}
+\subsubsection{Maillage du domaine}
+
 Le maillage du domaine a été réalisé de manière à obtenir une forte densité d'éléments et de nœuds dans les zones d’intérêt afin d’assurer une grande précision des calculs et de permettre une analyse correcte des résultats. Les régions particulièrement raffinées sont l’entrefer ainsi que l’extrémité des dents.
 
 À l’inverse, les zones présentant un maillage moins fin correspondent principalement aux régions de vide, telles que le centre du rotor et l’extérieur du moteur (boîte infinie). Ce choix permet de réduire le temps de simulation, puisqu’un maillage plus fin augmente significativement le temps nécessaire aux calculs. De plus, ces régions présentent peu d’intérêt pour l’analyse des performances du moteur, car elles ne fournissent pas d’informations pertinentes.
@@ -1060,7 +1062,6 @@ L'équation de la tension dans une phase du moteur s'écrit :
 Où $\Psi (t)$ correspond au flux totalisé instantané en [Wb].\\
 
 Le flux magnétique total de la machine résulte de la contribution des aimants permanents ainsi que des courants statoriques. Afin de prendre en compte l'anisotropie magnétique du rotor, le flux est décomposé selon les axes $d$ et $q$.
-\newpage
 
 
 Le flux total peut être exprimé comme la somme de trois contributions:
@@ -1741,19 +1742,107 @@ Les pertes fer illustrées sur les figures \ref{fig:torquevsspeedstatironlossesj
 	\label{fig:torquevsspeedstatironlossesj25amm2}
 \end{minipage}
 
-\newpage
-
-
 
 
 % ---------------------------------------------------------------------------
 \subsection{Influence de la température sur les performances}
 
-Dans cette section, seul les variations de performances sont étudiés, sans analyse de démagnétisation.
+Cette section étudie uniquement l’influence de la température sur les performances du moteur. Les risques de démagnétisation irréversible des aimants ne sont pas analysés ici.
 
+Le moteur est équipé d’aimants NdFeB de grade N35H, sélectionnés afin de supporter les champs démagnétisants associés au défluxage lorsque la température des aimants atteint \(60\,^\circ\mathrm{C}\).
 
+La température des aimants est supposée inférieure à celle du bobinage. En effet, les aimants ne sont pas en contact direct avec les enroulements et les échanges thermiques s’effectuent principalement par conduction à travers la structure, par convection et par rayonnement. De plus, la rotation du rotor favorise légèrement son refroidissement.\\
 
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{../../simus/pics/mot_ref/temp_N35H}
+	\caption{Résumé des propriétés thermiques des aimants Nd-Fe-B de grade N35H
+		(source : \href{https://www.arnoldmagnetics.com}{Arnold Magnetic Technologies})}
+	\label{fig:tempn35h}
+\end{figure}
 
+L’application de l’équation~\ref{eq:br_temp} aux températures de
+\(-20\,^\circ\mathrm{C}\) et \(60\,^\circ\mathrm{C}\) donne :
+
+\begin{equation*}
+	B_r(-20\,^\circ\mathrm{C}) = 1.23\,\mathrm{T}
+	\qquad
+	B_r(60\,^\circ\mathrm{C}) = 1.11\,\mathrm{T}
+\end{equation*}
+
+En première approximation, la constante de couple \(K_T\) et la constante de tension \(K_u\) sont considérées comme proportionnelles à l’induction rémanente \(B_r\). Leur évolution avec la température est donc calculée à partir des relations suivantes :
+
+\begin{equation}
+	K_T(T)
+	=
+	K_T(20\,^\circ\mathrm{C})
+	\frac{B_r(T)}{B_r(20\,^\circ\mathrm{C})}
+	\label{eq:kt_temp}
+\end{equation}
+
+\begin{equation}
+	K_u(T)
+	=
+	K_u(20\,^\circ\mathrm{C})
+	\frac{B_r(T)}{B_r(20\,^\circ\mathrm{C})}
+	\label{eq:ku_temp}
+\end{equation}
+
+La résistance du bobinage est calculée à l’aide de l’équation~\ref{eq:res_temp}. Les valeurs obtenues aux températures considérées sont :
+
+\begin{equation*}
+	R(-20\,^\circ\mathrm{C}) = 0.357\,\Omega
+	\qquad
+	R(100\,^\circ\mathrm{C}) = 0.561\,\Omega
+\end{equation*}
+
+La constante moteur \(K_m\), qui tient compte à la fois de la constante de couple et de la résistance du bobinage, est déterminée par :
+
+\begin{equation}
+	K_m(T)=\frac{K_T(T)}{\sqrt{R(T)}}
+	\label{eq:km_temp}
+\end{equation}
+
+Le tableau~\ref{tab:conditions_thermiques} présente la synthèse des températures considérées et des paramètres calculés. Par rapport aux conditions ambiantes, la constante de couple augmente d’environ \(5.2\,\%\) à froid et diminue d’environ \(5.2\,\%\) à chaud. La constante moteur est davantage affectée à chaud en raison de l’augmentation simultanée de la résistance du bobinage.\\
+
+\begin{table}[H]
+	\centering
+	\begin{tabular}{|l|c|c|c|c|}
+		\hline
+		\textbf{Paramètre} &
+		\textbf{Unité} &
+		\textbf{Température ambiante} &
+		\textbf{À froid} &
+		\textbf{À chaud} \\
+		\hline
+		Température des aimants, \(T_{\mathrm{aim}}\)
+		& \(^{\circ}\mathrm{C}\)
+		& 20 & -20 & 60 \\
+		
+		Température du bobinage, \(T_{\mathrm{bob}}\)
+		& \(^{\circ}\mathrm{C}\)
+		& 20 & -20 & 100 \\
+		\hline
+		Constante de couple, \(K_T\)
+		& \(\mathrm{N{\cdot}m/A}\)
+		& 1.104 & 1.161 & 1.047 \\
+		
+		Constante de tension, \(K_u\)
+		& \(\mathrm{mV/(rad/s)}\)
+		& 382.6 & 402.2 & 363.0 \\
+		
+		Constante moteur, \(K_m\)
+		& \(\mathrm{N{\cdot}m/\sqrt{W}}\)
+		& 1.01 & 1.157 & 0.836 \\
+		
+		Résistance du bobinage, \(R\)
+		& \(\Omega\)
+		& 0.425 & 0.357 & 0.561 \\
+		\hline
+	\end{tabular}
+	\caption{Influence de la température sur les paramètres du moteur}
+	\label{tab:conditions_thermiques}
+\end{table}
 
 \newpage
 
@@ -1849,25 +1938,24 @@ Les principaux paramètres électromécaniques du moteur sont regroupés dans la
 \end{minipage}\\
 
 
+\vspace*{1cm}
 
-\begin{figure}[H]
+\begin{minipage}[t]{0.49\textwidth}
 	\centering
-	\includegraphics[width=0.7\linewidth]{../../simus/pics/mot_ref/moteur_ref_plan}
-	\caption{Plan du moteur vue de face}
+	\includegraphics[width=0.75\linewidth]{../../simus/pics/mot_ref/moteur_ref_plan}
+	\captionof{figure}{Plan du moteur type 2 vue en coupe}
 	\label{fig:moteurrefplan}
-\end{figure}
-
-\newpage
-
-
-
-
-
-
-
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref/moteur_ref_plan2}
+	\captionof{figure}{Plan du moteur type 2 vue de côté et vue isométrique}
+	\label{fig:moteurrefplan2}
+\end{minipage}
 
 
-
+\clearpage
 
 
 

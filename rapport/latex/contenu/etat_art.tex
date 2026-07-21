@@ -112,6 +112,7 @@ L’optimisation du point de fonctionnement consiste ainsi à choisir un couple 
 Les performances des aimants permanents sont influencées par la température et par la position du point de fonctionnement sur la caractéristique $B(H)$. Pour les aimants de type NdFeB et SmCo, lorsque la température augmente, l’induction rémanente $B_r$ diminue de manière quasi linéaire selon la relation :
 \begin{equation}
 	B_r = B_{r(20^\circ\mathrm{C})} \cdot  [1 + K_{Br} \cdot (T - 20)]
+	\label{eq:br_temp}
 \end{equation}
 où $K_{Br}$ est un coefficient négatif caractérisant la diminution de l’aimantation rémanente avec la température.
 
@@ -489,7 +490,8 @@ Le tableau présenté à la figure \ref{fig:ferritestdk} regroupe plusieurs cara
 
 
 % ----------------------------------------------------------
-\subsubsection{Aimant à base de samarium-fer-azote Sm$_2$Fe$_{17}$N$_3$}
+\subsubsection{Aimant à base de samarium-fer-azote Sm$_2$Fe$_{17}$N$_3$}\label{sec:SmFeN}
+
 Les aimants à base de samarium-fer-azote constituent une alternative crédible aux aimants NdFeB. Bien qu’ils ne soient pas totalement exempts de terres rares, ils utilisent principalement le samarium, un élément relativement plus abondant et actuellement en fort excédent sur le marché des terres rares, au même titre que le cérium et l’yttrium, contrairement au néodyme ou au dysprosium \cite{Saito2025}.
 
 La phase Sm$_2$Fe$_{17}$N$_3$ présente des propriétés intrinsèques particulièrement intéressantes. Elle possède une magnétisation de saturation d’environ $1{,}5$~T, comparable à celle des NdFeB, ainsi qu’une anisotropie magnétocristalline élevée pouvant atteindre $8{,}6$~MJ/m$^3$, ce qui est même supérieur à celle des NdFeB \cite{Saito2025}. Sa température de Curie est également élevée, de l’ordre de $740$ à $750$~K, ce qui lui confère un bon potentiel pour des applications à température modérée à élevée \cite{Saito2025}. 
