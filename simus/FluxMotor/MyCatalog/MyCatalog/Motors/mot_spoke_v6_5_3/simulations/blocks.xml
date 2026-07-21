@@ -1,6 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <blocks>
   <version>2025.0.0</version>
+  <CHAR_MODEL_MAPS_BlockSmPm3CharModelMotMapsResult>
+    <testName>CHAR_MODEL_MAPS</testName>
+    <uuid>10197a95-e578-42ce-82c0-5fa5261f11c6</uuid>
+    <class>com.altair.fluxmotor.motorcommon.test.block.smPm3.characterisation.model.BlockSmPm3CharModelMotMapsResult</class>
+    <valid>true</valid>
+    <parentsUuid>
+      <BlockMechanicalLossComputation>6a98e0d5-25df-424f-91bf-335523082798</BlockMechanicalLossComputation>
+      <PosInitResult>b2a09554-bd0c-46d9-9e9f-bebbf194f8c0</PosInitResult>
+      <BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings>a850945c-b26b-43f5-8499-09c31af17eb9</BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings>
+      <BlockPhaseWindingCharacCompSmPm>bef6636a-01e8-4dd4-8b9c-98de91ada554</BlockPhaseWindingCharacCompSmPm>
+      <BlockSmPmFlux2dMagnetCharacteristicComputationFromSettingsTempRange>e98b114f-c3c5-4481-86e3-ce293838d9ef</BlockSmPmFlux2dMagnetCharacteristicComputationFromSettingsTempRange>
+      <BlockSmPm3IdIqPreComputation>4965912d-8fb7-4929-843b-e00118959af9</BlockSmPm3IdIqPreComputation>
+      <BlockSmPm3CharMotorModelMapsAllQuadrants>c926f71b-0238-424f-b21d-ab66bdf0fe8b</BlockSmPm3CharMotorModelMapsAllQuadrants>
+    </parentsUuid>
+    <outputsUuid />
+    <inputsUuid>
+      <csEndWindingResistance>53dee966-47ec-4e7e-98fc-7d803913c511</csEndWindingResistance>
+      <design>cca18766-907e-4a82-aa71-9f9a0b1ab84d</design>
+      <endWindingResistance>12084867-95c5-4320-8d02-5ed9e8ba2319</endWindingResistance>
+      <initialRotorPosition>8b106428-48bd-4f40-9f7c-db60712180e3</initialRotorPosition>
+      <jouleLossCurrentMap>e9b1d4e3-0ba7-475a-89c5-858dd1eb4919</jouleLossCurrentMap>
+      <lineResistance>472425a7-2783-4e28-aa1c-49ee68ac2035</lineResistance>
+      <magnetCoercivities>64abbb3e-80a3-48cd-af7b-404dc2f889e3</magnetCoercivities>
+      <magnetMaterialName>fce86929-34ee-43eb-b391-826a8d1f9ae2</magnetMaterialName>
+      <magnetPartNames>340c4441-df77-4860-86e3-0134e8c6c09e</magnetPartNames>
+      <magnetReferenceTemperature>3bc8e3b1-c642-4dbd-bf52-019a5de2a438</magnetReferenceTemperature>
+      <magnetRelativePermeabilities>fb595892-19b5-42bd-a72e-f2f4bcf22eb6</magnetRelativePermeabilities>
+      <magnetRemanences>6018d325-b2fd-4575-ac96-1e8f9eafe097</magnetRemanences>
+      <magnetTmagCoercivities>5bdef959-e184-4d15-af85-d211fd871505</magnetTmagCoercivities>
+      <magnetTmagRelativePermeabilities>894e06ad-c92f-415b-a028-5ce867a89058</magnetTmagRelativePermeabilities>
+      <magnetTmagRemanences>3f1203f9-632c-4d6a-ac84-b1189a4722df</magnetTmagRemanences>
+      <magnetTmaxCoercivities>64abbb3e-80a3-48cd-af7b-404dc2f889e3</magnetTmaxCoercivities>
+      <magnetTmaxRelativePermeabilities>fb595892-19b5-42bd-a72e-f2f4bcf22eb6</magnetTmaxRelativePermeabilities>
+      <magnetTmaxRemanences>6018d325-b2fd-4575-ac96-1e8f9eafe097</magnetTmaxRemanences>
+      <magnetTminCoercivities>64abbb3e-80a3-48cd-af7b-404dc2f889e3</magnetTminCoercivities>
+      <magnetTminRelativePermeabilities>fb595892-19b5-42bd-a72e-f2f4bcf22eb6</magnetTminRelativePermeabilities>
+      <magnetTminRemanences>6018d325-b2fd-4575-ac96-1e8f9eafe097</magnetTminRemanences>
+      <maximumRmsCurrentDensity>a8ec284d-a135-48dc-b91d-409b5ba41a2f</maximumRmsCurrentDensity>
+      <maximumRmsLineCurrent>c41989d1-ead3-4a7f-901f-76fdd23362ee</maximumRmsLineCurrent>
+      <mechanicalLossCurve>d182cd09-0a9c-4646-9ba2-53f45730e58f</mechanicalLossCurve>
+      <mechanicalLossCurveRawData>f0f75043-a311-44c4-a78d-1cea34dae856</mechanicalLossCurveRawData>
+      <ocsEndWindingResistance>13704b11-ef1a-4e64-8702-84981ae05977</ocsEndWindingResistance>
+      <phaseResistance>2c8b1954-bba2-4e74-adb1-919da2d59ca6</phaseResistance>
+      <resistanceFactor>8105aee4-1a8c-4759-a063-7e78140d70d3</resistanceFactor>
+      <rotorIronLossCurrentSpeedCurve5d>d9685cff-cfa4-49dd-b8e5-5518556c8dc2</rotorIronLossCurrentSpeedCurve5d>
+      <statorIronLossCurrentSpeedCurve5d>f382aea0-0fe1-44dc-b5aa-f26fadc81ee3</statorIronLossCurrentSpeedCurve5d>
+      <straightPartResistance>00f012de-b3cf-4484-aef5-5e7adf67e357</straightPartResistance>
+      <windingConnexionType>0dc40bad-5401-4264-bb27-3101cdce68c7</windingConnexionType>
+      <windingTemperature>5240c4ae-a5b3-43ca-bfa2-b2ed8bf3c498</windingTemperature>
+    </inputsUuid>
+    <inputListUuid />
+    <outputListUuid />
+    <settingInputsUuid />
+  </CHAR_MODEL_MAPS_BlockSmPm3CharModelMotMapsResult>
   <CHAR_OPENCIRCUIT_BACKEMF_BlockSmPm3Flux2dBackEmfResult>
     <testName>CHAR_OPENCIRCUIT_BACKEMF</testName>
     <uuid>5919570b-1d00-4061-8683-401a927888ca</uuid>
@@ -85,21 +139,7 @@
     <uuid>c87a1fcb-4b38-4307-bb96-5d71b6c119f3</uuid>
     <class>com.altair.fluxmotor.motorcommon.test.block.smPm3.performanceMapping.BlockSmPm3PerformanceMappingEfficiencyMapResult</class>
     <valid>true</valid>
-    <parentsUuid>
-      <BlockPhaseWindingCharacCompPerformanceMappingThermal>8a36d6ec-3d7e-434d-8d54-0cac6626dae3</BlockPhaseWindingCharacCompPerformanceMappingThermal>
-      <BlockMechanicalLossComputation>c54e2867-c367-4253-b502-eaececed7e37</BlockMechanicalLossComputation>
-      <BlockSmPm3PerformanceMappingEfficiencyMapThermalComputation>98cf7c43-f9b8-449e-a4ff-935d12c4dbce</BlockSmPm3PerformanceMappingEfficiencyMapThermalComputation>
-      <PosInitResult>8873031a-c808-4310-badd-25c8b07d411f</PosInitResult>
-      <BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings>c56eeebc-3e1d-4cf9-86f4-e0a8bf638567</BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings>
-      <BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleThermalInterpolations>74e7b980-b971-4ddc-861e-8f4ede196093</BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleThermalInterpolations>
-      <BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleThermalTransientComputation>4a21ffa0-ae12-4c13-b751-af61bdbcf962</BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleThermalTransientComputation>
-      <BlockPhaseWindingCharacCompSmPm>c416c6ea-8d04-4f14-bb82-62d3623d3f2b</BlockPhaseWindingCharacCompSmPm>
-      <BlockSmPm3PerformanceMappingEfficiencyMapComputation>5e7e1957-e7e2-47ba-bab5-e531ec32b96a</BlockSmPm3PerformanceMappingEfficiencyMapComputation>
-      <BlockJoulelLossComputation>4e04ba6e-e75a-4ad8-a19e-3051a468cb77</BlockJoulelLossComputation>
-      <BlockPowerElectronicsVoltageComputation>c19434e6-7afd-4507-82e7-2cdbaf2c9eb5</BlockPowerElectronicsVoltageComputation>
-      <BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleComputation>6a155adf-0fea-4403-9e5e-a5ea4274c2d8</BlockSmPm3PerformanceMappingEfficiencyMapDutyCycleComputation>
-      <BlockSmPm3IdIqPreComputation>fb378b96-ecde-4e44-8d91-a38220616bd3</BlockSmPm3IdIqPreComputation>
-    </parentsUuid>
+    <parentsUuid />
     <outputsUuid>
       <basicAbsorbedPowerSystem>d041308c-f20c-4a0d-b577-bbf1fe05b403</basicAbsorbedPowerSystem>
       <basicEfficiencyMachine>2bbe4be5-eb6e-4030-9342-66d0047b0f9d</basicEfficiencyMachine>

@@ -163,53 +163,53 @@
   </CHAR_DATASHEET_MOTOR_BlockSmPm3Flux2dDataSheetResult>
   <CHAR_MODEL_MAPS_BlockSmPm3CharModelMotMapsResult>
     <testName>CHAR_MODEL_MAPS</testName>
-    <uuid>046bf491-c245-44eb-b4dd-46119e5ea41c</uuid>
+    <uuid>0a8ada0b-01cf-4ca9-88d1-ac81eb203540</uuid>
     <class>com.altair.fluxmotor.motorcommon.test.block.smPm3.characterisation.model.BlockSmPm3CharModelMotMapsResult</class>
     <valid>true</valid>
     <parentsUuid>
-      <PosInitResult>06852742-0b5e-4e78-9df4-880e59ab13f4</PosInitResult>
-      <BlockSmPm3IdIqPreComputation>6d20834d-da5c-49a9-b4d3-63e28347a446</BlockSmPm3IdIqPreComputation>
-      <BlockSmPmFlux2dMagnetCharacteristicComputationFromSettingsTempRange>e2958972-edaa-4ba3-bfa8-727a588999f3</BlockSmPmFlux2dMagnetCharacteristicComputationFromSettingsTempRange>
-      <BlockMechanicalLossComputation>2cd2de10-2f21-48c3-a4df-36721a70797d</BlockMechanicalLossComputation>
-      <BlockSmPm3CharMotorModelMapsAllQuadrants>7723fa25-e881-446b-9ca6-5dbd2da5af29</BlockSmPm3CharMotorModelMapsAllQuadrants>
-      <BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings>47c73618-f3d8-42df-8682-8f3c71818ede</BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings>
-      <BlockPhaseWindingCharacCompSmPm>e4003fa3-2f4d-452e-a56a-25eb395aba6a</BlockPhaseWindingCharacCompSmPm>
+      <BlockSmPmFlux2dMagnetCharacteristicComputationFromSettingsTempRange>b0902889-ceec-4a39-9bf0-ccdda83c5155</BlockSmPmFlux2dMagnetCharacteristicComputationFromSettingsTempRange>
+      <PosInitResult>9b2f2da5-fb9f-43d0-9f39-31a21714b8a7</PosInitResult>
+      <BlockSmPm3CharMotorModelMapsAllQuadrants>44a94348-28ff-43cf-abbf-8fe6c5151b5c</BlockSmPm3CharMotorModelMapsAllQuadrants>
+      <BlockMechanicalLossComputation>f8d66eb1-ef08-4fa3-96bb-a9b69eb13cc6</BlockMechanicalLossComputation>
+      <BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings>605e66bb-8e5b-4e30-8f36-cb8520f83c9b</BlockSmPmFlux2dMagnetCharacteristicComputationFromSettings>
+      <BlockPhaseWindingCharacCompSmPm>e077bc77-81ee-47b0-bd4e-623519b43624</BlockPhaseWindingCharacCompSmPm>
+      <BlockSmPm3IdIqPreComputation>a58c492e-4162-43bc-a956-d391472cf1aa</BlockSmPm3IdIqPreComputation>
     </parentsUuid>
     <outputsUuid />
     <inputsUuid>
-      <csEndWindingResistance>6195ba15-4522-41ff-9bf5-eb034f65894e</csEndWindingResistance>
-      <design>5157bdb0-552f-4bda-b1bf-cfd344e3373f</design>
-      <endWindingResistance>d7319f12-8cee-4722-a48d-1c6c36b778c4</endWindingResistance>
-      <initialRotorPosition>cd13a354-65bd-4c4f-b4a8-008739a645ba</initialRotorPosition>
-      <jouleLossCurrentMap>2a601165-5416-483d-b5ab-fb6adfcd9929</jouleLossCurrentMap>
-      <lineResistance>acc2b018-d306-43bd-b62b-039a258de100</lineResistance>
-      <magnetCoercivities>778ca3c3-ad1e-45a1-bf24-872696635145</magnetCoercivities>
-      <magnetMaterialName>7b494f81-0af2-4467-84a8-02d465e84ba4</magnetMaterialName>
-      <magnetPartNames>88184e5d-2f42-4e56-a276-03188e9da55f</magnetPartNames>
-      <magnetReferenceTemperature>b538a37b-6a12-4b0d-b594-1415012f2b79</magnetReferenceTemperature>
-      <magnetRelativePermeabilities>a2f90b0c-1108-4bf7-babb-ee316cb422c4</magnetRelativePermeabilities>
-      <magnetRemanences>85c2d5ef-c697-4e48-91bc-793ff26c91aa</magnetRemanences>
-      <magnetTmagCoercivities>2569eb4f-c891-4714-ba25-87e710002918</magnetTmagCoercivities>
-      <magnetTmagRelativePermeabilities>f90ce0b9-04dd-4731-b645-3df943ef8b27</magnetTmagRelativePermeabilities>
-      <magnetTmagRemanences>09de1da7-30e4-4fc7-8838-99598f15a655</magnetTmagRemanences>
-      <magnetTmaxCoercivities>778ca3c3-ad1e-45a1-bf24-872696635145</magnetTmaxCoercivities>
-      <magnetTmaxRelativePermeabilities>a2f90b0c-1108-4bf7-babb-ee316cb422c4</magnetTmaxRelativePermeabilities>
-      <magnetTmaxRemanences>85c2d5ef-c697-4e48-91bc-793ff26c91aa</magnetTmaxRemanences>
-      <magnetTminCoercivities>778ca3c3-ad1e-45a1-bf24-872696635145</magnetTminCoercivities>
-      <magnetTminRelativePermeabilities>a2f90b0c-1108-4bf7-babb-ee316cb422c4</magnetTminRelativePermeabilities>
-      <magnetTminRemanences>85c2d5ef-c697-4e48-91bc-793ff26c91aa</magnetTminRemanences>
-      <maximumRmsCurrentDensity>f230565a-cb1a-4eaf-8680-9ab49b23a9c2</maximumRmsCurrentDensity>
-      <maximumRmsLineCurrent>8e9722fc-78ab-4231-bc2f-22054863a9d3</maximumRmsLineCurrent>
-      <mechanicalLossCurve>218e0867-e92b-452e-8c3f-b8f7ba9a0b96</mechanicalLossCurve>
-      <mechanicalLossCurveRawData>6d5b92d9-52c6-44ad-9433-a1bbe6194537</mechanicalLossCurveRawData>
-      <ocsEndWindingResistance>7f4c1fd3-d2c1-4407-8fc7-8f4a281fa647</ocsEndWindingResistance>
-      <phaseResistance>aabf0031-2524-499d-96bb-84a21075d0dc</phaseResistance>
-      <resistanceFactor>feb8b9f4-7184-453f-a42e-49fcac1d1cea</resistanceFactor>
-      <rotorIronLossCurrentSpeedCurve5d>2ed01ef6-555a-49fe-abe9-fc96c45b5f57</rotorIronLossCurrentSpeedCurve5d>
-      <statorIronLossCurrentSpeedCurve5d>95eb8ef9-9e00-41ec-bab4-2591bd68085e</statorIronLossCurrentSpeedCurve5d>
-      <straightPartResistance>def27110-37ba-4e61-8d16-ff56ff2b0aad</straightPartResistance>
-      <windingConnexionType>0ed05ae5-2e7e-4737-b914-9ab187770c2a</windingConnexionType>
-      <windingTemperature>0fd97c4e-c990-47e8-bb48-bc6247816c84</windingTemperature>
+      <csEndWindingResistance>e441771e-8216-41da-820a-a4c058c8ca5b</csEndWindingResistance>
+      <design>23b97be3-8944-422f-807a-08001ad5ff82</design>
+      <endWindingResistance>7b4c10e5-1107-43d2-a979-01fa06c7b861</endWindingResistance>
+      <initialRotorPosition>64e52d00-a65d-45f7-8ab7-39434db65450</initialRotorPosition>
+      <jouleLossCurrentMap>baa3db90-6639-4004-b3f1-998d5ad23943</jouleLossCurrentMap>
+      <lineResistance>d1393f39-5b75-4072-86a9-26b3e205ec30</lineResistance>
+      <magnetCoercivities>d9dd4c93-7c62-4aa4-b946-8842a5aba004</magnetCoercivities>
+      <magnetMaterialName>b4243ee4-2535-4fde-a489-73941e593174</magnetMaterialName>
+      <magnetPartNames>127ab2a5-6c17-46f0-8a76-5bc113f47013</magnetPartNames>
+      <magnetReferenceTemperature>4cffaf5d-12d0-4e87-b39d-7dcac30f2ab0</magnetReferenceTemperature>
+      <magnetRelativePermeabilities>f3e520b7-c755-4ace-beb6-7d2965623b60</magnetRelativePermeabilities>
+      <magnetRemanences>2acd56cf-5dbe-4b17-8b98-7de4ea66d194</magnetRemanences>
+      <magnetTmagCoercivities>c9b0f852-e0e7-4027-8a6a-dc0c0aba3bce</magnetTmagCoercivities>
+      <magnetTmagRelativePermeabilities>1bbe2670-7a95-40e9-8b01-5de2ca833374</magnetTmagRelativePermeabilities>
+      <magnetTmagRemanences>f0195cea-6228-42bc-a0f2-336d91d55081</magnetTmagRemanences>
+      <magnetTmaxCoercivities>d9dd4c93-7c62-4aa4-b946-8842a5aba004</magnetTmaxCoercivities>
+      <magnetTmaxRelativePermeabilities>f3e520b7-c755-4ace-beb6-7d2965623b60</magnetTmaxRelativePermeabilities>
+      <magnetTmaxRemanences>2acd56cf-5dbe-4b17-8b98-7de4ea66d194</magnetTmaxRemanences>
+      <magnetTminCoercivities>d9dd4c93-7c62-4aa4-b946-8842a5aba004</magnetTminCoercivities>
+      <magnetTminRelativePermeabilities>f3e520b7-c755-4ace-beb6-7d2965623b60</magnetTminRelativePermeabilities>
+      <magnetTminRemanences>2acd56cf-5dbe-4b17-8b98-7de4ea66d194</magnetTminRemanences>
+      <maximumRmsCurrentDensity>9a06f5a8-43fb-47ea-b777-b38ee3d2df7e</maximumRmsCurrentDensity>
+      <maximumRmsLineCurrent>dd6e8dda-3b63-4973-b0fa-3c00183e3e61</maximumRmsLineCurrent>
+      <mechanicalLossCurve>2abc23c2-9643-4efb-b86d-2dcf7d64978f</mechanicalLossCurve>
+      <mechanicalLossCurveRawData>7f5e1c3f-7639-4cbe-923c-b9a8519e17d9</mechanicalLossCurveRawData>
+      <ocsEndWindingResistance>4c7a9183-6497-4493-ba7d-fc7148673de2</ocsEndWindingResistance>
+      <phaseResistance>3c165a9a-e7fc-4cf5-b5ac-b6bd2822eaad</phaseResistance>
+      <resistanceFactor>5f74c1f7-08b5-42cd-aa5b-6533b1bde6df</resistanceFactor>
+      <rotorIronLossCurrentSpeedCurve5d>a8fa02b0-62b9-48ba-b11a-7ec623b22536</rotorIronLossCurrentSpeedCurve5d>
+      <statorIronLossCurrentSpeedCurve5d>c34bd1d2-4f8e-4cfd-9ea3-1fcdd2ca566e</statorIronLossCurrentSpeedCurve5d>
+      <straightPartResistance>388b19f7-46ab-4839-b830-62d790bbe0d7</straightPartResistance>
+      <windingConnexionType>d4f722a2-60b7-4dcf-a99d-24f147ff4cef</windingConnexionType>
+      <windingTemperature>00926e8f-65f8-4fbd-817b-371343e53002</windingTemperature>
     </inputsUuid>
     <inputListUuid />
     <outputListUuid />

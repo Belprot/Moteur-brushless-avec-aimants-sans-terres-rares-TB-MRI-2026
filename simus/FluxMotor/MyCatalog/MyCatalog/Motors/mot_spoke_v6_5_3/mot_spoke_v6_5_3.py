@@ -761,3 +761,11 @@ smPmIr3V250.saveMotor()
 #ricch
 materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
 #smPmIr3V250.openMotor(catalogName="MyCatalog",motorName="mot_spoke_v6_5_3")
+#2026/07/19 15:05:55 CEST
+#ricch
+materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
+#smPmIr3V250.openMotor(catalogName="MyCatalog",motorName="mot_spoke_v6_5_3")
+smPmIr3V250.runTest(testType="CHAR_MODEL_MAPS")
+smPmIr3V250.changeCharModelMapsParameter(maximumCurrentDensity=1.0E7)
+smPmIr3V250.runTest(testType="CHAR_MODEL_MAPS")
+smPmIr3V250.saveMotor()

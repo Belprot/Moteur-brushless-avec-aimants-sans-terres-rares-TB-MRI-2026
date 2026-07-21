@@ -45,19 +45,7 @@
   </REPORT_REPORT_EXPORT_STORAGE_FOLDER>
   <report_REPORT_NODE>
     <type>FmIoReportNodeType</type>
-    <uuid>e5c84e66-495d-44de-b972-2474a9df5b3c</uuid>
-    <parentKey>report</parentKey>
-    <ioName>REPORT_NODE</ioName>
-    <label>I-U</label>
-    <tooltip>Current-Voltage</tooltip>
-    <scriptLabel>CHAR_DATASHEET_MOTOR</scriptLabel>
-    <resultName>INPUT_REPORT_TREE_TEST</resultName>
-    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeApiClass>
-    <typeApiName>CHAR_DATASHEET_MOTOR</typeApiName>
-  </report_REPORT_NODE>
-  <report_REPORT_NODE>
-    <type>FmIoReportNodeType</type>
-    <uuid>ee606c38-afb7-42f2-8b93-d9590e706031</uuid>
+    <uuid>89c01721-42c6-42c4-961c-fa9260eaa4dc</uuid>
     <parentKey>report</parentKey>
     <ioName>REPORT_NODE</ioName>
     <label>Maps</label>
@@ -69,19 +57,19 @@
   </report_REPORT_NODE>
   <report_REPORT_NODE>
     <type>FmIoReportNodeType</type>
-    <uuid>ef9257f1-f193-4da2-89d5-2b8a1960057a</uuid>
+    <uuid>8ea19e71-421d-4690-ac6a-478802efd38d</uuid>
     <parentKey>report</parentKey>
     <ioName>REPORT_NODE</ioName>
-    <label>Cogging</label>
-    <tooltip>Cogging torque</tooltip>
-    <scriptLabel>CHAR_OPENCIRCUIT_COGGING</scriptLabel>
+    <label>I-U</label>
+    <tooltip>Current-Voltage</tooltip>
+    <scriptLabel>CHAR_DATASHEET_MOTOR</scriptLabel>
     <resultName>INPUT_REPORT_TREE_TEST</resultName>
     <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeApiClass>
-    <typeApiName>CHAR_OPENCIRCUIT_COGGING</typeApiName>
+    <typeApiName>CHAR_DATASHEET_MOTOR</typeApiName>
   </report_REPORT_NODE>
   <report_REPORT_NODE>
     <type>FmIoReportNodeType</type>
-    <uuid>f2af20b1-0fa0-4365-96e0-de4e36824358</uuid>
+    <uuid>a7ffd61e-0dfa-4dcf-8faa-559d512dcacd</uuid>
     <parentKey>report</parentKey>
     <ioName>REPORT_NODE</ioName>
     <label>Eff. map</label>
@@ -90,17 +78,5 @@
     <resultName>INPUT_REPORT_TREE_TEST</resultName>
     <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeApiClass>
     <typeApiName>STAT_SINEWAVE_TORQUESPEED</typeApiName>
-  </report_REPORT_NODE>
-  <report_REPORT_NODE>
-    <type>FmIoReportNodeType</type>
-    <uuid>febf72b3-a69d-43ab-a5c2-051c9e17adc1</uuid>
-    <parentKey>report</parentKey>
-    <ioName>REPORT_NODE</ioName>
-    <label>Back emf</label>
-    <tooltip>Back emf</tooltip>
-    <scriptLabel>CHAR_OPENCIRCUIT_BACKEMF</scriptLabel>
-    <resultName>INPUT_REPORT_TREE_TEST</resultName>
-    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeApiClass>
-    <typeApiName>CHAR_OPENCIRCUIT_BACKEMF</typeApiName>
   </report_REPORT_NODE>
 </ios>

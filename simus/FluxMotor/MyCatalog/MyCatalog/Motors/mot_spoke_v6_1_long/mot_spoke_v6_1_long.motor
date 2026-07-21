@@ -1,7 +1,7 @@
 # -*- coding: UTF-8 -*-
 # BEGIN_OF_ENCODED_SECTION
 
-# Archive produced by jlc.util.reflect.JythonFormatter (Thu Jul 16 19:29:25 CEST 2026)
+# Archive produced by jlc.util.reflect.JythonFormatter (Tue Jul 21 17:17:38 CEST 2026)
 
 import jlc
 execfile(jlc.config.JlcSystemProperties.getJlcResources('imports.py'))
@@ -9,7 +9,7 @@ execfile(jlc.config.JlcSystemProperties.getJlcResources('imports.py'))
 JLC_DATA_VERSION= JlcVersion('Motor', 'MOTOR_V2025-00-00', '', [
    JlcVersion('Got', 'GOT_V2004-06-04', '', [], 'GOT_V2024-09-04')], 'MOTOR_V2025-00-00')
 JLC_DATA_WRITER='ricch'
-JLC_DATA_WRITING='Thu Jul 16 19:29:25 CEST 2026'
+JLC_DATA_WRITING='Tue Jul 21 17:17:38 CEST 2026'
 execfile(jlc.config.JlcSystemProperties.getJlcResources('upgrades.py'))
 
  

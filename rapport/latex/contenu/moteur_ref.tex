@@ -161,7 +161,7 @@ Le moteur étant inspiré d’une machine synchrone existante, certains paramèt
 
 Le facteur de bobinage a été déterminé à l’aide d’une application \emph{Matlab} développée à la HEIG-VD. L’outil permet d’obtenir une valeur du facteur de bobinage fondamental : ${}^{1}k_{w} = 0.933 $
 
-La figure~\ref{fig:facteurbobinage} présente le diagramme associé au facteur de bobinage calculé.
+La figure~\ref{fig:facteurbobinage} présente le diagramme associé au facteur de bobinage calculé.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -170,7 +170,7 @@ La figure~\ref{fig:facteurbobinage} présente le diagramme associé au facteur d
 	\label{fig:facteurbobinage}
 \end{figure}
 
-L’application génère également une représentation de la topologie des enroulements statoriques, illustrée à la figure~\ref{fig:windingstator}.
+L’application génère également une représentation de la topologie des enroulements statoriques, illustrée à la figure~\ref{fig:windingstator}.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -856,7 +856,7 @@ où \(T_{em}\) est le couple électromagnétique développé et et \(P_{cu}\) le
 En introduisant la constante de couple \(K_T\) ainsi que la résistance de phase \(R_{ph}\), la constante du moteur peut également s'écrire :
 
 \begin{equation}
-	K_{m} = \frac{K_{T}}{\sqrt{3\,R_{ph,20^\circ}}}
+	K_{m} = \frac{K_{T}}{\sqrt{3\,R_{ph,20^\circ C}}}
 	\label{eq:Km}
 \end{equation}
 
@@ -900,7 +900,7 @@ La figure~\ref{fig:inductionaimants} présente la répartition de l'induction ma
 
 L'analyse consiste alors à vérifier que ce point de fonctionnement reste suffisamment éloigné du coude de la courbe de désaimantation \(B(H)\), associé à l'apparition d'une démagnétisation irréversible. La figure~\ref{fig:N35Hcontrolzoom} permet de comparer l'induction minimale obtenue par simulation avec la courbe de désaimantation du matériau à température élevée.
 
-À l'issue de cette analyse, le grade N35H est retenu comme grade minimal permettant de garantir une marge suffisante vis-à-vis de la démagnétisation dans les conditions étudiées. Les grades compatibles en fonction de la température maximale d'utilisation sont synthétisés dans le tableau~\ref{tab:classeaimants}.
+À l'issue de cette analyse, le grade N35H est retenu comme grade minimal permettant de garantir une marge suffisante vis-à-vis de la démagnétisation dans les conditions étudiées. Les grades compatibles en fonction de la température maximale d'utilisation sont synthétisés dans le tableau~\ref{tab:classeaimants}.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1040,9 +1040,14 @@ Cette représentation permet de contrôler indépendamment le flux et le couple,
 Le comportement de la machine est notamment influencé par la saillance magnétique, définie par le rapport entre les inductances selon les axes $d$ et $q$ :
 \begin{equation}
 	\xi = \frac{L_d}{L_q}
+	\label{eq:saillance}
 \end{equation}
 
-Lorsque $\xi = 1$, la machine est dite non saillante, ce qui correspond typiquement aux machines à aimants en surface, pour lesquelles $L_d \approx L_q$. Lorsque $\xi > 1$, la machine présente une saillance directe, caractéristique des structures à aimants enterrés. Enfin, lorsque $\xi < 1$, la machine est dite à saillance inverse, situation plus rare mais pouvant apparaître selon certaines topologies spécifiques.
+Lorsque \(\xi = 1\), la machine est dite non saillante, ce qui correspond typiquement aux machines à aimants montés en surface, pour lesquelles \(L_d \approx L_q\).
+
+Lorsque \(\xi < 1\), l'inductance suivant l'axe \(q\) est supérieure à celle suivant l'axe \(d\), soit \(L_q > L_d\). Ce comportement est fréquent dans les machines à aimants enterrés et permet de produire une composante de couple de réluctance.
+
+À l'inverse, lorsque \(\xi > 1\), l'inductance suivant l'axe \(d\) est supérieure à celle suivant l'axe \(q\), soit \(L_d > L_q\). Cette configuration, parfois qualifiée de saillance inverse, peut apparaître dans certaines topologies particulières.
 
 
 % ---------------------------------------------------------------------------
@@ -1374,7 +1379,8 @@ Les trois tracés sont positionnés respectivement sur la partie extérieure, au
 
 Il convient toutefois de préciser que la direction d'aimantation n'est pas strictement radiale. Cette approximation a cependant une influence limitée sur les résultats. À l'extrémité de l'aimant, l'écart maximal lié à cette hypothèse est estimé à environ \(4\,\%\), selon :
 \[
-\left(1-\cos(16.25^\circ)\right)\cdot 100 \approx 4\,\%.
+	\varepsilon_{\max}
+	= \left(1-\cos(16.25^\circ)\right)\cdot 100 \approx 4\,\%.
 \]
 Cette erreur reste suffisamment faible pour que la méthode soit considérée comme pertinente dans le cadre de l'analyse de la démagnétisation.\\
 
@@ -1530,17 +1536,15 @@ Les classes d'aimants retenues dans ce contexte sont présentées dans le tablea
 
 
 
-
-
 % ---------------------------------------------------------------------------
 \paragraph{Points de fonctionnement}
-Les simulations réalisées avec FluxMotor ont permis de générer différents graphes illustrant les performances du moteur. Ces résultats sont présentés sur les figures associées.
+Les simulations réalisées avec FluxMotor ont permis de générer différents graphes illustrant les performances du moteur. Ces résultats, résultant d'une commande MTPV, sont présentés sur les figures associées.
 
 Il est important de noter que dans le logiciel FluxMotor, le courant est noté $J$ et non $I$, d'où les notations $J_d$ et $J_q$ utilisées sur les figures.
 
 Les éléments présentés dans la figure \ref{fig:caractjdjqj5amm2}, située plus loin, sont décomposés en quatre sous-graphes, chacun représentant une famille de données distincte. Cette séparation facilite l’interprétation des résultats en lien avec la théorie développée précédemment.
 
-La figure \ref{fig:caractjdjqisotorqj5amm2} illustre les isovaleurs du couple électromagnétique. Dans ce cas, ces lignes sont quasi horizontales, ce qui reflète une machine à faible saillance, avec $L_d \approx L_q$.
+La figure \ref{fig:caractjdjqisotorqj5amm2} illustre les isovaleurs du couple électromagnétique. Dans ce cas, ces lignes sont quasi horizontales, ce qui reflète une machine à faible saillance, avec $L_d \approx L_q$. En effet la saillance obtenue avec la formule \ref{eq:saillance} donne $\xi = 0.94$.
 
 La figure \ref{fig:caractjdjqisocurrj5amm2} présente les isovaleurs du courant, sous forme de cercles centrés à l’origine. Le rayon maximal correspond au courant statorique maximal, soit 5.65 A dans ce cas.\\
 
@@ -1576,7 +1580,11 @@ Enfin, la figure \ref{fig:caractjdjqworkpointj5amm2} montre les points de foncti
 	\label{fig:caractjdjqworkpointj5amm2}
 \end{minipage}\\
 
-Les graphes des figures \ref{fig:caractjdjqj5amm2} et \ref{fig:caractjdjqj25amm2} illustrent le plan $J_d$--$J_q$ du moteur avec la commande MTPV décrite précédemment pour une densité de courant de 5 A/mm$^2$ et 25 A/mm$^2$. Les points de fonctionnement ont plus d'intérêt à être lu sur ce graphe car illustrent en tout point le fonctionnement du moteur. \\
+Les graphes des figures \ref{fig:caractjdjqj5amm2} et \ref{fig:caractjdjqj25amm2} illustrent le plan $J_d$--$J_q$ du moteur avec la commande MTPV décrite précédemment pour une densité de courant de 5 A/mm$^2$ et 25 A/mm$^2$. Les points de fonctionnement ont plus d'intérêt à être lu sur ce graphe car illustrent en tout point le fonctionnement du moteur. 
+
+Pour une densité de courant de \(5~\mathrm{A/mm^2}\), la première partie de la trajectoire de commande représentée à droite de la figure~\ref{fig:caractjdjqj5amm2} est pratiquement verticale. Ce comportement traduit une faible saillance magnétique. Le calcul confirme cette observation, avec un rapport de saillance égal à \(0.94\), donc proche de l'unité.
+
+Comme indiqué précédemment, des lignes d'isocouple presque horizontales dans le plan \(J_d-J_q\) caractérisent également un comportement faiblement saillant, le couple dépendant alors principalement de la composante \(I_q\). En revanche, à la densité de courant maximale, présentée à la figure~\ref{fig:caractjdjqj25amm2}, les lignes d'isocouple présentent certaines ondulations. Ces déformations peuvent notamment s'expliquer par la saturation locale du circuit magnétique et par d'autres phénomènes magnétiques non linéaire à fort courant.
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1591,7 +1599,6 @@ Les graphes des figures \ref{fig:caractjdjqj5amm2} et \ref{fig:caractjdjqj25amm2
 	\captionof{figure}{Iso-courant, iso-couple, iso-voltage, points de fonctionnement dans le plan $J_d-J_q$ avec densité de courant de 25 A/mm$^2$}
 	\label{fig:caractjdjqj25amm2}
 \end{minipage}
-\newpage
 
 
 
@@ -1652,7 +1659,7 @@ L'évolution du courant \(I_q\) suit un comportement différent, illustré sur l
 	\label{fig:torquevsspeedcurrentjqj25amm2}
 \end{minipage}
 
-Les deux cartes de rendement (figures \ref{fig:torquevsspeedefficiencyj5amm2} et \ref{fig:torquevsspeedefficiencyj25amm2}) mettent en évidence les différentes zones de fonctionnement du moteur ainsi que leur niveau d'efficacité énergétique. La zone la plus favorable se situe autour d'une vitesse de \(450\) tr/min et d'un couple de \(3\) Nm, pour lesquels un rendement maximal d'environ \(88\,\%\) peut être atteint.
+Les deux cartes de rendement (figures \ref{fig:torquevsspeedefficiencyj5amm2} et \ref{fig:torquevsspeedefficiencyj25amm2}) mettent en évidence les différentes zones de fonctionnement du moteur ainsi que leur niveau d'efficacité énergétique. La zone la plus favorable se situe autour d'une vitesse de \(450\) tr/min et d'un couple de \(3\) Nm, pour lesquels un rendement maximal d'environ \(88\,\%\) peut être atteint.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1670,7 +1677,7 @@ Les deux cartes de rendement (figures \ref{fig:torquevsspeedefficiencyj5amm2} et
 
 L'angle \(\gamma\), intervenant dans l'équation \ref{eq:gamma_couple}, est représenté sur les figures \ref{fig:torquevsspeedphasej5amm2} et \ref{fig:torquevsspeedphasej25amm2}. Sa valeur reste proche de zéro dans la zone de fonctionnement sans défluxage, puis augmente progressivement jusqu'à atteindre environ \(88^\circ\) lorsque le défluxage devient important.
 
-L'évolution de cet angle présente de fortes similitudes avec celle du courant \(I_d\). En effet, la stratégie de défluxage repose sur l'injection d'un courant \(I_d\) négatif, qui modifie l'orientation du courant statorique par rapport à la tension induite. L'augmentation de \(\gamma\) traduit ainsi l'intensification du défluxage et permet d'étendre la plage de vitesse de fonctionnement du moteur au-delà de la vitesse de base.
+L'évolution de cet angle présente de fortes similitudes avec celle du courant \(I_d\). En effet, la stratégie de défluxage repose sur l'injection d'un courant \(I_d\) négatif, qui modifie l'orientation du courant statorique par rapport à la tension induite. L'augmentation de \(\gamma\) traduit ainsi l'intensification du défluxage et permet d'étendre la plage de vitesse de fonctionnement du moteur au-delà de la vitesse de base.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1734,8 +1741,22 @@ Les pertes fer illustrées sur les figures \ref{fig:torquevsspeedstatironlossesj
 	\label{fig:torquevsspeedstatironlossesj25amm2}
 \end{minipage}
 
+\newpage
+
+
+
+
+% ---------------------------------------------------------------------------
+\subsection{Influence de la température sur les performances}
+
+Dans cette section, seul les variations de performances sont étudiés, sans analyse de démagnétisation.
+
+
+
+
 
 \newpage
+
 
 
 
@@ -1775,10 +1796,10 @@ Les principaux paramètres électromécaniques du moteur sont regroupés dans la
 		$I_{ref}$ & Courant de référence ($J = 5A/mm^2$) & A & 5.65 \\
 		$\Omega_b$ & Vitesse de base & rpm & 412 \\
 		$\Omega_{\max}$ & Vitesse maximale & rpm & 720 \\
-		$P_b$ & Puissance à $\Omega_b$ & W & 271 \\
-		$P_{\Omega_{\max}}$ & Puissance à $\Omega_{\max}$ & W & 47 \\
-		$T_b$ & Couple à $\Omega_b$ & Nm & 6.29 \\
-		$T_{\Omega_{\max}}$ & Couple à $\Omega_{\max}$ & Nm & 0.62 \\
+		$P_b$ & Puissance méc. à $\Omega_b$ & W & 271 \\
+		$P_{\Omega_{\max}}$ & Puissance méc. à $\Omega_{\max}$ & W & 47 \\
+		$T_b$ & Couple méc. à $\Omega_b$ & Nm & 6.29 \\
+		$T_{\Omega_{\max}}$ & Couple méc. à $\Omega_{\max}$ & Nm & 0.62 \\
 		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ à $\Omega_b$ & mH & 4.45/4.75 \\
 		\hline
 		
@@ -1787,11 +1808,11 @@ Les principaux paramètres électromécaniques du moteur sont regroupés dans la
 		$I_{\max}$ & Courant max ($J = 25A/mm^2$)& A & 28.25 \\
 		$\Omega_b$ & Vitesse de base & rpm & 175 \\
 		$\Omega_{\max}$ & Vitesse maximale & rpm & 2000 \\
-		$P_b$ & Puissance à $\Omega_b$ & W & 470 \\
-		$P_{\Omega_{\max}}$ & Puissance à $\Omega_{\max}$ & W & 560 \\
-		$T_b$ & Couple à $\Omega_b$ & Nm & 25.65 \\
-		$T_{\Omega_{\max}}$ & Couple à $\Omega_{\max}$ & Nm & 2.69 \\
-		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ à $\Omega_b$ & mH & 3.44/3.56 \\
+		$P_b$ & Puissance méc. à $\Omega_b$ & W & 470 \\
+		$P_{\Omega_{\max}}$ & Puissance méc. à $\Omega_{\max}$ & W & 560 \\
+		$T_b$ & Couple méc. à $\Omega_b$ & Nm & 25.65 \\
+		$T_{\Omega_{\max}}$ & Couple méc. à $\Omega_{\max}$ & Nm & 2.69 \\
+		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ à $\Omega_b$ & mH & 3.40/3.55 \\
 		\hline
 		
 		\multicolumn{4}{|c|}{\textbf{Constantes du moteur}} \\

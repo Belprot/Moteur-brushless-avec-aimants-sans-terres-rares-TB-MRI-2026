@@ -1,147 +1,106 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.8.FLU')
+loadProject('C:/Users/ricch/Desktop/TB/simus/mot_spoke/mot_spoke_v6.5.3.FLU')
 
-PathStraightLine2PTS(name='Path_4',
-                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
-                     regionFace='MAGNET_1',
-                     color=Color['White'],
-                     visibility=Visibility['VISIBLE'],
-                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
-                                          uvw=['14.2', 'Atan2d(-3,14)']),
-                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
-                                        uvw=['32.7', 'Atan2d(-3,32.7)']))
+selectCurrentStep(activeScenario=Scenario['DEFLUX_2000RPM_5AMM2'],
+                  parameterValue=['CURRENT=5.65',
+                                  'POS_INI=-36.0',
+                                  'TIME=0.0'])
 
-
-cleanInvalidPaths()
-
-cleanInvalidPaths()
-
-CompoundPath['DEMAG_2'].delete()
-CompoundPath['DEMAG_1'].delete()
-PathStraightLine2PTS(name='Path_1',
-                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
-                     regionFace='MAGNET_1',
-                     color=Color['White'],
-                     visibility=Visibility['VISIBLE'],
-                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
-                                          uvw=['14.2', 'Atan2d(-3,14)']),
-                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
-                                        uvw=['32.7', 'Atan2d(-3,32.7)']))
-
-
-lastInstance = CompoundPath(name='DEMAG_3',
-             paths=[Path['PATH_1']],
-             mechanicalSet=MechanicalSet['ROTOR'],
-             color=Color['Turquoise'],
-             visibility=Visibility['VISIBLE'])
-
-cleanInvalidPaths()
-
-CompoundPath['DEMAG_3'].name='DEMAG_5'
-
-
-cleanInvalidPaths()
-
-PathStraightLine2PTS(name='PATH_3',
-                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
-                     regionFace='MAGNET_1',
-                     color=Color['White'],
-                     visibility=Visibility['VISIBLE'],
-                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
-                                          uvw=['14.2', 'Atan2d(3,14)']),
-                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
-                                        uvw=['32.7', 'Atan2d(3,32.7)']))
-
-
-lastInstance = CompoundPath(name='DEMAG_1',
-             paths=[Path['PATH_3']],
-             mechanicalSet=MechanicalSet['ROTOR'],
-             color=Color['Turquoise'],
-             visibility=Visibility['VISIBLE'])
-
-cleanInvalidPaths()
-
-PathStraightLine2PTS(name='PATH_4',
-                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
-                     regionFace='MAGNET_1',
-                     color=Color['White'],
-                     visibility=Visibility['VISIBLE'],
-                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
-                                          uvw=['14.2', '0']),
-                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
-                                        uvw=['32.7', '0']))
-
-
-cleanInvalidPaths()
-
-PathStraightLine2PTS(name='Path_4',
-                     pathDiscretization=IntervalPathDiscretization(intervalNumber=100),
-                     regionFace='MAGNET_1',
-                     color=Color['White'],
-                     visibility=Visibility['VISIBLE'],
-                     startPoint=PathPoint(coordSys=CoordSys['ROTOR'],
-                                          uvw=['13.9', '0']),
-                     endPoint=PathPoint(coordSys=CoordSys['ROTOR'],
-                                        uvw=['32.6', '0']))
-
-
-lastInstance = CompoundPath(name='DEMAG_3',
-             paths=[Path['PATH_4']],
-             mechanicalSet=MechanicalSet['ROTOR'],
-             color=Color['Turquoise'],
-             visibility=Visibility['VISIBLE'])
-
-cleanInvalidPaths()
-
-saveProject()
-
-selectCurrentStep(activeScenario=Scenario['TENSION_INDUITE_MOUVEMENT'],
-                  parameterValue=['CURRENT=0.0',
-                                  'POS_INI=0.0',
-                                  'SPEED=600.0',
-                                  'TIME=6.0E-4'])
-
-selectCurrentStep(activeScenario=Scenario['TENSION_INDUITE_MOUVEMENT'],
-                  parameterValue=['CURRENT=0.0',
-                                  'POS_INI=0.0',
-                                  'SPEED=600.0',
-                                  'TIME=0.03'])
-
-selectCurrentStep(activeScenario=Scenario['TENSION_INDUITE_MOUVEMENT'],
-                  parameterValue=['CURRENT=0.0',
-                                  'POS_INI=0.0',
-                                  'SPEED=600.0',
+selectCurrentStep(activeScenario=Scenario['TEST_DEFLUX_2000RPM'],
+                  parameterValue=['CURRENT=11.3',
+                                  'POS_INI=-38.0',
+                                  'SPEED=2000.0',
                                   'TIME=0.0'])
 
 cleanInvalidPaths()
 
-saveProjectAs('mot_spoke_v6.8_demag.FLU')
+displayArrows()
 
-DeleteAllResults(deletePostprocessingResults='yes')
+displayArrows()
 
-CompoundPath['DEMAG_1','DEMAG_5','DEMAG_3'].deleteForce()
-deleteMesh()
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_5',
+                     formula='B',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['1_DOMAIN']])
 
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['ROTOR'],
-                 uvw=['14.2',
-                      'atan2d(3,14.2)'],
-                 nature=Nature['STANDARD'])
+cleanInvalidPaths()
 
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['ROTOR'],
-                 uvw=['14.2',
-                      'Atan2d(-3,14.2)'],
-                 nature=Nature['STANDARD'])
+selectCurrentStep(activeScenario=Scenario['632RPM_5_65A'],
+                  parameterValue=['CURRENT=5.65',
+                                  'SPEED=632.0',
+                                  'POS_INI=-24.0',
+                                  'TIME=0.0'])
 
-lastInstance = PointCoordinates(color=Color['Grey'],
-                 visibility=Visibility['VISIBLE'],
-                 coordSys=CoordSys['ROTOR'],
-                 uvw=['14.2',
-                      'Atan2d(-1.5,14.2)'],
-                 nature=Nature['STANDARD'])
+SpatialCurve(name='SpatialCurve_13',
+             compoundPath=CompoundPath['DEMAG1'],
+             formula=['B*T'])
+
+SpatialCurve(name='SpatialCurve_14',
+             compoundPath=CompoundPath['DEMAG2'],
+             formula=['B*T'])
+
+SpatialCurve(name='SpatialCurve_15',
+             compoundPath=CompoundPath['DEMAG3'],
+             formula=['B*T'])
+
+SpatialCurve(name='SpatialCurve_16',
+             compoundPath=CompoundPath['DEMAG4'],
+             formula=['B*T'])
+
+SpatialCurve(name='SpatialCurve_17',
+             compoundPath=CompoundPath['DEMAG5'],
+             formula=['B*T'])
+
+saveProject()
+
+saveProject()
+
+selectCurrentStep(activeScenario=Scenario['391RPM_11_3A'],
+                  parameterValue=['CURRENT=11.3',
+                                  'SPEED=391.0',
+                                  'POS_INI=-25.0',
+                                  'TIME=0.0'])
+
+Curve2d['SPATIALCURVE_12'].visible=0
+
+Curve2d['SPATIALCURVE_13'].visible=0
+
+Curve2d['SPATIALCURVE_14'].visible=0
+
+Curve2d['SPATIALCURVE_15'].visible=0
+
+Curve2d['SPATIALCURVE_16'].visible=0
+
+Curve2d['SPATIALCURVE_17'].visible=0
+
+SpatialCurve(name='SpatialCurve_18',
+             compoundPath=CompoundPath['DEMAG1'],
+             formula=['B*T'])
+
+SpatialCurve(name='SpatialCurve_19',
+             compoundPath=CompoundPath['DEMAG2'],
+             formula=['B*T'])
+
+SpatialCurve(name='SpatialCurve_20',
+             compoundPath=CompoundPath['DEMAG3'],
+             formula=['B*T'])
+
+SpatialCurve(name='SpatialCurve_21',
+             compoundPath=CompoundPath['DEMAG4'],
+             formula=['B*T'])
+
+SpatialCurve(name='SpatialCurve_22',
+             compoundPath=CompoundPath['DEMAG5'],
+             formula=['B*T'])
+
+displayIsovalues()
+
+selectCurrentStep(activeScenario=Scenario['632RPM_5_65A'],
+                  parameterValue=['CURRENT=5.65',
+                                  'SPEED=632.0',
+                                  'POS_INI=-24.0',
+                                  'TIME=0.0'])
 
 saveProject()
 

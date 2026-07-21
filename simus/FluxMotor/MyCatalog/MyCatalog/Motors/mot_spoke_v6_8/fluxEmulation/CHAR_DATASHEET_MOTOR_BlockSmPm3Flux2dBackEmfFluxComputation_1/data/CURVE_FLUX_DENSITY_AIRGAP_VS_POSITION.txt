@@ -1,0 +1,67 @@
+
+19/07/26 16:41:50
+
+Scenario: SCENARIO_1                                                            
+    ANGPOS_ROTOR =  [26.999;62.999]                                             
+Formula:                                                                        
+    B_AIRGAP                                                                    
+Abscissa:                                                                       
+    ANGPOS_ROTOR                                                                
+
+CURVE_FLUX_DENSITY_AIRGAP_VS_POSITION
+
+Column labels
+  Column 1 = ANGPOS_ROTOR
+  Column 2 = B_AIRGAP
+
+Values
+            Column 1            Column 2
+      2.69990000E+01     -4.34039720E-01
+      2.84990000E+01     -4.36776222E-01
+      2.99990000E+01     -4.37278799E-01
+      3.14990000E+01     -4.36780761E-01
+      3.29990000E+01     -4.34037086E-01
+      3.44990000E+01     -4.30395310E-01
+      3.59990000E+01     -4.26869792E-01
+      3.74990000E+01     -4.26697673E-01
+      3.89990000E+01     -4.28187765E-01
+      4.04990000E+01     -4.29092325E-01
+      4.19990000E+01     -4.29959544E-01
+      4.34990000E+01     -4.27305790E-01
+      4.49990000E+01     -3.77714301E-01
+      4.64990000E+01     -1.97434536E-01
+      4.79990000E+01     -1.10928427E-04
+      4.94990000E+01      1.96984325E-01
+      5.09990000E+01      3.77383535E-01
+      5.24990000E+01      4.27235224E-01
+      5.39990000E+01      4.29913566E-01
+      5.54990000E+01      4.29043293E-01
+      5.69990000E+01      4.28138011E-01
+      5.84990000E+01      4.26654633E-01
+      5.99990000E+01      4.26824643E-01
+      6.14990000E+01      4.30350293E-01
+      6.29990000E+01      4.33992358E-01
+
+Mean values:
+                         -7.27557079E-02
+
+Rectified mean values:
+                          3.88549350E-01
+
+Rms values:
+                          4.02129304E-01
+
+Integral values:
+                         -2.61920548E+00
+
+Minimal values:
+                         -4.37278799E-01
+
+Maximal values:
+                          4.33992358E-01
+
+Additional information:
+    curve type = evolutive
+    item number = 1
+    1. formula=B_AIRGAP, component number=1, scalar by component=1, label=C1, factor convert=1.00000000:0.00,
+

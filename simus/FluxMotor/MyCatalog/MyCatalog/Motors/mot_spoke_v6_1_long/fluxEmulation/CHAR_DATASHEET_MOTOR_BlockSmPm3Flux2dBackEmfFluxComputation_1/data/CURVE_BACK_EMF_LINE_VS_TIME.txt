@@ -1,0 +1,73 @@
+
+21/07/26 14:40:45
+
+Scenario: SCENARIO_1                                                            
+    ANGPOS_ROTOR =  [26.999;62.999]                                             
+Formula:                                                                        
+    MAG_FLUX_PH1-MAG_FLUX_PH2                                                   
+    MAG_FLUX_PH2-MAG_FLUX_PH3                                                   
+    MAG_FLUX_PH3-MAG_FLUX_PH1                                                   
+Abscissa:                                                                       
+    ANGPOS_ROTOR                                                                
+
+CURVE_BACK_EMF_LINE_VS_TIME
+
+Column labels
+  Column 1 =ANGPOS_ROTOR
+  Column 2 =MAG_FLUX_PH1-MAG_FLUX_PH2
+  Column 3 =MAG_FLUX_PH2-MAG_FLUX_PH3
+  Column 4 =MAG_FLUX_PH3-MAG_FLUX_PH1
+
+Values
+            Column 1            Column 2            Column 3            Column 4
+        2.699900e+01       -8.186509e-03        1.635135e-02       -8.164838e-03
+        2.849900e+01       -9.972096e-03        1.632438e-02       -6.352288e-03
+        2.999900e+01       -1.150274e-02        1.599462e-02       -4.491875e-03
+        3.149900e+01       -1.275945e-02        1.514447e-02       -2.385016e-03
+        3.299900e+01       -1.392615e-02        1.394007e-02       -1.392033e-05
+        3.449900e+01       -1.508073e-02        1.279277e-02        2.287955e-03
+        3.599900e+01       -1.602185e-02        1.152885e-02        4.492999e-03
+        3.749900e+01       -1.631833e-02        9.900966e-03        6.417365e-03
+        3.899900e+01       -1.634914e-02        8.175000e-03        8.174136e-03
+        4.049900e+01       -1.631743e-02        6.352799e-03        9.964635e-03
+        4.199900e+01       -1.598490e-02        4.487078e-03        1.149782e-02
+        4.349900e+01       -1.512980e-02        2.373965e-03        1.275584e-02
+        4.499900e+01       -1.392628e-02       -8.913333e-07        1.392717e-02
+        4.649900e+01       -1.278398e-02       -2.299100e-03        1.508308e-02
+        4.799900e+01       -1.152372e-02       -4.502618e-03        1.602634e-02
+        4.949900e+01       -9.899575e-03       -6.424359e-03        1.632393e-02
+        5.099900e+01       -8.172863e-03       -8.182231e-03        1.635509e-02
+        5.249900e+01       -6.351300e-03       -9.973754e-03        1.632505e-02
+        5.399900e+01       -4.485503e-03       -1.150415e-02        1.598965e-02
+        5.549900e+01       -2.374384e-03       -1.275761e-02        1.513199e-02
+        5.699900e+01       -3.109000e-06       -1.392628e-02        1.392939e-02
+        5.849900e+01        2.296257e-03       -1.508215e-02        1.278589e-02
+        5.999900e+01        4.499940e-03       -1.602365e-02        1.152371e-02
+        6.149900e+01        6.423679e-03       -1.632175e-02        9.898073e-03
+        6.299900e+01        8.186509e-03       -1.635135e-02        8.164838e-03
+
+Mean values:
+                         -5.97975909E-02      1.19580102E-01     -5.97825110E-02
+
+Rectified mean values:
+                          1.19544002E-01      1.19582184E-01      1.19556808E-01
+
+Rms values:
+                          1.32930804E-01      1.32971221E-01      1.32937144E-01
+
+Integral values:
+                         -2.15271327E+00      4.30488367E+00     -2.15217040E+00
+
+Minimal values:
+                         -1.88564627E-01     -4.99611926E-05     -1.88558566E-01
+
+Maximal values:
+                          1.62396616E-01      1.88618089E-01      1.62362897E-01
+
+Additional information:
+    curve type = evolutive
+    item number = 3
+    1. formula=MAG_FLUX_PH1-MAG_FLUX_PH2, component number=1, scalar by component=1, label=C1, factor convert=1.00000000:0.00,
+    2. formula=MAG_FLUX_PH2-MAG_FLUX_PH3, component number=1, scalar by component=1, label=C2, factor convert=1.00000000:0.00,
+    3. formula=MAG_FLUX_PH3-MAG_FLUX_PH1, component number=1, scalar by component=1, label=C3, factor convert=1.00000000:0.00,
+

@@ -1,0 +1,61 @@
+
+21/07/26 14:42:04
+
+Scenario: SCENARIO_1                                                            
+    ANGPOS_ROTOR = 26.999                                                       
+    IPK_PILOT = 7.99718928868506                                                
+    CTRL_ANGLE_PILOT =  [0;90]                                                  
+Formula:                                                                        
+    MAG_FLUX_PH1                                                                
+    MAG_FLUX_PH2                                                                
+    MAG_FLUX_PH3                                                                
+    PHI_D                                                                       
+    PHI_Q                                                                       
+Abscissa:                                                                       
+    CTRL_ANGLE_PILOT                                                            
+
+CURVE_FLUX_PHASE_VS_CONTROL_ANGLE
+
+Column labels
+  Column 1 = CTRL_ANGLE_PILOT
+  Column 2 = MAG_FLUX_PH1
+  Column 3 = MAG_FLUX_PH2
+  Column 4 = MAG_FLUX_PH3
+  Column 5 = PHI_D
+  Column 6 = PHI_Q
+
+Values
+            Column 1            Column 2            Column 3            Column 4            Column 5            Column 6
+      0.00000000E+00      1.07081317E-01      6.34044016E-02     -1.72353970E-01      1.07704068E-01      1.36115159E-01
+      2.25000000E+01      6.58154481E-02      7.82825030E-02     -1.40880997E-01      6.47431302E-02      1.26534106E-01
+      4.50000000E+01      3.05747483E-02      7.46321869E-02     -9.41521554E-02      2.68898217E-02      9.74476854E-02
+      6.75000000E+01      7.09023157E-03      5.23980439E-02     -3.98388386E-02      5.40419257E-04      5.32529890E-02
+      9.00000000E+01     -1.08242686E-03      1.25580539E-02      1.26289515E-02     -9.11728639E-03     -4.09327208E-05
+
+Mean values:
+                          3.91199683E-02      6.08234904E-02     -8.86836251E-02      3.53666904E-02      8.63179734E-02
+
+Rectified mean values:
+                          3.93905750E-02      6.08234904E-02      9.18408630E-02      3.76460120E-02      8.63282066E-02
+
+Rms values:
+                          5.25607979E-02      6.42895404E-02      1.06338972E-01      5.18571910E-02      9.69619530E-02
+
+Integral values:
+                          3.52079715E+00      5.47411413E+00     -7.98152626E+00      3.18300214E+00      7.76861760E+00
+
+Minimal values:
+                         -1.08242686E-03      1.25580539E-02     -1.72353970E-01     -9.11728639E-03     -4.09327208E-05
+
+Maximal values:
+                          1.07081317E-01      7.82825030E-02      1.26289515E-02      1.07704068E-01      1.36115159E-01
+
+Additional information:
+    curve type = evolutive
+    item number = 5
+    1. formula=MAG_FLUX_PH1, component number=1, scalar by component=1, label=C1, factor convert=1.00000000:0.00,
+    2. formula=MAG_FLUX_PH2, component number=1, scalar by component=1, label=C2, factor convert=1.00000000:0.00,
+    3. formula=MAG_FLUX_PH3, component number=1, scalar by component=1, label=C3, factor convert=1.00000000:0.00,
+    4. formula=PHI_D, component number=1, scalar by component=1, label=C4, factor convert=1.00000000:0.00,
+    5. formula=PHI_Q, component number=1, scalar by component=1, label=C5, factor convert=1.00000000:0.00,
+
