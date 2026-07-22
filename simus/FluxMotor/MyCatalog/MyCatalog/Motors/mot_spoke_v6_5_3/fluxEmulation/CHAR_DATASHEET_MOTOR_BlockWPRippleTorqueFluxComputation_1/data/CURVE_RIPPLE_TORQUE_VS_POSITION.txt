@@ -1,0 +1,74 @@
+
+22/07/26 17:45:54
+
+Scenario: SCENARIO_1                                                            
+    IPK_PILOT = 7.99718928868506                                                
+    CTRL_ANGLE_PILOT = 14.0329464278358                                         
+    ANGPOS_ROTOR =  [27;39]                                                     
+Formula:                                                                        
+    TORQUE_VIRTUAL_WORKS                                                        
+Abscissa:                                                                       
+    ANGPOS_ROTOR                                                                
+
+CURVE_RIPPLE_TORQUE_VS_POSITION
+
+Column labels
+  Column 1 = ANGPOS_ROTOR
+  Column 2 = TORQUE_VIRTUAL_WORKS
+
+Values
+            Column 1            Column 2
+      2.70000000E+01      2.90967344E+00
+      2.74137931E+01      2.91607345E+00
+      2.78275862E+01      2.94159402E+00
+      2.82413793E+01      2.97180588E+00
+      2.86551724E+01      2.99554840E+00
+      2.90689655E+01      3.00077082E+00
+      2.94827586E+01      2.99732207E+00
+      2.98965517E+01      2.95457518E+00
+      3.03103448E+01      2.94118380E+00
+      3.07241379E+01      2.91429883E+00
+      3.11379310E+01      2.89011992E+00
+      3.15517241E+01      2.86368241E+00
+      3.19655172E+01      2.85116992E+00
+      3.23793103E+01      2.81700661E+00
+      3.27931034E+01      2.85089053E+00
+      3.32068966E+01      2.86817106E+00
+      3.36206897E+01      2.90564633E+00
+      3.40344828E+01      2.93479678E+00
+      3.44482759E+01      2.96619973E+00
+      3.48620690E+01      2.96274387E+00
+      3.52758621E+01      2.99927684E+00
+      3.56896552E+01      2.98860277E+00
+      3.61034483E+01      2.97958791E+00
+      3.65172414E+01      2.95546569E+00
+      3.69310345E+01      2.93354773E+00
+      3.73448276E+01      2.90690329E+00
+      3.77586207E+01      2.90405811E+00
+      3.81724138E+01      2.89551061E+00
+      3.85862069E+01      2.89707602E+00
+      3.90000000E+01      2.90754151E+00
+
+Mean values:
+                          2.92800814E+00
+
+Rectified mean values:
+                          2.92800814E+00
+
+Rms values:
+                          2.92842098E+00
+
+Integral values:
+                          3.51360977E+01
+
+Minimal values:
+                          2.81700661E+00
+
+Maximal values:
+                          3.00077082E+00
+
+Additional information:
+    curve type = evolutive
+    item number = 1
+    1. formula=TORQUE_VIRTUAL_WORKS, component number=1, scalar by component=1, label=C1, factor convert=1.00000000:0.00,
+

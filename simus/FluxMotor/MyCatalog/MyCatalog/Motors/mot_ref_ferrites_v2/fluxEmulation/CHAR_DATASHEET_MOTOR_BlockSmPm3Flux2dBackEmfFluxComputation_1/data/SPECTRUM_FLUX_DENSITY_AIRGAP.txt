@@ -1,5 +1,5 @@
 
-02/07/26 15:30:41
+22/07/26 13:46:39
 
 Formula: B_AIRGAP
 Parameter on the abscissa: HARMONIC_NUMBER                                      

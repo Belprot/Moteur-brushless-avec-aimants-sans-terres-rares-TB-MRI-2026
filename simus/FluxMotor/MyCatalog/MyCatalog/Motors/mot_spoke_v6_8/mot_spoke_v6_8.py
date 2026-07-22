@@ -812,3 +812,7 @@ smPmIr3V250.changeReportContent(test=["CHAR_MODEL_MAPS","CHAR_DATASHEET_MOTOR","
 smPmIr3V250.runReport()
 smPmIr3V250.exportReport(mode=smPmIr3V250.ActionModeEnum.FORCED)
 smPmIr3V250.saveMotor()
+#2026/07/22 15:58:58 CEST
+#ricch
+materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
+#smPmIr3V250.openMotor(catalogName="MyCatalog",motorName="mot_spoke_v6_8")

@@ -33,11 +33,11 @@ Le moteur présente un diamètre extérieur de 125 mm ainsi qu’une longueur ax
 	\label{fig:topologieref}
 \end{figure}
 
-Le choix de cette architecture à rotor interne s’explique notamment par la présence d’un volume disponible au niveau du rotor, pouvant être exploité ultérieurement pour l’intégration d’aimants de plus grande dimension (par exmple en ferrite) ou pour l’implémentation d’une topologie de type spoke.
+Le choix de cette architecture à rotor interne s’explique notamment par la présence d’un volume disponible au niveau du rotor, pouvant être exploité ultérieurement pour l’intégration d’aimants de plus grande dimension (par exemple en ferrite) ou pour l’implémentation d’une topologie de type spoke.
 
-Les dimensions des éléments du rotor sont présentées à la figure \ref{fig:dimentionsrotor}, tandis que celles du stator sont illustrées à la figure \ref{fig:dimentionsstator}. L'entrefer n'étant pas mentionné sur les deux images est de $\delta = 1$ mm. Toutes le cotes sont en millimètres.
+Les dimensions des éléments du rotor sont présentées à la figure \ref{fig:dimentionsrotor}, tandis que celles du stator sont illustrées à la figure \ref{fig:dimentionsstator}. L'entrefer n'étant pas mentionné sur les deux images est de $\delta = 1$ mm. Toutes les cotes sont en millimètres.
 
-Les différentes cotes géométriques, telles que la largeur des dents ainsi que les épaisseurs du rotor et du stator, ont été définies en avec Christophe Besson, le professeur qui a supervisé le travail, puis optimisées afin d’obtenir des performances satisfaisantes, notamment en limitant la saturation des parties ferromagnétiques.
+Les différentes cotes géométriques, telles que la largeur des dents ainsi que les épaisseurs du rotor et du stator, ont été définies avec Christophe Besson, le professeur qui a supervisé le travail, puis optimisées afin d’obtenir des performances satisfaisantes, notamment en limitant la saturation des parties ferromagnétiques.
 
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
@@ -60,7 +60,7 @@ Les différentes cotes géométriques, telles que la largeur des dents ainsi que
 
 Le stator est composé d’un assemblage de tôles en FeSi de nuance M400-50A, dont le facteur d’empilage est de 0,97. Cette nuance de tôle, largement utilisée dans les machines électriques industrielles, présente des caractéristiques magnétiques adaptées aux applications de conversion électromécanique tout en conservant un coût de production modéré.
 
-Le coefficient de 0.97, signifie que sur le volume total du stator, 97\,\% est constitué d'acier magnétique pur et 3\,\% correspond à l'isolant verni qui sépare les plaques. L'utilisation de cette référence spécifique de 0,50 mm d'épaisseur permet de diviser le bloc en fines couches isolées afin de réduire les courants de Foucault. La courbe $B(H)$ de ce matériau est illsutré sur la figure  \ref{fig:magneticfluxdensityvsmagneticfieldintensitym40050a}.\\
+Le coefficient de foisonnement de \(0.97\) signifie que \(97\,\%\) du volume total du stator est constitué de matériau ferromagnétique effectif, tandis que les \(3\,\%\) restants correspondent principalement à l’isolant séparant les tôles. L’utilisation de tôles d’une épaisseur de \(0.50\,\mathrm{mm}\) permet de subdiviser le circuit magnétique en fines couches électriquement isolées afin de limiter les courants de Foucault. La courbe \(B(H)\) de ce matériau est illustrée à la figure~\ref{fig:magneticfluxdensityvsmagneticfieldintensitym40050a}. \\
 
 \begin{figure}[!htbp]
 	\centering
@@ -103,7 +103,8 @@ Les aimants utilisés sont des aimants permanents en NdFeB de grade N35. Les pri
 
 La perméabilité de l'aimant $\mu_r$ s'obtient avec la relation suivante:
 \begin{equation}
-	\mu_r = \frac{-B_r}{\mu_0 \cdot H_c}
+	\mu_r = \frac{-B_r}{\mu_0 \cdot H_{cB}}
+	\label{eq:mu_r}
 \end{equation}
 
 où :\\[2mm]
@@ -111,7 +112,7 @@ où :\\[2mm]
 	$\mu_r$ & perméabilité relative de l'aimant & [-] \\
 	$B_r$ & induction rémanente de l'aimant & [T] \\
 	$\mu_0$ & perméabilité magnétique du vide (\(4\pi \times 10^{-7}\)) & [H/m] \\
-	$H_c$ & champ coercitif de l'aimant & [A/m] \\[2mm]
+	$H_{cB}$ & champ coercitif normal de l'aimant & [A/m] \\[2mm]
 \end{tabular}
 
 La valeur de la perméabilité est donc:
@@ -119,7 +120,7 @@ La valeur de la perméabilité est donc:
 \mu_r = 1.0826 
 \]
 
-La valeur de l'induction rémanante est sélectionné minimale pour prendre le cas le plus critique:
+La valeur de l'induction rémanente est sélectionnée à sa valeur minimale pour prendre le cas le plus critique:
 \[
 B_r = 1.17~\text{T}
 \]
@@ -257,7 +258,7 @@ R_{ph,130^\circ\mathrm{C}} = 612~\mathrm{m\Omega}.
 
 La densité de courant $J_{ref}$ définie est de 5 A/mm$^2$. Le courant de référence est ainsi obtenu avec la relation suivante:
 \begin{equation}
-	I_{ref} = J_{ref} \cdot S_{fil} = 5 \cdot 1.13 = 6.65 \,\text{A}
+	I_{ref} = J_{ref} \cdot S_{fil} = 5 \cdot 1.13 = 5.65 \,\text{A}
 \end{equation}
 où:\\[2mm]
 \begin{tabular}{l l l}
@@ -321,7 +322,7 @@ Les différentes matériaux utilisés dans ce moteur de référence et leurs car
 		\raggedright
 		Matériau:\\
 		\begin{itemize}
-			\item NeFeB N35\\[5mm]
+			\item NdFeB N35\\[5mm]
 		\end{itemize}
 		Paramètres Flux2D:\\
 		\begin{itemize}
@@ -396,7 +397,7 @@ Le maillage du domaine a été réalisé de manière à obtenir une forte densit
 
 La figure \ref{fig:meshref} présente une vue d’ensemble du domaine maillé, tandis que la figure \ref{fig:meshrefzoom} montre un agrandissement local au niveau d’une dent du stator et d’un aimant. Le maillage de cette zone est identique à celui appliqué aux autres dents et aimants. Cette discrétisation est ensuite reproduite de manière identique sur l’ensemble des onze autres dents et des neuf autres aimants, garantissant ainsi une cohérence du maillage sur l’ensemble du moteur.
 
-Tout le maillage est du deuxième ordre, cela signifie qu'il y a 6 nœuds dans chaque élément.
+L’ensemble du domaine est discrétisé à l’aide d’éléments triangulaires du second ordre comportant six nœuds.
 
 \begin{figure}[!htbp]
 	\centering
@@ -442,7 +443,7 @@ La figure \ref{fig:magnetostaticfluxdensitiy} présente la distribution du champ
 
 Les zones présentant les valeurs les plus élevées de l’induction magnétique se situent au niveau des dents du stator alignées avec le centre des aimants. Dans ces régions, l’induction atteint localement des valeurs aux alentours de \(1.6~\text{T}\), traduisant un régime de forte sollicitation magnétique du matériau.
 
-Afin de mettre en évidence les zones de saturation magnétique légère et plus prononcée, l’échelle de visualisation est ajustée de manière à accentuer les régions où l’induction dépasse un niveau caractéristique du matériau sur la figure \ref{fig:magnetostaticfluxdensitiy125t}. À titre indicatif, le début de la saturation de la tôle du stator (M400-50A) est observé autour de \(1.25~\text{T}\), en accord avec la courbe \(B(H)\) présentée en figure \ref{fig:magneticfluxdensityvsmagneticfieldintensitym40050a}. Ce seuil ne constitue pas une limite nette, la transition vers la saturation étant progressive.
+Afin de mettre en évidence les zones soumises à une saturation magnétique faible ou plus prononcée, l’échelle de visualisation de la figure~\ref{fig:magnetostaticfluxdensitiy125t} est ajustée de manière à faire ressortir les régions dans lesquelles l’induction magnétique dépasse une valeur caractéristique du matériau. Pour la tôle M400-50A utilisée au stator, une induction d’environ \(1.25~\mathrm{T}\) correspond encore à une zone située avant la forte flexion de la courbe \(B(H)\), c’est-à-dire avant l’entrée dans le domaine de saturation marquée. Cette valeur peut ainsi être considérée comme un seuil indicatif permettant d’identifier les régions où le matériau commence à s’éloigner de son comportement quasi linéaire. La transition vers la saturation reste toutefois progressive et ne peut pas être associée à une limite unique et parfaitement définie.
 
 Les résultats montrent néanmoins que, selon la position du rotor, des zones localisées peuvent atteindre un régime de saturation plus marqué. Ces phénomènes restent toutefois spatialement limités et ne traduisent pas nécessairement une saturation globale du circuit magnétique. Leur influence sur les performances globales de la machine est donc supposée limitée.
 
@@ -586,7 +587,7 @@ L’angle d’ouverture des aimants a été optimisé afin de réduire simultan�
 
 La période mécanique du couple de détente est déterminée à partir de la relation suivante :
 \begin{equation}
-	\tau_{rel} = \frac{360}{\mathrm{PPCM}(Z,p)}
+	\tau_{rel} = \frac{360}{\mathrm{PPCM}(Z,2\cdot p)}
 	\label{eq:tau_rel}
 \end{equation}
 où :\\[2mm]
@@ -1165,7 +1166,7 @@ Cela peut être simplifié par: % I^2 = I_d^2 + I_q^2
 \end{equation}
 Sachant que la puissance électromagnétique s'obtient avec:
 \begin{equation}
-	P_{em} = T_{em} \cdot \Omega = P - P_{cu} = 3 \cdot R \cdot I^2 
+	P_{em} = T_{em} \cdot \Omega = P - P_{cu} = P - 3 \cdot R \cdot I^2 
 \end{equation}
 Le couple électromagnétique peut finalement être exprimé par la relation suivante:
 \begin{align}
@@ -1400,7 +1401,7 @@ Il convient toutefois de noter que la valeur minimale de \(37.298\,\mathrm{mT}\)
 
 Pour l'évaluation du risque de démagnétisation irréversible, l'analyse ne repose donc pas uniquement sur la valeur minimale absolue relevée en un point. Elle s'appuie plutôt sur l'observation des zones critiques présentant une baisse significative de l'induction sur une surface suffisamment étendue. Cette approche permet de conserver une analyse locale, nécessaire pour identifier les régions sensibles à la démagnétisation, tout en évitant de conclure à partir d'un point isolé non représentatif.
 
-Ainsi, les valeurs retenues correspondent à une interprétation des zones les plus défavorables de l'aimant, sans être assimilées à une moyenne globale. Cette méthode permet d'évaluer de manière plus pertinente la tenue magnétique des aimants en tenant compte à la fois des minima locaux et de l'étendue des régions concernées.
+Ainsi, les valeurs retenues correspondent à une interprétation des zones les plus défavorables de l'aimant, sans être assimilées à une moyenne globale. Cette méthode permet d'évaluer de manière plus pertinente la tenue magnétique des aimants en tenant compte à la fois des minima locaux et de l'étendue des régions concernées.\\
 
 \begin{minipage}[t]{0.32\textwidth}
 	\centering
@@ -1799,7 +1800,7 @@ La résistance du bobinage est calculée à l’aide de l’équation~\ref{eq:re
 La constante moteur \(K_m\), qui tient compte à la fois de la constante de couple et de la résistance du bobinage, est déterminée par :
 
 \begin{equation}
-	K_m(T)=\frac{K_T(T)}{\sqrt{R(T)}}
+	K_m(T)=\frac{K_T(T)}{\sqrt{3\cdot R_{ph}(T)}}
 	\label{eq:km_temp}
 \end{equation}
 
@@ -1825,7 +1826,7 @@ Le tableau~\ref{tab:conditions_thermiques} présente la synthèse des températu
 		\hline
 		Constante de couple, \(K_T\)
 		& \(\mathrm{N{\cdot}m/A}\)
-		& 1.104 & 1.161 & 1.047 \\
+		& 1.140 & 1.161 & 1.047 \\
 		
 		Constante de tension, \(K_u\)
 		& \(\mathrm{mV/(rad/s)}\)
@@ -1906,7 +1907,7 @@ Les principaux paramètres électromécaniques du moteur sont regroupés dans la
 		
 		\multicolumn{4}{|c|}{\textbf{Constantes du moteur}} \\
 		\hline
-		$K_T$ & Constante de couple à 20°C & Nm/A & 1.104 \\
+		$K_T$ & Constante de couple à 20°C & Nm/A & 1.14 \\
 		$K_u$ & Constante de tension induite à 20°C & mV/(rad/s) & 382.6 \\
 		$K_m$ & Constante du moteur à 20°C & Nm/$\sqrt{\mathrm{W}}$ & 1.01 \\
 		\hline

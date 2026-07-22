@@ -1,5 +1,5 @@
 
-02/07/26 15:30:40
+22/07/26 13:46:38
 
 Formula: MAG_FLUX_PH3
 Parameter on the abscissa: HARMONIC_NUMBER                                      

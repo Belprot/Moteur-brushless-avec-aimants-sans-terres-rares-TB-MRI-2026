@@ -109,21 +109,41 @@ L’optimisation du point de fonctionnement consiste ainsi à choisir un couple 
 
 % ------------------------------------------------------------------------------- 
 \subsubsection{Influence de la température sur les aimants permanents}
-Les performances des aimants permanents sont influencées par la température et par la position du point de fonctionnement sur la caractéristique $B(H)$. Pour les aimants de type NdFeB et SmCo, lorsque la température augmente, l’induction rémanente $B_r$ diminue de manière quasi linéaire selon la relation :
+
+Les performances des aimants permanents dépendent notamment de la température ainsi que de la position de leur point de fonctionnement sur la caractéristique $B(H)$. Pour les aimants de type NdFeB, SmCo et AlNiCo, une augmentation de la température entraîne une diminution de l’induction rémanente $B_r$. À l’inverse, l’induction rémanente des aimants en ferrite augmente avec la température. Dans la plage usuelle de fonctionnement, cette évolution peut être considérée comme approximativement linéaire et s’exprime par la relation suivante:
+
 \begin{equation}
 	B_r = B_{r(20^\circ\mathrm{C})} \cdot  [1 + K_{Br} \cdot (T - 20)]
 	\label{eq:br_temp}
 \end{equation}
-où $K_{Br}$ est un coefficient négatif caractérisant la diminution de l’aimantation rémanente avec la température.
+
+où $K_{Br}$ est un coefficient négatif caractérisant la diminution de l’aimantation rémanente avec la température exprimé en \(\mathrm{^\circ C^{-1}}\).
 
 De plus, la caractéristique $B(H)$ de l’aimant s'écarte de la linéarité par la présence d'un coude de désaimantation aux faibles inductions. La sensibilité thermique du matériau se manifeste par un déplacement de ce coude vers des inductions plus élevées lorsque la température augmente, comme illustré sur la figure \ref{fig:b-h2emequadrtemp}. \\ % \cite{ChristopheBesson_materiaux}.
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.4\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_temp}
-	\caption{Déplacement du coude de désaimantation pour différentes températures \cite{ChristopheBesson_materiaux}}
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=1\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_temp_1}
+		\caption{Pour le NdFeB, SmCo et AlNiCo}
+		\label{fig:b-h2emequadrtemp1}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.49\textwidth}
+		\centering
+		\includegraphics[width=1\linewidth]{contenu/figures/theorie_aimants/B-H_2eme_quadr_temp_2}
+		\caption{Pour les ferrites}
+		\label{fig:h2emequadrtemp2}
+	\end{subfigure}
+	\caption{Comportement des courbes de désaimantation en fonction de la températures \cite{lebreton2026aimants}}
 	\label{fig:b-h2emequadrtemp}
 \end{figure}
+
+
+
+
+
 
 Si, sous l'effet des contraintes magnétiques ou thermiques, le point de fonctionnement franchit ce seuil critique (descend dans le coude), l’aimant subit une désaimantation irréversible partielle. Il en résulte une diminution de l'induction rémanente initiale, notée $\Delta B_r$. Par la suite, le matériau adopte un nouveau cycle de fonctionnement décrit par une droite de retour ou droite de recul, dont la pente reste sensiblement parallèle à la partie linéaire de la caractéristique d'origine \cite{ChristopheBesson_materiaux}. La figure \ref{fig:B-H_2eme_quadr_temp} illustre le phénomène. \\
 

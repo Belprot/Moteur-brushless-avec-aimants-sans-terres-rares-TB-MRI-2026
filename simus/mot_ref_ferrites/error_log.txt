@@ -6,10 +6,6 @@ RG_RRAEM_2 => A line must exist
 RG_RRAEM_2 => Calculation failed
 RG_RRAEM_2 => A line must exist
 RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
-RG_RRAEM_2 => A line must exist
-RG_RRAEM_2 => Calculation failed
 ##########################################################################
 
 Error message :
@@ -24,5 +20,414 @@ RG_RRAEM_2 => A line must exist
 RG_RRAEM_2 => Calculation failed
 RG_RRAEM_2 => A line must exist
 RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+RG_RRAEM_2 => A line must exist
+RG_RRAEM_2 => Calculation failed
+##########################################################################
+
+Error message :
+CURRENT : this parameter is of type mono-value, multi-value expected
+
+##########################################################################
+Stack trace :
+None
+##########################################################################
+
+Error message :
+Not enough steps on axis Y, each axis needs at least 2 step values
+Desktop updating step failed.
+##########################################################################
+Stack trace :
+java.lang.IllegalArgumentException: Not enough steps on axis Y, each axis needs at least 2 step values
+	at chart3d.curve3d.VariableBoundsCurve3DWrapper.getInterpolatedValue(VariableBoundsCurve3DWrapper.java:277)
+	at chart3d.curve3d.VariableBoundsCurve3DWrapper.getPointsForTriangles(VariableBoundsCurve3DWrapper.java:132)
+	at chart3d.display.jogl.data.Curve3DTriangleProvider.updateElementsFromCurve(Curve3DTriangleProvider.java:43)
+	at chart3d.display.jogl.data.AbstractCurve3DElementProvider.setCurve3D(AbstractCurve3DElementProvider.java:67)
+	at chart3d.display.jogl.primitive.AbstractCurve3DPrimitive.setCurve3D(AbstractCurve3DPrimitive.java:143)
+	at chart3d.display.ChartView3DPanel.curve3dChanged(ChartView3DPanel.java:344)
+	at chart3d.display.Chart3D2DView.curve3dChanged(Chart3D2DView.java:314)
+	at chart3d.model.DefaultChart3DModel.fireCurve3DChangedEvent(DefaultChart3DModel.java:650)
+	at chart3d.model.DefaultChart3DModel.setCurrentCurve3D(DefaultChart3DModel.java:1067)
+	at chart3d.model.DefaultChart3DModel.selectCurve3D(DefaultChart3DModel.java:1076)
+	at chart3d.controler.DefaultChart3DControler.update3DView(DefaultChart3DControler.java:225)
+	at chart3d.controler.DefaultChart3DControler.setCurrentComponent(DefaultChart3DControler.java:263)
+	at chart3d.display.Chart3DConfigPanel$1.valueChanged(Chart3DConfigPanel.java:99)
+	at java.desktop/javax.swing.DefaultListSelectionModel.fireValueChanged(DefaultListSelectionModel.java:219)
+	at java.desktop/javax.swing.DefaultListSelectionModel.fireValueChanged(DefaultListSelectionModel.java:199)
+	at java.desktop/javax.swing.DefaultListSelectionModel.fireValueChanged(DefaultListSelectionModel.java:246)
+	at java.desktop/javax.swing.DefaultListSelectionModel.changeSelection(DefaultListSelectionModel.java:443)
+	at java.desktop/javax.swing.DefaultListSelectionModel.changeSelection(DefaultListSelectionModel.java:453)
+	at java.desktop/javax.swing.DefaultListSelectionModel.setSelectionInterval(DefaultListSelectionModel.java:497)
+	at chart3d.display.Chart3DConfigPanel.setComponents(Chart3DConfigPanel.java:191)
+	at chart3d.display.Chart3DConfigPanel.setCurrentFormula(Chart3DConfigPanel.java:202)
+	at chart3d.display.Chart3D2DView.currentFormulaChanged(Chart3D2DView.java:355)
+	at chart3d.model.DefaultChart3DModel.fireCurrentFormulaChangedEvent(DefaultChart3DModel.java:747)
+	at chart3d.model.DefaultChart3DModel.setCurrentFormula(DefaultChart3DModel.java:1307)
+	at chart3d.controler.DefaultChart3DControler.itemStateChanged(DefaultChart3DControler.java:134)
+	at java.desktop/javax.swing.JComboBox.fireItemStateChanged(JComboBox.java:1227)
+	at java.desktop/javax.swing.JComboBox.selectedItemChanged(JComboBox.java:1288)
+	at java.desktop/javax.swing.JComboBox.contentsChanged(JComboBox.java:1335)
+	at java.desktop/javax.swing.AbstractListModel.fireContentsChanged(AbstractListModel.java:123)
+	at java.desktop/javax.swing.DefaultComboBoxModel.setSelectedItem(DefaultComboBoxModel.java:94)
+	at java.desktop/javax.swing.DefaultComboBoxModel.addElement(DefaultComboBoxModel.java:132)
+	at java.desktop/javax.swing.JComboBox.addItem(JComboBox.java:716)
+	at chart3d.display.Chart3DConfigPanel.formulaMapChanged(Chart3DConfigPanel.java:176)
+	at chart3d.display.Chart3D2DView.formulaMapChanged(Chart3D2DView.java:306)
+	at chart3d.model.DefaultChart3DModel.fireFormulaMapChangedEvent(DefaultChart3DModel.java:951)
+	at chart3d.model.DefaultChart3DModel.setFormulaMap(DefaultChart3DModel.java:856)
+	at chart3d.model.DefaultChart3DModel.updateChart2D(DefaultChart3DModel.java:548)
+	at chart3d.controler.DefaultChart3DControler.update(DefaultChart3DControler.java:219)
+	at cad.core.frontal.components.chart.chart3d.Chart3dComponent.internalUpdateComponent(Chart3dComponent.java:231)
+	at cad.core.frontal.components.AbstractDisplayComponent.updateComponent(AbstractDisplayComponent.java:201)
+	at cad.core.frontal.document.display.DisplaysComponentManager.displaysListUpdated(DisplaysComponentManager.java:198)
+	at cad.core.frontal.encoder.DisplayListenerNotificationsInputPlug.displaysListUpdated(DisplayListenerNotificationsInputPlug.java:92)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsRouter.displaysListUpdated(DisplayListenerNotificationsRouter.java:50)
+	at stdcom.protocole.displaylistenernotifications.DisplayListenerNotificationsOutputPlug.displaysListUpdated(DisplayListenerNotificationsOutputPlug.java:71)
+	at cad.core.kernel.decoder.KernelDecoder.displaysListUpdated(KernelDecoder.java:882)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.internalUpdateDisplays(DefaultDisplaysManager.java:214)
+	at cad.core.kernel.exporteddata.display.DefaultDisplaysManager.updateDisplays(DefaultDisplaysManager.java:677)
+	at cad.core.kernel.exporteddata.DocumentManager.stateChanged(DocumentManager.java:486)
+	at cad.core.kernel.Supervisor.stateChanged(Supervisor.java:1038)
+	at cad.core.common.dynamic.states.StateProject.manageState(StateProject.java:411)
+	at cad.core.common.dynamic.states.StateProject.setState(StateProject.java:522)
+	at cad.core.kernel.components.TransactionManager.commit(TransactionManager.java:332)
+	at cad.core.kernel.components.TransactionManager.processTransactionCreateInstance(TransactionManager.java:681)
+	at cad.core.kernel.components.TransactionManager.newProjectInstance(TransactionManager.java:768)
+	at cad.flux.kernel.FGSupervisor.newProjectInstance(FGSupervisor.java:3691)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:190)
+	at org.python.core.PyReflectedFunction.__call__(PyReflectedFunction.java:208)
+	at org.python.core.PyObject.__call__(PyObject.java:503)
+	at org.python.core.PyObject.__call__(PyObject.java:507)
+	at org.python.core.PyMethod.__call__(PyMethod.java:156)
+	at pydb$py.newObject$215(pydb.py:1750)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:168)
+	at org.python.core.PyFunction.__call__(PyFunction.java:437)
+	at org.python.core.PyMethod.__call__(PyMethod.java:156)
+	at pydb$py.__call__$171(pydb.py:1396)
+	at pydb$py.call_function(pydb.py)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:306)
+	at org.python.core.PyBaseCode.call(PyBaseCode.java:197)
+	at org.python.core.PyFunction.__call__(PyFunction.java:485)
+	at org.python.core.PyMethod.instancemethod___call__(PyMethod.java:237)
+	at org.python.core.PyMethod.__call__(PyMethod.java:228)
+	at org.python.core.PyMethod.__call__(PyMethod.java:223)
+	at org.python.core.PyObject.invoke(PyObject.java:3634)
+	at org.python.core.PyInstance.instance___call__(PyInstance.java:377)
+	at org.python.core.PyInstance.__call__(PyInstance.java:372)
+	at org.python.core.PyObject.__call__(PyObject.java:409)
+	at org.python.pycode._pyx12.f$0(<input>:1)
+	at org.python.pycode._pyx12.call_function(<input>)
+	at org.python.core.PyTableCode.call(PyTableCode.java:173)
+	at org.python.core.PyCode.call(PyCode.java:18)
+	at org.python.core.Py.runCode(Py.java:1713)
+	at org.python.core.Py.exec(Py.java:1757)
+	at org.python.util.PythonInterpreter.exec(PythonInterpreter.java:277)
+	at cad.core.kernel.components.PythonWrapper.runCode(PythonWrapper.java:655)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:650)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:625)
+	at cad.core.kernel.components.PythonWrapper.runsource(PythonWrapper.java:620)
+	at cad.core.kernel.components.PythonWrapper.execute(PythonWrapper.java:665)
+	at cad.core.kernel.components.PythonWrapper.executeNewCommand(PythonWrapper.java:783)
+	at cad.core.kernel.KernelModule.executeNewCommand(KernelModule.java:104)
+	at cad.core.kernel.actions.implementation.type.CreateInstanceAction.doAction(CreateInstanceAction.java:108)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:147)
+	at cad.core.common.dynamic.actions.UIActionManager.postAction(UIActionManager.java:293)
+	at cad.core.kernel.KernelCommon.postAction(KernelCommon.java:351)
+	at cad.core.kernel.encoder.ActionServerRequestsInputPlug.postAction(ActionServerRequestsInputPlug.java:88)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsRouter.postAction(ActionServerRequestsRouter.java:45)
+	at stdcom.protocole.actionserverrequests.ActionServerRequestsOutputPlug.postAction(ActionServerRequestsOutputPlug.java:68)
+	at cad.core.frontal.decoder.FrontalDecoder.postAction(FrontalDecoder.java:477)
+	at cad.flux.frontal.actions.implementation.type.FGCreateCurve.postAct(FGCreateCurve.java:71)
+	at cad.core.frontal.actions.implementation.type.CreateInstanceAction.interpret(CreateInstanceAction.java:309)
+	at cad.core.frontal.components.box.frontaldialog.FrontalDescriptorDialogBox.internalRun(FrontalDescriptorDialogBox.java:296)
+	at cad.core.frontal.frontalthread.WorkerThread.executeImplementer(WorkerThread.java:226)
+	at cad.core.frontal.frontalthread.WorkerThread.run(WorkerThread.java:274)
+Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 1 out of bounds for length 1
+	at chart3d.curve3d.VariableBoundsCurve3DWrapper.getInterpolatedValue(VariableBoundsCurve3DWrapper.java:261)
+	... 109 more
 ##########################################################################
 

@@ -769,3 +769,13 @@ smPmIr3V250.runTest(testType="CHAR_MODEL_MAPS")
 smPmIr3V250.changeCharModelMapsParameter(maximumCurrentDensity=1.0E7)
 smPmIr3V250.runTest(testType="CHAR_MODEL_MAPS")
 smPmIr3V250.saveMotor()
+#2026/07/22 17:40:45 CEST
+#ricch
+materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
+#smPmIr3V250.openMotor(catalogName="MyCatalog",motorName="mot_spoke_v6_5_3")
+smPmIr3V250.runTest(testType="CHAR_DATASHEET_MOTOR")
+smPmIr3V250.changeReportContent(design=["topology","magnet","slot","winding","material"],material=["lamination_USER.M400_50A","solid_USER.ST52_IRON","magnet_USER.FB6N","conductor_REF.Copper","insulator_REF.Nomex_130","gas_REF.Air"],test=["CHAR_OPENCIRCUIT_BACKEMF","CHAR_MODEL_MAPS","CHAR_DATASHEET_MOTOR","STAT_SINEWAVE_TORQUESPEED"])
+smPmIr3V250.changeReportContent(design=["topology","magnet","slot","winding","material"],material=["lamination_USER.M400_50A","solid_USER.ST52_IRON","magnet_USER.FB6N","conductor_REF.Copper","insulator_REF.Nomex_130","gas_REF.Air"],test=["CHAR_OPENCIRCUIT_BACKEMF","CHAR_MODEL_MAPS","CHAR_DATASHEET_MOTOR","STAT_SINEWAVE_TORQUESPEED"])
+smPmIr3V250.runReport()
+smPmIr3V250.exportReport(mode=smPmIr3V250.ActionModeEnum.FORCED)
+smPmIr3V250.saveMotor()

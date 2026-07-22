@@ -47,7 +47,7 @@ En contrepartie, cette augmentation du flux rend le défluxage plus exigeant. Un
 % ---------------------------------------------------------------------------
 \subsubsection{Constantes du moteur}
 
-La figure \ref{fig:couplefctcourantthickmag} présente l'évolution du couple en fonction du courant pour le moteur de référence et la variante à aimants épaissis. Les constantes de couple \(K_T\) des deux moteurs y sont également représentées sous la forme de droites. L'augmentation du volume des aimants entraîne un accroissement du flux magnétique, ce qui se traduit par une constante de couple légèrement plus élevée. Celle-ci atteint \(K_T = 1.22\)~Nm/A, contre \(1.14\)~Nm/A pour le moteur de référence, soit une augmentation relative d'environ \(7\,\%\).
+La figure \ref{fig:couplefctcourantthickmag} présente l'évolution du couple en fonction du courant pour le moteur de référence et la variante à aimants épaissis. Les constantes de couple \(K_T\) des deux moteurs y sont également représentées sous la forme de droites. L'augmentation du volume des aimants entraîne un accroissement du flux magnétique, ce qui se traduit par une constante de couple légèrement plus élevée. Celle-ci atteint \(K_T = 1.22\)~Nm/A, contre \(1.14\)~Nm/A pour le moteur de référence, soit une augmentation relative d'environ \(7\,\%\).\\
 
 \begin{figure}[H]
 	\centering
@@ -67,7 +67,7 @@ L'augmentation du flux magnétique généré par les aimants entraîne une satur
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.65\linewidth]{../../simus/pics/mot_ref_thickmag/Induction_magnetique_moteur_thickMag}
+	\fbox{\includegraphics[width=0.7\linewidth]{../../simus/pics/mot_ref_thickmag/Induction_magnetique_moteur_thickMag}}
 	\caption{Induction magnétique dans le fer}
 	\label{fig:inductionmagnetiquemoteurthickmag}
 \end{figure}
@@ -96,16 +96,16 @@ Pour le moteur de référence, le point de fonctionnement correspondant au défl
 	\label{fig:jd-jqthickmag45mm25amm2}
 \end{minipage}\\
 
-Concernant le défluxage, le cas le plus contraignant correspond à un courant de \(28.25\)~A et une vitesse de \(2000\)~tr/min. Dans ces conditions, l'induction moyenne dans les aimants demeure suffisamment élevée pour limiter le risque de démagnétisation. Les simulations montrent qu'avec des aimants de 4~mm d'épaisseur, il devient possible de remplacer les aimants N35SH du moteur de référence par des aimants de classe N35M, contenant une quantité réduite de dysprosium. Une augmentation supplémentaire de l'épaisseur à \(4.5\)~mm permet en revanche d'obtenir une marge suffisante pour utiliser des aimants de classe N35, sans ajout de dysprosium.
+Concernant le défluxage, le cas le plus contraignant correspond à un courant de \(28.25\)~A et une vitesse de \(2000\)~tr/min. Dans ces conditions, l'induction moyenne dans les aimants demeure suffisamment élevée pour limiter le risque de démagnétisation. Les simulations montrent qu'avec des aimants de 4.5~mm d'épaisseur, il devient possible de remplacer les aimants N35SH du moteur de référence par des aimants de classe N35M, contenant une quantité réduite de dysprosium. Une augmentation supplémentaire de l'épaisseur à \(4.5\)~mm permet en revanche d'obtenir une marge suffisante pour utiliser des aimants de classe N35, sans ajout de dysprosium.
 
 % ---------------------------------------------------------------------------
 \subsubsection{Induction dans les aimants}
 
-Cette variante met ainsi en évidence qu'une augmentation modérée de l'épaisseur des aimants constitue une solution efficace pour réduire, voire supprimer, l'utilisation de dysprosium tout en améliorant les performances électromagnétiques du moteur. En contrepartie, le défluxage devient légèrement moins efficace, ce qui se traduit par une diminution de la vitesse de base inférieure à \(5\,\%\). Ce compromis apparaît néanmoins favorable, les gains obtenus sur les performances et la réduction des terres rares lourdes compensant largement cette légère perte de capacité de défluxage.
-
 Les figures \ref{fig:inductionaimants0a600rpmref} à \ref{fig:inductionaimants2825a2000rpmdefluxthickmag} présentent la répartition de l'induction magnétique dans les aimants pour le moteur de référence et la variante équipée d'aimants de \(4.5\)~mm d'épaisseur. Pour chaque configuration, trois conditions de fonctionnement sont étudiées : un fonctionnement en génératrice à vide à \(600\)~tr/min, un fonctionnement à \(600\)~tr/min avec le courant maximal \(I_{\max}=28.25\)~A sans défluxage, puis un fonctionnement à \(2000\)~tr/min avec le même courant maximal en régime de défluxage.
 
-Ces cartes mettent en évidence l'évolution de l'induction magnétique au sein des aimants en fonction des conditions de fonctionnement. Elles montrent notamment que l'augmentation de l'épaisseur des aimants maintient un niveau d'induction plus élevé dans les situations les plus critiques, ce qui éloigne leur point de fonctionnement de la zone de démagnétisation irréversible et explique la possibilité d'utiliser des grades d'aimants moins riches en dysprosium.\\
+Ces cartes mettent en évidence l'évolution de l'induction magnétique au sein des aimants en fonction des conditions de fonctionnement. Elles montrent notamment que l'augmentation de l'épaisseur des aimants maintient un niveau d'induction plus élevé dans les situations les plus critiques, ce qui éloigne leur point de fonctionnement de la zone de démagnétisation irréversible et explique la possibilité d'utiliser des grades d'aimants moins riches en dysprosium.
+
+\newpage
 
 Référence avec aimants de 3 mm d'épaisseur:\\
 
@@ -171,6 +171,11 @@ Selon les résultats obtenus par simulation, l'utilisation d'aimants de 4.5~mm d
 \end{table}
 
 
+% ---------------------------------------------------------------------------
+\subsubsection{Conclusion}
+
+Cette variante met ainsi en évidence qu'une augmentation modérée de l'épaisseur des aimants constitue une solution efficace pour réduire, voire supprimer, l'utilisation de dysprosium tout en améliorant les performances électromagnétiques du moteur. En contrepartie, le défluxage devient légèrement moins efficace, ce qui se traduit par une diminution de la vitesse de base inférieure à \(5\,\%\). Ce compromis apparaît néanmoins favorable, les gains obtenus sur les performances et la réduction des terres rares lourdes compensant largement cette légère perte de capacité de défluxage.
+
 \newpage
 
 
@@ -178,7 +183,11 @@ Selon les résultats obtenus par simulation, l'utilisation d'aimants de 4.5~mm d
 % ---------------------------------------------------------------------------
 \subsection{Variante du moteur de référence avec ferrites}\label{sec:var_ref_ferrites}
 
-Cette première variante repose sur une géométrie strictement identique à celle du moteur de référence. Les aimants en NdFeB sont uniquement remplacés par des aimants en ferrite FB6N de TDK, ce qui fait passer l'induction rémanente de \(B_r = 1.17\)~T à \(B_r = 0.44\)~T à 20°C, soit une diminution de 62~\%. Le matériau FB6N, exempt de terres rares, a été sélectionné parmi les ferrites présentées dans le tableau de la figure \ref{fig:ferritestdk} du chapitre \ref{sec:ferrites} consacré à l'état de l'art. Il s'agit de l'une des ferrites dures offrant les meilleures performances actuellement disponibles. La figure \ref{fig:courbebhfb6n} présente la courbe de démagnétisation \(B\)-\(H\) de ce matériau, mettant en évidence une induction rémanente nettement inférieure à celle des aimants NdFeB, tandis que son champ coercitif reste relativement élevé.
+Cette première variante repose sur une géométrie strictement identique à celle du moteur de référence. Les aimants en NdFeB sont uniquement remplacés par des aimants en ferrite FB6N de TDK, ce qui fait passer l'induction rémanente de \(B_r = 1.17\)~T à \(B_r = 0.44\)~T à 20°C, soit une diminution de 62~\%. 
+
+Les ferrites étant les aimants les plus utilisé en terme de volume, semble un bon choix afin de comparer les performance et ainsi analyser la faisablitié.
+
+Le matériau FB6N, exempt de terres rares, a été sélectionné parmi les ferrites présentées dans le tableau de la figure \ref{fig:ferritestdk} du chapitre \ref{sec:ferrites} consacré à l'état de l'art. Il s'agit de l'une des ferrites dures offrant les meilleures performances actuellement disponibles. La figure \ref{fig:courbebhfb6n} présente la courbe de démagnétisation \(B\)-\(H\) de ce matériau, mettant en évidence une induction rémanente nettement inférieure à celle des aimants NdFeB, tandis que son champ coercitif reste relativement élevé.
 
 L'objectif de cette variante est d'évaluer l'influence du remplacement des aimants NdFeB par des aimants en ferrite, sans modifier la géométrie de la machine. Cette approche permet d'isoler l'effet du matériau magnétique sur les performances électromagnétiques et de quantifier la dégradation des performances engendrée par cette simple substitution. Elle vise également à vérifier que le moteur peut fonctionner sans risque de démagnétisation irréversible. En effet, contrairement aux aimants à base de terres rares, les ferrites présentent une évolution de leurs propriétés magnétiques différente avec la température, leur champ coercitif augmente lorsque la température s'élève, ce qui les rend moins sensibles à la démagnétisation à haute température, mais plus vulnérables à basse température.\\
 
@@ -194,7 +203,7 @@ L'objectif de cette variante est d'évaluer l'influence du remplacement des aima
 % ---------------------------------------------------------------------------
 \subsubsection{Caractéristique couple--vitesse}
 
-Les caractéristiques couple--vitesse présentées sur les figures \ref{fig:torquevsspeedsansdefluxRefFerrites} et \ref{fig:torquevsspeedavecdefluxRefFerrites} mettent en évidence la dégradation importante des performances lorsque les aimants NdFeB sont remplacés par des aimants en ferrite. Les données du moteur de référence sont de couleur rouge et celles de la variante sont en bleu. Le couple de référence passe ainsi de 6.29~Nm pour le moteur de référence à 2.15~Nm, soit une diminution d'environ 66~\%. Cette baisse s'explique directement par la plus faible induction rémanente des ferrites, qui génèrent un flux magnétique nettement inférieur dans l'entrefer et, par conséquent, un couple électromagnétique plus faible.\\
+Les caractéristiques couple--vitesse présentées sur les figures \ref{fig:torquevsspeedsansdefluxRefFerrites} et \ref{fig:torquevsspeedavecdefluxRefFerrites} mettent en évidence la dégradation importante des performances lorsque les aimants NdFeB sont remplacés par des aimants en ferrite. Les données du moteur de référence sont de couleur rouge et celles de la variante sont en bleu. Le couple mécanique de référence passe ainsi de 6.29~Nm pour le moteur de référence à 2.15~Nm, soit une diminution d'environ 66~\%. Cette baisse s'explique directement par la plus faible induction rémanente des ferrites, qui génèrent un flux magnétique nettement inférieur dans l'entrefer et, par conséquent, un couple électromagnétique plus faible.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -218,11 +227,11 @@ La surface verte des deux figures correspond à la plage réelle de fonctionneme
 % ---------------------------------------------------------------------------
 \subsubsection{Constantes du moteur}
 
-Les constantes caractéristiques du moteur sont fortement impactées par le remplacement des aimants NdFeB par des aimants en ferrite. La constante de tension induite de mouvement diminue à \(K_u = 136.9\)~mV/(rad/s), soit une réduction de 64~\%. Cette diminution est directement liée à la baisse du flux magnétique créé par les aimants, conséquence de leur plus faible induction rémanente.
+Les constantes caractéristiques du moteur sont fortement impactées par le remplacement des aimants NdFeB par des aimants en ferrite. La constante de tension induite de mouvement diminue à \(K_u = 131\)~mV/(rad/s), soit une réduction de 66~\% par rapport à la référence. Cette diminution est directement liée à la baisse du flux magnétique créé par les aimants, conséquence de leur plus faible induction rémanente.
 
-La constante de couple est également fortement réduite et atteint \(K_T = 286\)~mNm/A, soit une diminution de 74~\%. Le moteur produit ainsi un couple nettement plus faible pour un même courant statorique.
+La constante de couple est également fortement réduite et atteint \(K_T = 380\)~mNm/A, soit une diminution de 66~\%. Le moteur produit ainsi un couple nettement plus faible pour un même courant statorique.
 
-Enfin, la constante du moteur s'établit à \(K_m = 253\)~mNm/\(\sqrt{\mathrm{W}}\), ce qui représente une diminution de 75~\% par rapport au moteur de référence. Cette baisse traduit une dégradation importante des performances électromagnétiques globales de la machine, puisqu'un courant plus élevé est désormais nécessaire pour produire un même niveau de couple.
+Enfin, la constante du moteur s'établit à \(K_m = 337\)~mNm/\(\sqrt{\mathrm{W}}\), ce qui représente une diminution également de 66~\% par rapport au moteur de référence. Cette baisse traduit une dégradation importante des performances électromagnétiques globales de la machine, puisqu'un courant plus élevé est désormais nécessaire pour produire un même niveau de couple.
 
 % ---------------------------------------------------------------------------
 \subsubsection{Démagnétisation}
@@ -291,9 +300,9 @@ Cette épaisseur résulte d'une étude paramétrique au cours de laquelle des ai
 % ---------------------------------------------------------------------------
 \subsubsection{Caractéristique couple--vitesse}
 
-Les figures \ref{fig:torquevsspeedsansdefluxgrosvol} et \ref{fig:torquevsspeedavecdefluxgrosvol} présentent les caractéristiques couple--vitesse obtenues avec et sans défluxage. Le moteur de référence est représenté en rouge, tandis que la variante à aimants ferrites de 10~mm d'épaisseur est représentée en bleu. La variante précédente, équipée d'aimants ferrites de 3~mm d'épaisseur, est également ajoutée en vert afin de mettre en évidence l'influence de l'augmentation du volume d'aimants.
+Les figures \ref{fig:torquevsspeedsansdefluxgrosvol} et \ref{fig:torquevsspeedavecdefluxgrosvol} présentent les caractéristiques couple--vitesse obtenues avec et sans défluxage. Le moteur de référence est représenté en rouge, tandis que la variante à aimants ferrites de 9~mm d'épaisseur est représentée en bleu. La variante précédente, équipée d'aimants ferrites de 3~mm d'épaisseur, est également ajoutée en vert afin de mettre en évidence l'influence de l'augmentation du volume d'aimants.
 
-À courant de référence, le couple atteint \(2.65\)~Nm, contre \(2.46\)~Nm pour la variante à aimants ferrites de 3~mm, soit une augmentation relative de \(7.7\,\%\). Cette amélioration reste faible au regard de l'augmentation importante du volume d'aimants. En effet, l'épaisseur des aimants est ici multipliée par trois, mais le couple ne progresse que faiblement. Par rapport au moteur de référence à aimants NdFeB, le couple reste inférieur de \(57.8\,\%\).
+À courant de référence, le couple mécanique atteint \(2.65\)~Nm, contre \(2.15\)~Nm pour la variante à aimants ferrites de 3~mm, soit une augmentation relative de \(18.9\,\%\). Cette amélioration reste faible au regard de l'augmentation importante du volume d'aimants. En effet, l'épaisseur des aimants est ici multipliée par trois, mais le couple ne progresse que faiblement. Par rapport au moteur de référence à aimants NdFeB, le couple reste inférieur de \(57.8\,\%\).
 
 Ce résultat met en évidence les limites d'une simple augmentation du volume d'aimants ferrites en surface. Bien que l'épaisseur supplémentaire permette d'augmenter légèrement le flux magnétique, une part importante de ce flux ne contribue pas efficacement au couple utile. Cette limitation peut s'expliquer par l'augmentation de la réluctance associée à l'épaisseur des aimants, par les fuites magnétiques et par une exploitation moins favorable du circuit magnétique. %Ainsi, l'augmentation du volume d'aimants conduit rapidement à des gains décroissants.
 
@@ -320,9 +329,9 @@ La zone verte représentée sur les deux figures délimite le domaine de fonctio
 
 Les constantes caractéristiques du moteur sont fortement impactées par le remplacement des aimants NdFeB par des aimants en ferrite. La constante de tension induite de mouvement diminue à \(K_u = 165.6\)~mV/(rad/s), soit une réduction de 56.7~\%. Cette diminution est directement liée à la baisse du flux magnétique créé par les aimants, conséquence de leur plus faible induction rémanente.
 
-La constante de couple est également fortement réduite et atteint \(K_T = 349\)~mNm/A, soit une diminution de 68.4~\% par rapport au moteur de référence. Le moteur produit ainsi un couple nettement plus faible pour un même courant statorique.
+La constante de couple est également fortement réduite et atteint \(K_T = 469\)~mNm/A, soit une diminution de 59~\% par rapport au moteur de référence. Le moteur produit ainsi un couple nettement plus faible pour un même courant statorique.
 
-Enfin, la constante du moteur s'établit à \(K_m = 309\)~mNm/\(\sqrt{\mathrm{W}}\), ce qui représente une diminution de 69.4~\% par rapport au moteur de référence. Cette baisse traduit une dégradation importante des performances électromagnétiques globales de la machine, puisqu'un courant plus élevé est désormais nécessaire pour produire un même niveau de couple.
+Enfin, la constante du moteur s'établit à \(K_m = 415\)~mNm/\(\sqrt{\mathrm{W}}\). Cette baisse traduit une dégradation importante des performances électromagnétiques globales de la machine, puisqu'un courant plus élevé est désormais nécessaire pour produire un même niveau de couple.
 
 % ---------------------------------------------------------------------------
 \subsubsection{Démagnétisation}
@@ -429,7 +438,7 @@ Ainsi, malgré l'amélioration observée à vide et au courant de référence, c
 % ---------------------------------------------------------------------------
 \subsection{Variantes à rotor spoke avec aimants en ferrite}\label{sec:spokev1v2}
 
-Cette variante repose sur l'étude d'une topologie rotorique à concentration de flux de type spoke. Contrairement aux configurations précédentes, dans lesquelles les aimants en ferrite étaient montés en surface, les aimants sont ici intégrés radialement dans le rotor. Cette disposition vise à mieux exploiter le flux produit par les ferrites, dont l'induction rémanente est nettement inférieure à celle des aimants NdFeB, 2.66 fois inférieur pour la ferrite dure FB6N.
+Cette variante repose sur l'étude d'une topologie rotorique à concentration de flux  de type spoke. Contrairement aux configurations précédentes, dans lesquelles les aimants en ferrite étaient montés en surface, les aimants sont ici intégrés radialement dans le rotor. Cette disposition vise à mieux exploiter le flux produit par les ferrites, dont l'induction rémanente est nettement inférieure à celle des aimants NdFeB, 2.66 fois inférieur pour la ferrite dure FB6N.
 
 Plusieurs topologies de rotor ont été étudiées au cours d'une phase préliminaire afin d'identifier les configurations les mieux adaptées aux contraintes et aux objectifs du présent travail.
 
@@ -567,13 +576,13 @@ Les simulations en génératrice à vide sont effectuées à une vitesse de 600 
 % ---------------------------------------------------------------------------
 \paragraph{Lignes de champ}
 
-Les figures~\ref{fig:ligneschampsanscourantspokev653} et~\ref{fig:ligneschampsanscourantspokev6} illustrent la répartition des lignes de champ dans les deux moteurs en l'absence de courant statorique.
+Les figures~\ref{fig:ligneschampsanscourantspokev653} et~\ref{fig:ligneschampsanscourantspokev6} illustrent la répartition des lignes de champ dans les deux moteurs en l’absence de courant statorique.
 
-Les différences entre les deux types de rotor apparaissent particulièrement clairement sur ces représentations. Les lignes de champ sortant et entrant dans chaque aimant peuvent être séparées en deux catégories. Les premières se referment en traversant l'entrefer et le stator. Elles participent ainsi à la production du couple électromagnétique. Les secondes se referment directement à travers la partie centrale du rotor et constituent des fuites magnétiques.
+Les différences entre les deux configurations de rotor apparaissent clairement sur ces représentations. Les lignes de champ issues des aimants peuvent être séparées en deux catégories. Les premières traversent l’entrefer puis le stator avant de se refermer dans le circuit magnétique. Elles contribuent ainsi au flux utile lié à la production du couple électromagnétique. Les secondes se referment directement à travers la partie centrale du rotor et correspondent à des flux de fuite.
 
-Dans la première variante, constituée entièrement de fer massif ST52, les fuites représentent environ 30~\% des lignes de flux produites par les aimants.
+Dans la première variante, constituée entièrement de fer massif ST52, l’observation des lignes de champ conduit à estimer que les fuites représentent environ \(30\,\%\) du flux produit par les aimants. Dans la seconde variante, certains chemins magnétiques sont remplacés par des zones de plus faible perméabilité. Le flux est alors davantage contraint à traverser l’entrefer et le stator, ce qui réduit les fuites à une valeur estimée à environ \(15\,\%\).
 
-La seconde variante permet de limiter ce phénomène en remplaçant certains chemins magnétiques par des zones de plus faible perméabilité. Le flux est ainsi davantage contraint à traverser l'entrefer et le stator plutôt qu'à se refermer par le centre du rotor. Cette modification réduit les fuites à environ 15~\% des lignes de flux produites par les aimants.
+Il convient toutefois de souligner que cette méthode d’estimation reste peu précise. Le comptage visuel des lignes de champ dépend directement des paramètres d’affichage du logiciel, notamment de leur densité, de leur répartition et de leur mode de tracé. Les valeurs de \(30\,\%\) et \(15\,\%\) ne doivent donc pas être interprétées comme des mesures quantitatives exactes du flux de fuite. Elles fournissent quand même une indication utile du comportement magnétique relatif des deux configurations et mettent en évidence la réduction significative des fuites obtenue avec la seconde variante.
 
 
 % ---------------------------------------------------------------------------
@@ -627,7 +636,7 @@ Cette augmentation s'explique par la géométrie plus saillante du rotor de type
 
 Contrairement à un rotor à aimants montés en surface, la topologie spoke présente une variation plus importante de la réluctance en fonction de la position rotorique. Cette variation renforce l'interaction entre les dents du stator et les pôles du rotor, ce qui conduit naturellement à une augmentation du couple de détente.
 
-La période de l'ondulation du couple est deux fois plus grande que celle du moteur de référence. Cette différence provient de la répartition du flux dans le rotor de type spoke, qui modifie la périodicité électromagnétique du moteur. La période de l'ondulation du couple du moteur de référence affichée en rouge est de 3° alors que celles des moteurs spoke est de 6°.
+La période de l’ondulation du couple des moteurs à rotor spoke est deux fois plus grande que celle du moteur de référence. Le moteur de référence, représenté en rouge, présente une période d’environ \(3^\circ\), tandis que celle des moteurs spoke est d’environ \(6^\circ\). Cette différence provient de la géométrie du rotor, qui modifie la répartition du flux dans l’entrefer et donc la périodicité du couple.
 
 Une optimisation spécifique de la géométrie permettrait probablement de réduire davantage le couple de détente. Cet aspect ne constituant toutefois pas un objectif central du présent travail, aucune optimisation complémentaire n'a été menée. Les valeurs obtenues restent néanmoins acceptables pour les configurations étudiées. \\
 
@@ -650,7 +659,7 @@ La valeur efficace de la tension induite de mouvement moyenne des trois phases e
 \]
 Ainsi en utilisant la formule \ref{eq:ku}, les constantes de tension induite de mouvement valent:
 \begin{equation*}
-	K_{u,t1} = 171.9~\text{mV/rad/s} \hspace{1cm} K_{u,t1} = 192.6~\text{mV/rad/s} 
+	K_{u,t1} = 171.9~\text{mV/rad/s} \hspace{1cm} K_{u,t2} = 192.6~\text{mV/rad/s} 
 \end{equation*}
 
 
@@ -708,7 +717,7 @@ L'analyse harmonique de la tension induite ne met pas en évidence d'harmoniques
 
 
 % ---------------------------------------------------------------------------
-\subsubsection{Fonctionnement moteur en circuit ouvert}
+\subsubsection{Fonctionnement moteur}
 
 Les simulations en fonctionnement moteur ont pour objectif de caractériser les performances électromagnétiques des deux variantes de rotor de type spoke sous différentes conditions. Elles permettent notamment d'étudier l'évolution du couple moyen, de son ondulation et de la saturation magnétique en fonction du courant statorique.
 
@@ -827,9 +836,11 @@ La figure~\ref{fig:ktspoke} présente l'évolution du couple électromagnétique
 % ---------------------------------------------------------------------------
 \subsubsection{Caractéristique couple--vitesse}
 
-Les deux caractéristiques illsutrées sur les figure \ref{fig:couplevitessemtpaspoke} et  \ref{fig:couplevitessemtpvspoke} montrent le couple en fonction de la vitesse pour les deux modes de commande MTPA et MTPV donc avec et sans défluxage. 
+Les caractéristiques présentées aux figures~\ref{fig:couplevitessemtpaspoke} et~\ref{fig:couplevitessemtpvspoke} décrivent l'évolution du couple électromagnétique en fonction de la vitesse pour les deux stratégies de commande étudiées. La première correspond à un fonctionnement selon une commande MTPA, sans défluxage, tandis que la seconde présente les résultats obtenus avec une commande MTPV en régime de défluxage.
 
-La vitesse de base des deux types de moteur sont à 632 tr/min pour le type 1 et 603 tr/min pour le type 2 avec le courant de référence $I_{ref}$.\\
+Au courant de référence \(I_{\mathrm{ref}}=5.65~\mathrm{A}\), les vitesses de base atteignent \(632~\mathrm{tr/min}\) pour le moteur de type~1 et \(603~\mathrm{tr/min}\) pour le moteur de type~2.
+
+La zone verte indique la plage de fonctionnement pour laquelle aucune démagnétisation irréversible des aimants n'est attendue. La détermination de cette limite repose sur l'étude de démagnétisation présentée plus loin dans ce document.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -886,6 +897,8 @@ Les saillances calculées à l'aide des données de $L_d$ et $L_q$ obtenues sur 
 \xi_{\mathrm{t2}} = 0.82.
 \]
 
+De plus, la forme elliptique des courbes d’isotension, plutôt que circulaire, confirme que les inductances $L_d$ et $L_q$ sont différentes et met ainsi en évidence la saillance magnétique de la machine.
+
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
 	\includegraphics[width=0.95\linewidth]{../../simus/pics/mot_spoke_ferrites/MTPV_t1}
@@ -900,7 +913,6 @@ Les saillances calculées à l'aide des données de $L_d$ et $L_q$ obtenues sur 
 	\label{fig:mtpvt2}
 \end{minipage}\\
 
-\newpage
 
 % ---------------------------------------------------------------------------
 \subsubsection{Induction dans les aimants}
@@ -1063,32 +1075,79 @@ La zone rouge représente le domaine critique dans lequel l'induction ne doit pa
 \end{figure}
 
 
+Les tableaux~\ref{tab:induction_min_locale_spoke} et~\ref{tab:induction_min_surfacique_spoke} regroupent les valeurs obtenues lors de l'analyse de la démagnétisation des deux moteurs de type spoke. Pour cette topologie, certaines valeurs minimales d'induction apparaissent sur des zones extrêmement localisées, parfois limitées à quelques points du maillage. Une valeur ponctuelle ne suffit donc pas, à elle seule, à caractériser le risque réel de démagnétisation de l'aimant.
+
+L'analyse est ainsi menée selon deux approches complémentaires. Le tableau~\ref{tab:induction_min_locale_spoke} présente la valeur minimale ponctuelle de \(B_r\), relevée au point le plus défavorable de l'aimant. Le tableau~\ref{tab:induction_min_surfacique_spoke} indique une valeur minimale représentative d'une zone plus étendue. Cette seconde approche permet de distinguer un minimum très local, potentiellement lié à une concentration de flux aux extrémités des aimants ou à la discrétisation du maillage, d'une diminution de l'induction affectant une portion plus significative du volume magnétique.
+
+Les lignes repérées par un astérisque correspondent aux simulations réalisées en régime de défluxage à \(2000~\mathrm{tr/min}\). Les autres points de fonctionnement sont obtenus sans défluxage, aux vitesses de base associées aux niveaux de courant considérés.
+
+Les résultats montrent que les valeurs ponctuelles sont généralement inférieures aux valeurs surfaciques, en particulier dans les conditions les plus contraignantes. À \(J=10~\mathrm{A/mm^2}\), le fonctionnement en défluxage à \(2000~\mathrm{tr/min}\) conduit aux minima ponctuels les plus faibles, soit \(B_{\min}=0.03~\mathrm{T}\) pour le moteur de type~1 et \(B_{\min}=0.08~\mathrm{T}\) pour le moteur de type~2. Les valeurs surfaciques correspondantes restent plus élevées, avec respectivement \(0.14~\mathrm{T}\) et \(0.11~\mathrm{T}\). Ces écarts indiquent que les niveaux d'induction les plus faibles demeurent principalement localisés, bien que le fonctionnement en défluxage à courant élevé constitue le cas le plus défavorable pour les deux configurations.\\
+
 \begin{table}[H]
 	\centering
-	\renewcommand{\arraystretch}{1.3}
-	\begin{tabular}{|>{\centering\arraybackslash}m{2cm}
-			|>{\centering\arraybackslash}m{1.5cm}
-			|>{\centering\arraybackslash}m{1.5cm}
-			|>{\centering\arraybackslash}m{1.5cm}
-			|>{\centering\arraybackslash}m{1.5cm}
-			|>{\centering\arraybackslash}m{1.5cm}
-			|>{\centering\arraybackslash}m{1.5cm}|}
+	\begin{tabular}{|c|c|c|c|}
 		\hline
-		\multirow{2}{*}{\centering $N$ [rpm]} &
-		\multicolumn{6}{c|}{$J$ [A/mm$^2$]} \\
-		\cline{2-7}
-		& 0 & 5 & 10 & 15 & 20 & 25 \\
+		\multirow{2}{*}{Moteur} &
+		\multirow{2}{*}{\(N\) [tr/min]} &
+		\multicolumn{2}{c|}{\(B_{\min}\) [T]} \\
+		\cline{3-4}
+		& & \(J=5~\mathrm{A/mm^2}\) & \(J=10~\mathrm{A/mm^2}\) \\
 		\hline
-		412 & -- & 0.508 & -- & -- & -- & -- \\
+		\multirow{3}{*}{Type~1}
+		& 632  & 0.14 & -- \\
+		\cline{2-4}
+		& 391  & --   & 0.04 \\
+		\cline{2-4}
+		& \(2000^{*}\) & 0.12 & 0.03 \\
 		\hline
-		600 & 0.555 & -- & -- & -- & -- & -- \\
-		\hline
-		2000 & -- & -- & -- & 0.385 & 0.256 & 0.160 \\
+		\multirow{3}{*}{Type~2}
+		& 603  & 0.18 & -- \\
+		\cline{2-4}
+		& 387  & --   & 0.10 \\
+		\cline{2-4}
+		& \(2000^{*}\) & 0.16 & 0.08 \\
 		\hline
 	\end{tabular}
-	\caption{Induction magnétique minimale \(B_{\mathrm{min}}\) en [T] dans les aimants, selon la seconde méthode d'analyse}
-	\label{tab:Bmin_defluxagemethode2_spoke}
+	\caption{Induction magnétique minimale ponctuelle relevée dans les aimants}
+	\label{tab:induction_min_locale_spoke}
+	
+	\vspace{0.2cm}
+	\footnotesize{\(^*\) Fonctionnement en régime de défluxage.}
 \end{table}
+
+\begin{table}[H]
+	\centering
+	\begin{tabular}{|c|c|c|c|}
+		\hline
+		\multirow{2}{*}{Moteur} &
+		\multirow{2}{*}{\(N\) [tr/min]} &
+		\multicolumn{2}{c|}{\(B_{\min}\) [T]} \\
+		\cline{3-4}
+		& & \(J=5~\mathrm{A/mm^2}\) & \(J=10~\mathrm{A/mm^2}\) \\
+		\hline
+		\multirow{3}{*}{Type~1}
+		& 632  & 0.23 & -- \\
+		\cline{2-4}
+		& 391  & --   & 0.15 \\
+		\cline{2-4}
+		& \(2000^{*}\) & 0.20 & 0.14 \\
+		\hline
+		\multirow{3}{*}{Type~2}
+		& 603  & 0.17 & -- \\
+		\cline{2-4}
+		& 387  & --   & 0.15 \\
+		\cline{2-4}
+		& \(2000^{*}\) & 0.19 & 0.11 \\
+		\hline
+	\end{tabular}
+	\caption{Induction magnétique minimale relevée sur une zone étendue des aimants}
+	\label{tab:induction_min_surfacique_spoke}
+	
+	\vspace{0.2cm}
+	\footnotesize{\(^*\) Fonctionnement en régime de défluxage.}
+\end{table}
+
+Les résultats obtenus montrent que le moteur ne supporte pas durablement un fonctionnement en régime de défluxage, en particulier aux niveaux de courant élevés. Afin d'éviter une démagnétisation irréversible des aimants et une dégradation des performances, ce mode de fonctionnement doit donc être évité.
 
 \newpage
 
@@ -1112,11 +1171,11 @@ La zone rouge représente le domaine critique dans lequel l'induction ne doit pa
 		$L_{act}$ & Longueur active du paquet de tôles & mm & 40 & 40 \\
 		$p$ & Nombre de paires de pôles & -- & 5 & 5 \\
 		$m$ & Nombre de phases & -- & 3 & 3 \\
-		$m_{tot}$ & Masse totale & kg &  &  \\
-		$m_{sta}$ & Masse stator & kg &  &  \\
-		$m_{rot}$ & Masse rotor & kg &  &  \\
-		$m_{aim}$ & Masse des aimants & kg &  &  \\
-		$J$ & Moment d'inertie du rotor & g·m$^2$ &  &  \\
+		$m_{tot}$ & Masse totale & kg & 3.004 & -- \\
+		$m_{sta}$ & Masse stator & kg & 2.027 & 2.027 \\
+		$m_{rot}$ & Masse rotor & kg & 0.977 & -- \\
+		$m_{aim}$ & Masse des aimants & kg & 0.387 & 0.387 \\
+		$J$ & Moment d'inertie du rotor & g·m$^2$ & 0.653 & -- \\
 		$T_r$ & Couple de détente pic & mNm & 31.6 & 40.0 \\
 		\hline
 		
@@ -1139,7 +1198,7 @@ La zone rouge représente le domaine critique dans lequel l'induction ne doit pa
 		$\Omega_{\max}$ & Vitesse maximale & rpm & 2000 & 2000 \\
 		$P_b$ & Puissance méc. à $\Omega_b$ & W & 239 & 258 \\
 		$P_{\Omega_{\max}}$ & Puissance méc. à $\Omega_{\max}$ & W & 193 & 219 \\
-		$T_b$ & Couple méc. à $\Omega_b$ & Nm & 0.92 & 1.05 \\
+		$T_b$ & Couple méc. à $\Omega_b$ & Nm & 5.83 & 6.36 \\
 		$T_{\Omega_{\max}}$ & Couple méc. à $\Omega_{\max}$ & Nm & 0.92 & 1.05 \\
 		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ à $\Omega_b$ & mH & 6.65/8.10 &  7.46/8.90\\
 		\hline
@@ -1164,19 +1223,12 @@ La zone rouge représente le domaine critique dans lequel l'induction ne doit pa
 \end{table}
 
 
-\begin{minipage}[t]{0.49\textwidth}
+\begin{figure}
 	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/couple_vitesse_MTPA_SPOKE}
-	\captionof{figure}{Couple en fonction de la vitesse sans défluxage}
-	\label{fig:couplevitessemtpaspokedatasheet}
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.49\textwidth}
-	\centering
-	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/couple_vitesse_MTPV_SPOKE}
-	\captionof{figure}{Couple en fonction de la vitesse avec défluxage}
-	\label{fig:couplevitessemtpvspokedatasheet}
-\end{minipage}\\
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/MTPA_spoke_datasheet}
+	\caption{Couple en fonction de la vitesse en commande MTPA uniquement}
+	\label{fig:mtpaspokedatasheet}
+\end{figure}
 
 \vspace*{1cm}
 
@@ -1200,6 +1252,13 @@ La zone rouge représente le domaine critique dans lequel l'induction ne doit pa
 % ---------------------------------------------------------------------------
 \subsubsection{Conclusion}
 
+L'étude des deux variantes de rotor de type spoke met en évidence l'intérêt de la concentration de flux pour exploiter des aimants en ferrite à faible induction rémanente. Parmi les deux configurations étudiées, le moteur de type~2 présente les meilleures performances électromagnétiques. L'utilisation d'une partie centrale non ferromagnétique limite les flux de fuite dans le rotor et augmente la proportion de flux traversant l'entrefer. Cette amélioration conduit à un couple moyen de \(3.32~\mathrm{Nm}\) au courant de référence, contre \(2.99~\mathrm{Nm}\) pour le type~1, ainsi qu'à une constante de couple et à un rendement maximal légèrement supérieurs.
+
+Ces performances restent toutefois nettement inférieures à celles du moteur de référence à aimants NdFeB, qui développe un couple moyen de \(6.41~\mathrm{Nm}\) dans les mêmes conditions. Les deux variantes présentent également un couple de détente et une ondulation du couple plus élevés. La topologie spoke permet néanmoins d'obtenir des vitesses de base de \(632~\mathrm{tr/min}\) pour le type~1 et de \(603~\mathrm{tr/min}\) pour le type~2 au courant de référence.
+
+La principale limitation concerne la tenue des aimants à la démagnétisation. Le fonctionnement au courant de référence demeure acceptable, tandis que des zones localisées de démagnétisation apparaissent au courant maximal. En régime de défluxage, l'induction dans les aimants atteint des niveaux incompatibles avec un fonctionnement durable. Ce mode de fonctionnement doit donc être exclu pour les ferrites FB6N considérées.
+
+En définitive, le rotor de type~2 constitue la solution la plus performante parmi les variantes spoke étudiées. Il démontre qu'une machine sans terres rares peut être réalisée à partir d'aimants en ferrite, mais au prix d'une diminution importante du couple volumique et d'une plage de fonctionnement limitée par la démagnétisation. Une augmentation de la longueur active ou l'emploi de ferrites présentant une coercivité plus élevée serait nécessaire pour se rapprocher des performances du moteur de référence.
 
 
 \newpage
@@ -1220,7 +1279,7 @@ La figure~\ref{fig:dessinspokelong} présente une vue de profil du moteur et met
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.5\linewidth]{../../simus/pics/mot_spoke_t2_ferrites_long/dessin_spoke_long}
+	\includegraphics[width=0.4\linewidth]{../../simus/pics/mot_spoke_t2_ferrites_long/dessin_spoke_long}
 	\caption{Vue de profil du moteur de 40~mm et la version allongée de 80~mm}
 	\label{fig:dessinspokelong}
 \end{figure}
@@ -1243,20 +1302,22 @@ Les résutlats sont issus d'une simulation à vitesse de base $\Omega_b =284$~tr
 		\hline
 		\(R_{\mathrm{ph}}\) & Résistance de phase & \(\Omega\) & \(0.425\) & \(0.687\) \\
 		\hline
-		\(L_d\) & Inductance suivant l'axe \(d\) & mH & \(7.15\) & \(1.41\) \\
+		\(L_d\) & Inductance suivant l'axe \(d\) & mH & \(7.15\) & \(14.1\) \\
 		\hline
-		\(L_q\) & Inductance suivant l'axe \(q\) & mH & \(8.73\) & \(1.73\) \\
+		\(L_q\) & Inductance suivant l'axe \(q\) & mH & \(8.73\) & \(17.3\) \\
 		\hline
-		\(m_{\mathrm{rot}}\) & Masse du rotor & kg & \(m_{\mathrm{rot}}\) & \(m_{\mathrm{rot}}'\) \\
+		\(m_{\mathrm{tot}}\) & Masse du totale & kg & -- & -- \\
 		\hline
-		\(m_{\mathrm{aim}}\) & Masse des aimants & kg & \(m_{\mathrm{aim}}\) & \(m_{\mathrm{aim}}'\) \\
+		\(m_{\mathrm{aim}}\) & Masse des aimants & kg & 0.387 & 0.774 \\
 		\hline
 		\(J_{\mathrm{rot}}\) & Moment d'inertie du rotor & \(\mathrm{kg\,m^2}\) &
-		\(J_{\mathrm{rot}}\) & \(J_{\mathrm{rot}}'\) \\
+		-- & -- \\
 		\hline
 	\end{tabular}
 	\caption{Comparaison des paramètres électriques des moteurs \textit{spoke} de type~2}
 \end{table}
+
+Les champs laissés vides concernant la masse et le moment d’inertie s’expliquent par le fait que, dans FluxMotor, la partie amagnétique du rotor est modélisée comme de l’air. Sa masse volumique n’est donc pas prise en compte dans le calcul automatique des grandeurs mécaniques, ce qui empêche l’évaluation correcte de la masse totale et du moment d’inertie du rotor.
 
 \newpage
 
@@ -1267,7 +1328,7 @@ Après doublement de la profondeur active, le moteur développe un couple mécan
 
 La vitesse de base du moteur de référence demeure toutefois plus élevée que celle de la variante allongée. Elle atteint \(412~\mathrm{tr/min}\) pour le moteur de référence, contre \(284~\mathrm{tr/min}\) pour le moteur spoke de type~2 de profondeur doublée.
 
-En revanche, le fonctionnement en régime de défluxage est plus favorable pour le moteur à aimants en ferrite. La diminution du flux dans l'entrefer sous l'action d'une composante négative du courant suivant l'axe \(d\) permet de maintenir le fonctionnement à couple décroissant sur une plage de vitesses plus étendue.
+Le fonctionnement en régime de défluxage permet théoriquement d'étendre la plage de vitesses du moteur à aimants en ferrite. Toutefois, les résultats de démagnétisation du moteur spoke type 2 en 40~mm montrent que cette extension ne peut pas être exploitée sans entraîner une dégradation irréversible des aimants. Le fonctionnement en défluxage n'est donc pas considéré comme viable pour cette configuration.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1301,7 +1362,242 @@ L’article de Le Breton \cite{lebreton2026aimants}, publié le 10 juillet 2026,
 
 
 
+% ---------------------------------------------------------------------------
+\subsubsection{Topologie}
 
+À la suite de la comparaison des résultats obtenus avec une topologie à aimants en surface et une topologie à rotor spoke de type~2, cette seconde configuration a été retenue.
+
+La topologie à aimants en surface présente en effet un couple électromagnétique insuffisant. De plus, l’augmentation du couple avec l’épaisseur des aimants n’est pas linéaire. Au-delà d’une épaisseur de \(6~\mathrm{mm}\), chaque millimètre supplémentaire n’apporte qu’un gain maximal d’environ \(100~\mathrm{mN\,m}\). Pour une épaisseur d’aimant de \(8~\mathrm{mm}\), le couple électromagnétique atteint \(4.88~\mathrm{N\,m}\). Cette valeur reste intéressante par rapport aux moteurs utilisant des aimants en ferrite, mais elle peut encore être améliorée par l’emploi d’une topologie à rotor spoke.
+
+La topologie présentée dans le chapitre précédent, constituée d’un rotor spoke de type~2 avec une partie centrale réalisée en matériau amagnétique, a donc été sélectionnée pour la suite des essais.
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Aimants}
+
+Pour cette dernière configuration, des aimants liés isotropes en
+samarium-fer-azote (SmFeN) de référence SP-13, produits par Daido Steel,
+ont été sélectionnés. Cette référence correspond au type standard de la
+gamme, associé à la poudre magnétique SFN2M. Contrairement à un aimant
+fritté, le SP-13 est constitué d'une poudre magnétique incorporée dans un
+liant, puis mise en forme par moulage. %Son caractère isotrope permet une aimantation dans différentes directions, mais conduit à une induction rémanente plus faible que celle des aimants NdFeB frittés.
+
+Les principales caractéristiques magnétiques communiquées par le fabricant
+sont présentées à la figure~\ref{tab:proprietes_sp13}. Afin de considérer un cas défavorable dans la simulation, les valeurs minimales fournies par le fabricant ont été retenues. Le modèle utilise ainsi une induction rémanente \(B_r = 0.75~\mathrm{T}\), une coercivité de l’induction \(H_{cB} = 450~\mathrm{kA/m}\) pour des simulations à 20°C.
+
+La perméabilité relative a été calculée à l'aide de la formule formule \ref{eq:mu_r}:
+\[ \mu_r = 1.326\]
+
+
+\begin{table}[H]
+	\centering
+	\begin{tabular}{|l|c|c|}
+		\hline
+		\textbf{Propriété} & \textbf{Unité} & \textbf{Valeur} \\
+		\hline
+		Grade de poudre magnétique
+		& -- & SFN2M \\
+		\hline
+		Induction rémanente, \(B_r\)
+		& \(\mathrm{mT}\) & \(750\) à \(830\) \\
+		\hline
+		Coercivité de l’induction, \(H_{cB}\)
+		& \(\mathrm{kA/m}\) & \(450\sim\) \\
+		\hline
+		Coercivité intrinsèque, \(H_{cJ}\)
+		& \(\mathrm{kA/m}\) & \(614\sim\) \\
+		\hline
+		Produit d’énergie maximal, \((BH)_{\max}\)
+		& \(\mathrm{kJ/m^3}\) & \(94\) à \(107\) \\
+		\hline
+		Perméabilité relative de recul, \(\mu_{\mathrm{rec}}\)
+		& -- & \(1.15\) à \(1.20\) \\
+		\hline
+	\end{tabular}
+	\caption{Propriétés magnétiques de l’aimant SmFeN SP-13 \cite{daidoSmFeN}}
+	\label{tab:proprietes_sp13}
+\end{table}
+
+La figure~\ref{fig:courbedemagsmfen} présente les courbes de désaimantation du SP-13 pour différentes températures comprises entre la température ambiante et \(150\,^\circ\mathrm{C}\). L'augmentation de la température entraîne une modification de la caractéristique magnétique et un déplacement du coude de désaimantation. La capacité de l'aimant à résister à un champ démagnétisant diminue ainsi lorsque la température
+augmente. La courbe correspondant à la température réelle de fonctionnement doit donc être utilisée pour vérifier que le point de fonctionnement reste dans la partie approximativement linéaire de la caractéristique et qu'aucune démagnétisation irréversible importante n'apparaît. Le fabricant indique par ailleurs que les aimants liés SmFeN présentent une stabilité thermique à long terme supérieure à celle des aimants liés NdFeB.\\
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]
+	{../../simus/pics/mot_spoke_t2_smfen/CourbeDemagSmFeN}
+	\caption{Courbes de désaimantation de l'aimant Sm-Fe-N SP-13 à
+		différentes températures \cite{daidoSmFeN}}
+	\label{fig:courbedemagsmfen}
+\end{figure}
+
+Le SP-13 présente ainsi des performances magnétiques inférieures à celles d'un aimant NdFeB fritté, mais supérieures à celles des ferrites classiques. Sa coercivité intrinsèque et sa stabilité thermique en font une solution intéressante pour étudier le potentiel des aimants SmFeN dans une machine électrique. La courbe de désaimantation correspondant à la température maximale considérée dans la simulation doit néanmoins être intégrée au modèle afin d'obtenir une représentation cohérente du comportement de l'aimant.
+
+\newpage
+
+% ---------------------------------------------------------------------------
+\subsubsection{Fonctionnement en génératrice à vide}
+
+% ---------------------------------------------------------------------------
+\paragraph{Couple de détente}
+
+Le couple de détente pic s'élève à 119~mNm, ce qui représente le couple le plus élevé de toutes les topologies testée.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_t2_smfen/couple_detente_SmFeN}
+	\caption{Couple de détente}
+	\label{fig:coupledetentesmfen}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+\paragraph{Tension induite de mouvement}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_t2_smfen/ension_induite_mouvement}
+	\caption{Tension induite de mouvement en fonction du temps}
+	\label{fig:ensioninduitemouvement}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_t2_smfen/FFT_tension_induite_mouvement}
+	\caption{Analyse harmonique de la tension induite}
+	\label{fig:ffttensioninduitemouvement}
+\end{figure}
+
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Fonctionnement moteur}
+
+% ---------------------------------------------------------------------------
+\paragraph{Couple optimal}
+bla bla \\
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_t2_smfen/couple_opti_SmFeN}
+	\caption{Couple en fonction de la position du rotor}
+	\label{fig:coupleoptismfen}
+\end{figure}
+
+
+% ---------------------------------------------------------------------------
+\paragraph{Couple en fonction du temps}
+
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Saturation}
+Controler deja le moteur de réf
+
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Caractéristique couple–-vitesse}
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Défluxage}
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Induction dans les aimants}
+
+\newpage
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Fiche technique du moteur spoke au SmFeN}
+
+\begin{table}[H]
+	\centering
+	
+	\begin{tabular}{|l|l|c|c|}
+		\hline
+		\multicolumn{4}{|c|}{\textbf{Paramètres physiques}} \\
+		%\hline
+		%\textbf{Symbole} & \textbf{Grandeur} & \textbf{Unité} & \textbf{Valeur} \\
+		\hline
+		$\phi_{st,ext}$ & Diamètre externe du stator & mm & 125 \\
+		$\phi_{st,int}$ & Diamètre interne du stator & mm & 73 \\
+		$\phi_{rot,ext}$ & Diamètre externe du rotor & mm & 71 \\
+		$\phi_{rot,int}$ & Diamètre interne du rotor & mm & 21 \\
+		$L_{act}$ & Longueur active du paquet de tôles & mm & 40 \\
+		$p$ & Nombre de paires de pôles & -- & 5 \\
+		$m$ & Nombre de phases & -- & 3 \\
+		$m_{tot}$ & Masse totale & kg &  \\
+		$m_{sta}$ & Masse stator & kg & 2.027 \\
+		$m_{rot}$ & Masse rotor & kg &  \\
+		$m_{aim}$ & Masse des aimants & kg &  \\
+		$J$ & Moment d'inertie du rotor & g·m$^2$ &  \\
+		$T_r$ & Couple de détente pic & mNm &  \\
+		\hline
+		
+		\multicolumn{4}{|c|}{\textbf{Performances en régime permanent}} \\
+		\hline
+		$I_{ref}$ & Courant de référence ($J = 5A/mm^2$) & A & 5.65 \\
+		$\Omega_b$ & Vitesse de base & rpm &  \\
+		$\Omega_{\max}$ & Vitesse maximale & rpm &  \\
+		$P_b$ & Puissance méc. à $\Omega_b$ & W &  \\
+		$P_{\Omega_{\max}}$ & Puissance méc. à $\Omega_{\max}$ & W &  \\
+		$T_b$ & Couple méc. à $\Omega_b$ & Nm &  \\
+		$T_{\Omega_{\max}}$ & Couple méc. à $\Omega_{\max}$ & Nm &  \\
+		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ à $\Omega_b$ & mH & / \\
+		\hline
+		
+		\multicolumn{4}{|c|}{\textbf{Performances en régime transitoire court}} \\
+		\hline
+		$I_{\max}$ & Courant max ($J = 25A/mm^2$)& A &  \\
+		$\Omega_b$ & Vitesse de base & rpm &  \\
+		$\Omega_{\max}$ & Vitesse maximale & rpm & 2000 \\
+		$P_b$ & Puissance méc. à $\Omega_b$ & W &  \\
+		$P_{\Omega_{\max}}$ & Puissance méc. à $\Omega_{\max}$ & W &  \\
+		$T_b$ & Couple méc. à $\Omega_b$ & Nm &  \\
+		$T_{\Omega_{\max}}$ & Couple méc. à $\Omega_{\max}$ & Nm &  \\
+		$L_d/L_q$ & Inductances dans les axes $d$ et $q$ à $\Omega_b$ & mH & / \\
+		\hline
+		
+		\multicolumn{4}{|c|}{\textbf{Constantes du moteur}} \\
+		\hline
+		$K_T$ & Constante de couple à 20°C & Nm/A &  \\
+		$K_u$ & Constante de tension induite à 20°C & mV/(rad/s) &  \\
+		$K_m$ & Constante du moteur à 20°C & Nm/$\sqrt{\mathrm{W}}$ &  \\
+		\hline
+		
+		\multicolumn{4}{|c|}{\textbf{Paramètres électriques}} \\
+		\hline
+		$U_{DC}$ & Tension nominale du bus DC & V & 48 \\
+		$R_{ph,20^\circ C}$ & Résistance de phase à 20°C & $\Omega$ & 0.425 \\
+		%$R_{ph,130^\circ C}$ & Résistance de phase à 130°C & $\Omega$ & 0.442 \\
+		%$t_e$ & Constante de temps électrique & ms & 1.08 \\
+		\hline
+	\end{tabular}
+	\caption{Fiche technique du moteur spoke type 2 avec aimants en SmFeN} \label{tab:parametres_moteur_smfen}
+\end{table}
+
+
+
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=0.75\linewidth]{../../simus/pics/mot_spoke_ferrites/PlanV2_1}
+	\captionof{figure}{Plan du moteur vue en coupe}
+	\label{fig:planv2_SmFeN}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+	\centering
+	\includegraphics[width=1\linewidth]{../../simus/pics/mot_spoke_ferrites/PlanV2_2}
+	\captionof{figure}{Plan du moteur vue de côté et vue isométrique}
+	\label{fig:planv22_SmFeN}
+\end{minipage}
+
+\newpage
+
+
+% ---------------------------------------------------------------------------
+\subsubsection{Conclusion}
 
 \newpage
 

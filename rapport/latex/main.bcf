@@ -2429,8 +2429,8 @@
     <bcf:citekey order="50" intorder="1">ChristopheBesson_materiaux</bcf:citekey>
     <bcf:citekey order="51" intorder="1">ChristopheBesson_materiaux</bcf:citekey>
     <bcf:citekey order="52" intorder="1">ChristopheBesson_materiaux</bcf:citekey>
-    <bcf:citekey order="53" intorder="1">ChristopheBesson_materiaux</bcf:citekey>
-    <bcf:citekey order="54" intorder="1">ChristopheBesson_materiaux</bcf:citekey>
+    <bcf:citekey order="53" intorder="1">lebreton2026aimants</bcf:citekey>
+    <bcf:citekey order="54" intorder="1">lebreton2026aimants</bcf:citekey>
     <bcf:citekey order="55" intorder="1">ChristopheBesson_materiaux</bcf:citekey>
     <bcf:citekey order="56" intorder="1">ChristopheBesson_materiaux</bcf:citekey>
     <bcf:citekey order="57" intorder="1">ChristopheBesson_materiaux</bcf:citekey>
@@ -2560,8 +2560,12 @@
     <bcf:citekey order="169" intorder="1">Zhu2025</bcf:citekey>
     <bcf:citekey order="170" intorder="1">Zhu2025</bcf:citekey>
     <bcf:citekey order="171" intorder="1">lebreton2026aimants</bcf:citekey>
-    <bcf:citekey order="172" intorder="1">Flux2D2018</bcf:citekey>
-    <bcf:citekey order="173" intorder="1">VegaFeCrCo</bcf:citekey>
+    <bcf:citekey order="172" intorder="1">daidoSmFeN</bcf:citekey>
+    <bcf:citekey order="173" intorder="1">daidoSmFeN</bcf:citekey>
+    <bcf:citekey order="174" intorder="1">daidoSmFeN</bcf:citekey>
+    <bcf:citekey order="175" intorder="1">daidoSmFeN</bcf:citekey>
+    <bcf:citekey order="176" intorder="1">Flux2D2018</bcf:citekey>
+    <bcf:citekey order="177" intorder="1">VegaFeCrCo</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">

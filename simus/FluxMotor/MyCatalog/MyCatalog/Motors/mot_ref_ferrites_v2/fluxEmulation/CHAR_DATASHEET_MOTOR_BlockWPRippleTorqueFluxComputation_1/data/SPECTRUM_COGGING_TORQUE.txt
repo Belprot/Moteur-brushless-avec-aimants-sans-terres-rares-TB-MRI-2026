@@ -1,5 +1,5 @@
 
-02/07/26 15:33:58
+22/07/26 13:49:51
 
 Formula: TORQUE_VIRTUAL_WORKS
 Parameter on the abscissa: HARMONIC_NUMBER                                      

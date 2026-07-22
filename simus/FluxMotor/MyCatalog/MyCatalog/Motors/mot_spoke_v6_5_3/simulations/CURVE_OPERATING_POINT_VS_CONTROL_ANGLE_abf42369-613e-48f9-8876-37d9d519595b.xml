@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curve>
+  <Version>2025.0.0</Version>
+  <uuid>7797dfc4-8e18-407b-a20f-d8d86f2afd06</uuid>
+  <date />
+  <axes>
+    <axis>
+      <ioName>AXIS_CONTROL_ANGLE</ioName>
+      <values>0.2449211189217111</values>
+    </axis>
+  </axes>
+  <curveElements>
+    <curveElement>
+      <ioName>ELEMENT_TORQUE_ELECTROMAG_OPERATING_POINT</ioName>
+      <type>CurveElement</type>
+      <values>2.937428689105563</values>
+    </curveElement>
+  </curveElements>
+</curve>

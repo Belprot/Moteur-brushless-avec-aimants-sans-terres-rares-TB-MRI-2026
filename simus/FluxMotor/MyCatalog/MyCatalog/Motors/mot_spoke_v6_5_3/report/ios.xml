@@ -44,20 +44,170 @@
     <path>C:\Users\ricch\Desktop\TB\simus\FluxMotor</path>
   </REPORT_REPORT_EXPORT_STORAGE_FOLDER>
   <report_REPORT_NODE>
-    <type>FmIoReportNodeType</type>
-    <uuid>e5c84e66-495d-44de-b972-2474a9df5b3c</uuid>
+    <type>FmIoReportNodeTypeArchive</type>
+    <uuid>8592d204-0ed7-494f-8d8c-5e86f34d4656</uuid>
     <parentKey>report</parentKey>
     <ioName>REPORT_NODE</ioName>
-    <label>I-U</label>
-    <tooltip>Current-Voltage</tooltip>
-    <scriptLabel>CHAR_DATASHEET_MOTOR</scriptLabel>
-    <resultName>INPUT_REPORT_TREE_TEST</resultName>
-    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeApiClass>
-    <typeApiName>CHAR_DATASHEET_MOTOR</typeApiName>
+    <label>E. conductor</label>
+    <tooltip>Electrical conductor</tooltip>
+    <scriptLabel>conductor</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_MATERIAL</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.material.MaterialEnum</typeApiClass>
+    <typeApiName>CONDUCTOR</typeApiName>
+    <archiveName>REF.Copper</archiveName>
   </report_REPORT_NODE>
   <report_REPORT_NODE>
     <type>FmIoReportNodeType</type>
-    <uuid>ee606c38-afb7-42f2-8b93-d9590e706031</uuid>
+    <uuid>8a69ac36-a573-4d13-b9b6-62c9771cd9d4</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Slot</label>
+    <tooltip>Slot</tooltip>
+    <scriptLabel>slot</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_DESIGN</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.motor.IhmDesignTypeSmPmIr3Enum</typeApiClass>
+    <typeApiName>SLOT</typeApiName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeType</type>
+    <uuid>8d80045f-52b7-4cec-acb4-694071770b80</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Magnet</label>
+    <tooltip>Magnet</tooltip>
+    <scriptLabel>magnet</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_DESIGN</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.motor.IhmDesignTypeSmPmIr3Enum</typeApiClass>
+    <typeApiName>MAGNET</typeApiName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeType</type>
+    <uuid>94afe89c-c6cd-476e-912d-60b494333471</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Back emf</label>
+    <tooltip>Back emf</tooltip>
+    <scriptLabel>CHAR_OPENCIRCUIT_BACKEMF</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_TEST</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeApiClass>
+    <typeApiName>CHAR_OPENCIRCUIT_BACKEMF</typeApiName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeType</type>
+    <uuid>a18e916b-6b69-4b6d-b9bf-5702748d5003</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Eff. map</label>
+    <tooltip>Efficiency map</tooltip>
+    <scriptLabel>STAT_SINEWAVE_TORQUESPEED</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_TEST</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeApiClass>
+    <typeApiName>STAT_SINEWAVE_TORQUESPEED</typeApiName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeTypeArchive</type>
+    <uuid>bbf7de2a-1528-4d35-ad58-7967e6eb2bd2</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>E. insulator</label>
+    <tooltip>Electrical insulator</tooltip>
+    <scriptLabel>insulator</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_MATERIAL</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.material.MaterialEnum</typeApiClass>
+    <typeApiName>INSULATOR</typeApiName>
+    <archiveName>REF.Nomex_130</archiveName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeType</type>
+    <uuid>cd48f045-3ab0-4ae6-b5c2-4a43a0bc0bb5</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Materials</label>
+    <tooltip>Materials</tooltip>
+    <scriptLabel>material</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_DESIGN</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.motor.IhmDesignTypeSmPmIr3Enum</typeApiClass>
+    <typeApiName>MATERIAL</typeApiName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeTypeArchive</type>
+    <uuid>cd9e10c9-e4ed-4f85-af30-c016c38dd182</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Gas</label>
+    <tooltip>Gas</tooltip>
+    <scriptLabel>gas</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_MATERIAL</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.material.MaterialEnum</typeApiClass>
+    <typeApiName>GAS</typeApiName>
+    <archiveName>REF.Air</archiveName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeTypeArchive</type>
+    <uuid>d529ec42-8a83-474b-963a-0a502a4e2454</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Magnet</label>
+    <tooltip>Magnet</tooltip>
+    <scriptLabel>magnet</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_MATERIAL</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.material.MaterialEnum</typeApiClass>
+    <typeApiName>MAGNET</typeApiName>
+    <archiveName>USER.FB6N</archiveName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeTypeArchive</type>
+    <uuid>efbedd6d-7e87-4af1-a63a-08c6f23e0af3</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Lamination</label>
+    <tooltip>Lamination</tooltip>
+    <scriptLabel>lamination</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_MATERIAL</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.material.MaterialEnum</typeApiClass>
+    <typeApiName>LAMINATION</typeApiName>
+    <archiveName>USER.M400_50A</archiveName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeType</type>
+    <uuid>0e1856bf-9407-440c-8be2-34f3b7c24627</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Classical winding</label>
+    <tooltip>Classical winding</tooltip>
+    <scriptLabel>winding</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_DESIGN</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.motor.IhmDesignTypeSmPmIr3Enum</typeApiClass>
+    <typeApiName>WINDING</typeApiName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeTypeArchive</type>
+    <uuid>1534155b-9450-4e1e-b4d6-912774b58a42</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Solid</label>
+    <tooltip>Solid</tooltip>
+    <scriptLabel>solid</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_MATERIAL</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.material.MaterialEnum</typeApiClass>
+    <typeApiName>SOLID</typeApiName>
+    <archiveName>USER.ST52_IRON</archiveName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeType</type>
+    <uuid>2ffd9a9c-2d9e-41e1-a3a0-578dccc50478</uuid>
+    <parentKey>report</parentKey>
+    <ioName>REPORT_NODE</ioName>
+    <label>Topology</label>
+    <tooltip>Topology</tooltip>
+    <scriptLabel>topology</scriptLabel>
+    <resultName>INPUT_REPORT_TREE_DESIGN</resultName>
+    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.motor.IhmDesignTypeSmPmIr3Enum</typeApiClass>
+    <typeApiName>TOPOLOGY</typeApiName>
+  </report_REPORT_NODE>
+  <report_REPORT_NODE>
+    <type>FmIoReportNodeType</type>
+    <uuid>662b7218-be82-4f8e-a742-76991ab32c4e</uuid>
     <parentKey>report</parentKey>
     <ioName>REPORT_NODE</ioName>
     <label>Maps</label>
@@ -69,38 +219,14 @@
   </report_REPORT_NODE>
   <report_REPORT_NODE>
     <type>FmIoReportNodeType</type>
-    <uuid>ef9257f1-f193-4da2-89d5-2b8a1960057a</uuid>
+    <uuid>6768dcb6-2388-462f-9c6a-ca233b6c7bb7</uuid>
     <parentKey>report</parentKey>
     <ioName>REPORT_NODE</ioName>
-    <label>Cogging</label>
-    <tooltip>Cogging torque</tooltip>
-    <scriptLabel>CHAR_OPENCIRCUIT_COGGING</scriptLabel>
+    <label>I-U</label>
+    <tooltip>Current-Voltage</tooltip>
+    <scriptLabel>CHAR_DATASHEET_MOTOR</scriptLabel>
     <resultName>INPUT_REPORT_TREE_TEST</resultName>
     <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeApiClass>
-    <typeApiName>CHAR_OPENCIRCUIT_COGGING</typeApiName>
-  </report_REPORT_NODE>
-  <report_REPORT_NODE>
-    <type>FmIoReportNodeType</type>
-    <uuid>f2af20b1-0fa0-4365-96e0-de4e36824358</uuid>
-    <parentKey>report</parentKey>
-    <ioName>REPORT_NODE</ioName>
-    <label>Eff. map</label>
-    <tooltip>Efficiency map</tooltip>
-    <scriptLabel>STAT_SINEWAVE_TORQUESPEED</scriptLabel>
-    <resultName>INPUT_REPORT_TREE_TEST</resultName>
-    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeApiClass>
-    <typeApiName>STAT_SINEWAVE_TORQUESPEED</typeApiName>
-  </report_REPORT_NODE>
-  <report_REPORT_NODE>
-    <type>FmIoReportNodeType</type>
-    <uuid>febf72b3-a69d-43ab-a5c2-051c9e17adc1</uuid>
-    <parentKey>report</parentKey>
-    <ioName>REPORT_NODE</ioName>
-    <label>Back emf</label>
-    <tooltip>Back emf</tooltip>
-    <scriptLabel>CHAR_OPENCIRCUIT_BACKEMF</scriptLabel>
-    <resultName>INPUT_REPORT_TREE_TEST</resultName>
-    <typeApiClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeApiClass>
-    <typeApiName>CHAR_OPENCIRCUIT_BACKEMF</typeApiName>
+    <typeApiName>CHAR_DATASHEET_MOTOR</typeApiName>
   </report_REPORT_NODE>
 </ios>

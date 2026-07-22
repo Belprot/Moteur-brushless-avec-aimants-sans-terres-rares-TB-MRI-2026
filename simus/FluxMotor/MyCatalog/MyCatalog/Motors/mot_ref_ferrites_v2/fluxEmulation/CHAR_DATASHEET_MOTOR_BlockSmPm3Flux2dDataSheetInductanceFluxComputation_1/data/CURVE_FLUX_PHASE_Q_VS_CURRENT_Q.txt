@@ -1,5 +1,5 @@
 
-02/07/26 15:32:54
+22/07/26 13:47:13
 
 Scenario: SCENARIO_2                                                            
     ANGPOS_ROTOR = 45.124                                                       

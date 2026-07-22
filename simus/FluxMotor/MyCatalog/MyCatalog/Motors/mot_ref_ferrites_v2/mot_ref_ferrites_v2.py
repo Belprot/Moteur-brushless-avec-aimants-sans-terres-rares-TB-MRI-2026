@@ -739,3 +739,7 @@ smPmIr3V250.runTest(testType="STAT_SINEWAVE_TORQUESPEED")
 smPmIr3V250.changeStatSinewaveTorquespeedParameter(maximumCurrentDensity=2.5E7)
 smPmIr3V250.runTest(testType="STAT_SINEWAVE_TORQUESPEED")
 smPmIr3V250.saveMotor()
+#2026/07/22 13:27:03 CEST
+#ricch
+materialV250.updatePreferedMaterials(conductor="REF.Copper",gas="REF.Air",insulator="REF.Nomex_130",lamination="REF.M330_35A",liquid="REF.Water",magnet="REF.SmCo_1040_1800",solid="REF.EN_1_1151")
+#smPmIr3V250.openMotor(catalogName="MyCatalog",motorName="mot_ref_ferrites_v2")
