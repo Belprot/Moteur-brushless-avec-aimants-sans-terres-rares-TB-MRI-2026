@@ -3,7 +3,7 @@
   <version>2025.0.0</version>
   <resultSheet>
     <keyName>CHAR_DATASHEET_MOTOR</keyName>
-    <uuid>6c389dc4-d3f0-4c06-9fda-6e0be833e1f8</uuid>
+    <uuid>f6c15b7c-6b57-4321-9ad6-5825dff2c18c</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>CHAR_DATASHEET_MOTOR</typeName>
     <version>1.0</version>
@@ -111,7 +111,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>CHAR_MODEL_MAPS</keyName>
-    <uuid>0c758f7c-12ec-4330-b3c4-e2e610a1cea5</uuid>
+    <uuid>ade1d357-6914-44ca-ad63-b8889726592c</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>CHAR_MODEL_MAPS</typeName>
     <version>1.0</version>
@@ -124,18 +124,356 @@
             <iconEnumName>TABLE</iconEnumName>
             <resultNameEnumName>COMMOM_TEST_INPUT</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>TREETABLES</resultType>
+              <chartTitle>Inputs</chartTitle>
+              <savedImageName />
+              <usable>true</usable>
+              <Datas>
+                <dataSheet>
+                  <dataGroupList>
+                    Context
+                    <dataLineList>
+                      <data>
+                        <uuid>34c95c05-6248-4615-a022-367c530f5870</uuid>
+                        <ioName>TEST_FAMILY</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>a4e6c71c-bc0e-4b92-b405-cfed3b7b5325</uuid>
+                        <ioName>TEST_PACKAGE</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>405e43ee-f4a8-48d0-ad3c-2bf03594cf7e</uuid>
+                        <ioName>TEST_MODE</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>7406934d-cecf-4fe4-8ba5-16356753de0a</uuid>
+                        <ioName>TEST_TYPE</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                  </dataGroupList>
+                  <dataGroupList>
+                    Standard parameters
+                    <dataLineList>
+                      <data>
+                        <uuid>ef2e7517-916d-4c1a-8748-eb8c503e33b9</uuid>
+                        <ioName>TEST_OPERATING_QUADRANTS</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>61e783b6-fde1-40be-9f2e-eec545d8c907</uuid>
+                        <ioName>TEST_CURRENT_DEFINITION_MODE</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>a3081fd5-c33a-4083-8541-2b8785164857</uuid>
+                        <ioName>TEST_CURRENT_LINE_RMS</ioName>
+                        <input>false</input>
+                      </data>
+                      <data>
+                        <uuid>dea6149b-bd85-4d1f-b483-6e0f06ee9c2e</uuid>
+                        <ioName>TEST_CURRENT_DENSITY_RMS</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>2dc70200-8c69-4ed4-9fe8-9245dc97fb92</uuid>
+                        <ioName>TEST_MAXIMUM_SPEED</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                  </dataGroupList>
+                  <dataGroupList>
+                    Advanced parameters
+                    <dataLineList>
+                      <data>
+                        <uuid>40ab5336-daf1-47d0-93e5-904f68ffce7a</uuid>
+                        <ioName>TEST_ROTOR_POSITION_DEPENDENCY</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>53d1cdbc-f2ef-4900-ad6d-a6e6eb20e2ff</uuid>
+                        <ioName>TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>458c911c-a92c-4d99-a227-466060e1f881</uuid>
+                        <ioName>TEST_NO_COMPTUTATIONS_FOR_SPEED</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                    <dataLineList>
+                      <data>
+                        <uuid>ec43b1e6-0f47-4074-bffc-ea08da112b4e</uuid>
+                        <ioName>TEST_ROTOR_INITIAL_POSITION</ioName>
+                        <input>false</input>
+                      </data>
+                      <data>
+                        <uuid>fb2fd5d2-1f79-4689-bebf-622106d0556b</uuid>
+                        <ioName>TEST_MESH_ORDER</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>67bde16f-542f-45f7-8da7-c079eda39252</uuid>
+                        <ioName>TEST_AIRGAP_MESH_DENSITY_COEFFICIENT</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                  </dataGroupList>
+                </dataSheet>
+              </Datas>
+              <dataNumberByColumn>3</dataNumberByColumn>
+              <horizontalAlign>false</horizontalAlign>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>TABLE</iconEnumName>
             <resultNameEnumName>COMMON_TEST_SETTING</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>TREETABLES</resultType>
+              <chartTitle>Settings</chartTitle>
+              <savedImageName />
+              <usable>true</usable>
+              <Datas>
+                <dataSheet>
+                  <dataGroupList>
+                    Thermal
+                    <dataLineList />
+                    <dataLineList>
+                      <data>
+                        <uuid>cfb1044c-1cf1-4977-b951-6d6fc75607cd</uuid>
+                        <ioName>SETTING_THERMAL_MAGNET_SOLVING_MODE</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                    <dataLineList>
+                      <data>
+                        <uuid>bb8ff0c4-ca31-48f5-95be-3de107930f7d</uuid>
+                        <ioName>SETTING_TEMPERATURE_ACTIVE_LENGTH_WINDING</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>43cb4294-4bc9-4c85-8f7a-3cb4698a55fd</uuid>
+                        <ioName>SETTING_TEMPERATURE_CS_END_WINDING</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>2f873a8b-809d-4ea8-b8be-398f37a7019d</uuid>
+                        <ioName>SETTING_TEMPERATURE_OCS_END_WINDING</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                    <dataLineList>
+                      <data>
+                        <uuid>83eb7e29-f13a-4f9c-95f5-4e2267b4e8d4</uuid>
+                        <ioName>SETTING_TEMPERATURE_MAGNET</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                    <dataLineList />
+                  </dataGroupList>
+                  <dataGroupList>
+                    Electronics
+                    <dataLineList>
+                      <data>
+                        <uuid>e578a646-f149-44c7-9104-d09e27359b68</uuid>
+                        <ioName>SETTING_POWER_MODE</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                    <dataLineList />
+                  </dataGroupList>
+                  <dataGroupList>
+                    Mechanics
+                    <dataLineList>
+                      <data>
+                        <uuid>624040be-fc23-4c9d-9fb0-f17682bdbe69</uuid>
+                        <ioName>SETTING_MECH_LOSS_COMPUTATION_MODE</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                    <dataLineList>
+                      <data>
+                        <uuid>e621bc6b-8c93-4639-92a6-0f9fe2333090</uuid>
+                        <ioName>SETTING_MECH_LOSS_REFERENCE_SPEED</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>9e575624-addf-4588-a814-3fe8b605cde8</uuid>
+                        <ioName>SETTING_MECH_LOSS_LOSSES_AT_REFERENCE_SPEED</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>5840f060-e3a5-482a-b269-8fbb8de09b1b</uuid>
+                        <ioName>SETTING_MECH_LOSS_EXPONENT</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                  </dataGroupList>
+                </dataSheet>
+              </Datas>
+              <dataNumberByColumn>3</dataNumberByColumn>
+              <horizontalAlign>false</horizontalAlign>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>TABLE</iconEnumName>
             <resultNameEnumName>COMMON_TEST_WINDING_MAGNET</resultNameEnumName>
             <forceNewLine>true</forceNewLine>
+            <resultData>
+              <resultType>TREETABLES</resultType>
+              <chartTitle>Winding and Magnet characteristics</chartTitle>
+              <savedImageName />
+              <usable>true</usable>
+              <Datas>
+                <dataSheet>
+                  <dataGroupList>
+                    Winding
+                    <dataLineList>
+                      <data>
+                        <uuid>938bc7e5-2f7e-4965-8706-350334a34fcd</uuid>
+                        <ioName>WINDING_CONNECTION</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>ab1c8571-94a2-464e-a114-a8e2ec4da781</uuid>
+                        <ioName>WINDING_FACTOR_RESISTANCE</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                    <dataLineList>
+                      <data>
+                        <uuid>4988784e-e03a-4323-acae-af014c055278</uuid>
+                        <ioName>TEST_WINDING_TEMPERATURE</ioName>
+                        <input>false</input>
+                      </data>
+                    </dataLineList>
+                    <dataLineList>
+                      <data>
+                        <uuid>7d4bafee-ff92-4700-9e47-e998a9d7a9ff</uuid>
+                        <ioName>TEST_WINDING_RESISTANCE_PHASE</ioName>
+                        <input>false</input>
+                      </data>
+                      <data>
+                        <uuid>0bfecbc9-41f0-478b-95ed-12e8f8b1422a</uuid>
+                        <ioName>TEST_WINDING_RESISTANCE_LINE_LINE</ioName>
+                        <input>false</input>
+                      </data>
+                      <data>
+                        <uuid>398c9855-c9f1-4437-a2ec-d7dbf9d9f1d4</uuid>
+                        <ioName>TEST_WINDING_RESISTANCE_END_WINDING</ioName>
+                        <input>false</input>
+                      </data>
+                      <data>
+                        <uuid>bb8ff0c4-ca31-48f5-95be-3de107930f7d</uuid>
+                        <ioName>SETTING_TEMPERATURE_ACTIVE_LENGTH_WINDING</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>43cb4294-4bc9-4c85-8f7a-3cb4698a55fd</uuid>
+                        <ioName>SETTING_TEMPERATURE_CS_END_WINDING</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>2f873a8b-809d-4ea8-b8be-398f37a7019d</uuid>
+                        <ioName>SETTING_TEMPERATURE_OCS_END_WINDING</ioName>
+                        <input>true</input>
+                      </data>
+                      <data>
+                        <uuid>51fcf1b8-cdef-44b7-a4d0-5175a3e544a5</uuid>
+                        <ioName>TEST_WINDING_RESISTANCE_WINDING_STRAIGHT_PART</ioName>
+                        <input>false</input>
+                      </data>
+                      <data>
+                        <uuid>88be6993-68ea-483c-b0e3-6f00acb8523a</uuid>
+                        <ioName>TEST_WINDING_RESISTANCE_CS_END_WINDING</ioName>
+                        <input>false</input>
+                      </data>
+                      <data>
+                        <uuid>d7852be4-6d3c-4576-b5b3-381a3e1a4c5e</uuid>
+                        <ioName>TEST_WINDING_RESISTANCE_OCS_END_WINDING</ioName>
+                        <input>false</input>
+                      </data>
+                    </dataLineList>
+                  </dataGroupList>
+                  <dataGroupList>
+                    Magnets
+                    <dataLineList>
+                      <data>
+                        <uuid>83eb7e29-f13a-4f9c-95f5-4e2267b4e8d4</uuid>
+                        <ioName>SETTING_TEMPERATURE_MAGNET</ioName>
+                        <input>true</input>
+                      </data>
+                    </dataLineList>
+                    <dataLineList />
+                    <dataLineList>
+                      <indexedData>
+                        <uuid>b137967e-bd5a-4d74-bce7-9e4b35f59d51</uuid>
+                        <ioName>TEST_MAGNET_PART_NAME</ioName>
+                        <index>0</index>
+                        <input>true</input>
+                      </indexedData>
+                      <indexedData>
+                        <uuid>c465bcca-a824-4feb-a087-2339f0524850</uuid>
+                        <ioName>TEST_MAGNET_MATERIAL_NAME</ioName>
+                        <index>0</index>
+                        <input>true</input>
+                      </indexedData>
+                      <indexedData>
+                        <uuid>6d116f54-864e-42f1-b637-800597698e92</uuid>
+                        <ioName>TEST_MAGNET_REFERENCE_TEMPERATURE</ioName>
+                        <index>0</index>
+                        <input>true</input>
+                      </indexedData>
+                      <indexedData>
+                        <uuid>e4ee49ce-b5d2-4d10-9fc7-b0c32714bd63</uuid>
+                        <ioName>TEST_MAGNET_REMANENT_INDUCTION_TREF</ioName>
+                        <index>0</index>
+                        <input>true</input>
+                      </indexedData>
+                      <indexedData>
+                        <uuid>afc0a45c-acda-441c-83ae-11520c3a6b2e</uuid>
+                        <ioName>TEST_MAGNET_COERCIVE_FIELD_TREF</ioName>
+                        <index>0</index>
+                        <input>true</input>
+                      </indexedData>
+                      <indexedData>
+                        <uuid>059b572c-6c29-4a36-bc7f-83aa7a53524f</uuid>
+                        <ioName>TEST_MAGNET_RELATIVE_PERMEABILITY_TREF</ioName>
+                        <index>0</index>
+                        <input>true</input>
+                      </indexedData>
+                      <indexedData>
+                        <uuid>24f350ff-de4f-4aac-844c-5b4efca64963</uuid>
+                        <ioName>TEST_MAGNET_REMANENT_INDUCTION_TMAG</ioName>
+                        <index>0</index>
+                        <input>false</input>
+                      </indexedData>
+                      <indexedData>
+                        <uuid>8c29f59e-d9a3-497a-886a-85aba04acad9</uuid>
+                        <ioName>TEST_MAGNET_COERCIVE_FIELD_TMAG</ioName>
+                        <index>0</index>
+                        <input>false</input>
+                      </indexedData>
+                      <indexedData>
+                        <uuid>f801ee13-0762-45dd-a0d3-abbadfd01001</uuid>
+                        <ioName>TEST_MAGNET_RELATIVE_PERMEABILITY_TMAG</ioName>
+                        <index>0</index>
+                        <input>false</input>
+                      </indexedData>
+                    </dataLineList>
+                  </dataGroupList>
+                </dataSheet>
+              </Datas>
+              <dataNumberByColumn>3</dataNumberByColumn>
+              <horizontalAlign>false</horizontalAlign>
+            </resultData>
           </resultDataOutput>
         </resultSectionsResults>
       </resultSections>
@@ -147,12 +485,40 @@
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_FLUX_D_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS_4D</resultType>
+              <chartTitle>D-axis flux linkage Φd in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_FLUX_D_MAP</savedImageName>
+              <usable>true</usable>
+              <curve4dUUID>d494428c-d27d-4043-899b-0acb366236f8</curve4dUUID>
+              <axisFirstProjectionIndex>2</axisFirstProjectionIndex>
+              <axisFirstProjectionDisplayed>true</axisFirstProjectionDisplayed>
+              <axisSecondProjectionIndex>3</axisSecondProjectionIndex>
+              <axisSecondProjectionDisplayed>false</axisSecondProjectionDisplayed>
+              <curveIndex>0</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_FLUX_Q_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS_4D</resultType>
+              <chartTitle>Q-axis flux linkage Φq in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_FLUX_Q_MAP</savedImageName>
+              <usable>true</usable>
+              <curve4dUUID>d494428c-d27d-4043-899b-0acb366236f8</curve4dUUID>
+              <axisFirstProjectionIndex>2</axisFirstProjectionIndex>
+              <axisFirstProjectionDisplayed>true</axisFirstProjectionDisplayed>
+              <axisSecondProjectionIndex>3</axisSecondProjectionIndex>
+              <axisSecondProjectionDisplayed>false</axisSecondProjectionDisplayed>
+              <curveIndex>1</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
@@ -171,48 +537,162 @@
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_INDUCTANCE_DYNAMIC_D_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS_4D</resultType>
+              <chartTitle>D-axis dynamic inductance Ld,dyn in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_INDUCTANCE_DYNAMIC_D_MAP</savedImageName>
+              <usable>true</usable>
+              <curve4dUUID>639d3969-a303-4c68-ba8d-7e60926d9108</curve4dUUID>
+              <axisFirstProjectionIndex>2</axisFirstProjectionIndex>
+              <axisFirstProjectionDisplayed>true</axisFirstProjectionDisplayed>
+              <axisSecondProjectionIndex>3</axisSecondProjectionIndex>
+              <axisSecondProjectionDisplayed>false</axisSecondProjectionDisplayed>
+              <curveIndex>0</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_INDUCTANCE_DYNAMIC_Q_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS_4D</resultType>
+              <chartTitle>Q-axis dynamic inductance Lq,dyn in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_INDUCTANCE_DYNAMIC_Q_MAP</savedImageName>
+              <usable>true</usable>
+              <curve4dUUID>639d3969-a303-4c68-ba8d-7e60926d9108</curve4dUUID>
+              <axisFirstProjectionIndex>2</axisFirstProjectionIndex>
+              <axisFirstProjectionDisplayed>true</axisFirstProjectionDisplayed>
+              <axisSecondProjectionIndex>3</axisSecondProjectionIndex>
+              <axisSecondProjectionDisplayed>false</axisSecondProjectionDisplayed>
+              <curveIndex>1</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_INDUCTANCE_DYNAMIC_CROSS_D_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS_4D</resultType>
+              <chartTitle>D-axis cross dynamic inductance Ldq,dyn in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_INDUCTANCE_DYNAMIC_CROSS_D_MAP</savedImageName>
+              <usable>true</usable>
+              <curve4dUUID>639d3969-a303-4c68-ba8d-7e60926d9108</curve4dUUID>
+              <axisFirstProjectionIndex>2</axisFirstProjectionIndex>
+              <axisFirstProjectionDisplayed>true</axisFirstProjectionDisplayed>
+              <axisSecondProjectionIndex>3</axisSecondProjectionIndex>
+              <axisSecondProjectionDisplayed>false</axisSecondProjectionDisplayed>
+              <curveIndex>2</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_INDUCTANCE_DYNAMIC_CROSS_Q_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS_4D</resultType>
+              <chartTitle>Q-axis cross dynamic inductance Lqd,dyn in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_INDUCTANCE_DYNAMIC_CROSS_Q_MAP</savedImageName>
+              <usable>true</usable>
+              <curve4dUUID>639d3969-a303-4c68-ba8d-7e60926d9108</curve4dUUID>
+              <axisFirstProjectionIndex>2</axisFirstProjectionIndex>
+              <axisFirstProjectionDisplayed>true</axisFirstProjectionDisplayed>
+              <axisSecondProjectionIndex>3</axisSecondProjectionIndex>
+              <axisSecondProjectionDisplayed>false</axisSecondProjectionDisplayed>
+              <curveIndex>3</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_INDUCTANCE_STATIC_D_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS_4D</resultType>
+              <chartTitle>D-axis static inductance Ld,stat in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_INDUCTANCE_STATIC_D_MAP</savedImageName>
+              <usable>true</usable>
+              <curve4dUUID>c0c1735e-074b-4ac2-8ae3-5ca52926eb50</curve4dUUID>
+              <axisFirstProjectionIndex>2</axisFirstProjectionIndex>
+              <axisFirstProjectionDisplayed>true</axisFirstProjectionDisplayed>
+              <axisSecondProjectionIndex>3</axisSecondProjectionIndex>
+              <axisSecondProjectionDisplayed>false</axisSecondProjectionDisplayed>
+              <curveIndex>0</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_INDUCTANCE_STATIC_Q_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS_4D</resultType>
+              <chartTitle>Q-axis static inductance Lq,stat in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_INDUCTANCE_STATIC_Q_MAP</savedImageName>
+              <usable>true</usable>
+              <curve4dUUID>c0c1735e-074b-4ac2-8ae3-5ca52926eb50</curve4dUUID>
+              <axisFirstProjectionIndex>2</axisFirstProjectionIndex>
+              <axisFirstProjectionDisplayed>true</axisFirstProjectionDisplayed>
+              <axisSecondProjectionIndex>3</axisSecondProjectionIndex>
+              <axisSecondProjectionDisplayed>false</axisSecondProjectionDisplayed>
+              <curveIndex>1</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_ELECTROMAG_TORQUE_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS_4D</resultType>
+              <chartTitle>Electromagnetic torque in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_ELECTROMAG_TORQUE_MAP</savedImageName>
+              <usable>true</usable>
+              <curve4dUUID>1b0b8d1f-7e10-469c-b092-8233e1f352c7</curve4dUUID>
+              <axisFirstProjectionIndex>2</axisFirstProjectionIndex>
+              <axisFirstProjectionDisplayed>true</axisFirstProjectionDisplayed>
+              <axisSecondProjectionIndex>3</axisSecondProjectionIndex>
+              <axisSecondProjectionDisplayed>false</axisSecondProjectionDisplayed>
+              <curveIndex>0</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_STATOR_IRON_LOSS_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS_5D</resultType>
+              <chartTitle>Stator iron losses in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_STATOR_IRON_LOSS_MAP</savedImageName>
+              <usable>true</usable>
+              <curve5dUUID>1af37745-434e-4220-9340-21a407e61460</curve5dUUID>
+              <axisFirstProjectionIndex>4</axisFirstProjectionIndex>
+              <axisSecondProjectionIndex>2</axisSecondProjectionIndex>
+              <axisThirdProjectionIndex>3</axisThirdProjectionIndex>
+              <curveIndex>0</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+              <slider>
+                <run>false</run>
+              </slider>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
@@ -225,6 +705,19 @@
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_JOULE_LOSS_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>MAPS</resultType>
+              <chartTitle>Joule losses in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_JOULE_LOSS_MAP</savedImageName>
+              <usable>true</usable>
+              <mapUUID>8764dcf5-163b-41aa-967b-54c4cba6c0d2</mapUUID>
+              <curveIndex>0</curveIndex>
+              <forceSquare>true</forceSquare>
+              <customizedAutomaticIsolines>false</customizedAutomaticIsolines>
+              <mapInterpolationMethod>bilinear</mapInterpolationMethod>
+              <displayIsoLines>true</displayIsoLines>
+              <displayThreeDOption>true</displayThreeDOption>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
@@ -237,6 +730,22 @@
             <iconEnumName>MAP</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_TOTAL_LOSS_MAP</resultNameEnumName>
             <forceNewLine>true</forceNewLine>
+            <resultData>
+              <resultType>MAPS_5D</resultType>
+              <chartTitle>System total losses in Jd-Jq area</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_TOTAL_LOSS_MAP</savedImageName>
+              <usable>true</usable>
+              <curve5dUUID>7367ff3c-f136-4448-aeab-753a795a0913</curve5dUUID>
+              <axisFirstProjectionIndex>4</axisFirstProjectionIndex>
+              <axisSecondProjectionIndex>2</axisSecondProjectionIndex>
+              <axisThirdProjectionIndex>3</axisThirdProjectionIndex>
+              <curveIndex>0</curveIndex>
+              <forceSquare>true</forceSquare>
+              <displayThreeDOption>true</displayThreeDOption>
+              <slider>
+                <run>false</run>
+              </slider>
+            </resultData>
           </resultDataOutput>
         </resultSectionsResults>
       </resultSections>
@@ -248,12 +757,44 @@
             <iconEnumName>CURVE</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_FLUX_D0_MAP</resultNameEnumName>
             <forceNewLine>false</forceNewLine>
+            <resultData>
+              <resultType>CURVES</resultType>
+              <chartTitle>D-axis flux linkage Φ0 versus Jq</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_FLUX_D0_MAP</savedImageName>
+              <usable>true</usable>
+              <curveUUID>8eeb73db-3012-4f99-8f19-223b8593adc3</curveUUID>
+              <curveIndex>0</curveIndex>
+              <displayPoints>true</displayPoints>
+              <displayPointsInitial>true</displayPointsInitial>
+              <displaySelection>true</displaySelection>
+              <xLogScale>false</xLogScale>
+              <yLogScale>false</yLogScale>
+              <resetGUIVisibility>false</resetGUIVisibility>
+              <popUpMenu>false</popUpMenu>
+              <roundYAxis>false</roundYAxis>
+            </resultData>
           </resultDataOutput>
           <resultDataOutput>
             <iconEnumClass>com.altair.fluxmotor.motorcommon.resultmodel.data.enumerate.ResultIconEnum</iconEnumClass>
             <iconEnumName>CURVE</iconEnumName>
             <resultNameEnumName>INDUCTANCE_MAP_MECH_LOSS_MAP</resultNameEnumName>
             <forceNewLine>true</forceNewLine>
+            <resultData>
+              <resultType>CURVES</resultType>
+              <chartTitle>Mechanical losses versus speed</chartTitle>
+              <savedImageName>INDUCTANCE_MAP_MECH_LOSS_MAP</savedImageName>
+              <usable>true</usable>
+              <curveUUID>0787c5c0-73d3-4369-a0b8-43d60dbabd98</curveUUID>
+              <computationCurveUUID>2a7ff638-a398-4c91-823e-24d4e289609e</computationCurveUUID>
+              <curveIndex>0</curveIndex>
+              <displayPointsInitial>true</displayPointsInitial>
+              <displaySelection>true</displaySelection>
+              <xLogScale>false</xLogScale>
+              <yLogScale>false</yLogScale>
+              <resetGUIVisibility>false</resetGUIVisibility>
+              <popUpMenu>false</popUpMenu>
+              <roundYAxis>false</roundYAxis>
+            </resultData>
           </resultDataOutput>
         </resultSectionsResults>
       </resultSections>
@@ -261,7 +802,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>CHAR_OPENCIRCUIT_BACKEMF</keyName>
-    <uuid>8ea1fabd-a3d4-4cb8-81a0-23621e4d5d4b</uuid>
+    <uuid>2328df1e-fc1c-4069-b608-c8fd4ba4a3f0</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>CHAR_OPENCIRCUIT_BACKEMF</typeName>
     <version>1.0</version>
@@ -380,7 +921,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>CHAR_OPENCIRCUIT_COGGING</keyName>
-    <uuid>27f8c853-386c-435c-9a85-1b7473a1706f</uuid>
+    <uuid>5e9231a1-96cf-44b1-b49c-b339213076b3</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>CHAR_OPENCIRCUIT_COGGING</typeName>
     <version>1.0</version>
@@ -452,7 +993,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>CHAR_THERMAL_FITTING</keyName>
-    <uuid>76af1992-fa44-46b8-8521-205fda127272</uuid>
+    <uuid>18327958-3d2f-4c19-91d9-7c85d854c3aa</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>CHAR_THERMAL_FITTING</typeName>
     <version>1.0</version>
@@ -541,7 +1082,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>CHAR_THERMAL_STEADY_STATE</keyName>
-    <uuid>aa7fa51c-64eb-43e8-8582-ca7d6a37d57d</uuid>
+    <uuid>9b0dbc62-d2d5-4ff1-b50c-4dd72632bbfa</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>CHAR_THERMAL_STEADY_STATE</typeName>
     <version>1.0</version>
@@ -601,7 +1142,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>CHAR_THERMAL_TRANSIENT</keyName>
-    <uuid>c146f1d7-fc82-4eaf-a7ab-37402c8c86d5</uuid>
+    <uuid>8889ac6e-f6eb-445f-b79d-3d0bab4ed67e</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>CHAR_THERMAL_TRANSIENT</typeName>
     <version>1.0</version>
@@ -693,7 +1234,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>NVH_WP_SINE_CURRENTPSISPEED</keyName>
-    <uuid>8120c990-a2cd-4eb9-a482-939120cc135c</uuid>
+    <uuid>c7a037dc-8524-4696-9805-d3a68357977f</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>NVH_WP_SINE_CURRENTPSISPEED</typeName>
     <version>1.0</version>
@@ -795,7 +1336,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>PERF_SINEWAVE_GENERATOR_EFFICIENCYMAP</keyName>
-    <uuid>926112e7-e048-4638-8013-5ba63695ff08</uuid>
+    <uuid>b404a529-4773-4f5a-9311-4239d627e968</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>PERF_SINEWAVE_GENERATOR_EFFICIENCYMAP</typeName>
     <version>1.0</version>
@@ -1026,7 +1567,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>STAT_SINEWAVE_TORQUESPEED</keyName>
-    <uuid>c0f98b71-8a62-4d09-abaf-0a2ba3394e20</uuid>
+    <uuid>47c8b831-4023-4623-927b-b1c8be9da351</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>STAT_SINEWAVE_TORQUESPEED</typeName>
     <version>1.0</version>
@@ -1050,22 +1591,22 @@
                     Context
                     <dataLineList>
                       <data>
-                        <uuid>d494a067-6547-45c9-b8d9-879866134174</uuid>
+                        <uuid>c42ec13e-0035-4a5a-88e7-ff52f40bbdef</uuid>
                         <ioName>TEST_FAMILY</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>aa5ae401-7161-4f7b-9ce2-1dd72071d9a5</uuid>
+                        <uuid>358f5023-82d2-4834-860b-03514c667feb</uuid>
                         <ioName>TEST_PACKAGE</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>18f84471-8d71-471d-ba2a-a3fc58dfa35c</uuid>
+                        <uuid>7bcb3561-c5b0-4b5e-a3a8-203a1bd85772</uuid>
                         <ioName>TEST_MODE</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>4a71d59d-24f2-44df-bf91-57855ee04271</uuid>
+                        <uuid>8cecb0e7-4ef3-4e21-8860-c6590d4ad03b</uuid>
                         <ioName>TEST_TYPE</ioName>
                         <input>true</input>
                       </data>
@@ -1075,59 +1616,59 @@
                     Standard parameters
                     <dataLineList>
                       <data>
-                        <uuid>cf054681-c5dc-4517-a7b2-1aebdff43189</uuid>
+                        <uuid>de3691f1-fa9e-4870-8186-627ada5d2253</uuid>
                         <ioName>TEST_CURRENT_DEFINITION_MODE</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>a4500141-c2d8-4722-995a-530c7603852e</uuid>
+                        <uuid>b8d61301-bda4-43b8-954c-c1f5a6081c0b</uuid>
                         <ioName>TEST_CURRENT_LINE_RMS</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>d7ceba38-019b-4aac-bba5-31a933bebdf9</uuid>
+                        <uuid>c27a1903-9b81-4c53-bd3a-adce8ebb282a</uuid>
                         <ioName>TEST_CURRENT_DENSITY_RMS</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>8a2dde8f-cbe2-46d1-bda7-18f89a2d6e24</uuid>
+                        <uuid>16e3a4f7-20f9-4c26-a200-31426351fb58</uuid>
                         <ioName>TEST_VOLTAGE_LINE_RMS</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>3d16b2f9-8f34-40d8-ba8e-cd69ac97318c</uuid>
+                        <uuid>1ee4ebf6-e2ae-4064-ab0c-b5af33d5f43f</uuid>
                         <ioName>TEST_COMMAND_MODE</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>efef0485-02f4-4e91-9ee5-51aeb13e6848</uuid>
+                        <uuid>865f3c11-f1e4-40f6-9643-b4fedbe11bdc</uuid>
                         <ioName>TEST_MAXIMUM_SPEED</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>6f2a5b22-c22c-4881-b7b5-abf836e93566</uuid>
+                        <uuid>ffcf7de2-2ed1-4439-a376-c60d5fb0de4c</uuid>
                         <ioName>TEST_ADDITIONAL_LOSS_PERCENT</ioName>
                         <input>true</input>
                       </data>
                     </dataLineList>
                     <dataLineList>
                       <data>
-                        <uuid>276d0f85-428e-456b-9ce0-0d576be733db</uuid>
+                        <uuid>147ca0c2-5cf1-4ab6-98c0-710ef7c01c19</uuid>
                         <ioName>TEST_USER_WORK_POINT_ANALYSIS</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>75f7e82f-96df-4be2-904e-3cd9d5e175c7</uuid>
+                        <uuid>1b5cb1b4-79d2-4398-9b65-11e9d196f6d5</uuid>
                         <ioName>TEST_USER_WORK_POINT_TORQUE_USEFUL</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>2ff5bf7c-5943-4f97-8025-0585e03b5a7b</uuid>
+                        <uuid>7b97ae9e-0a4b-4465-a972-14372d62ead8</uuid>
                         <ioName>TEST_USER_WORK_POINT_SPEED</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>a8864a72-9b22-4fe5-9b54-18033867e23e</uuid>
+                        <uuid>4078f2f5-0831-4068-a6a9-c07ffd1079f7</uuid>
                         <ioName>TEST_DUTY_CYCLE_DUTY_DESCRIPTION</ioName>
                         <input>true</input>
                       </data>
@@ -1137,39 +1678,39 @@
                     Advanced parameters
                     <dataLineList>
                       <data>
-                        <uuid>df1e3368-ca44-404d-94c6-7918c10c21f5</uuid>
+                        <uuid>4e846bc0-3b7b-4e97-97fa-7f630c19d136</uuid>
                         <ioName>TEST_ROTOR_POSITION_DEPENDENCY</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>257b38fe-53ac-438e-b62b-81098f00bd6a</uuid>
+                        <uuid>65284d06-1874-40a5-b062-cc22b5f4611f</uuid>
                         <ioName>TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>0e0b4373-5366-4b8c-8b1a-7b51eb660ef3</uuid>
+                        <uuid>e8166687-3b42-4bcf-8a89-e3bb2e32ffeb</uuid>
                         <ioName>TEST_NO_COMPTUTATIONS_FOR_SPEED</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>b7f4a96f-de41-4265-ba23-8a7253d27507</uuid>
+                        <uuid>7f233b34-bb19-479a-a9b6-d20918cda1f8</uuid>
                         <ioName>TEST_NO_COMPUTATIONS_FOR_TORQUE</ioName>
                         <input>true</input>
                       </data>
                     </dataLineList>
                     <dataLineList>
                       <data>
-                        <uuid>51b7d5d4-0cb7-4a2b-8444-22411a9c6e91</uuid>
+                        <uuid>2b6400b2-f2a8-4cb9-89e7-d38ce40b0588</uuid>
                         <ioName>TEST_ROTOR_INITIAL_POSITION</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>28fb12f1-2f24-4be6-8fd5-c3398294a4f4</uuid>
+                        <uuid>3adbf888-e4d9-47b2-bd6b-efd96fbc6c77</uuid>
                         <ioName>TEST_MESH_ORDER</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>e83886be-3da2-46aa-a2b4-4175e6a3bea9</uuid>
+                        <uuid>366c7128-0c51-4751-8533-bd00423d6f30</uuid>
                         <ioName>TEST_AIRGAP_MESH_DENSITY_COEFFICIENT</ioName>
                         <input>true</input>
                       </data>
@@ -1255,12 +1796,12 @@
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>f50660ea-c8ab-4782-9afc-7251771d1fbe</uuid>
+                        <uuid>18ba0858-4426-401c-86ec-2d9198990474</uuid>
                         <ioName>SETTING_POWER_MAXIMUM_EFFICIENCY</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>b0d62894-199a-4151-b6a2-94295fc9dbdc</uuid>
+                        <uuid>c2249441-7aa1-46bf-9bdb-4b504f012be1</uuid>
                         <ioName>SETTING_POWER_RATED_POWER</ioName>
                         <input>true</input>
                       </data>
@@ -1315,36 +1856,36 @@
                     Winding
                     <dataLineList>
                       <data>
-                        <uuid>f0cc859a-18ae-44ac-ac10-53032cbee0b9</uuid>
+                        <uuid>068555e0-02bc-4498-a3ca-d278b5b389af</uuid>
                         <ioName>WINDING_CONNECTION</ioName>
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>526e3538-0e40-4d32-8929-8fcee4c617ca</uuid>
+                        <uuid>15fac1d3-9812-4efb-8f31-fa5ea4264473</uuid>
                         <ioName>WINDING_FACTOR_RESISTANCE</ioName>
                         <input>true</input>
                       </data>
                     </dataLineList>
                     <dataLineList>
                       <data>
-                        <uuid>cb49e48d-2f6f-4dcf-9b84-b686fb5e0872</uuid>
+                        <uuid>ac1e2fb7-50d9-4353-8120-c4ebef6241e7</uuid>
                         <ioName>TEST_WINDING_TEMPERATURE</ioName>
                         <input>false</input>
                       </data>
                     </dataLineList>
                     <dataLineList>
                       <data>
-                        <uuid>dcb2de42-5966-4e17-95f5-e3c1cbe97e64</uuid>
+                        <uuid>a6a93d87-9ca5-4058-8930-19b5780f4fa3</uuid>
                         <ioName>TEST_WINDING_RESISTANCE_PHASE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>140abb75-8d60-40c8-ba95-841bd22832f9</uuid>
+                        <uuid>948850df-c721-4581-a624-6b0bd6d1b1d9</uuid>
                         <ioName>TEST_WINDING_RESISTANCE_LINE_LINE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>4e1501b6-2663-487f-bb9a-48ec66bfe73b</uuid>
+                        <uuid>59fa3b1f-7520-497b-9638-6bf92990186c</uuid>
                         <ioName>TEST_WINDING_RESISTANCE_END_WINDING</ioName>
                         <input>false</input>
                       </data>
@@ -1364,17 +1905,17 @@
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>7bfe31ce-5dc2-43ff-85ae-0ec585ca4d4e</uuid>
+                        <uuid>67a0cfa1-bd3b-4a64-b722-bb548782bf0d</uuid>
                         <ioName>TEST_WINDING_RESISTANCE_WINDING_STRAIGHT_PART</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>8b6f6290-1383-412f-a630-04d2c133e71d</uuid>
+                        <uuid>d2faae49-8e74-4c8d-8e12-ff085ca42491</uuid>
                         <ioName>TEST_WINDING_RESISTANCE_CS_END_WINDING</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>3a4b590e-de06-4dc2-b6bd-3896f115d7d1</uuid>
+                        <uuid>eb1d8bdb-7b30-400d-ae46-1aa0655a20a5</uuid>
                         <ioName>TEST_WINDING_RESISTANCE_OCS_END_WINDING</ioName>
                         <input>false</input>
                       </data>
@@ -1391,37 +1932,37 @@
                     </dataLineList>
                     <dataLineList>
                       <indexedData>
-                        <uuid>f6d77391-6741-41a0-8e06-7aa16cc1f592</uuid>
+                        <uuid>ed34f61c-71d8-4578-aefb-a9c5561f8b29</uuid>
                         <ioName>TEST_MAGNET_PART_NAME</ioName>
                         <index>0</index>
                         <input>true</input>
                       </indexedData>
                       <indexedData>
-                        <uuid>5366af85-eed3-4624-b9b8-7a39f1d5bbdf</uuid>
+                        <uuid>2d6af287-4691-4a0e-aa46-998eb8a13b8a</uuid>
                         <ioName>TEST_MAGNET_MATERIAL_NAME</ioName>
                         <index>0</index>
                         <input>true</input>
                       </indexedData>
                       <indexedData>
-                        <uuid>8030c219-aae5-4f42-9cc1-b97d2324a31e</uuid>
+                        <uuid>82350c55-8f78-4afc-9c2e-b03916589f1b</uuid>
                         <ioName>TEST_MAGNET_REFERENCE_TEMPERATURE</ioName>
                         <index>0</index>
                         <input>true</input>
                       </indexedData>
                       <indexedData>
-                        <uuid>64fa1661-369b-4fcc-8c61-03e0f3b41105</uuid>
+                        <uuid>371a0b31-63d9-4a7f-a0b0-8b68b948f63d</uuid>
                         <ioName>TEST_MAGNET_REMANENT_INDUCTION_TREF</ioName>
                         <index>0</index>
                         <input>true</input>
                       </indexedData>
                       <indexedData>
-                        <uuid>6e78c28d-3b6f-49e0-b038-377a03285523</uuid>
+                        <uuid>b72480a1-e159-41c2-901f-ecf4bbf8a8ee</uuid>
                         <ioName>TEST_MAGNET_COERCIVE_FIELD_TREF</ioName>
                         <index>0</index>
                         <input>true</input>
                       </indexedData>
                       <indexedData>
-                        <uuid>2571be6a-f307-422b-85ef-e6cfe7f0ed37</uuid>
+                        <uuid>b781b6b6-631a-4c27-a243-4c796612a1d8</uuid>
                         <ioName>TEST_MAGNET_RELATIVE_PERMEABILITY_TREF</ioName>
                         <index>0</index>
                         <input>true</input>
@@ -1429,19 +1970,19 @@
                     </dataLineList>
                     <dataLineList>
                       <indexedData>
-                        <uuid>bf83b201-67b8-41fa-bb2e-a7a9e1320f7b</uuid>
+                        <uuid>222ce24a-3d1c-4149-9b09-c85102f2b69a</uuid>
                         <ioName>TEST_MAGNET_REMANENT_INDUCTION_TMAG</ioName>
                         <index>0</index>
                         <input>false</input>
                       </indexedData>
                       <indexedData>
-                        <uuid>dc333b40-af73-49f9-8a9f-fcbabad9d754</uuid>
+                        <uuid>972866b6-570d-4d3e-befc-f72ae833f265</uuid>
                         <ioName>TEST_MAGNET_COERCIVE_FIELD_TMAG</ioName>
                         <index>0</index>
                         <input>false</input>
                       </indexedData>
                       <indexedData>
-                        <uuid>e6bc63be-3f08-4905-a0b4-836648345159</uuid>
+                        <uuid>e7cc7cbb-809b-4a23-a24e-d45e02f630b0</uuid>
                         <ioName>TEST_MAGNET_RELATIVE_PERMEABILITY_TMAG</ioName>
                         <index>0</index>
                         <input>false</input>
@@ -1475,99 +2016,99 @@
                     General data
                     <dataLineList>
                       <data>
-                        <uuid>17bdb57b-29ba-46bd-98d5-57b271ada19e</uuid>
+                        <uuid>c1870eb3-7d57-456f-8834-979db75abf11</uuid>
                         <ioName>TEST_BASIC_POINT_OPERATING_MODE</ioName>
                         <input>false</input>
                       </data>
                     </dataLineList>
                     <dataLineList>
                       <data>
-                        <uuid>59425055-81b1-4b7b-b7e5-bc975137edb9</uuid>
+                        <uuid>d596b77d-04c7-45a9-8093-100d1d396f77</uuid>
                         <ioName>TEST_BASIC_POINT_TORQUE_USEFUL</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>6e37f031-4229-455b-8002-fdfc0485d1a3</uuid>
+                        <uuid>67a21df7-4c34-4cc5-89c2-d2661d6dd240</uuid>
                         <ioName>TEST_BASIC_POINT_SPEED</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>47562828-1d31-4559-bf0d-5d4650678493</uuid>
+                        <uuid>773b4527-b542-4da1-bfed-6175f4669e91</uuid>
                         <ioName>TEST_BASIC_POINT_FREQUENCY_ELECTRICAL</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>0332f712-9385-4ce2-a32a-3331cf48ccd4</uuid>
+                        <uuid>1710e898-17ad-4362-bbd1-247c706e0601</uuid>
                         <ioName>TEST_BASIC_POINT_POWER_USEFUL</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>b905e783-163f-45b8-844d-07c86f94c8c0</uuid>
+                        <uuid>54dc10ea-05e8-44fc-aec3-a0662bbb4a68</uuid>
                         <ioName>TEST_BASIC_POINT_POWER_ABSORBED_MACHINE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>ea878080-e653-445e-ae6d-b833a1516ba5</uuid>
+                        <uuid>fa5ed9d8-2f2e-43d8-92c6-7ac53fc1635f</uuid>
                         <ioName>TEST_BASIC_POINT_LOSS_TOTAL_MACHINE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>440c49b4-ab08-495a-ac74-92d8f7e28238</uuid>
+                        <uuid>561d588b-95b2-4725-82a6-5fe5433b2856</uuid>
                         <ioName>TEST_BASIC_POINT_EFFICIENCY_MACHINE</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>427d21b3-2528-405b-8606-ee0548f82a8c</uuid>
+                        <uuid>f88d6477-fb8b-4db6-9dc5-93fa8deefb0e</uuid>
                         <ioName>TEST_BASIC_POINT_POWER_APPARENT</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>ebb88d7c-0749-4d24-8a56-3d6f6f52c3be</uuid>
+                        <uuid>9372c602-86e3-4fa8-acf1-0c4ac0d13794</uuid>
                         <ioName>TEST_BASIC_POINT_POWER_REACTIVE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>e5dbf7e2-2e78-4639-b8d0-31f84f3da673</uuid>
+                        <uuid>5ee75c25-e908-4c01-8a3a-37928ddebff5</uuid>
                         <ioName>TEST_BASIC_POINT_CONTROL_ANGLE</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>2bd4013f-c37d-4deb-a03a-f1288f5fc7bf</uuid>
+                        <uuid>44037ff9-4a07-4aec-88c0-3f1e64cfe70b</uuid>
                         <ioName>TEST_BASIC_POINT_POWER_FACTOR</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>11965d59-488d-41c7-b875-a6e61d52c0a5</uuid>
+                        <uuid>72310f82-4d30-46f3-8bba-02d07067e30b</uuid>
                         <ioName>TEST_BASIC_POINT_PHASE_ANGLE</ioName>
                         <input>false</input>
                       </data>
                     </dataLineList>
                     <dataLineList>
                       <data>
-                        <uuid>ad2fde8f-abdc-4649-b8d3-db17a66d1f74</uuid>
+                        <uuid>18dfaad0-689c-43b7-a45b-a5d3eae21d68</uuid>
                         <ioName>TEST_BASIC_POINT_CURRENT_LINE_RMS</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>7429838d-ea6a-4617-a70b-d9de6d70c7bc</uuid>
+                        <uuid>3f45d56c-41d5-40e7-9067-f1ac0a4ab69d</uuid>
                         <ioName>TEST_BASIC_POINT_CURRENT_PHASE_RMS</ioName>
                         <input>false</input>
                       </data>
                     </dataLineList>
                     <dataLineList>
                       <data>
-                        <uuid>f1b9385e-2186-4c4e-afdb-a75ed3efe6a0</uuid>
+                        <uuid>65d4b27f-befc-43fd-8513-a973a88cfd2e</uuid>
                         <ioName>TEST_BASIC_POINT_VOLTAGE_LINE_RMS</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>4b3b2f87-2fd4-4cf2-a084-3e285039f43c</uuid>
+                        <uuid>a697c866-e2f7-4f2e-b1a5-101f39b4d2c8</uuid>
                         <ioName>TEST_BASIC_POINT_VOLTAGE_PHASE_RMS</ioName>
                         <input>false</input>
                       </data>
@@ -1577,27 +2118,27 @@
                     Power balance
                     <dataLineList>
                       <data>
-                        <uuid>ea878080-e653-445e-ae6d-b833a1516ba5</uuid>
+                        <uuid>fa5ed9d8-2f2e-43d8-92c6-7ac53fc1635f</uuid>
                         <ioName>TEST_BASIC_POINT_LOSS_TOTAL_MACHINE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>2adee41f-713d-447c-ade6-c1d1f07271a9</uuid>
+                        <uuid>cd5905be-3d40-4c8c-bcee-5841dea5a62f</uuid>
                         <ioName>TEST_BASIC_POINT_LOSS_JOULE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>5b3e2e16-0c57-4a1c-874f-4c766985ee97</uuid>
+                        <uuid>7caabaa1-2f6f-4865-9403-989f0b3c81c6</uuid>
                         <ioName>TEST_BASIC_POINT_LOSS_MECH</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>3651c807-e234-4f6a-95e3-37945126cfa2</uuid>
+                        <uuid>3bfa9334-0034-4e7a-9e93-60d77fa19ca2</uuid>
                         <ioName>TEST_BASIC_POINT_LOSS_IRON</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>177e842f-7411-4581-aa24-d77e8450ec94</uuid>
+                        <uuid>5286048e-aecc-4af6-9376-0ee507493ed1</uuid>
                         <ioName>TEST_BASIC_POINT_LOSS_ADD</ioName>
                         <input>false</input>
                       </data>
@@ -1625,99 +2166,99 @@
                     General data
                     <dataLineList>
                       <data>
-                        <uuid>7d9f5906-0833-4786-8d6f-34f41c024297</uuid>
+                        <uuid>762ec1b6-be12-47c4-b376-11f7f267ef5c</uuid>
                         <ioName>TEST_MAX_POINT_OPERATING_MODE</ioName>
                         <input>false</input>
                       </data>
                     </dataLineList>
                     <dataLineList>
                       <data>
-                        <uuid>21dca930-cb07-4918-b373-a56d83a63993</uuid>
+                        <uuid>c4315dfa-e36d-4420-b84f-e4d031296873</uuid>
                         <ioName>TEST_MAX_POINT_TORQUE_USEFUL</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>fa2090c4-2664-4f10-93d5-123e9fc1cbd3</uuid>
+                        <uuid>0214e207-6b80-4e31-98de-173b7f8f7bdd</uuid>
                         <ioName>TEST_MAX_POINT_SPEED</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>0a96af5b-ee53-44a9-ae33-ee15eeef3914</uuid>
+                        <uuid>c059da0c-b79a-4e4b-9b6f-90518d7d8ef6</uuid>
                         <ioName>TEST_MAX_POINT_FREQUENCY_ELECTRICAL</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>01afc5b3-e9f1-4dc2-9210-0a8851605508</uuid>
+                        <uuid>36634992-0982-495f-9507-790b4e41a0b3</uuid>
                         <ioName>TEST_MAX_POINT_POWER_USEFUL</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>82b085cc-75c2-4a2c-8188-8ff051bce4fa</uuid>
+                        <uuid>56df235b-3b8a-4428-99db-12ab56363fef</uuid>
                         <ioName>TEST_MAX_POINT_POWER_ABSORBED_MACHINE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>8291886c-a108-4c07-968e-549ab2c9eb1f</uuid>
+                        <uuid>70d80b98-fd11-4b43-a4b8-391c2de334c1</uuid>
                         <ioName>TEST_MAX_POINT_LOSS_TOTAL_MACHINE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>49416739-c929-41dd-87db-9427f238e420</uuid>
+                        <uuid>ed95f4a9-5adf-43af-a07b-7abfdd12fe9a</uuid>
                         <ioName>TEST_MAX_POINT_EFFICIENCY_MACHINE</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>411e9e06-3715-420d-a92a-00ab650c5b6d</uuid>
+                        <uuid>9f3f53af-90e6-4ffb-8f88-6167e372342b</uuid>
                         <ioName>TEST_MAX_POINT_POWER_APPARENT</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>b431f883-4ac0-49fb-ada4-d13f20025185</uuid>
+                        <uuid>fd9998ae-2ace-4e6b-8709-f0d4150149ac</uuid>
                         <ioName>TEST_MAX_POINT_POWER_REACTIVE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>f4ff5c4d-4d53-4c31-ae5a-26469af2b321</uuid>
+                        <uuid>e2fbf9ec-a41e-4437-bce7-1ac11d0beedd</uuid>
                         <ioName>TEST_MAX_POINT_CONTROL_ANGLE</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>6333f3d2-eab0-413f-be26-102b4e8ed161</uuid>
+                        <uuid>fd0b3671-6b7d-44eb-940b-75f4c0af7217</uuid>
                         <ioName>TEST_MAX_POINT_POWER_FACTOR</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>a7608e8a-50a2-455d-ae33-27d5991d330c</uuid>
+                        <uuid>22a5cda5-5413-4b31-a6a8-2ff7ec0cbfa1</uuid>
                         <ioName>TEST_MAX_POINT_PHASE_ANGLE</ioName>
                         <input>false</input>
                       </data>
                     </dataLineList>
                     <dataLineList>
                       <data>
-                        <uuid>02777f78-4025-465f-96a8-f46f17cb02ea</uuid>
+                        <uuid>7ac076ca-0216-401f-bf42-a8aedd899a84</uuid>
                         <ioName>TEST_MAX_POINT_CURRENT_LINE_RMS</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>44fe1ad4-7f75-4b10-a1f6-6aa9833668ca</uuid>
+                        <uuid>58b77270-1846-4299-96d2-7215f34eed54</uuid>
                         <ioName>TEST_MAX_POINT_CURRENT_PHASE_RMS</ioName>
                         <input>false</input>
                       </data>
                     </dataLineList>
                     <dataLineList>
                       <data>
-                        <uuid>b5b04f2f-0e04-4b77-9de6-892b0ed66b08</uuid>
+                        <uuid>98c68e1e-42e7-407f-a7ad-82dd11710835</uuid>
                         <ioName>TEST_MAX_POINT_VOLTAGE_LINE_RMS</ioName>
                         <highlight>true</highlight>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>da2fe8c1-c478-4e3f-8359-6096b966d411</uuid>
+                        <uuid>a0bbe4f8-1a01-4f2e-966d-44553d8ff299</uuid>
                         <ioName>TEST_MAX_POINT_VOLTAGE_PHASE_RMS</ioName>
                         <input>false</input>
                       </data>
@@ -1727,27 +2268,27 @@
                     Power balance
                     <dataLineList>
                       <data>
-                        <uuid>8291886c-a108-4c07-968e-549ab2c9eb1f</uuid>
+                        <uuid>70d80b98-fd11-4b43-a4b8-391c2de334c1</uuid>
                         <ioName>TEST_MAX_POINT_LOSS_TOTAL_MACHINE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>030c7f3a-f561-4c24-bc77-965c4ad3aad6</uuid>
+                        <uuid>ef675c98-5d7b-4514-b944-ae9487a92df7</uuid>
                         <ioName>TEST_MAX_POINT_LOSS_JOULE</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>63c58739-f959-442d-92b3-37f9c5079235</uuid>
+                        <uuid>7b00a8a3-7448-45f9-a9c4-9c3defe7453b</uuid>
                         <ioName>TEST_MAX_POINT_LOSS_MECH</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>1217fdcf-833e-4b34-812e-c6127d7e56bd</uuid>
+                        <uuid>382e78fc-cd9c-4800-901a-d1c7925c4512</uuid>
                         <ioName>TEST_MAX_POINT_LOSS_IRON</ioName>
                         <input>false</input>
                       </data>
                       <data>
-                        <uuid>771e834f-821a-4e50-85f3-8284d179a4cc</uuid>
+                        <uuid>bf039c24-fb42-41df-bf21-9ac8001f5c56</uuid>
                         <ioName>TEST_MAX_POINT_LOSS_ADD</ioName>
                         <input>false</input>
                       </data>
@@ -1791,7 +2332,7 @@
                         <input>true</input>
                       </data>
                       <data>
-                        <uuid>8a2dde8f-cbe2-46d1-bda7-18f89a2d6e24</uuid>
+                        <uuid>16e3a4f7-20f9-4c26-a200-31426351fb58</uuid>
                         <ioName>TEST_VOLTAGE_LINE_RMS</ioName>
                         <input>false</input>
                       </data>
@@ -1842,7 +2383,7 @@
               <chartTitle>Mechanical torque versus speed</chartTitle>
               <savedImageName>TORQUE_SPEED_TORQUE_CURVE</savedImageName>
               <usable>true</usable>
-              <curveUUID>e27f1266-b285-4534-8069-c23c7c87712d</curveUUID>
+              <curveUUID>64d9c929-00cb-4720-8020-78432121ee21</curveUUID>
               <curveIndex>0</curveIndex>
               <displayPoints>true</displayPoints>
               <displayPointsInitial>true</displayPointsInitial>
@@ -1864,7 +2405,7 @@
               <chartTitle>Current versus speed</chartTitle>
               <savedImageName>TORQUE_SPEED_CURRENT_CURVE</savedImageName>
               <usable>true</usable>
-              <curveUUID>11dbcd5e-83b6-4f3e-89ad-0bb306762cae</curveUUID>
+              <curveUUID>2b4b1931-a890-4e2d-aabe-bd8109602623</curveUUID>
               <curveIndex>2,0,1</curveIndex>
               <displayPoints>true</displayPoints>
               <displayPointsInitial>true</displayPointsInitial>
@@ -1886,7 +2427,7 @@
               <chartTitle>Voltage versus speed</chartTitle>
               <savedImageName>TORQUE_SPEED_VOLTAGE_CURVE</savedImageName>
               <usable>true</usable>
-              <curveUUID>11dbcd5e-83b6-4f3e-89ad-0bb306762cae</curveUUID>
+              <curveUUID>2b4b1931-a890-4e2d-aabe-bd8109602623</curveUUID>
               <curveIndex>5,3,4</curveIndex>
               <displayPoints>true</displayPoints>
               <displayPointsInitial>true</displayPointsInitial>
@@ -1908,7 +2449,7 @@
               <chartTitle>Control angle versus speed</chartTitle>
               <savedImageName>TORQUE_SPEED_CONTROL_ANGLE_CURVE</savedImageName>
               <usable>true</usable>
-              <curveUUID>11dbcd5e-83b6-4f3e-89ad-0bb306762cae</curveUUID>
+              <curveUUID>2b4b1931-a890-4e2d-aabe-bd8109602623</curveUUID>
               <curveIndex>6</curveIndex>
               <displayPoints>true</displayPoints>
               <displayPointsInitial>true</displayPointsInitial>
@@ -1930,7 +2471,7 @@
               <chartTitle>Power versus speed</chartTitle>
               <savedImageName>TORQUE_SPEED_POWER_CURVE</savedImageName>
               <usable>true</usable>
-              <curveUUID>11dbcd5e-83b6-4f3e-89ad-0bb306762cae</curveUUID>
+              <curveUUID>2b4b1931-a890-4e2d-aabe-bd8109602623</curveUUID>
               <curveIndex>17,8,9</curveIndex>
               <curveDisabledIndex>17</curveDisabledIndex>
               <displayPoints>true</displayPoints>
@@ -1953,7 +2494,7 @@
               <chartTitle>Power factor versus speed</chartTitle>
               <savedImageName>TORQUE_SPEED_POWER_FACTOR_CURVE</savedImageName>
               <usable>true</usable>
-              <curveUUID>11dbcd5e-83b6-4f3e-89ad-0bb306762cae</curveUUID>
+              <curveUUID>2b4b1931-a890-4e2d-aabe-bd8109602623</curveUUID>
               <curveIndex>7</curveIndex>
               <displayPoints>true</displayPoints>
               <displayPointsInitial>true</displayPointsInitial>
@@ -1975,9 +2516,9 @@
               <chartTitle>Losses versus speed</chartTitle>
               <savedImageName>TORQUE_SPEED_LOSS_CURVE</savedImageName>
               <usable>true</usable>
-              <curveUUID>11dbcd5e-83b6-4f3e-89ad-0bb306762cae</curveUUID>
+              <curveUUID>2b4b1931-a890-4e2d-aabe-bd8109602623</curveUUID>
               <curveIndex>16,10,11,19,20,13,15,14</curveIndex>
-              <curveDisabledIndex>16,15,19,14</curveDisabledIndex>
+              <curveDisabledIndex>19,16,15,14</curveDisabledIndex>
               <displayPoints>true</displayPoints>
               <displayPointsInitial>true</displayPointsInitial>
               <displaySelection>true</displaySelection>
@@ -2003,10 +2544,10 @@
               <chartTitle>Electromagnetic torque versus current and control angle</chartTitle>
               <savedImageName>TORQUE_SPEED_TORQUE_PSI_CURVE</savedImageName>
               <usable>true</usable>
-              <curveUUID>9a25af9d-5ac5-46d2-9ac8-25f7bfaef616</curveUUID>
-              <pathUUID>6e526ece-f400-4366-94b9-9bbe40397607</pathUUID>
-              <curveIndex>0,1,2,3,4,5</curveIndex>
-              <curveInitialVisibileCurves>0,1,2,3,4,5</curveInitialVisibileCurves>
+              <curveUUID>79dd0e1d-7b0c-4e61-84f1-ae7a41a3e313</curveUUID>
+              <pathUUID>dc32df58-82b9-4dc9-9aa0-4eea06e65b68</pathUUID>
+              <curveIndex>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25</curveIndex>
+              <curveInitialVisibileCurves>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25</curveInitialVisibileCurves>
               <curveInitialVisibilePaths>0</curveInitialVisibilePaths>
               <popUpMenu>false</popUpMenu>
             </resultData>
@@ -2021,13 +2562,13 @@
               <chartTitle>Characteristic curves in Jd-Jq area</chartTitle>
               <savedImageName>TORQUE_SPEED_TORQUE_IDIQ_CURVE</savedImageName>
               <usable>true</usable>
-              <mapUUID>be84a803-9856-45ea-a9af-1fedb112f5a6</mapUUID>
-              <torqueIsolinesUUID>960f853e-86f8-4943-9956-be0d8c9d72ba</torqueIsolinesUUID>
-              <currentIsolinesUUID>b040ba1c-9b61-4106-aabd-fb17c0bb4497</currentIsolinesUUID>
-              <pathUUID>ed2ee998-f3bd-43ee-8bc4-65ae9e6beb60</pathUUID>
-              <cuttedMapUUID>349b158e-74dc-4493-9316-0ac3acc9dfbc</cuttedMapUUID>
-              <cuttedMapValuesUUID>87340bbc-b66a-4385-b0fc-71a9e4a2b9f2</cuttedMapValuesUUID>
-              <cuttedMapStringUUID>a7379014-fbe3-4705-a28b-08c9a6295f83</cuttedMapStringUUID>
+              <mapUUID>dc43564a-334a-4214-a14d-9a4d1940b278</mapUUID>
+              <torqueIsolinesUUID>0531821b-0792-4e58-bea9-468b46a4b825</torqueIsolinesUUID>
+              <currentIsolinesUUID>c1ac0761-5a97-4eaa-a0ba-8cb2d6ec4a1f</currentIsolinesUUID>
+              <pathUUID>1e2f7e94-5a12-4193-b4b5-f4570336d174</pathUUID>
+              <cuttedMapUUID>7e35d2cd-1465-48c1-8563-37a3991970b8</cuttedMapUUID>
+              <cuttedMapValuesUUID>ecddee30-dfb7-4e9b-8b1e-fec0ce25fe20</cuttedMapValuesUUID>
+              <cuttedMapStringUUID>652f0771-e284-44c6-b63e-b99781f70250</cuttedMapStringUUID>
               <forceSquare>true</forceSquare>
             </resultData>
           </resultDataOutput>
@@ -2046,11 +2587,11 @@
               <chartTitle>Efficiency in torque-speed area</chartTitle>
               <savedImageName>TORQUE_SPEED_EFFICIENCY_MAP</savedImageName>
               <usable>true</usable>
-              <mapUUID>fd6a290b-eda8-4ad3-b46c-86fde595cae0</mapUUID>
+              <mapUUID>a2c5c8d5-aec9-4da0-8ae7-c568c94cb2e5</mapUUID>
               <displayPoints>true</displayPoints>
               <curveIndex>17,0,16</curveIndex>
               <forceSquare>false</forceSquare>
-              <isoValues>0.09999999999999998,0.20709454536172311,0.30625616143739265,0.3974848482270086,0.480780605730571,0.5561434339480799,0.6235733328795352,0.6830703025249368,0.734634342884285,0.7782654539575796,0.8139636357448207,0.8417288882460081,0.8615612114611421,0.8734606053902224,0.8774270700332492</isoValues>
+              <isoValues>0.09999999999999987,0.20722532103303837,0.3065080256932592,0.39784811398066255,0.481245585895248,0.5567004414370158,0.624212680605966,0.6837823034020986,0.7354093098254133,0.7790936998759106,0.8148354735535901,0.8426346308584519,0.8624911717904961,0.8744050963497226,0.8783764045361314</isoValues>
               <displaySelection>true</displaySelection>
               <mapDisabledIndex>16,17</mapDisabledIndex>
             </resultData>
@@ -2065,7 +2606,7 @@
               <chartTitle>Current in torque-speed area</chartTitle>
               <savedImageName>TORQUE_SPEED_CURRENT_MAP</savedImageName>
               <usable>true</usable>
-              <mapUUID>fd6a290b-eda8-4ad3-b46c-86fde595cae0</mapUUID>
+              <mapUUID>a2c5c8d5-aec9-4da0-8ae7-c568c94cb2e5</mapUUID>
               <displayPoints>true</displayPoints>
               <curveIndex>4,5,6</curveIndex>
               <forceSquare>false</forceSquare>
@@ -2082,7 +2623,7 @@
               <chartTitle>Voltage in torque-speed area</chartTitle>
               <savedImageName>TORQUE_SPEED_VOLTAGE_MAP</savedImageName>
               <usable>true</usable>
-              <mapUUID>fd6a290b-eda8-4ad3-b46c-86fde595cae0</mapUUID>
+              <mapUUID>a2c5c8d5-aec9-4da0-8ae7-c568c94cb2e5</mapUUID>
               <displayPoints>true</displayPoints>
               <curveIndex>7,8,9</curveIndex>
               <forceSquare>false</forceSquare>
@@ -2099,7 +2640,7 @@
               <chartTitle>Control angle in torque-speed area</chartTitle>
               <savedImageName>TORQUE_SPEED_CONTROL_ANGLE_MAP</savedImageName>
               <usable>true</usable>
-              <mapUUID>fd6a290b-eda8-4ad3-b46c-86fde595cae0</mapUUID>
+              <mapUUID>a2c5c8d5-aec9-4da0-8ae7-c568c94cb2e5</mapUUID>
               <displayPoints>true</displayPoints>
               <curveIndex>3</curveIndex>
               <forceSquare>false</forceSquare>
@@ -2116,7 +2657,7 @@
               <chartTitle>Power in torque-speed area</chartTitle>
               <savedImageName>TORQUE_SPEED_POWER_MAP</savedImageName>
               <usable>true</usable>
-              <mapUUID>fd6a290b-eda8-4ad3-b46c-86fde595cae0</mapUUID>
+              <mapUUID>a2c5c8d5-aec9-4da0-8ae7-c568c94cb2e5</mapUUID>
               <displayPoints>true</displayPoints>
               <curveIndex>20,1,2</curveIndex>
               <forceSquare>false</forceSquare>
@@ -2134,7 +2675,7 @@
               <chartTitle>Power factor in torque-speed area</chartTitle>
               <savedImageName>TORQUE_SPEED_POWER_FACTOR_MAP</savedImageName>
               <usable>true</usable>
-              <mapUUID>fd6a290b-eda8-4ad3-b46c-86fde595cae0</mapUUID>
+              <mapUUID>a2c5c8d5-aec9-4da0-8ae7-c568c94cb2e5</mapUUID>
               <displayPoints>true</displayPoints>
               <curveIndex>15</curveIndex>
               <forceSquare>false</forceSquare>
@@ -2151,12 +2692,12 @@
               <chartTitle>Losses in torque-speed area</chartTitle>
               <savedImageName>TORQUE_SPEED_LOSS_MAP</savedImageName>
               <usable>true</usable>
-              <mapUUID>fd6a290b-eda8-4ad3-b46c-86fde595cae0</mapUUID>
+              <mapUUID>a2c5c8d5-aec9-4da0-8ae7-c568c94cb2e5</mapUUID>
               <displayPoints>true</displayPoints>
               <curveIndex>19,10,11,22,23,13,18,14</curveIndex>
               <forceSquare>false</forceSquare>
               <displaySelection>true</displaySelection>
-              <mapDisabledIndex>19,18,22,14</mapDisabledIndex>
+              <mapDisabledIndex>22,19,18,14</mapDisabledIndex>
             </resultData>
           </resultDataOutput>
         </resultSectionsResults>
@@ -2279,7 +2820,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>WP_SINE_MOT_CURRENTPSISPEED</keyName>
-    <uuid>53823a80-b0b9-40dc-88cc-782e1ada4736</uuid>
+    <uuid>8f8a7161-880e-41f3-84a7-69c75c261d63</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>WP_SINE_MOT_CURRENTPSISPEED</typeName>
     <version>1.0</version>
@@ -2432,7 +2973,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>WP_SINE_MOT_CURRENTVOLTAGE</keyName>
-    <uuid>5e9accf8-bbc0-4bca-adc7-9945d2579ff8</uuid>
+    <uuid>65abd606-3bc5-429c-8150-054da7bc3e8c</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>WP_SINE_MOT_CURRENTVOLTAGE</typeName>
     <version>1.0</version>
@@ -2510,7 +3051,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>WP_SINE_MOT_TORQUESPEED</keyName>
-    <uuid>9342d6db-255f-4d3b-b691-c39638b5e62d</uuid>
+    <uuid>8cd87563-1c16-4a8b-9e5e-017f4d521506</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>WP_SINE_MOT_TORQUESPEED</typeName>
     <version>1.0</version>
@@ -2588,7 +3129,7 @@
   </resultSheet>
   <resultSheet>
     <keyName>WP_SQUARE_MOT_CURRENT</keyName>
-    <uuid>2c350c9e-c141-424e-8d5d-e356305ee394</uuid>
+    <uuid>215df643-6123-4a71-9fd9-d93a4bb86f3e</uuid>
     <typeClass>com.altair.fluxmotor.motorcommon.common.enumerate.test.TestTypeEnum</typeClass>
     <typeName>WP_SQUARE_MOT_CURRENT</typeName>
     <version>1.0</version>

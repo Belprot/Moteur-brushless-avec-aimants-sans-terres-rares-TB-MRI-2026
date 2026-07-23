@@ -1,7 +1,7 @@
 % --------------------------------------------------------------------------- 
 \section{Moteur de référence avec aimants en NdFeB}
 
-Le moteur de référence utilisé dans ce travail est une machine synchrone à aimants permanents NdFeB à rotor interne. Sa topologie est inspirée d’un moteur industriel commercialisé, utilisé comme base de référence pour l’étude et le développement du modèle.
+e moteur de référence utilisé dans ce travail est une machine synchrone à aimants permanents en surface de type NdFeB, à rotor interne. Sa topologie s’inspire d’un moteur industriel commercialisé, retenu comme base de référence pour l’étude et le développement du modèle. Les données détaillées relatives à ce moteur étant confidentielles et aucune documentation technique complète n’étant disponible, le modèle a dû être entièrement reconstruit à partir des informations accessibles et des hypothèses de dimensionnement retenues.
 
 Le travail est structuré en trois parties principales : une première phase basée sur la documentation technique et les simulations réalisées sous Flux2D, une deuxième phase consacrée à la modélisation sous FluxMotor, et enfin une synthèse sous forme de fiche technique.
 
@@ -12,9 +12,6 @@ Les simulations du moteur sont ensuite réalisées. Dans un premier temps, une �
 Cette étude est complétée par une analyse en régime génératrice, permettant d’évaluer la tension induite de mouvement. Cette étape permet d’identifier la forme d’onde des tensions induites, leur contenu fréquentiel ainsi que la constante de tension induite $K_u$.
 
 Enfin, le comportement de la machine en fonctionnement moteur est étudié à travers l’analyse des courants, du couple électromagnétique et des performances globales. Cette analyse permet notamment de déterminer la constante de couple $K_T$.
-
-
-
 
 \newpage
 
@@ -37,7 +34,7 @@ Le choix de cette architecture à rotor interne s’explique notamment par la pr
 
 Les dimensions des éléments du rotor sont présentées à la figure \ref{fig:dimentionsrotor}, tandis que celles du stator sont illustrées à la figure \ref{fig:dimentionsstator}. L'entrefer n'étant pas mentionné sur les deux images est de $\delta = 1$ mm. Toutes les cotes sont en millimètres.
 
-Les différentes cotes géométriques, telles que la largeur des dents ainsi que les épaisseurs du rotor et du stator, ont été définies avec Christophe Besson, le professeur qui a supervisé le travail, puis optimisées afin d’obtenir des performances satisfaisantes, notamment en limitant la saturation des parties ferromagnétiques.
+Les différentes cotes géométriques, telles que la largeur des dents ainsi que les épaisseurs du rotor et du stator, ont été définies avec Christophe Besson, le professeur qui a supervisé le travail, puis optimisées afin d’obtenir des performances satisfaisantes, notamment en limitant la saturation des parties ferromagnétiques.\\
 
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
@@ -99,7 +96,7 @@ La courbe \(B(H)\) obtenue à partir de ces paramètres est représentée à la 
 
 \newpage
 
-Les aimants utilisés sont des aimants permanents en NdFeB de grade N35. Les principales caractéristiques du matériau sont présentées à la figure \ref{fig:n35tab}, tandis que la figure \ref{fig:n35Arnolds} montre la courbe de démagnétisation \(B(H)\) utilisée pour la caractérisation magnétique du matériau.
+Les aimants utilisés sont des aimants permanents en NdFeB de grade N35, en première hypothèse. Les principales caractéristiques du matériau sont présentées à la figure \ref{fig:n35tab}, tandis que la figure \ref{fig:n35Arnolds} montre la courbe de démagnétisation \(B(H)\) utilisée pour la caractérisation magnétique du matériau.
 
 La perméabilité de l'aimant $\mu_r$ s'obtient avec la relation suivante:
 \begin{equation}
@@ -482,7 +479,7 @@ Les résultats montrent néanmoins que, selon la position du rotor, des zones lo
 
 
 \paragraph{Induction magnétique normale dans l'entrefer}
-L’induction magnétique normale est obtenue en réalisant un parcours de 720 points circulaire dans l’entrefer. Le résultat est illustré sur la figure \ref{fig:normalfluxdensityvscurvillenghtgap}. La forme de ce champ n’est pas strictement sinusoïdale, car elle dépend directement de la géométrie du moteur (encoches, aimants et variation de perméance dans l’entrefer). \\
+L’induction magnétique normale est obtenue en réalisant un parcours de 720 points circulaire au milieu de l’entrefer. Le résultat est illustré sur la figure \ref{fig:normalfluxdensityvscurvillenghtgap}. La forme de ce champ n’est pas strictement sinusoïdale, car elle dépend directement de la géométrie du moteur (encoches, aimants et variation de perméance dans l’entrefer). \\
 
 \begin{figure}[!htbp]
 	\centering
@@ -523,11 +520,6 @@ Le flux fondamental par pôle peut alors être déterminé à partir de la compo
 \begin{equation*}
 	^1\hat{\phi}
 	=
-	\frac{2}{\pi}
-	\cdot 20.58\cdot10^{-3}
-	\cdot 38.8\cdot10^{-3}
-	\cdot 0.928
-	=
 	471.7\cdot10^{-6}~\text{Wb}
 \end{equation*}
 La fréquence électrique est obtenue à partir de la vitesse mécanique et du nombre de paires de pôles :
@@ -535,7 +527,7 @@ La fréquence électrique est obtenue à partir de la vitesse mécanique et du n
 	f = p \cdot n
 \end{equation}
 \begin{equation*}
-	f = 5 \cdot 10 = 50~\text{Hz}
+	f = 50~\text{Hz}
 \end{equation*}
 La tension induite de mouvement fondamentale en valeur efficace est alors calculée à l'aide de l'équation suivante \cite{Besson2023_cham_tour}:
 \begin{equation}
@@ -549,13 +541,6 @@ La tension induite de mouvement fondamentale en valeur efficace est alors calcul
 où le facteur de bobinage \( ^1k_w \) est obtenu à l'aide du calculateur \emph{Matlab} présenté au chapitre~\ref{sec:Bobinage}.
 \begin{equation*}
 	^1U_{im}
-	=
-	4.44
-	\cdot 50
-	\cdot 0.933
-	\cdot 56
-	\cdot 4
-	\cdot 471.7\cdot10^{-6}
 	=
 	23.42~\text{V}
 \end{equation*}
@@ -573,6 +558,7 @@ La constante de tension induite de la machine peut finalement être déterminée
 	=
 	39.03~\text{mV/RPM}
 \end{equation*}
+Toutes les constantes de tension induite qui suivent dans ce document respectent la même définition, donc la tension efficace.
 
 \pagebreak
 
@@ -587,7 +573,7 @@ L’angle d’ouverture des aimants a été optimisé afin de réduire simultan�
 
 La période mécanique du couple de détente est déterminée à partir de la relation suivante :
 \begin{equation}
-	\tau_{rel} = \frac{360}{\mathrm{PPCM}(Z,2\cdot p)}
+	\tau_{rel} = \frac{360}{\mathrm{PPCM}(Z,2 p)}
 	\label{eq:tau_rel}
 \end{equation}
 où :\\[2mm]
@@ -598,7 +584,10 @@ où :\\[2mm]
 	$\mathrm{PPCM}(Z,p)$ & plus petit commun multiple de $Z$ et $p$ & [-]\\[5mm]
 \end{tabular}
 
-Ainsi avec l'équation \ref{eq:tau_rel}, pour \(Z=12\) et \(p=5\), on obtient \(\tau_{rel} = 6^\circ\). La simulation est donc réalisée sur l’intervalle \([-3^\circ, +3^\circ]\), de manière à couvrir une période complète.\\
+Ainsi avec l'équation \ref{eq:tau_rel}, pour \(Z=12\) et \(p=5\), on obtient \(\tau_{rel} = 6^\circ\). La simulation est donc réalisée sur l’intervalle \([-3^\circ, +3^\circ]\), de manière à couvrir une période complète.
+
+Le couple de détente présente une valeur de crête de \(T_{\max}=8~\text{mNm}\).\\
+
 
 \begin{figure}[H]
 	\centering
@@ -606,8 +595,6 @@ Ainsi avec l'équation \ref{eq:tau_rel}, pour \(Z=12\) et \(p=5\), on obtient \(
 	\caption{Couple de détente en fonction de la position du rotor pour un angle d’ouverture de \(32.5^\circ\)}
 	\label{fig:coggingtorque}
 \end{figure}
-
-Enfin, le couple de détente présente une valeur de crête d’environ \(T_{\max}=8~\text{mNm}\).
 
 \pagebreak
 
@@ -621,7 +608,7 @@ Dans cette simulation, la machine n'est pas alimentée électriquement et les en
 
 La figure \ref{fig:tensioninduiteref} illustre le schéma du circuit utilisé dans la simulation Flux2D. Les résistances y sont fixées à une valeur très élevée ($10^{6}\ \Omega$) afin de représenter un circuit ouvert. Les résistances des bobines correspondent aux valeurs calculées dans le chapitre consacré au bobinage \ref{sec:Bobinage}.\\
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
 	\centering
 	\includegraphics[width=0.7\linewidth]{../../simus/pics/schema_generatrice_oc}
 	\caption{Schéma électrique simulé de la génératrice en circuit ouvert}
@@ -631,7 +618,7 @@ La figure \ref{fig:tensioninduiteref} illustre le schéma du circuit utilisé da
 \paragraph{Tension induite de mouvement}
 Le graphe de la figure \ref{fig:tensioninduiteref} illustre les trois tensions induites dans les enroulements statoriques. Les formes d’onde présentent un léger aplatissement au niveau de leurs extrema, ce qui suggère la présence d’harmoniques dans le signal.\\
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
 	\centering
 	\includegraphics[width=1\linewidth]{../../simus/pics/tension_induite_ref}
 	\caption{Tensions induites de phase à 600 tr/min}
@@ -654,7 +641,7 @@ En effectuant une analyse spectrale d'une des trois phases, le résultat fourni 
 	^1\hat{U}_{im}=33.98~\text{V} \hspace{1cm} ^1U_{im}=24.03~V_{\mathrm{RMS}}
 \]
 
-La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre d'amplitude en pourcentage du fondamental des harmoniques du signal. Le fondamental a été supprimé afin d'améliorer la visibilité. L'harmonique la plus importante est la 5ème qui s'élève à 1.12 \%. Le tableau \ref{tab:harmoniquesrel} résume les valeurs du fondamental et les cinq harmoniques notables.\\
+La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre d'amplitude en pourcentage du fondamental des harmoniques du signal. Le fondamental a été supprimé du graphe afin d'améliorer la visibilité. L'harmonique la plus importante est la 5ème qui s'élève à 1.12 \%. Le tableau \ref{tab:harmoniquesrel} résume les valeurs du fondamental et 7 harmoniques notables.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -665,13 +652,13 @@ La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre 
 
 \begin{table}[!htbp]
 	\centering
-	\begin{tabular}{| l | c | c | c | c | c | c |}
+	\begin{tabular}{| l | c | c | c | c | c | c | c | c |}
 		\hline
-		Rang de l'harmonique [-] & $^1\hat{U}$ & $^5\hat{U}$ & $^7\hat{U}$ & $^9\hat{U}$ & $^{11}\hat{U}$ & $^{13}\hat{U}$ \\
+		Rang de l'harmonique [-] & $^1\hat{U}$ & $^3\hat{U}$& $^5\hat{U}$ & $^7\hat{U}$ & $^9\hat{U}$ & $^{11}\hat{U}$ & $^{13}\hat{U}$ & $^{15}\hat{U}$ \\
 		\hline
-		Amplitude [V] & 33.985 & 0.379 & 0.120 & 0.004 & 0.056 & 0.150 \\
+		Amplitude [V] & 33.985 & 0.001 & 0.379 & 0.120 & 0.000 & 0.056 & 0.150 & 0.004 \\
 		\hline
-		Amplitude relative [\%] & 100 & 1.12 & 0.35 & 0.01 & 0.16 & 0.44 \\[2mm]
+		Amplitude relative [\%] & 100 & 0.00 & 1.12 & 0.35 & 0.01 & 0.16 & 0.44 & 0.01 \\[2mm]
 		\hline
 	\end{tabular}
 	\caption{Amplitudes relatives des harmoniques}
@@ -684,7 +671,7 @@ La figure \ref{fig:spectretensioninduitewithoutfundamental} illustre le spectre 
 % --------------------------------------------------------------------------- 
 \subsubsection{Simulation Flux2D transitoire en génératrice en court-circuit}
 
-Dans la simulation transitoire en génératrice suivante, la machine n'est pas alimentée électriquement et les enroulements sont court-circuités. Le rotor est entraîné à vitesse constante par un système mécanique externe, ce qui induit des courants dans les phases en raison du mouvement relatif entre les aimants permanents et les conducteurs du stator. La vitesse de rotation n'est plus de 600 rpm mais 60 rpm afin d'obtenir un courant de court-circuit pas trop élevé afin d'éviter la saturation.
+Dans la simulation transitoire en génératrice suivante, la machine n'est pas alimentée électriquement et les enroulements sont court-circuités. Le rotor est entraîné à vitesse constante par un système mécanique externe, ce qui induit des courants dans les phases en raison du mouvement relatif entre les aimants permanents et les conducteurs du stator. La vitesse de rotation n'est plus de 600 rpm mais 60 rpm afin d'obtenir un courant de court-circuit pas trop élevé afin d'éviter la saturation du fer.
 
 La figure \ref{fig:schemageneratricecc} illustre le schéma du circuit utilisé dans la simulation. Les résistances y sont fixées à une valeur très faible ($10^{-3}\ \Omega$) afin de représenter un court-circuit. Les résistances des bobines correspondent aux valeurs calculées dans le chapitre consacré au bobinage \ref{sec:Bobinage}.\\
 
@@ -716,7 +703,7 @@ Cette valeur est très proche du courant de référence de la machine. Les effet
 
 \paragraph{Inductance synchrone du bobinage}
 
-À partir de la constante de tension déterminée lors de l'essai à vide, la tension induite à \(60~\text{RPM}\) est obtenue par adaptation d'échelle:
+À partir de la constante de tension déterminée lors de l'essai à vide, la tension induite à \(60~\text{tr/min}\) est obtenue par adaptation d'échelle:
 
 \begin{equation}
 	U_{60\mathrm{RPM}} = U_{600\mathrm{RPM}} \cdot \frac{60}{600}
@@ -761,7 +748,9 @@ L'inductance synchrone est finalement obtenue à partir de la relation:
 
 Cette section présente la simulation du moteur alimenté par un système triphasé de courants sinusoïdaux. Le rotor est libre de tourner sous l’action du couple électromagnétique. Le modèle prend en compte le couplage entre les courants statoriques et le champ magnétique créé par les aimants permanents. Cette simulation permet d'obtenir la constante de couple $K_T$ ainsi que la constante du moteur $K_m$.
  
-La figure \ref{fig:schemamoteur} illustre le schéma du moteur simulé. Les deux sources de courant sont configurées de sorte à générer un système triphasé équilibré, avec un décalage de phase de $2\pi/3$, afin d’alimenter les enroulements du moteur. Le troisième courant est déterminé automatiquement par le logiciel Flux2D.\\
+La figure \ref{fig:schemamoteur} illustre le schéma du moteur simulé. Les deux sources de courant sont configurées de sorte à générer un système triphasé équilibré, avec un décalage de phase de $2\pi/3$, afin d’alimenter les enroulements du moteur. Le troisième courant est déterminé automatiquement par le logiciel Flux2D.
+
+Toutes les simulations des variantes de moteurs qui suivent ce chapitre sont étudiées à partir de ce schéma.\\
 
 \begin{figure}[!htbp]
 	\centering
@@ -827,9 +816,9 @@ Le graphique illustré sur la figure \ref{fig:torquevstimefordiffcurrents} montr
 	\label{tab:torque_ripple}
 \end{table}
 
-Les résultats montrent une évolution globalement linéaire du couple moyen en fonction du courant statorique sur les 2 premiers points, en accord avec le comportement attendu d’une machine à aimants permanents en régime non saturé. Pour les courants plus élevés, une légère déviation par rapport à cette linéarité est observée. Celle-ci peut être attribuée à des effets de saturation locale dans les dents du stator. L’ondulation de couple reste globalement faible et atteint son minimum au voisinage de $3 \cdot I_{ref}$ courant nominal.\\
+Les résultats montrent une évolution globalement linéaire du couple moyen en fonction du courant statorique sur les 2 premiers points, en accord avec le comportement attendu d’une machine à aimants permanents en régime non saturé. Pour les courants plus élevés, une légère déviation par rapport à cette linéarité est observée. Celle-ci peut être attribuée à des effets de saturation locale dans les dents du stator. L’ondulation de couple reste globalement faible et atteint son minimum au voisinage de $3 \cdot I_{ref}$ (1.20~\%).\\
 
-Selon les résultats précédents, la constante de couple peut être exprimée:
+Selon les résultats précédents, la constante de couple électromagnétique peut être exprimée:
 \[
 K_T = 1.14~\text{Nm/A}
 \]
@@ -847,6 +836,7 @@ La figure \ref{fig:torquevscurrent} montre la caractéristique du couple électr
 \paragraph{Constante du moteur}
 
 La constante du moteur constitue un indicateur des performances électromécaniques de la machine. Elle caractérise la capacité du moteur à produire du couple tout en tenant compte des pertes par effet Joule dans les enroulements. Une valeur élevée de cette constante traduit une production de couple importante pour un niveau donné de pertes cuivre.
+\newpage
 
 La constante du moteur est définie par la relation:
 
@@ -879,10 +869,10 @@ Selon la définition utilisé, c-à-d, $K_T$ exprimée en [Nm/A$_\text{RMS}$] et
 En utilisant la valeur précédemment déterminée de \(K_u\), on obtient :
 
 \[
-K_T = 1.118~\mathrm{Nm/A}.
+K_T = 1.118~\mathrm{Nm/A}
 \]
 
-Cette valeur est ensuite comparée à celle obtenue avec de la caractéristique couple-courant issue des simulations. L'écart relatif observé est de \(1.93\,\%\), ce qui confirme la bonne cohérence entre le modèle analytique et les résultats numériques.
+Cette valeur est ensuite comparée à celle obtenue avec de la caractéristique couple-courant issue des simulations. L'écart relatif observé est de \(1.93\,\%\), ce qui confirme la bonne cohérence entre le modèle analytique et les résultats numériques. La valeur de $K_T=1.14$~Nm reste la référence.
 
 
 
@@ -903,7 +893,7 @@ La figure~\ref{fig:inductionaimants} présente la répartition de l'induction ma
 
 L'analyse consiste alors à vérifier que ce point de fonctionnement reste suffisamment éloigné du coude de la courbe de désaimantation \(B(H)\), associé à l'apparition d'une démagnétisation irréversible. La figure~\ref{fig:N35Hcontrolzoom} permet de comparer l'induction minimale obtenue par simulation avec la courbe de désaimantation du matériau à température élevée.
 
-À l'issue de cette analyse, le grade N35H est retenu comme grade minimal permettant de garantir une marge suffisante vis-à-vis de la démagnétisation dans les conditions étudiées. Les grades compatibles en fonction de la température maximale d'utilisation sont synthétisés dans le tableau~\ref{tab:classeaimants}.\\
+À l'issue de cette analyse, le grade N35H est retenu comme grade minimal permettant de garantir une marge suffisante vis-à-vis de la démagnétisation dans les conditions étudiées (max 80°C). Les grades compatibles en fonction de la température maximale d'utilisation sont synthétisés dans le tableau~\ref{tab:classeaimants}.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -940,7 +930,7 @@ Il convient de noter que la température des aimants reste généralement infér
 
 % ---------------------------------------------------------------------------
 \subsection{Design et simulation du modèle sur FluxMotor}
-L'utilisaton du logiciel FluxMotor permet de compléter les caractéristiques du moteur développé sur Flux2D. Il permet notemment de généréer les courbes du couple en fonction de la vitesse.
+L'utilisation du logiciel FluxMotor permet de compléter les caractéristiques du moteur développé sur Flux2D. Il permet notamment de générer les courbes du couple en fonction de la vitesse, obtenir les valeurs de $L_d$ et $L_q$, et sortir beaucoup d'autres informations sur les performances.
 
 % ---------------------------------------------------------------------------
 \subsubsection{Modélisation}
@@ -948,27 +938,27 @@ L'utilisaton du logiciel FluxMotor permet de compléter les caractéristiques du
 % ---------------------------------------------------------------------------
 \paragraph{Géométrie du moteur}
 
-La géométrie du moteur, présentée à la figure~\ref{fig:topologiereffluxmotorannote}, est définie à partir des mêmes paramètres que ceux décrits dans la section~\ref{sec:geomrefflux2d}. Toutefois, FluxMotor offre un niveau de précision géométrique inférieur à celui de Flux2D. En contrepartie, il permet de réduire considérablement les temps de modélisation.
+La géométrie du moteur, présentée à la figure~\ref{fig:topologiereffluxmotorannote}, est définie à partir des mêmes paramètres que ceux décrits dans la section~\ref{sec:geomrefflux2d}. Toutefois, FluxMotor offre un niveau de précision géométrique inférieur à celui de Flux2D. En contrepartie, il permet de réduire considérablement les temps de modélisation et de simulation.\\
 
 \begin{figure}[htbp]
 	\centering
-	\includegraphics[width=0.5\linewidth]{../../simus/pics/Topologie_ref_FluxMotor_annote}
+	\includegraphics[width=0.4\linewidth]{../../simus/pics/Topologie_ref_FluxMotor_annote}
 	\caption{Moteur de référence modélisé sous FluxMotor}
 	\label{fig:topologiereffluxmotorannote}
 \end{figure}
 
-La géométrie des encoches et des dents n'est donc pas strictement identique à celle du modèle Flux2D. Les différences restent néanmoins limitées et ne devraient avoir qu'une faible influence sur les propriétés électromagnétiques du modèle. Les deux géométries sont comparées aux figures~\ref{fig:dentcompflux2D} et~\ref{fig:dentcompfluxmotor}.
+La géométrie des encoches et des dents n'est donc pas strictement identique à celle du modèle Flux2D. Les différences restent néanmoins limitées et ne devraient avoir qu'une faible influence sur les propriétés électromagnétiques du modèle. Les deux géométries sont comparées aux figures~\ref{fig:dentcompflux2D} et~\ref{fig:dentcompfluxmotor}.\\
 
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
-	\boxed{\includegraphics[width=0.8\linewidth]{../../simus/pics/dent_comp_flux2D}}
+	\boxed{\includegraphics[width=0.7\linewidth]{../../simus/pics/dent_comp_flux2D}}
 	\captionof{figure}{Dent au stator de Flux2D}
 	\label{fig:dentcompflux2D}
 \end{minipage}
 \hfill
 \begin{minipage}[t]{0.5\textwidth}
 	\centering
-	\boxed{\includegraphics[width=0.8\linewidth]{../../simus/pics/dent_comp_fluxmotor}}
+	\boxed{\includegraphics[width=0.7\linewidth]{../../simus/pics/dent_comp_fluxmotor}}
 	\captionof{figure}{Dent au stator de FluxMotor}
 	\label{fig:dentcompfluxmotor}
 \end{minipage}
@@ -983,7 +973,7 @@ Dans FluxMotor, l'alimentation et la commande du moteur sont modélisées de man
 
 La tension du bus continu doit donc être définie afin de déterminer la tension maximale pouvant être appliquée au moteur. Dans le cadre de cette étude, elle a été fixée à \(48\)~V. Ce niveau de tension est couramment utilisé dans les entraînements électriques basse tension.
 
-Le choix de cette tension influence directement la plage de fonctionnement du moteur. À basse vitesse, le fonctionnement est principalement limité par le courant maximal admissible. Lorsque la vitesse augmente, la force électromotrice induite devient plus importante et la tension disponible aux bornes du moteur peut devenir insuffisante. La commande doit alors recourir au défluxage, puis à une stratégie MTPV, afin d'étendre la plage de vitesse tout en respectant la limite de tension imposée par l'onduleur.
+Le choix de cette tension influence directement la plage de fonctionnement du moteur. À basse vitesse, le fonctionnement est principalement limité par le courant maximal admissible. Lorsque la vitesse augmente, la force électromotrice induite devient plus importante et la tension disponible aux bornes du moteur peut devenir insuffisante. La commande doit alors recourir au défluxage (stratégie MTPV), afin d'étendre la plage de vitesse tout en respectant la limite de tension imposée par l'onduleur.
 
 La valeur de \(48\)~V a été conservée pour l'ensemble des configurations étudiées afin de permettre une comparaison cohérente de leurs performances dans des conditions d'alimentation identiques.
 
@@ -992,7 +982,7 @@ La valeur de \(48\)~V a été conservée pour l'ensemble des configurations étu
 % ---------------------------------------------------------------------------
 \paragraph{Pertes de frottement}
 
-Les pertes par frottement sont estimées à environ $W_{0} = 5$ W pour une vitesse de fonctionnement $N = 400$ tr/min. La vitesse de référence est prise égale à $N_0 = 400$ tr/min, vitesse proche de la vitesse de base du moteur pour une alimentation de 48V.
+Les pertes par frottement sont estimées à environ $W_{0} = 5$ W pour une vitesse de fonctionnement $N = 400$ tr/min. La vitesse de référence est prise égale à $N_0 = 400$ tr/min, vitesse proche de la vitesse de base du moteur (403 tr/min) pour une alimentation de 48V.
 
 Les pertes sont calculées comme suit selon FluxMotor:
 \begin{equation}
@@ -1016,9 +1006,9 @@ Le paramètre $K$ est fixé à $0.5$, ce qui correspond à une hypothèse empiri
 % ---------------------------------------------------------------------------
 \subsubsection{Base théorique des simulations FluxMotor}
 
-Afin de mieux interpréter les simulations réalisées avec FluxMotor, certaines notions théoriques relatives à la commande des machines synchrones à aimants permanents sont rappelées.
+Afin de mieux interpréter les résultats issus de FluxMotor, certaines notions théoriques relatives à la commande des machines synchrones à aimants permanents sont rappelées.
 
-Comme la théorie sur les moteurs synchrone n'a pas été réalisé précédemment, cette partie couvre l'intégralité des notions nécessaires à la compréhension des résultats simulés.
+Comme la théorie sur les moteurs synchrone n'a pas été réalisé précédemment, cette partie couvre l'intégralité des notions nécessaires à la compréhension des résultats des simulations.
 
 Les différentes notions et formules utilisées dans cette partie sont issues de la note technique écrite par Christophe Besson \cite{Besson2020}.
 
@@ -1036,7 +1026,7 @@ Les différentes notions et formules utilisées dans cette partie sont issues de
 
 La commande des machines synchrones à aimants permanents repose généralement sur une représentation dans le repère tournant $d$-$q$, qui permet de découpler le comportement magnétique et le comportement de production de couple.
 
-Dans ce repère, le courant statorique est décomposé en deux composantes orthogonales. La composante $d$ (axe direct) est alignée avec le flux des aimants permanents, tandis que la composante $q$ (axe en quadrature), décalée de $90^\circ$ électriques, est principalement responsable de la production du couple électromagnétique. Les axes représentés sur la figure \ref{fig:axedqrotor} correspondent toutefois aux axes géométriques du rotor, leur écart angulaire est donc exprimé en degrés mécaniques et ne correspond pas nécessairement à $90^\circ$.
+Dans ce repère tournant, le courant statorique est décomposé en deux composantes orthogonales. La composante $d$ (axe direct) est alignée avec le flux des aimants permanents, tandis que la composante $q$ (axe en quadrature), décalée de $90^\circ$ électriques, est principalement responsable de la production du couple électromagnétique. Les axes représentés sur la figure \ref{fig:axedqrotor} correspondent toutefois aux axes géométriques du rotor, leur écart angulaire est donc exprimé en degrés mécaniques et ne correspond pas nécessairement à $90^\circ$.
 
 Cette représentation permet de contrôler indépendamment le flux et le couple, ce qui constitue la base des stratégies de commande des machines synchrones à aimants permanents.
 
@@ -1060,7 +1050,7 @@ L'équation de la tension dans une phase du moteur s'écrit :
 	u(t) = R \cdot i(t) + u_i(t) =  R \cdot i(t) + \frac{\dd \Psi (t)}{\dd t}
 \end{equation}
 
-Où $\Psi (t)$ correspond au flux totalisé instantané en [Wb].\\
+Où $\Psi (t)$ correspond au flux totalisé instantané en [Wb].
 
 Le flux magnétique total de la machine résulte de la contribution des aimants permanents ainsi que des courants statoriques. Afin de prendre en compte l'anisotropie magnétique du rotor, le flux est décomposé selon les axes $d$ et $q$.
 
@@ -1110,10 +1100,11 @@ La Figure \ref{fig:diagrammevectorieldumoteursynchroneaaimant} présente le diag
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.28\linewidth]{../../simus/pics/Diagramme_vectoriel_du_moteur_synchrone_a_aimant}
+	\includegraphics[width=0.35\linewidth]{../../simus/pics/Diagramme_vectoriel_du_moteur_synchrone_a_aimant}
 	\caption{Diagramme vectoriel du moteur synchrone à aimant permanent ($L_d \neq L_q$) \cite{Besson2020}}
 	\label{fig:diagrammevectorieldumoteursynchroneaaimant}
 \end{figure}
+\newpage
 
 
 Les angles caractéristiques sont définis comme suit : $\varphi$ entre $I$ et $U$, $\delta$ angle de charge entre $U$ et $U_{im}$, et $\gamma$ angle interne entre $I$ et $U_{im}$. Ces angles sont comptés positivement dans le sens trigonométrique. Les grandeurs alternatives sont considérées en valeurs efficaces.
@@ -1424,7 +1415,7 @@ Ainsi, les valeurs retenues correspondent à une interprétation des zones les p
 	\label{fig:inductionaimants2825a2000rpm}
 \end{minipage}\\
 
-Les résultats obtenus avec la première méthode d'analyse sont présentés dans le tableau \ref{tab:Bmin_defluxagemethode1}.
+Les résultats obtenus avec la première méthode d'analyse sont présentés dans le tableau \ref{tab:Bmin_defluxagemethode1} en [T].
 
 \begin{table}[H]
 	\centering
@@ -1562,11 +1553,11 @@ La figure \ref{fig:caractjdjqisocurrj5amm2} présente les isovaleurs du courant,
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/caract_JdJq_isocurr_J=5A_mm2}
 	\captionof{figure}{Isovaleurs du courant dans le plan ($J_d$, $J_q$)}
 	\label{fig:caractjdjqisocurrj5amm2}
-\end{minipage}
+\end{minipage}\\
 
 Au niveau de la figure \ref{fig:caractjdjqisovoltj5amm2}, les isovaleurs de tension sont représentées. Les ellipses étant proches de formes circulaires, cela suggère également une faible différence entre les inductances $L_d$ et $L_q$.
 
-Enfin, la figure \ref{fig:caractjdjqworkpointj5amm2} montre les points de fonctionnement durant la phase d’accélération jusqu’à la vitesse maximale. Cette courbe est cependant plus facilement interprétable sur la figure globale \ref{fig:caractjdjqj5amm2}, où les interactions entre tension, courant et couple peuvent être analysées conjointement.
+Enfin, la figure \ref{fig:caractjdjqworkpointj5amm2} montre les points de fonctionnement durant la phase d’accélération jusqu’à la vitesse maximale. Cette courbe est cependant plus facilement interprétable sur la figure globale \ref{fig:caractjdjqj5amm2}, où les interactions entre tension, courant et couple peuvent être analysées conjointement.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1586,7 +1577,7 @@ Les graphes des figures \ref{fig:caractjdjqj5amm2} et \ref{fig:caractjdjqj25amm2
 
 Pour une densité de courant de \(5~\mathrm{A/mm^2}\), la première partie de la trajectoire de commande représentée à droite de la figure~\ref{fig:caractjdjqj5amm2} est pratiquement verticale. Ce comportement traduit une faible saillance magnétique. Le calcul confirme cette observation, avec un rapport de saillance égal à \(0.94\), donc proche de l'unité.
 
-Comme indiqué précédemment, des lignes d'isocouple presque horizontales dans le plan \(J_d-J_q\) caractérisent également un comportement faiblement saillant, le couple dépendant alors principalement de la composante \(I_q\). En revanche, à la densité de courant maximale, présentée à la figure~\ref{fig:caractjdjqj25amm2}, les lignes d'isocouple présentent certaines ondulations. Ces déformations peuvent notamment s'expliquer par la saturation locale du circuit magnétique et par d'autres phénomènes magnétiques non linéaire à fort courant.
+Comme indiqué précédemment, des lignes d'isocouple presque horizontales dans le plan \(J_d-J_q\) caractérisent également un comportement faiblement saillant, le couple dépendant alors principalement de la composante \(I_q\). En revanche, à la densité de courant maximale, présentée à la figure~\ref{fig:caractjdjqj25amm2}, les lignes d'isocouple présentent certaines ondulations. Ces déformations peuvent notamment s'expliquer par la saturation locale du circuit magnétique et par d'autres phénomènes magnétiques non linéaire à fort courant impactant ainsi les valeurs de $L_d$ et $L_q$.\\
 
 \begin{minipage}[t]{0.49\textwidth}
 	\centering
@@ -1643,7 +1634,7 @@ La figure \ref{fig:torquevsspeedcurrentjdj5amm2} montre bien que le courant $J_d
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_current_Jd_J=25A_mm2}
 	\captionof{figure}{Carte de courant $J_d$ dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
 	\label{fig:torquevsspeedcurrentjdj25amm2}
-\end{minipage}
+\end{minipage}\\
 
 L'évolution du courant \(I_q\) suit un comportement différent, illustré sur les figures \ref{fig:torquevsspeedcurrentjqj5amm2} et \ref{fig:torquevsspeedcurrentjqj25amm2}. Lorsque le couple demandé augmente, le courant \(I_q\) croît également afin de fournir le couple électromagnétique requis. Une fois la zone de défluxage atteinte, \(I_q\) diminue progressivement, la réduction du flux magnétique s'accompagnant d'une diminution du couple disponible.\\
 
@@ -1675,7 +1666,7 @@ Les deux cartes de rendement (figures \ref{fig:torquevsspeedefficiencyj5amm2} et
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_efficiency_J=25A_mm2}
 	\captionof{figure}{Carte du rendement dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
 	\label{fig:torquevsspeedefficiencyj25amm2}
-\end{minipage}
+\end{minipage}\\
 
 L'angle \(\gamma\), intervenant dans l'équation \ref{eq:gamma_couple}, est représenté sur les figures \ref{fig:torquevsspeedphasej5amm2} et \ref{fig:torquevsspeedphasej25amm2}. Sa valeur reste proche de zéro dans la zone de fonctionnement sans défluxage, puis augmente progressivement jusqu'à atteindre environ \(88^\circ\) lorsque le défluxage devient important.
 
@@ -1693,7 +1684,7 @@ L'évolution de cet angle présente de fortes similitudes avec celle du courant 
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_phase_J=25A_mm2}
 	\captionof{figure}{Carte de l'angle $\gamma$ dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
 	\label{fig:torquevsspeedphasej25amm2}
-\end{minipage}
+\end{minipage}\\
 
 Les figures \ref{fig:torquevsspeedvoltagej5amm2} et \ref{fig:torquevsspeedvoltagej25amm2} présentent la carte de la tension dans le plan couple-vitesse. Une augmentation progressive de la tension est observée avec la vitesse de rotation, traduisant la croissance de la tension induite de mouvement dans les enroulements. Cette évolution se manifeste par un gradient principalement horizontal sur la carte.\\
 
@@ -1725,7 +1716,7 @@ Les pertes Joule illustrées sur les figures \ref{fig:torquevsspeedjouleslossesj
 	\includegraphics[width=1\linewidth]{../../simus/pics/mot_ref_FluxMotor/torque_vs_speed_joules_losses_J=25A_mm2}
 	\captionof{figure}{Carte des pertes Joules dans le plan couple-vitesse pour une densité de courant de 25 A/mm$^2$}
 	\label{fig:torquevsspeedjouleslossesj25amm2}
-\end{minipage}
+\end{minipage}\\
 
 Les pertes fer illustrées sur les figures \ref{fig:torquevsspeedstatironlossesj5amm2} et \ref{fig:torquevsspeedstatironlossesj25amm2} augmentent avec la vitesse de rotation du moteur. Elles sont principalement liées aux phénomènes d’hystérésis et de courants de Foucault, qui dépendent de la fréquence électrique. Ainsi, lorsque la vitesse augmente, la fréquence électrique s’élève également selon la relation \(f = p \cdot n\), ce qui entraîne une hausse des pertes dans les tôles magnétiques du stator.\\
 

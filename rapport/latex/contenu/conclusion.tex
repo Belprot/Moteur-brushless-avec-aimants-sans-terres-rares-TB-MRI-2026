@@ -1,3 +1,145 @@
-
 \section{Conclusion}
 
+La comparaison des différentes variantes montre que la réduction de l’utilisation des terres rares dans un moteur à aimants permanents est possible, mais qu’elle impose des compromis importants entre le couple, la plage de vitesse, l’encombrement, la quantité de matériau magnétique et la tenue des aimants aux sollicitations démagnétisantes.
+
+Parmi les difficultés rencontrées, la démagnétisation irréversible constitue la principale limitation des variantes utilisant des aimants en ferrite. Leur induction rémanente plus faible réduit directement le flux utile et le couple produit, tandis que leur tenue aux champs démagnétisants limite les densités de courant admissibles. Cette contrainte devient particulièrement importante lors du fonctionnement à fort courant et en défluxage, lorsque le champ créé par les courants statoriques s’oppose au champ des aimants. La démagnétisation ne constitue donc pas uniquement une limitation ponctuelle des performances, mais conditionne directement la plage de fonctionnement exploitable et la viabilité de certaines configurations.
+
+La variante NdFeB sans dysprosium apparaît comme la solution la plus favorable lorsque l’objectif principal consiste à réduire l’utilisation des terres rares lourdes sans dégrader les performances du moteur. Elle présente une constante de couple légèrement supérieure à celle du moteur de référence, avec une vitesse de base seulement légèrement réduite. Cette solution conserve néanmoins l’utilisation du néodyme et ne permet donc pas de supprimer complètement les terres rares.
+
+Les variantes utilisant des aimants en ferrite permettent une suppression totale des terres rares. Cependant, le remplacement direct des aimants NdFeB par des ferrites entraîne une diminution importante du couple en raison de leur faible induction rémanente. L’augmentation de leur volume améliore partiellement les performances, mais reste insuffisante pour atteindre celles du moteur de référence dans un encombrement identique.
+
+L’utilisation d’une architecture à rotor spoke permet de mieux exploiter les ferrites grâce au principe de concentration de flux. Parmi les deux configurations étudiées, le rotor spoke de type~2 présente les meilleures performances, car sa partie centrale non ferromagnétique limite les flux de fuite. Son couple reste toutefois inférieur à celui du moteur de référence pour une profondeur active identique. Le doublement de la longueur active permet d’atteindre un couple comparable, mais entraîne une augmentation de l’encombrement axial, de la masse des aimants, de la résistance et des inductances. Sa vitesse de base est également réduite. Surtout, le fonctionnement en défluxage ne peut pas être exploité durablement en raison du risque de démagnétisation irréversible des ferrites. Cette contrainte demeure donc le principal obstacle au remplacement des aimants NdFeB par les ferrites considérées.
+
+La variante à rotor spoke équipée d’aimants SmFeN constitue un compromis particulièrement intéressant. Elle permet d’obtenir un couple de \(5.35~\mathrm{N\,m}\), une vitesse de base de \(446~\mathrm{tr/min}\) et une constante de couple de \(0.97~\mathrm{N\,m/A}\), tout en supprimant l’utilisation du néodyme et du dysprosium. Ses performances restent proches de celles du moteur de référence pour un encombrement identique. Elles sont toutefois limitées à fort courant par la saturation du circuit magnétique, principalement au niveau des dents et de la culasse statorique. Une optimisation du stator, notamment par l’augmentation de la largeur des dents et de l’épaisseur de la culasse, pourrait permettre de repousser cette saturation et d’améliorer davantage les performances.
+
+Le tableau~\ref{tab:comparaison_variantes_globales} résume les principales caractéristiques des configurations étudiées.
+
+\begin{table}[H]
+	\centering
+	\resizebox{\textwidth}{!}{
+		\begin{tabular}{|l|c|c|c|c|c|c|l|}
+			\hline
+			\textbf{Configuration}
+			& \textbf{Aimants}
+			& \(\boldsymbol{L_{\mathrm{act}}}\)
+			& \(\boldsymbol{T_b}\)
+			& \(\boldsymbol{\Omega_b}\)
+			& \(\boldsymbol{K_T}\)
+			& \(\boldsymbol{K_u}\)
+			& \textbf{Principale limitation} \\
+			
+			&
+			& [mm]
+			& [\(\mathrm{N\,m}\)]
+			& [\(\mathrm{tr/min}\)]
+			& [\(\mathrm{N\,m/A}\)]
+			& [\(\mathrm{mV/(rad/s)}\)]
+			& \\
+			\hline
+			
+			Moteur de référence
+			& NdFeB N35SH
+			& 40
+			& 6.29
+			& 412
+			& 1.14
+			& 382.6
+			& Utilisation de Nd et de Dy \\
+			\hline
+			
+			Référence sans dysprosium
+			& Nd-Fe-B N35
+			& 40
+			& --
+			& 392
+			& 1.22
+			& --
+			& Volume d’aimants plus élevé \\
+			\hline
+			
+			Ferrites, géométrie de réf.
+			& Ferrite FB6N
+			& 40
+			& 2.15
+			& 853
+			& --
+			& 131.0
+			& Couple faible et démagnétisation \\
+			\hline
+			
+			Ferrites de grand volume
+			& Ferrite FB6N
+			& 40
+			& --
+			& --
+			& 0.469
+			& 165.6
+			& Performances encore insuffisantes \\
+			\hline
+			
+			Spoke de type~1 (ferrites)
+			& Ferrite FB6N
+			& 40
+			& 2.81
+			& 632
+			& 0.530
+			& 171.9
+			& Flux de fuite et démagnétisation \\
+			\hline
+			
+			Spoke de type~2 (ferrites)
+			& Ferrite FB6N
+			& 40
+			& 3.15
+			& 603
+			& 0.588
+			& 192.6
+			& Défluxage non viable \\
+			\hline
+			
+			Spoke de type~2 allongé (ferrites)
+			& Ferrite FB6N
+			& 80
+			& 6.48
+			& 284
+			& --
+			& --
+			& Encombrement et démagnétisation \\
+			\hline
+			
+			\textit{Spoke} de type~2 SmFeN
+			& SmFeN SP-13
+			& 40
+			& 5.35
+			& 446
+			& 0.97
+			& 330.6
+			& Saturation du stator à fort courant \\
+			\hline
+		\end{tabular}
+	}
+	\caption{Comparaison des principales variantes étudiées au courant de référence}
+	\label{tab:comparaison_variantes_globales}
+\end{table}
+
+En définitive, aucune variante totalement exempte de terres rares ne permet de conserver l’ensemble des performances du moteur de référence sans augmenter les dimensions de la machine ou restreindre sa plage de fonctionnement. La suppression du dysprosium constitue la solution la plus simple et la plus performante à court terme. Les ferrites représentent une alternative entièrement dépourvue de terres rares, mais leur utilisation reste fortement limitée par leur faible induction rémanente et, surtout, par leur sensibilité à la démagnétisation dans les conditions de fonctionnement les plus contraignantes. Les aimants SmFeN représentent quant à eux une solution intermédiaire prometteuse, permettant de réduire la dépendance au néodyme et au dysprosium tout en conservant de bonnes performances électromagnétiques.
+
+Sur le plan personnel, ce travail m’a permis d’approfondir de nombreux aspects liés aux machines électriques et aux matériaux magnétiques. Il m’a tout d’abord permis de mieux comprendre les enjeux géopolitiques et environnementaux associés aux terres rares, ainsi que les difficultés d’approvisionnement et la dépendance industrielle auxquelles l’Europe est confrontée et le sera davantage par la suite.
+
+Ce projet m’a également permis d’acquérir une compréhension plus approfondie du fonctionnement des moteurs brushless à aimants permanents, de leurs contraintes de dimensionnement et des différentes stratégies de commande. Les phénomènes de saturation magnétique, de défluxage, de réaction d’induit et de démagnétisation irréversible ont notamment pu être étudiés de manière concrète à travers les différentes variantes simulées.
+
+Enfin, la réalisation de ce travail m’a permis de développer une bonne maîtrise des logiciels de simulation par éléments finis Flux2D et FluxMotor. La création des modèles, le paramétrage des matériaux, la mise en place des simulations et l’interprétation des résultats ont constitué une expérience particulièrement enrichissante. La réalisation de ce projet a ainsi été source de satisfaction, même si les recherches ont également mis en évidence que de nombreux aimants permanents performants sans terres rares restent encore au stade du développement en laboratoire. Cette situation limite actuellement leur intégration dans des applications industrielles, mais laisse entrevoir des perspectives intéressantes pour les années à venir.
+
+
+\vspace{2cm}
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+	\raggedright
+	{Yverdon-les-Bains, le 24 juillet 2026}\\[1.5cm]
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.45\textwidth}
+	\raggedleft
+	{Meven Ricchieri}\\[1.5cm]
+\end{minipage}

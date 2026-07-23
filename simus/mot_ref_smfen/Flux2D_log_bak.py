@@ -1,129 +1,97 @@
 #! Flux2D 25.0
-loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref_smfen/mot_spoke_t2_smfen_v2_export.FLU')
+loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref_smfen/mot_spoke_t2_smfen_v2.FLU')
 
-TransfRotation3AnglesPivotCoord['PROPAGATION_STATOR'].deleteForce()
-TransfRotation3AnglesPivotCoord['TRS_ROTOR_2'].deleteForce()
-FaceAutomatic[3,1,4,2,5].delete()
-Line[8,29,7,27,2,15,12,20,24,23,22,25,21,14,19,18,26,1,28,10,3].delete()
-Line[6,11,13,5,9,4,16,17].delete()
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[241],
-                      Point[270]],
-            nature=Nature['STANDARD'])
+DeleteAllResults(deletePostprocessingResults='yes')
 
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[270],
-                      Point[269]],
-            nature=Nature['STANDARD'])
+startMacroTransaction()
+Material['FB6N_MAGNET'].propertyBH=PropertyBhMagnetOneDirection(br='0.75',
+                                                                mur='1.33')
 
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[269],
-                      Point[244]],
-            nature=Nature['STANDARD'])
+Material['FB6N_MAGNET'].name='SP13_MAGNET'
 
-buildFaces()
+endMacroTransaction()
 
-InfiniteBoxDisc['InfiniteBoxDisc'].delete()
-FaceAutomatic[1].delete()
-FaceAutomatic[65].delete()
-LineSegment[335].delete()
-LineSegment[337].delete()
-LineSegment[337].deleteForce()
-LineSegment[329].delete()
-LineSegment[329].deleteForce()
-Line[285,343,281,332,333,330,336].delete()
-LineSegment[334].delete()
-LineArcPivotCoord[325].delete()
-lastInstance = LineArcPivotCoord(color=Color['Grey'],
-                  visibility=Visibility['VISIBLE'],
-                  coordSys=CoordSys['ROTOR'],
-                  pivotCoord=['0',
-                              '0'],
-                  defPoint=[Point[241],
-                            Point[271]],
-                  nature=Nature['STANDARD'])
-
-LineSegment[335].delete()
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[265],
-                      Point[270]],
-            nature=Nature['STANDARD'])
-
-lastInstance = LineSegment(color=Color['Grey'],
-            visibility=Visibility['VISIBLE'],
-            defPoint=[Point[246],
-                      Point[269]],
-            nature=Nature['STANDARD'])
-
-LineArcPivotCoord[328].delete()
-lastInstance = LineArcPivotCoord(color=Color['Grey'],
-                  visibility=Visibility['VISIBLE'],
-                  coordSys=CoordSys['ROTOR'],
-                  pivotCoord=['0',
-                              '0'],
-                  defPoint=[Point[244],
-                            Point[243]],
-                  nature=Nature['STANDARD'])
-
-PointCoordinates[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,242,245,248,261,263,264,266,267,273,276,278,284,287].delete()
-PointCoordinates[245].delete()
-PointCoordinates[245,287,263,261].deleteForce()
-saveProject()
-
-buildFaces()
-
-Line[ALL].setVisible()
-
-LineArcPivotCoord[326].delete()
-LineArcPivotCoord[326].deleteForce()
-LineArcPivotCoord[327].delete()
-Face[3].region=RegionFace['MAGNET_1']
+Material['SP13_MAGNET'].propertyBH=PropertyBhMagnetOneDirection(br='0.75',
+                                                                mur='1.326')
 
 
-Face[3].color=Color['Turquoise']
+Scenario['BALAYAGE_ANGLE_INIT'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_smfen/mot_spoke_t2_smfen_v2.FLU')
 
+DeleteAllResults(deletePostprocessingResults='yes')
 
-Face[2].region=RegionFace['NON_MAG_MAT']
-
-
-Face[2].color=Color['Turquoise']
-
-
-Face[4].region=RegionFace['MOBILE_AIR']
-
-
-Face[2].color=Color['Green_Dark']
-
+Scenario['TENSION_INDUITE_MOUVEMENT'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_smfen/mot_spoke_t2_smfen_v2.FLU')
 
 saveProject()
 
-Face[3].color=Color['Yellow']
+EvolutiveCurve2D(name='EvolutiveCurve2D_1',
+                 evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
+                                                                             currentValue=0.0),
+                                                           SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
+                                                                             currentValue=0.0),
+                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
+                                                                             currentValue=600.0),
+                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
+                                                                                 limitMin=0.0,
+                                                                                 limitMax=0.03)]),
+                 formula=['U(PH1)',
+                          'U(PH2)',
+                          'U(PH3)'])
 
+CurveVariation2D['EVOLUTIVECURVE2D_1'].delete()
+EvolutiveCurve2D(name='EvolutiveCurve2D_1',
+                 evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
+                                                                             currentValue=0.0),
+                                                           SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
+                                                                             currentValue=0.0),
+                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
+                                                                             currentValue=600.0),
+                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
+                                                                                 limitMin=0.01,
+                                                                                 limitMax=0.03)]),
+                 formula=['U(PH1)',
+                          'U(PH2)',
+                          'U(PH3)'])
+
+result = SpectrumAnalysis(curve=Curve2d['EVOLUTIVECURVE2D_1'],
+                 component='U(PH1)',
+                 cycle=FullCycle(),
+                 numberHarmonics=50,
+                 computeDCComponent=NonContinue(),
+                 scaleDecibel=FirstHarmonic(firstHarmonicValue=100.0),
+                 nameRebuiltCurve='Extrapolated_curve',
+                 nameFourierTransform='Spectrum')
 
 saveProject()
 
-loadMacro(fileName='C:/Program Files/Altair/2025/flux/Extensions/Macros/Macros_FluxMotor/CreateFluxMotorInnerMagnet.PFM')
+displayIsovalues()
 
-CreateFluxMotorInnerMagnet(res_file_name='../../../../Downloads/cocluche',
-                           is_symmetric=1,
-                           faces_yoke=[Face[2],
-                                       Face[7]],
-                           faces_mag=[Face[3]],
-                           lines_mag=[Line[323]],
-                           cs_mag=[CoordSys['XY1']],
-                           is_conseq=0)
+Scenario['600RPM_11_3A'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_smfen/mot_spoke_t2_smfen_v2.FLU')
 
-CreateFluxMotorInnerMagnet(res_file_name='../../../../Downloads/cocluche2.xls',
-                           is_symmetric=1,
-                           faces_yoke=[Face[7]],
-                           faces_mag=[Face[3]],
-                           lines_mag=[Line[323]],
-                           cs_mag=[CoordSys['XY1']],
-                           is_conseq=0)
+result = Scenario['600RPM_11_3A'].clone(name='600RPM_28_25A')
+
+startMacroTransaction()
+Scenario['600RPM_28_25A'].pilots['CURRENT']=MonoValue(parameter=VariationParameter['CURRENT'],
+                                                      value=28.25)
+endMacroTransaction()
+
+startMacroTransaction()
+Scenario['600RPM_28_25A'].pilots['POS_INI']=MonoValue(parameter=VariationParameter['POS_INI'],
+                                                      value=-25.0)
+endMacroTransaction()
+
+Scenario['600RPM_28_25A'].solve(projectName='C:/Users/ricch/Desktop/TB/simus/mot_ref_smfen/mot_spoke_t2_smfen_v2.FLU')
+
+displayIsolines()
+
+displayIsovalues()
+
+displayIsolines()
+
+displayArrows()
+
+displayArrows()
+
+displayIsolines()
 
 saveProject()
 

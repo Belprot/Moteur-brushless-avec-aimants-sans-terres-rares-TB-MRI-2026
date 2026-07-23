@@ -1,194 +1,25 @@
 #! Flux2D 25.0
 loadProject('C:/Users/ricch/Desktop/TB/simus/mot_ref/mot_ref_ndfeb_3mm_v1.FLU')
 
-saveProjectAs('../mot_ref_smfen/mot_ref_smfen_3mm.FLU')
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-deleteMesh()
-
-startMacroTransaction()
-Material['N35H_MAGNET'].propertyBH=PropertyBhMagnetOneDirection(br='0.75',
-                                                                mur='1.15')
-
-Material['N35H_MAGNET'].name='SP13_MAGNET : SmFeN'
-
-endMacroTransaction()
-
-saveProject()
-
-ParameterGeom['ROTOR_DIA'].expression='63'
-
-
-ParameterGeom['MAGNET_THICK'].expression='4'
-
-
-ParameterGeom['ROTOR_DIA'].expression='62'
-
-
-ParameterGeom['MAGNET_THICK'].expression='4.5'
-
-
-saveProjectAs('../mot_ref_smfen/mot_ref_smfen_4_5mm.FLU')
-
-meshDomain()
-
-startMacroTransaction()
-Scenario['412RPM_5_65A'].pilots['TIME']=MultiValues(parameter=VariationParameter['TIME'],
-                                                    intervals=[IntervalStepNumber(minValue=0.0,
-                                                                                  maxValue=0.02,
-                                                                                  stepNumber=51)])
-Scenario['412RPM_5_65A'].name='600RPM_5_65A'
-endMacroTransaction()
-
-startMacroTransaction()
-Scenario['600RPM_5_65A'].pilots['SPEED']=MonoValue(parameter=VariationParameter['SPEED'],
-                                                   value=600.0)
-endMacroTransaction()
-
-SensorPonctual[ALL].deleteForce()
-saveProject()
-
-Scenario['600RPM_5_65A'].solve(projectName='../mot_ref_smfen/mot_ref_smfen_4_5mm.FLU')
-
-displayIsovalues()
-
-saveProjectAs('../mot_ref_smfen/mot_ref_smfen_6mm.FLU')
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-deleteMesh()
-
-ParameterGeom['ROTOR_DIA'].expression='59'
-
-
-ParameterGeom['MAGNET_THICK'].expression='6'
-
-
-saveProject()
-
-checkMesh()
-
-meshDomain()
-
-Scenario['600RPM_5_65A'].solve(projectName='../mot_ref_smfen/mot_ref_smfen_6mm.FLU')
-
-displayIsovalues()
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
-                                                                             currentValue=5.65),
-                                                           SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
-                                                                             currentValue=-4.0),
-                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
-                                                                             currentValue=600.0),
-                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.02)]),
-                 formula=['TorqueElecMag(ROTOR)'])
-
-displayIsovalues()
-
-Scenario['PLACEMENT_CAPTEUR'].delete()
-DeleteAllResults(deletePostprocessingResults='yes')
-
-deleteMesh()
-
-ParameterGeom['ROTOR_DIA'].expression='57'
-
-
-ParameterGeom['MAGNET_THICK'].expression='7'
-
-
-checkMesh()
-
-meshDomain()
-
-Scenario['600RPM_5_65A'].solve(projectName='../mot_ref_smfen/mot_ref_smfen_6mm.FLU')
-
-saveProject()
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
-                                                                             currentValue=5.65),
-                                                           SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
-                                                                             currentValue=-4.0),
-                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
-                                                                             currentValue=600.0),
-                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.02)]),
-                 formula=['TorqueElecMag(ROTOR)'])
-
-DeleteAllResults(deletePostprocessingResults='yes')
-
-deleteMesh()
-
-ParameterGeom['ROTOR_DIA'].expression='55'
-
-
-ParameterGeom['MAGNET_THICK'].expression='8'
-
-
-meshDomain()
-
-Scenario['600RPM_5_65A'].solve(projectName='../mot_ref_smfen/mot_ref_smfen_6mm.FLU')
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
-                                                                             currentValue=5.65),
-                                                           SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
-                                                                             currentValue=-4.0),
-                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
-                                                                             currentValue=600.0),
-                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.02)]),
-                 formula=['U(PH1)',
-                          'U(PH2)',
-                          'U(PH3)'])
-
-saveProject()
-
-Curve2d['EVOLUTIVECURVE2D_1'].visible=0
-
-EvolutiveCurve2D(name='EvolutiveCurve2D_2',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterFixed(paramEvol=VariationParameter['CURRENT'],
-                                                                             currentValue=5.65),
-                                                           SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
-                                                                             currentValue=-4.0),
-                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
-                                                                             currentValue=600.0),
-                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.02)]),
-                 formula=['TorqueElecMag(ROTOR)'])
-
-EvolutiveCurve3D(name='EvolutiveCurve3D_1',
-                 evolutivePath=EvolutivePath(parameterSet=[SetParameterYVariable(paramEvol=VariationParameter['CURRENT'],
-                                                                                 limitMin=5.65,
-                                                                                 limitMax=5.65),
-                                                           SetParameterFixed(paramEvol=VariationParameter['POS_INI'],
-                                                                             currentValue=-4.0),
-                                                           SetParameterFixed(paramEvol=VariationParameter['SPEED'],
-                                                                             currentValue=600.0),
-                                                           SetParameterXVariable(paramEvol=VariationParameter['TIME'],
-                                                                                 limitMin=0.0,
-                                                                                 limitMax=0.02)]),
-                 formula=['TorqueElecMag(ROTOR)'])
-
 displayIsovalues()
 
 displayIsovalues()
 
-selectCurrentStep(activeScenario=Scenario['600RPM_5_65A'],
-                  parameterValue=['CURRENT=5.65',
-                                  'POS_INI=-4.0',
-                                  'SPEED=600.0',
+selectCurrentStep(activeScenario=Scenario['TEST_DEFLUX_700RPM_28_25A'],
+                  parameterValue=['CURRENT=28.25',
+                                  'POS_INI=-18.0',
+                                  'SPEED=700.0',
                                   'TIME=0.0'])
 
-Face[8].color=Color['Yellow']
+lastInstance = GroupRegionFace(name='Groupspatial_2',
+                regionface=[RegionFace['STATOR_IRON'],
+                            RegionFace['ROTOR_IRON']])
 
+lastInstance = IsovalueSpatialGroup(name='ISOVAL_6',
+                     formula='B',
+                     forceVisibility='yes',
+                     smoothValues='yes',
+                     group=[Groupspatial['GROUPSPATIAL_2']])
 
 saveProject()
 

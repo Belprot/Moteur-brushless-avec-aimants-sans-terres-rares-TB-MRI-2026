@@ -3,7 +3,7 @@
   <version>2025.0.0</version>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_DESIGN>
     <type>FmIoMotorDesign</type>
-    <uuid>44b5c5fa-82ab-49f8-bd8f-edde7ab25c94</uuid>
+    <uuid>e02e5964-1d0c-468b-bc2e-8203f8281a72</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>DESIGN</ioName>
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_DESIGN>
@@ -78,7 +78,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_SETTING_THERMAL_FULL_MODE>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_SKEW_NUMBER_LAYER>
     <type>FmIoMonovalue</type>
-    <uuid>1c385549-3033-4017-a37b-a228d4289393</uuid>
+    <uuid>5b4c86f9-a883-4364-b58b-5a9974d605f4</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>SKEW_NUMBER_LAYER</ioName>
     <ioType>IoDataNumberEnumDesign</ioType>
@@ -88,7 +88,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_SKEW_NUMBER_LAYER>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
     <type>FmIoMonovalue</type>
-    <uuid>cc13c3ed-5ad1-4e8a-8c80-0329dec78866</uuid>
+    <uuid>b2528057-3211-406b-882b-10b7549c20bc</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>TEST_AIRGAP_MESH_DENSITY_COEFFICIENT</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -98,7 +98,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>7f92282a-5462-4615-a5a5-d5521f8d6cdf</uuid>
+    <uuid>0d4992e6-1884-4bbe-9aaf-dd96acefc4a2</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>TEST_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -112,7 +112,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_MESH_ORDER>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_PARAMETER_DISPLAY_MODE>
     <type>FmIoEnum</type>
-    <uuid>fdb502af-587d-4194-90f9-209e3f81a21d</uuid>
+    <uuid>6ab97ec1-ea39-494e-8871-ccff2aca720e</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>TEST_PARAMETER_DISPLAY_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -126,7 +126,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_PARAMETER_DISPLAY_MODE>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_ROTOR_INITIAL_POSITION>
     <type>FmIoMonovalue</type>
-    <uuid>6b8881b9-3c0b-42c3-bf7b-ec1406380d38</uuid>
+    <uuid>39c54e5c-9ad4-4d1a-850b-3432b34ccdd7</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -136,7 +136,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_ROTOR_INITIAL_POSITION>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_ROTOR_INITIAL_POSITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>3488c2f9-e40b-480a-a8a8-87cd7444d20f</uuid>
+    <uuid>3f7f3672-6b14-4148-a78e-bfd269df3c76</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -150,7 +150,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_ROTOR_INITIAL_POSITION_MODE>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
     <type>FmIoPolyToggle</type>
-    <uuid>883d385d-f2b3-478b-9c18-97d0611fec54</uuid>
+    <uuid>b3fd7eb2-2d95-4cd6-99da-c8e3553988c8</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE_POLY</ioName>
     <modeElement>
@@ -181,7 +181,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_SKEW_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>efb47cb0-84e1-4fea-941f-100acbe663cb</uuid>
+    <uuid>6f076312-2497-40d0-b509-8aa8a4d14208</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>TEST_SKEW_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -195,7 +195,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_SKEW_MESH_ORDER>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_WORK_POINT_CONTROL_ANGLE>
     <type>FmIoMonovalue</type>
-    <uuid>90f79bb2-dff0-4cb5-8781-693bc74b827d</uuid>
+    <uuid>a82092b5-2c25-49ba-ba3c-8bb882f5e88e</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>TEST_WORK_POINT_CONTROL_ANGLE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -205,7 +205,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_WORK_POINT_CONTROL_ANGLE>
   <STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_WORK_POINT_CURRENT_LINE_RMS>
     <type>FmIoMonovalue</type>
-    <uuid>e269dea5-93ca-4da5-88d6-d8a12d041b33</uuid>
+    <uuid>72ce7000-20d9-4a97-afca-9a194bc9682b</uuid>
     <parentKey>STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL</parentKey>
     <ioName>TEST_WORK_POINT_CURRENT_LINE_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -215,7 +215,7 @@
   </STATIC_NO_SCENARIO_CURRENT_SOURCE_MOTGEN_BASIC_MODEL_TEST_WORK_POINT_CURRENT_LINE_RMS>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_DESIGN>
     <type>FmIoMotorDesign</type>
-    <uuid>0340ec1c-8016-4087-99a8-ed6d19d26839</uuid>
+    <uuid>9f01e0b9-9ce7-4e44-a8ed-4f7740fd10b1</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>DESIGN</ioName>
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_DESIGN>
@@ -335,7 +335,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_SETTING_THERMAL_MAGNET_SOLVING_MODE>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_SKEW_NUMBER_LAYER>
     <type>FmIoMonovalue</type>
-    <uuid>8527e3ec-6027-487e-baa9-44c4ea1e68ac</uuid>
+    <uuid>a86d7653-fd6f-4277-a75f-6ac1b96ceff2</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>SKEW_NUMBER_LAYER</ioName>
     <ioType>IoDataNumberEnumDesign</ioType>
@@ -345,7 +345,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_SKEW_NUMBER_LAYER>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
     <type>FmIoMonovalue</type>
-    <uuid>fbe34f21-0a0a-4650-bc4f-a37b59939176</uuid>
+    <uuid>016be362-544e-4d77-b20e-6018d859f4e5</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>TEST_AIRGAP_MESH_DENSITY_COEFFICIENT</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -355,7 +355,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>64813864-58df-4e93-a343-ff611e2e024d</uuid>
+    <uuid>8dd80d07-d472-44fa-8503-ab0690f79985</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>TEST_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -369,7 +369,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_MESH_ORDER>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD>
     <type>FmIoMonovalue</type>
-    <uuid>53d47359-05ae-4b32-a2f4-92ce1a528bff</uuid>
+    <uuid>f8983b80-68d5-4079-a3f9-945ca4680e26</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -379,7 +379,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_NO_ELECTRICAL_PERIODS_ENUM>
     <type>FmIoEnum</type>
-    <uuid>122182f1-fde8-4408-b603-f45e3d0b3c5e</uuid>
+    <uuid>5aca5eb1-f2ed-4081-ac6e-b595abad32c3</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>TEST_NO_ELECTRICAL_PERIODS_ENUM</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -411,7 +411,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_NO_ELECTRICAL_PERIODS_ENUM>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_PARAMETER_DISPLAY_MODE>
     <type>FmIoEnum</type>
-    <uuid>1cf96f1a-3606-46c8-816d-5520fbfde430</uuid>
+    <uuid>4ad05f2d-a1a9-4662-8146-3232aaf36118</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>TEST_PARAMETER_DISPLAY_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -425,7 +425,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_PARAMETER_DISPLAY_MODE>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_ROTOR_INITIAL_POSITION>
     <type>FmIoMonovalue</type>
-    <uuid>e44c2d0e-56d3-4a4c-9567-16ac79d4ef51</uuid>
+    <uuid>63118b05-17a3-475f-aea0-1f43c430ca07</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -435,7 +435,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_ROTOR_INITIAL_POSITION>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_ROTOR_INITIAL_POSITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>91563692-cc79-4d07-875a-4869c1c155d9</uuid>
+    <uuid>ac25291a-2cd4-4fe0-b64e-7d39a5ac5409</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -449,7 +449,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_ROTOR_INITIAL_POSITION_MODE>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
     <type>FmIoPolyToggle</type>
-    <uuid>af98f4ef-113b-4bb4-be64-036ca47a2ad3</uuid>
+    <uuid>b9040dbc-6441-486c-8e11-5c09adc2b4a8</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE_POLY</ioName>
     <modeElement>
@@ -480,7 +480,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_SKEW_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>d6dbf313-ee11-4cfd-8014-415100b3d01c</uuid>
+    <uuid>e63f67aa-b444-4af3-8293-6020402b1b2d</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>TEST_SKEW_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -494,7 +494,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_SKEW_MESH_ORDER>
   <TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>fad0b86e-3035-4aa0-9280-c49f17de5637</uuid>
+    <uuid>2d9b30f9-6159-4004-a794-32f2611404f2</uuid>
     <parentKey>TRANS_CHAR_OPEN_MOTGEN_BACKEMF</parentKey>
     <ioName>TEST_SPEED</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -504,7 +504,7 @@
   </TRANS_CHAR_OPEN_MOTGEN_BACKEMF_TEST_SPEED>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_DESIGN>
     <type>FmIoMotorDesign</type>
-    <uuid>bb224b7a-bf24-41c8-ab27-c5aa2e377a34</uuid>
+    <uuid>a5128aed-f8d3-4edf-9050-ba0ec8a6f700</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>DESIGN</ioName>
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_DESIGN>
@@ -624,7 +624,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_SETTING_THERMAL_MAGNET_SOLVING_MODE>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_SKEW_NUMBER_LAYER>
     <type>FmIoMonovalue</type>
-    <uuid>3c0ffa8f-bd85-4ba5-9f2f-75f5d13fffe6</uuid>
+    <uuid>f27a8da4-33fb-420d-9733-ab688d46f806</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>SKEW_NUMBER_LAYER</ioName>
     <ioType>IoDataNumberEnumDesign</ioType>
@@ -634,7 +634,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_SKEW_NUMBER_LAYER>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
     <type>FmIoMonovalue</type>
-    <uuid>39974323-f599-4e5b-9372-c316bea8ae52</uuid>
+    <uuid>8fece2c1-9aba-4752-b420-fbb2f85a930f</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_AIRGAP_MESH_DENSITY_COEFFICIENT</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -644,7 +644,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>13ee7160-924c-4d32-8395-826310d3b8b6</uuid>
+    <uuid>7d1ccefd-7109-4f9b-b8b9-8afa81cd622d</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -658,7 +658,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_MESH_ORDER>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD>
     <type>FmIoMonovalue</type>
-    <uuid>3aaed9f5-b1ab-4e26-b559-1a4f49b0aec0</uuid>
+    <uuid>47f87bdf-64d9-498e-8673-c3e2f4ef5844</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -668,7 +668,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_NO_ELECTRICAL_PERIODS_ENUM>
     <type>FmIoEnum</type>
-    <uuid>1340e76e-2ca6-405e-ad56-91539da94c51</uuid>
+    <uuid>2b9c88b8-e0f3-4392-8933-98cbb2c42f16</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_NO_ELECTRICAL_PERIODS_ENUM</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -700,7 +700,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_NO_ELECTRICAL_PERIODS_ENUM>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_OPERATING_MODE>
     <type>FmIoEnum</type>
-    <uuid>2b129836-a30a-4e99-82d7-957145298641</uuid>
+    <uuid>31999c13-b23e-45ea-a527-6f22a1618277</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_OPERATING_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -715,7 +715,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_OPERATING_MODE>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_PARAMETER_DISPLAY_MODE>
     <type>FmIoEnum</type>
-    <uuid>855c5d24-b6ef-4c42-b490-29ee88906b8a</uuid>
+    <uuid>416f7800-d738-4301-bae7-27d0a597fc31</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_PARAMETER_DISPLAY_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -729,7 +729,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_PARAMETER_DISPLAY_MODE>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_REPRESENTED_COIL_CONDUCTOR>
     <type>FmIoEnum</type>
-    <uuid>8ad47a2b-9f51-48ca-b8a3-8d7c16223310</uuid>
+    <uuid>75a997a1-abcf-4819-b019-7b04e0ba0916</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_REPRESENTED_COIL_CONDUCTOR</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -744,7 +744,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_REPRESENTED_COIL_CONDUCTOR>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_ROTOR_INITIAL_POSITION>
     <type>FmIoMonovalue</type>
-    <uuid>9c7c17b7-1e34-4f63-a9d7-71503bd063b7</uuid>
+    <uuid>0b77c172-be9b-4250-8d0d-e1d59db267a9</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -754,7 +754,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_ROTOR_INITIAL_POSITION>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_ROTOR_INITIAL_POSITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>a4ced081-da34-44df-b46f-425d94ce4cc6</uuid>
+    <uuid>32dd9e14-9db4-44e7-8da1-4071627350bd</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -768,7 +768,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_ROTOR_INITIAL_POSITION_MODE>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
     <type>FmIoPolyToggle</type>
-    <uuid>2103c75a-b250-4baa-b8cd-e69c7779c02a</uuid>
+    <uuid>a6e93b65-7459-4628-a258-640756f546dc</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE_POLY</ioName>
     <modeElement>
@@ -799,7 +799,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_SKEW_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>2dd93488-77c4-4a3d-a379-9c7b55d689f8</uuid>
+    <uuid>ca4ba90f-d954-4809-93ba-2a253b606475</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_SKEW_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -813,7 +813,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_SKEW_MESH_ORDER>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>2fc11419-1e5d-4422-8b8b-53588bcdc2d1</uuid>
+    <uuid>a4eb8a08-8097-4d25-8a41-58c93cde0ccb</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_SPEED</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -823,7 +823,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_SPEED>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_WORK_POINT_CONTROL_ANGLE>
     <type>FmIoMonovalue</type>
-    <uuid>b480b62c-4183-4e93-a552-75f36a1b6255</uuid>
+    <uuid>2677cb2e-71e9-450c-b2c3-cbb2dd92ed58</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_WORK_POINT_CONTROL_ANGLE</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -833,7 +833,7 @@
   </TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_WORK_POINT_CONTROL_ANGLE>
   <TRANS_WP_SINE_MOT_CURRENTPSISPEED_TEST_WORK_POINT_CURRENT_LINE_RMS>
     <type>FmIoMonovalue</type>
-    <uuid>9d7d7156-d7e2-465d-a6d2-c9ef1347d7cb</uuid>
+    <uuid>3bf94f48-bd14-452e-811b-46960a673757</uuid>
     <parentKey>TRANS_WP_SINE_MOT_CURRENTPSISPEED</parentKey>
     <ioName>TEST_WORK_POINT_CURRENT_LINE_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>

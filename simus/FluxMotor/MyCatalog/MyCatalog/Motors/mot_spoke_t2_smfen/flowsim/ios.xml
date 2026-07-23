@@ -3,7 +3,7 @@
   <version>2025.0.0</version>
   <STAT_CHAR_THERMAL_STEADY_STATE_DESIGN>
     <type>FmIoMotorDesign</type>
-    <uuid>2e96ffbe-5aee-4e1c-b9e8-a57925e83d61</uuid>
+    <uuid>8eea6d7e-e983-44e2-9863-3da19f9a0a72</uuid>
     <parentKey>STAT_CHAR_THERMAL_STEADY_STATE</parentKey>
     <ioName>DESIGN</ioName>
   </STAT_CHAR_THERMAL_STEADY_STATE_DESIGN>
@@ -54,7 +54,7 @@
   </STAT_CHAR_THERMAL_STEADY_STATE_SETTING_THERMAL_FULL_MODE>
   <STAT_CHAR_THERMAL_STEADY_STATE_TEST_PARAMETER_DISPLAY_MODE>
     <type>FmIoEnum</type>
-    <uuid>01eabad0-8d01-4bcd-b9bc-4d73c16bac93</uuid>
+    <uuid>6e5f5347-1426-4dfc-a366-5376e60b6ca5</uuid>
     <parentKey>STAT_CHAR_THERMAL_STEADY_STATE</parentKey>
     <ioName>TEST_PARAMETER_DISPLAY_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -88,7 +88,7 @@
   </STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_TEMPERATURE_EXTERNAL_FLUID>
   <STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_ANGULAR_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>20b411d6-5ec3-4ae5-a2c2-db3f4cd7c198</uuid>
+    <uuid>e21b9b71-004a-4575-a1c1-c34efd4a9dac</uuid>
     <parentKey>STAT_CHAR_THERMAL_STEADY_STATE</parentKey>
     <ioName>TEST_THERMAL_WP_ANGULAR_SPEED</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -98,7 +98,7 @@
   </STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_ANGULAR_SPEED>
   <STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_MAGNET_LOSSES>
     <type>FmIoMonovalue</type>
-    <uuid>1ff888dc-5bf7-40b2-9f50-f3da4c4318b0</uuid>
+    <uuid>196200bc-2863-4cd3-b48c-f08acc0fce63</uuid>
     <parentKey>STAT_CHAR_THERMAL_STEADY_STATE</parentKey>
     <ioName>TEST_THERMAL_WP_MAGNET_LOSSES</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -108,7 +108,7 @@
   </STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_MAGNET_LOSSES>
   <STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_MECHANICAL_LOSSES>
     <type>FmIoMonovalue</type>
-    <uuid>2e1ee871-ad48-4dc1-aff2-ba1009b0226c</uuid>
+    <uuid>979a6a6f-1b8c-4fc0-be9c-cd464543c31c</uuid>
     <parentKey>STAT_CHAR_THERMAL_STEADY_STATE</parentKey>
     <ioName>TEST_THERMAL_WP_MECHANICAL_LOSSES</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -118,7 +118,7 @@
   </STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_MECHANICAL_LOSSES>
   <STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_ROTOR_IRON_LOSSES>
     <type>FmIoMonovalue</type>
-    <uuid>5d3d2224-5724-4344-87ac-e4f7dec8eb4a</uuid>
+    <uuid>74b5f565-17b9-4e5d-b347-b896cfafac57</uuid>
     <parentKey>STAT_CHAR_THERMAL_STEADY_STATE</parentKey>
     <ioName>TEST_THERMAL_WP_ROTOR_IRON_LOSSES</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -128,7 +128,7 @@
   </STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_ROTOR_IRON_LOSSES>
   <STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_STATOR_IRON_LOSSES>
     <type>FmIoMonovalue</type>
-    <uuid>e56d2afb-65c8-4fb4-9f0a-9107a2b05479</uuid>
+    <uuid>2977699d-2469-4203-9897-5c366ce9927f</uuid>
     <parentKey>STAT_CHAR_THERMAL_STEADY_STATE</parentKey>
     <ioName>TEST_THERMAL_WP_STATOR_IRON_LOSSES</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -138,7 +138,7 @@
   </STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_STATOR_IRON_LOSSES>
   <STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_STATOR_JOULE_LOSSES>
     <type>FmIoMonovalue</type>
-    <uuid>aee1ec3c-4c35-4ed7-9733-42464fd23d86</uuid>
+    <uuid>a3972e34-05c8-4b6d-8603-c0c4d7035871</uuid>
     <parentKey>STAT_CHAR_THERMAL_STEADY_STATE</parentKey>
     <ioName>TEST_THERMAL_WP_STATOR_JOULE_LOSSES</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -148,7 +148,7 @@
   </STAT_CHAR_THERMAL_STEADY_STATE_TEST_THERMAL_WP_STATOR_JOULE_LOSSES>
   <STAT_CHAR_THERMAL_TRANSIENT_DESIGN>
     <type>FmIoMotorDesign</type>
-    <uuid>797b4104-0248-4e5b-9649-2a7ea737f80a</uuid>
+    <uuid>f8f0ff44-688a-4be2-bb53-00178c923c05</uuid>
     <parentKey>STAT_CHAR_THERMAL_TRANSIENT</parentKey>
     <ioName>DESIGN</ioName>
   </STAT_CHAR_THERMAL_TRANSIENT_DESIGN>
@@ -199,7 +199,7 @@
   </STAT_CHAR_THERMAL_TRANSIENT_SETTING_THERMAL_FULL_MODE>
   <STAT_CHAR_THERMAL_TRANSIENT_TEST_PARAMETER_DISPLAY_MODE>
     <type>FmIoEnum</type>
-    <uuid>96a5cbb0-6d65-4286-ab94-e28414eb0b65</uuid>
+    <uuid>3a3fbccc-2a76-492e-bed9-98d3a95ac2d6</uuid>
     <parentKey>STAT_CHAR_THERMAL_TRANSIENT</parentKey>
     <ioName>TEST_PARAMETER_DISPLAY_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -233,7 +233,7 @@
   </STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_TEMPERATURE_EXTERNAL_FLUID>
   <STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_TRANSIENT_MAXIMUM_EVALUATION_DURATION>
     <type>FmIoMonovalue</type>
-    <uuid>65207e8d-4cbf-4e75-81b7-8abacfa7c687</uuid>
+    <uuid>df7ee688-f2a6-4132-982d-b78108a383a9</uuid>
     <parentKey>STAT_CHAR_THERMAL_TRANSIENT</parentKey>
     <ioName>TEST_THERMAL_TRANSIENT_MAXIMUM_EVALUATION_DURATION</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -243,7 +243,7 @@
   </STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_TRANSIENT_MAXIMUM_EVALUATION_DURATION>
   <STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_TRANSIENT_TIME_STEP>
     <type>FmIoMonovalue</type>
-    <uuid>4f1bed56-e084-4400-8e36-a94e4b7e5309</uuid>
+    <uuid>290af2be-b119-4984-b39d-ef0f697b6510</uuid>
     <parentKey>STAT_CHAR_THERMAL_TRANSIENT</parentKey>
     <ioName>TEST_THERMAL_TRANSIENT_TIME_STEP</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -253,7 +253,7 @@
   </STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_TRANSIENT_TIME_STEP>
   <STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_ANGULAR_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>4604fcfd-0c6d-4d29-8fe5-41499675d82a</uuid>
+    <uuid>66ad08b3-b416-4197-a86f-89990b7593d3</uuid>
     <parentKey>STAT_CHAR_THERMAL_TRANSIENT</parentKey>
     <ioName>TEST_THERMAL_WP_ANGULAR_SPEED</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -263,7 +263,7 @@
   </STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_ANGULAR_SPEED>
   <STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_MAGNET_LOSSES>
     <type>FmIoMonovalue</type>
-    <uuid>28a606d0-fe0e-4bc4-a058-519cbeb5d4bd</uuid>
+    <uuid>9423014a-8cbe-40ef-8327-b2b9339bf267</uuid>
     <parentKey>STAT_CHAR_THERMAL_TRANSIENT</parentKey>
     <ioName>TEST_THERMAL_WP_MAGNET_LOSSES</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -273,7 +273,7 @@
   </STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_MAGNET_LOSSES>
   <STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_MECHANICAL_LOSSES>
     <type>FmIoMonovalue</type>
-    <uuid>90536b5f-b101-4fa7-ae5d-1dda39e83aef</uuid>
+    <uuid>07194d2a-22d0-4981-8f34-8ece61ede13f</uuid>
     <parentKey>STAT_CHAR_THERMAL_TRANSIENT</parentKey>
     <ioName>TEST_THERMAL_WP_MECHANICAL_LOSSES</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -283,7 +283,7 @@
   </STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_MECHANICAL_LOSSES>
   <STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_ROTOR_IRON_LOSSES>
     <type>FmIoMonovalue</type>
-    <uuid>fb2519b1-f1c1-4a8f-809d-bbd936305602</uuid>
+    <uuid>9e9b9308-8c01-495c-97ff-1c72fde13162</uuid>
     <parentKey>STAT_CHAR_THERMAL_TRANSIENT</parentKey>
     <ioName>TEST_THERMAL_WP_ROTOR_IRON_LOSSES</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -293,7 +293,7 @@
   </STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_ROTOR_IRON_LOSSES>
   <STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_STATOR_IRON_LOSSES>
     <type>FmIoMonovalue</type>
-    <uuid>9008da84-72e9-4456-82d4-a1db6c6e58a6</uuid>
+    <uuid>22c3a7b0-b7c1-4160-9e15-a1afa415c333</uuid>
     <parentKey>STAT_CHAR_THERMAL_TRANSIENT</parentKey>
     <ioName>TEST_THERMAL_WP_STATOR_IRON_LOSSES</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>
@@ -303,7 +303,7 @@
   </STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_STATOR_IRON_LOSSES>
   <STAT_CHAR_THERMAL_TRANSIENT_TEST_THERMAL_WP_STATOR_JOULE_LOSSES>
     <type>FmIoMonovalue</type>
-    <uuid>2b1f4425-6fa0-4da9-8bd4-fe72b287a9b3</uuid>
+    <uuid>b00c74de-ae51-49bd-88f6-1c5b01a7693e</uuid>
     <parentKey>STAT_CHAR_THERMAL_TRANSIENT</parentKey>
     <ioName>TEST_THERMAL_WP_STATOR_JOULE_LOSSES</ioName>
     <ioType>IoDataNumberEnumTestThermal</ioType>

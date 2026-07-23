@@ -179,7 +179,7 @@ Color(name='FERROMAGNETIC_WEDGE', code=[70, 70, 70])
 Color(name='HUB', code=[44, 44, 44])
 ## Materials
 Material(name='_U_SP13',
-         propertyBH=PropertyBhMagnetOneDirection(br='0.75', mur='1.15'),
+         propertyBH=PropertyBhMagnetOneDirection(br='0.75', mur='1.326'),
          propertyJE=PropertyJeTLinearFunction(slope='0.0', rhoConstant='1.6E-6', 
                           referenceTemperature=Temperature(temperature='20.0', unit=Unit['CELSIUS_DEGREE']),
                           temperature=Temperature(temperature='20.0', unit=Unit['CELSIUS_DEGREE'])))

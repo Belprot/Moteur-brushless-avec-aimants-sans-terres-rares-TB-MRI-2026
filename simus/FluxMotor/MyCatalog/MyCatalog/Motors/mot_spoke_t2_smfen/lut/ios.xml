@@ -3,7 +3,7 @@
   <version>2025.0.0</version>
   <CHAR_MODEL_MOTOR_MAPS_DESIGN>
     <type>FmIoMotorDesign</type>
-    <uuid>8afab273-708b-4b87-8fd1-92653ac7a6b4</uuid>
+    <uuid>9657d1f6-6c79-4e07-9c83-a5868c4a0b59</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>DESIGN</ioName>
   </CHAR_MODEL_MOTOR_MAPS_DESIGN>
@@ -184,7 +184,7 @@
   </CHAR_MODEL_MOTOR_MAPS_SETTING_THERMAL_MAGNET_SOLVING_MODE>
   <CHAR_MODEL_MOTOR_MAPS_SKEW_NUMBER_LAYER>
     <type>FmIoMonovalue</type>
-    <uuid>b6d276cb-ab26-49cd-b501-89b83e04f38b</uuid>
+    <uuid>04babfe7-e6ac-409d-8b7c-daabd85eaa26</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>SKEW_NUMBER_LAYER</ioName>
     <ioType>IoDataNumberEnumDesign</ioType>
@@ -194,7 +194,7 @@
   </CHAR_MODEL_MOTOR_MAPS_SKEW_NUMBER_LAYER>
   <CHAR_MODEL_MOTOR_MAPS_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
     <type>FmIoMonovalue</type>
-    <uuid>cc9e1b05-8c62-4fbc-b663-b80f1528e525</uuid>
+    <uuid>3d2d0d9c-4c79-4a1b-9a58-9b6c6bdf6bff</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_AIRGAP_MESH_DENSITY_COEFFICIENT</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -204,7 +204,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_AIRGAP_MESH_DENSITY_COEFFICIENT>
   <CHAR_MODEL_MOTOR_MAPS_TEST_CURRENT_DEFINITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>7182e93d-ea29-4a50-bfd1-a12ccec69c3d</uuid>
+    <uuid>63082f5d-b581-4a67-aa79-115e76bd08f6</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_CURRENT_DEFINITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestSm</ioType>
@@ -218,7 +218,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_CURRENT_DEFINITION_MODE>
   <CHAR_MODEL_MOTOR_MAPS_TEST_CURRENT_DEFINITION_MODE_POLY>
     <type>FmIoPoly</type>
-    <uuid>14cf534e-7af4-4cb2-a0df-cb4dcf0fd412</uuid>
+    <uuid>314c2465-f016-408d-800f-711619b3220e</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_CURRENT_DEFINITION_MODE_POLY</ioName>
     <modeElement>
@@ -239,7 +239,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_CURRENT_DEFINITION_MODE_POLY>
   <CHAR_MODEL_MOTOR_MAPS_TEST_CURRENT_DENSITY_RMS>
     <type>FmIoMonovalue</type>
-    <uuid>b74f55ea-4b9c-4f97-b08c-ceb07eb24de1</uuid>
+    <uuid>91ef2d77-bd4d-447a-8a5b-3585c4943a6c</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_CURRENT_DENSITY_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -249,7 +249,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_CURRENT_DENSITY_RMS>
   <CHAR_MODEL_MOTOR_MAPS_TEST_CURRENT_LINE_RMS>
     <type>FmIoMonovalue</type>
-    <uuid>f83f7a68-e4f2-4cc7-b1e7-8b9399e1fdc1</uuid>
+    <uuid>7d1a2dbd-33cc-4f2a-b23a-6ac376991d79</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_CURRENT_LINE_RMS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -259,7 +259,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_CURRENT_LINE_RMS>
   <CHAR_MODEL_MOTOR_MAPS_TEST_MAXIMUM_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>b9dc0c97-725e-4c06-abdc-6ec687e94eb6</uuid>
+    <uuid>e1f43fb8-b4c4-453d-894d-e974ba79b896</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_MAXIMUM_SPEED</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -269,7 +269,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_MAXIMUM_SPEED>
   <CHAR_MODEL_MOTOR_MAPS_TEST_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>95024ffc-8b88-4b45-8251-13656f7767f7</uuid>
+    <uuid>9938ff1f-4f4d-47de-8724-5f3327fe1835</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -283,7 +283,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_MESH_ORDER>
   <CHAR_MODEL_MOTOR_MAPS_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
     <type>FmIoMonovalue</type>
-    <uuid>b5a7747c-a17b-41e8-8167-59c1897ab936</uuid>
+    <uuid>8b9defc6-789e-4947-a47b-710cc4a0075a</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -293,7 +293,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_NO_COMPTUTATIONS_FOR_DQ_CURRENTS>
   <CHAR_MODEL_MOTOR_MAPS_TEST_NO_COMPTUTATIONS_FOR_SPEED>
     <type>FmIoMonovalue</type>
-    <uuid>8d4e9b62-353e-48b4-8251-229d46098aab</uuid>
+    <uuid>c4890688-a4ec-4b36-8d11-834557c28d8d</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_NO_COMPTUTATIONS_FOR_SPEED</ioName>
     <ioType>IoDataNumberEnumTestSm</ioType>
@@ -303,7 +303,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_NO_COMPTUTATIONS_FOR_SPEED>
   <CHAR_MODEL_MOTOR_MAPS_TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD>
     <type>FmIoMonovalue</type>
-    <uuid>36b903f3-4187-425e-aa50-ee41fdbff3c0</uuid>
+    <uuid>adcd8e8f-21e3-4b66-8406-17381301b9df</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -313,7 +313,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_NO_COMPTUTATIONS_PER_ELECTRICAL_PERIOD>
   <CHAR_MODEL_MOTOR_MAPS_TEST_NO_ELECTRICAL_PERIODS_ENUM>
     <type>FmIoEnum</type>
-    <uuid>a30adfcb-278f-4f2f-be9d-8f6adde319d9</uuid>
+    <uuid>3369198a-6749-4b71-8dcc-b33195bf9e47</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_NO_ELECTRICAL_PERIODS_ENUM</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -326,7 +326,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_NO_ELECTRICAL_PERIODS_ENUM>
   <CHAR_MODEL_MOTOR_MAPS_TEST_NO_POINTS_PER_SLOT_PITCH>
     <type>FmIoMonovalue</type>
-    <uuid>2f4f3e22-2a72-421d-8362-5751a46d68b0</uuid>
+    <uuid>c3f55d92-f428-4964-bf2d-075954b9ad21</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_NO_POINTS_PER_SLOT_PITCH</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -336,7 +336,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_NO_POINTS_PER_SLOT_PITCH>
   <CHAR_MODEL_MOTOR_MAPS_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>7ab2dac7-000d-4ddd-929b-a0a75caec8b7</uuid>
+    <uuid>d9be8ffc-7646-4c42-bb9d-66cb3443913c</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestSm</ioType>
@@ -350,7 +350,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE>
   <CHAR_MODEL_MOTOR_MAPS_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE_POLY>
     <type>FmIoPoly</type>
-    <uuid>6e7dd6c5-f530-44bf-8ede-379106b8f640</uuid>
+    <uuid>c1ac6258-7afb-46b3-b278-42c04d71ba94</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE_POLY</ioName>
     <modeElement>
@@ -371,7 +371,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_NO_POINTS_ROTOR_DEPENDENCY_DEFINITION_MODE_POLY>
   <CHAR_MODEL_MOTOR_MAPS_TEST_OPERATING_QUADRANTS>
     <type>FmIoEnum</type>
-    <uuid>9486df3b-319d-4e62-9e4b-d9765464875e</uuid>
+    <uuid>904da5af-f320-4881-b3fc-96c9acb64c6c</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_OPERATING_QUADRANTS</ioName>
     <ioType>IoDataEnumerationEnumTestSmPm</ioType>
@@ -387,7 +387,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_OPERATING_QUADRANTS>
   <CHAR_MODEL_MOTOR_MAPS_TEST_PARAMETER_DISPLAY_MODE>
     <type>FmIoEnum</type>
-    <uuid>d9d62e26-3c74-416c-9022-9a6db209229d</uuid>
+    <uuid>310c5a8e-befd-40a5-9844-3962232ae7db</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_PARAMETER_DISPLAY_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -401,7 +401,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_PARAMETER_DISPLAY_MODE>
   <CHAR_MODEL_MOTOR_MAPS_TEST_ROTOR_INITIAL_POSITION>
     <type>FmIoMonovalue</type>
-    <uuid>356d6379-8f7b-4a63-af72-da7036ffeeb9</uuid>
+    <uuid>af1641af-45c6-4951-a004-97b06a9ddffd</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION</ioName>
     <ioType>IoDataNumberEnumTestCommon</ioType>
@@ -411,7 +411,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_ROTOR_INITIAL_POSITION>
   <CHAR_MODEL_MOTOR_MAPS_TEST_ROTOR_INITIAL_POSITION_MODE>
     <type>FmIoEnum</type>
-    <uuid>6228d2ab-1c64-4e15-bfe6-81cf52ebaa07</uuid>
+    <uuid>820520e3-c465-42ff-85ec-4de6f42a4e9f</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -425,7 +425,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_ROTOR_INITIAL_POSITION_MODE>
   <CHAR_MODEL_MOTOR_MAPS_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
     <type>FmIoPolyToggle</type>
-    <uuid>b88ba763-730d-40c8-bc51-2331cc2eefcc</uuid>
+    <uuid>90858fbe-7b7f-4f49-8199-36d0102ab406</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_ROTOR_INITIAL_POSITION_MODE_POLY</ioName>
     <modeElement>
@@ -456,7 +456,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_ROTOR_INITIAL_POSITION_MODE_POLY>
   <CHAR_MODEL_MOTOR_MAPS_TEST_ROTOR_POSITION_DEPENDENCY>
     <type>FmIoEnum</type>
-    <uuid>970ba7f8-5ad4-45d3-85bc-903487da0cbf</uuid>
+    <uuid>f3df6fe2-b41a-4641-aa22-7e5ce4e9f7b4</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_ROTOR_POSITION_DEPENDENCY</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>
@@ -470,7 +470,7 @@
   </CHAR_MODEL_MOTOR_MAPS_TEST_ROTOR_POSITION_DEPENDENCY>
   <CHAR_MODEL_MOTOR_MAPS_TEST_SKEW_MESH_ORDER>
     <type>FmIoEnum</type>
-    <uuid>f12dcc55-ffe8-4d32-8d41-b4a180e83b0a</uuid>
+    <uuid>c412efa5-9b1c-42c0-ae0a-cd7d94e82c89</uuid>
     <parentKey>CHAR_MODEL_MOTOR_MAPS</parentKey>
     <ioName>TEST_SKEW_MESH_ORDER</ioName>
     <ioType>IoDataEnumerationEnumTestCommon</ioType>

@@ -378,7 +378,7 @@ Color(name='FERROMAGNETIC_WEDGE', code=[70, 70, 70])
 Color(name='HUB', code=[44, 44, 44])
 ## Materials
 Material(name='_U_SP13',
-         propertyBH=PropertyBhMagnetOneDirection(br='0.75', mur='1.15'),
+         propertyBH=PropertyBhMagnetOneDirection(br='0.75', mur='1.326'),
          propertyJE=PropertyJeTLinearFunction(slope='0.0', rhoConstant='1.6E-6', 
                           referenceTemperature=Temperature(temperature='20.0', unit=Unit['CELSIUS_DEGREE']),
                           temperature=Temperature(temperature='20.0', unit=Unit['CELSIUS_DEGREE'])))
@@ -408,7 +408,7 @@ Material(name='_B_Copper',
          propertyJE=PropertyJeTLinearFunction(slope='0.00393', rhoConstant='1.724E-8', 
                           referenceTemperature=Temperature(temperature='20.0', unit=Unit['CELSIUS_DEGREE']),
                           temperature=Temperature(temperature='20.0', unit=Unit['CELSIUS_DEGREE'])))
-Material['_U_SP13'].propertyBH=PropertyBhMagnetOneDirection(br='0.75*(1+(-0.001)*(TEMP_MAGNET_PILOT-20.0))', mur='1.15')
+Material['_U_SP13'].propertyBH=PropertyBhMagnetOneDirection(br='0.75*(1+(-0.001)*(TEMP_MAGNET_PILOT-20.0))', mur='1.326')
 Material['_U_SP13'].propertyJE=PropertyJeTLinearFunction(slope='0.0',
                                                           rhoConstant='1.6E-6',
                                                           referenceTemperature=Temperature(temperature='20.0',
@@ -1203,8 +1203,8 @@ SolvingOptions['SOLVING_OPTIONS'].newtonRaphsonParameters=ParametersNewtonRaphso
                                                                                                                                        strengtheningParams=ParametersNewtonRaphsonThresholdStrengtheningDeactivated()),
                                                                                   stopSolve='stopTransientSolving',
                                                                                   relaxationFactorComputationMethod=ParametersNewtonRaphsonRelaxationFactorComputationMethodAutomatic())
-Scenario['SCENARIO_1'].addPilot(pilot=MultiValues(parameter=VariationParameter['ID_PILOT'], intervals=[IntervalStepNumber(minValue=-39.98594644342529, maxValue=0.0, stepNumber=5)]))
-Scenario['SCENARIO_1'].addPilot(pilot=MultiValues(parameter=VariationParameter['IQ_PILOT'], intervals=[IntervalStepNumber(minValue=0.0, maxValue=39.98594644342529, stepNumber=5)]))
+Scenario['SCENARIO_1'].addPilot(pilot=MultiValues(parameter=VariationParameter['ID_PILOT'], intervals=[IntervalStepNumber(minValue=-39.98594644342529, maxValue=0.0, stepNumber=25)]))
+Scenario['SCENARIO_1'].addPilot(pilot=MultiValues(parameter=VariationParameter['IQ_PILOT'], intervals=[IntervalStepNumber(minValue=0.0, maxValue=39.98594644342529, stepNumber=25)]))
 Scenario['SCENARIO_1'].addPilot(pilot=MonoValue(parameter=VariationParameter['TEMP_MAGNET_PILOT'], value=20.0))
 Scenario['SCENARIO_1'].addPilot(pilot=MonoValue(parameter=VariationParameter['ANGPOS_ROTOR'], value=26.999))
 Scenario['SCENARIO_1'].solve(projectName='PROJECT_INDUCTION_MAP.FLU')
