@@ -6,6 +6,8 @@
 
 This project investigates alternative permanent-magnet materials and rotor designs to reduce or eliminate the use of rare-earth elements in a brushless motor, while maintaining performance close to an NdFeB reference motor.
 
+The study is also motivated by the **environmental and geopolitical challenges** of rare-earth supply chains. Mining and chemical processing can generate large volumes of waste, contaminate soil and water, and involve radioactive by-products such as thorium and uranium. In parallel, extraction, separation, refining and magnet manufacturing are highly concentrated geographically, particularly in China. This concentration creates strategic dependencies, supply-chain vulnerabilities and exposure to price volatility.
+
 A reference machine and several variants were designed and evaluated using electromagnetic simulations.
 
 ## Methodology
